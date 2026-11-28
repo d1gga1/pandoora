@@ -175,8 +175,8 @@ body:not(.embed) .full{display:none}
   </aside>
 </div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script src="/assets/3d/vendor/three.min.js"></script>
+<script src="/assets/3d/vendor/OrbitControls.js"></script>
 <script src="/assets/3d/i18n.js"></script>
 <script>
 (function(){
@@ -192,13 +192,27 @@ document.querySelectorAll('[data-ia]').forEach(e=>{e.setAttribute('aria-label',t
 if(window.parent!==window||Q.has('embed'))document.body.classList.add('embed');
 const PW=998, PT=40, PSK=4, FR=100, NR=12, HMIN=50, HMAX=100;
 const stage=document.getElementById('stage');
-const renderer=new THREE.WebGLRenderer({antialias:true});
-renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+// --- compatibilità PC vecchi / GPU deboli: modalità leggera + recupero se la scheda video si blocca ---
+const UA=navigator.userAgent;
+let LITE=Q.get('lite')==='1'||/Windows NT (5|6)\./.test(UA)||(navigator.deviceMemory&&navigator.deviceMemory<=4)||(navigator.hardwareConcurrency&&navigator.hardwareConcurrency<=2);
+function noGL(){stage.insertAdjacentHTML('afterbegin','<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:24px;text-align:center;font:500 15px/1.5 system-ui,sans-serif;color:#333;z-index:5">Il modello 3D non può essere mostrato su questo browser o scheda video.<br>Prova ad aggiornare il browser (Chrome, Edge o Firefox recenti) oppure apri la pagina da un altro dispositivo.</div>')}
+let renderer;
+try{renderer=new THREE.WebGLRenderer({antialias:!LITE,powerPreference:LITE?'low-power':'default'})}
+catch(e){try{LITE=true;renderer=new THREE.WebGLRenderer({antialias:false})}catch(e2){noGL();throw e2}}
+try{const gl=renderer.getContext(),dbg=gl.getExtension('WEBGL_debug_renderer_info');
+  const gpu=dbg?String(gl.getParameter(dbg.UNMASKED_RENDERER_WEBGL)):'';
+  if(/GMA|Intel\(R\) (HD Graphics( [0-9]{3,4})?|Graphics Media)|SwiftShader|llvmpipe|Basic Render|Mali-[2-4]|Adreno \(TM\) [2-5]/i.test(gpu))LITE=true;
+}catch(e){}
+renderer.domElement.addEventListener('webglcontextlost',e=>{e.preventDefault();
+  if(Q.get('lite')!=='1'){Q.set('lite','1');try{if(mode==='montaggio')Q.set('vista','montaggio')}catch(_){}
+    location.replace(location.pathname+'?'+Q.toString())}
+  else noGL()},false);
+renderer.setPixelRatio(LITE?1:Math.min(devicePixelRatio,2));
 renderer.outputEncoding=THREE.sRGBEncoding;
 renderer.toneMapping=THREE.ACESFilmicToneMapping;
 renderer.toneMappingExposure=1.05;
 renderer.shadowMap.enabled=true;
-renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+renderer.shadowMap.type=LITE?THREE.BasicShadowMap:THREE.PCFSoftShadowMap;
 renderer.localClippingEnabled=true;
 stage.prepend(renderer.domElement);
 
@@ -214,7 +228,7 @@ controls.autoRotateSpeed=0.8;
 scene.add(new THREE.HemisphereLight(0xffffff,0x8a8f96,0.75));
 const sun=new THREE.DirectionalLight(0xffffff,1.2);
 sun.position.set(2.2,4,1.6);sun.castShadow=true;
-sun.shadow.mapSize.set(2048,2048);
+sun.shadow.mapSize.set(LITE?1024:2048,LITE?1024:2048);
 Object.assign(sun.shadow.camera,{left:-1.8,right:1.8,top:1.8,bottom:-1.8,near:0.5,far:10});
 sun.shadow.bias=-0.0003;scene.add(sun);
 const fill=new THREE.DirectionalLight(0xdfe8ff,0.5);fill.position.set(-3,1.5,-2);scene.add(fill);
@@ -225,7 +239,7 @@ ground.rotation.x=-Math.PI/2;ground.position.y=-0.0005;ground.receiveShadow=true
 function rng(s){return()=>{s=(s*16807)%2147483647;return(s-1)/2147483646}}
 function noise(g,w,h,amt,R){const d=g.getImageData(0,0,w,h),a=d.data;for(let i=0;i<a.length;i+=4){const n=(R()-0.5)*amt;a[i]+=n;a[i+1]+=n;a[i+2]+=n}g.putImageData(d,0,0)}
 function tex(w,h,draw){const c=document.createElement('canvas');c.width=w;c.height=h;const g=c.getContext('2d');draw(g,w,h);
-  const t=new THREE.CanvasTexture(c);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.encoding=THREE.sRGBEncoding;t.anisotropy=renderer.capabilities.getMaxAnisotropy();return t}
+  const t=new THREE.CanvasTexture(c);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.encoding=THREE.sRGBEncoding;t.anisotropy=LITE?1:Math.min(8,renderer.capabilities.getMaxAnisotropy());return t}
 function grain(o){return(g,w,h)=>{const R=rng(o.seed||11);g.fillStyle=o.base;g.fillRect(0,0,w,h);
   for(let i=0;i<o.n;i++){const y0=R()*h,amp=R()*o.wave,k=1+Math.floor(R()*3),ph=R()*6.283;
     g.strokeStyle=o.lines[Math.floor(R()*o.lines.length)];g.globalAlpha=o.alpha[0]+R()*(o.alpha[1]-o.alpha[0]);g.lineWidth=o.lw[0]+R()*(o.lw[1]-o.lw[0]);
@@ -237,7 +251,7 @@ function flat(base,amt,seed){return(g,w,h)=>{g.fillStyle=base;g.fillRect(0,0,w,h
 const T_PINE=tex(1024,256,grain({base:'#e8cd97',lines:['#cf9f5a','#d8ab69','#c38c44','#f0dcae'],n:46,lw:[1.2,6],alpha:[0.25,0.65],wave:9,knots:2,noise:10,seed:21}));
 const T_MDF=tex(1024,1024,grain({base:'#ab845d',lines:['#9b7450','#b89068'],n:90,lw:[0.6,2],alpha:[0.08,0.2],wave:2,noise:30,seed:5}));
 const T_MDF_EDGE=tex(512,128,flat('#9d7650',26,9));
-const T_ROVERE=tex(2048,2048,grain({base:'#d0b08c',lines:['#a9835e','#b8916b','#e2c7a6','#c09b74'],n:900,lw:[0.5,2.4],alpha:[0.2,0.55],wave:4,noise:7,seed:33}));
+const T_ROVERE=tex(LITE?1024:2048,LITE?1024:2048,grain({base:'#d0b08c',lines:['#a9835e','#b8916b','#e2c7a6','#c09b74'],n:900,lw:[0.5,2.4],alpha:[0.2,0.55],wave:4,noise:7,seed:33}));
 const T_NERO=tex(512,512,flat('#222324',6,4));
 const T_BIANCO=tex(512,512,flat('#e8e6e0',5,6));
 const T_THREAD=tex(64,256,(g,w,h)=>{g.fillStyle='#c4c8cc';g.fillRect(0,0,w,h);g.strokeStyle='#6d7277';g.lineWidth=5;
@@ -507,6 +521,7 @@ let visible=true;
 if('IntersectionObserver' in window)new IntersectionObserver(es=>{visible=es[0].isIntersecting},{threshold:0}).observe(stage);
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const clock=new THREE.Clock();let osc=0;
+let fpsN=0,fpsT=0;
 function loop(){
   requestAnimationFrame(loop);
   const dt=Math.min(clock.getDelta(),0.05);
@@ -517,6 +532,7 @@ function loop(){
   if(mode==='montaggio'&&playing){animT+=dt;if(animT>DUR+1.8)animT=0;const t=Math.min(animT,DUR);setAsm(t);scrub.value=Math.round(t/DUR*1000)}
   if(tw.t<1){tw.t=Math.min(1,tw.t+(reduce?1:0.035));const e=1-Math.pow(1-tw.t,3);
     camera.position.lerpVectors(tw.p0,tw.p1,e);controls.target.lerpVectors(tw.t0,tw.t1,e)}
+  if(!LITE){fpsN++;fpsT+=dt;if(fpsN===90){if(fpsT/fpsN>0.045){LITE=true;renderer.setPixelRatio(1);renderer.shadowMap.enabled=false;scene.traverse(o=>{if(o.material){[].concat(o.material).forEach(m=>m.needsUpdate=true)}});resize()}}}
   controls.update();renderer.render(scene,camera);
 }
 document.querySelectorAll('#finishes .chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.f===currentFinish));
