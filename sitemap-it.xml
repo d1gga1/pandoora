@@ -470,7 +470,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/listino-pannelli-tamburati/</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/listino-pannelli-tamburati/"/>
@@ -560,11 +560,38 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-tamburati-fiere/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-tamburati-fiere/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/pannelli-tamburati-fiere/"/>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://pandooragroup.it/pannelli-tamburati-fiere/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pandooragroup.it/en/stand-walls/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://pandooragroup.it/en/stand-walls/"/>
+    <xhtml:link rel="alternate" hreflang="en-IE" href="https://pandooragroup.it/en/stand-walls/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pandooragroup.it/de/messewaende/"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://pandooragroup.it/de/messewaende/"/>
+    <xhtml:link rel="alternate" hreflang="de-AT" href="https://pandooragroup.it/de/messewaende/"/>
+    <xhtml:link rel="alternate" hreflang="de-CH" href="https://pandooragroup.it/de/messewaende/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/cloisons-de-stand/"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://pandooragroup.it/fr/cloisons-de-stand/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://pandooragroup.it/fr/cloisons-de-stand/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://pandooragroup.it/fr/cloisons-de-stand/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://pandooragroup.it/nl/beurswanden/"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://pandooragroup.it/nl/beurswanden/"/>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://pandooragroup.it/nl/beurswanden/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://pandooragroup.it/pl/scianki-targowe/"/>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://pandooragroup.it/pl/scianki-targowe/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://pandooragroup.it/cs/vystavni-steny/"/>
+    <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://pandooragroup.it/cs/vystavni-steny/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://pandooragroup.it/sk/vystavne-steny/"/>
+    <xhtml:link rel="alternate" hreflang="sk-SK" href="https://pandooragroup.it/sk/vystavne-steny/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://pandooragroup.it/sl/sejemske-stene/"/>
+    <xhtml:link rel="alternate" hreflang="sl-SI" href="https://pandooragroup.it/sl/sejemske-stene/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://pandooragroup.it/tr/fuar-standi-duvarlari/"/>
+    <xhtml:link rel="alternate" hreflang="tr-TR" href="https://pandooragroup.it/tr/fuar-standi-duvarlari/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/paredes-para-stands/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://pandooragroup.it/es/paredes-para-stands/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/en/stand-walls/"/>
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-tamburati-firenze-fiera/</loc>
@@ -591,14 +618,6 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-tamburati-padova-fiera/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/pannelli-tamburati-padova-fiera/"/>
-  </url>
-  <url>
-    <loc>https://pandooragroup.it/pannelli-tamburati-prezzi/</loc>
-    <lastmod>2026-11-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-tamburati-prezzi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/pannelli-tamburati-prezzi/"/>
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-tamburati-rimini-fiera/</loc>
@@ -1600,14 +1619,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/pannelli-tamburati-fuori-misura/"/>
   </url>
   <url>
-    <loc>https://pandooragroup.it/pannelli-legno-allestimenti-fieristici/</loc>
-    <lastmod>2026-11-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-legno-allestimenti-fieristici/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/pannelli-legno-allestimenti-fieristici/"/>
-  </url>
-  <url>
     <loc>https://pandooragroup.it/tamburato-cos-e/</loc>
     <lastmod>2026-11-13</lastmod>
     <changefreq>monthly</changefreq>
@@ -1945,41 +1956,6 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/alquiler-o-compra-paredes-stand/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://pandooragroup.it/es/alquiler-o-compra-paredes-stand/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/en/exhibition-stand-hire-or-buy/"/>
-  </url>
-  <url>
-    <loc>https://pandooragroup.it/pareti-per-stand/</loc>
-    <lastmod>2026-10-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pareti-per-stand/"/>
-    <xhtml:link rel="alternate" hreflang="it-IT" href="https://pandooragroup.it/pareti-per-stand/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pandooragroup.it/en/stand-walls/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://pandooragroup.it/en/stand-walls/"/>
-    <xhtml:link rel="alternate" hreflang="en-IE" href="https://pandooragroup.it/en/stand-walls/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://pandooragroup.it/de/messewaende/"/>
-    <xhtml:link rel="alternate" hreflang="de-DE" href="https://pandooragroup.it/de/messewaende/"/>
-    <xhtml:link rel="alternate" hreflang="de-AT" href="https://pandooragroup.it/de/messewaende/"/>
-    <xhtml:link rel="alternate" hreflang="de-CH" href="https://pandooragroup.it/de/messewaende/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/cloisons-de-stand/"/>
-    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://pandooragroup.it/fr/cloisons-de-stand/"/>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://pandooragroup.it/fr/cloisons-de-stand/"/>
-    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://pandooragroup.it/fr/cloisons-de-stand/"/>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://pandooragroup.it/nl/beurswanden/"/>
-    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://pandooragroup.it/nl/beurswanden/"/>
-    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://pandooragroup.it/nl/beurswanden/"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://pandooragroup.it/pl/scianki-targowe/"/>
-    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://pandooragroup.it/pl/scianki-targowe/"/>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://pandooragroup.it/cs/vystavni-steny/"/>
-    <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://pandooragroup.it/cs/vystavni-steny/"/>
-    <xhtml:link rel="alternate" hreflang="sk" href="https://pandooragroup.it/sk/vystavne-steny/"/>
-    <xhtml:link rel="alternate" hreflang="sk-SK" href="https://pandooragroup.it/sk/vystavne-steny/"/>
-    <xhtml:link rel="alternate" hreflang="sl" href="https://pandooragroup.it/sl/sejemske-stene/"/>
-    <xhtml:link rel="alternate" hreflang="sl-SI" href="https://pandooragroup.it/sl/sejemske-stene/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://pandooragroup.it/tr/fuar-standi-duvarlari/"/>
-    <xhtml:link rel="alternate" hreflang="tr-TR" href="https://pandooragroup.it/tr/fuar-standi-duvarlari/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/paredes-para-stands/"/>
-    <xhtml:link rel="alternate" hreflang="es-ES" href="https://pandooragroup.it/es/paredes-para-stands/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/en/stand-walls/"/>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-tagliafuoco-rei/</loc>
@@ -13334,7 +13310,11 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/gres-porcellanato-effetto-legno/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/gres-porcellanato-effetto-legno/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pandooragroup.it/en/wood-effect-porcelain-tiles/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pandooragroup.it/de/fliesen-holzoptik/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/carrelage-imitation-parquet/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://pandooragroup.it/nl/houtlook-tegels/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/en/wood-effect-porcelain-tiles/"/>
   </url>
   <url>
     <loc>https://pandooragroup.it/gres-porcellanato-esterni/</loc>
@@ -13342,7 +13322,11 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/gres-porcellanato-esterni/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/gres-porcellanato-esterni/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pandooragroup.it/en/outdoor-porcelain-tiles/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pandooragroup.it/de/feinsteinzeug-aussen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/carrelage-exterieur/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://pandooragroup.it/nl/buitentegels/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/en/outdoor-porcelain-tiles/"/>
   </url>
   <url>
     <loc>https://pandooragroup.it/piastrelle-bagno-gres-porcellanato/</loc>
@@ -13350,7 +13334,11 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/piastrelle-bagno-gres-porcellanato/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/piastrelle-bagno-gres-porcellanato/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pandooragroup.it/en/porcelain-bathroom-tiles/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pandooragroup.it/de/badfliesen-feinsteinzeug/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/carrelage-salle-de-bain/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://pandooragroup.it/nl/badkamertegels/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/en/porcelain-bathroom-tiles/"/>
   </url>
   <url>
     <loc>https://pandooragroup.it/piastrelle-cucina-gres-porcellanato/</loc>

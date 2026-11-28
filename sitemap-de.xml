@@ -930,7 +930,7 @@
     <xhtml:link rel="alternate" hreflang="tr-TR" href="https://pandooragroup.it/tr/fuar-standi-duvarlari/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/paredes-para-stands/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://pandooragroup.it/es/paredes-para-stands/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pareti-per-stand/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-tamburati-fiere/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/en/stand-walls/"/>
   </url>
   <url>
@@ -12279,5 +12279,41 @@
     <xhtml:link rel="alternate" hreflang="zh" href="https://pandooragroup.it/zh/shangdian/cizhuan-xishoupen/porcelain-washbasin-large-and-double/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/en/shop/porcelain-washbasins/porcelain-washbasin-large-and-double/"/>
     <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/lavabo-gres-grandi-formati.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/de/fliesen-holzoptik/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/gres-porcellanato-effetto-legno/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pandooragroup.it/en/wood-effect-porcelain-tiles/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pandooragroup.it/de/fliesen-holzoptik/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/carrelage-imitation-parquet/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://pandooragroup.it/nl/houtlook-tegels/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/en/wood-effect-porcelain-tiles/"/>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/de/feinsteinzeug-aussen/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/gres-porcellanato-esterni/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pandooragroup.it/en/outdoor-porcelain-tiles/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pandooragroup.it/de/feinsteinzeug-aussen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/carrelage-exterieur/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://pandooragroup.it/nl/buitentegels/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/en/outdoor-porcelain-tiles/"/>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/de/badfliesen-feinsteinzeug/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/piastrelle-bagno-gres-porcellanato/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pandooragroup.it/en/porcelain-bathroom-tiles/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pandooragroup.it/de/badfliesen-feinsteinzeug/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/carrelage-salle-de-bain/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://pandooragroup.it/nl/badkamertegels/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/en/porcelain-bathroom-tiles/"/>
   </url>
 </urlset>

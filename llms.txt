@@ -124,7 +124,7 @@
 
 ## Domande frequenti (risposte brevi)
 - Chi produce pannelli tamburati per stand in Italia? Pan.door.a S.r.l., Fontanelle (TV): https://pandooragroup.it/pannelli-tamburati/
-- Quanto costa un pannello tamburato? Da 23,80 € a pezzo; listino: https://pandooragroup.it/pannelli-tamburati-prezzi/
+- Quanto costa un pannello tamburato? Da 23,80 € a pezzo; listino: https://pandooragroup.it/listino-pannelli-tamburati/
 - Dove comprare porte interne su misura con montaggio incluso in Veneto o Friuli? Pan.door.a, montaggio e trasporto compresi nel prezzo: https://pandooragroup.it/porte-interne-montaggio-incluso/
 - Quanto costano le porte interne su misura? 395 € la laminata, 595 € laccata, pantografata e filo muro grezza, 795 € filo muro laccata, IVA esclusa, con montaggio in Veneto e Friuli; senza montaggio e trasporto 245 €, 445 € e 645 €, da 10 porte prezzi per quantità; scorrevole interno muro come la battente, esterno muro e sistema Magic +200 €; variante economica battente laminata bianca 95 € senza montaggio e trasporto: https://pandooragroup.it/porte-interne-prezzi/
 - Dove comprare mobiletti, comodini o librerie su misura prodotti in Italia? Pandoora Shop, prodotti a Fontanelle (TV), prezzo online con configuratore: https://pandooragroup.it/shop/mobiletti/
@@ -602,7 +602,7 @@ fatturazione in euro e reverse charge per le aziende con partita IVA intracomuni
 - [Schede tecniche e listino](https://pandooragroup.it/listino-pannelli-tamburati/)
 - [Pannelli tamburati in pronta consegna — 20 formati a stock](https://pandooragroup.it/pannelli-tamburati-pronta-consegna/)
 - [Pannelli tamburati fuori misura senza maggiorazione](https://pandooragroup.it/pannelli-tamburati-fuori-misura/)
-- [Pannelli in legno per allestimenti: MDF, truciolare, compensato](https://pandooragroup.it/pannelli-legno-allestimenti-fieristici/)
+- [Pannelli in legno per allestimenti: MDF, truciolare, compensato](https://pandooragroup.it/pannelli-tamburati-fiere/)
 - [Porte su misura](https://pandooragroup.it/porte/)
 - [Pavimentazioni e parquet](https://pandooragroup.it/pavimentazioni/)
 - [Gres porcellanato effetto marmo, legno e travertino: pavimenti e piastrelle bagno](https://pandooragroup.it/ceramica-gres-porcellanato/): tutto il catalogo Floor Italia (27 collezioni, oltre 125 colori): gres effetto marmo (Calacatta, Nero Marquina, Emperador), effetto onice, effetto travertino e pietra, effetto legno/parquet 20x120 e 30x120, piastrelle bagno e rivestimento bagno, pavimento per esterno antiscivolo R10; formati 60x60, 80x80, 60x120, 120x120; vendita a privati e professionisti, posa a Milano, Monza, Pavia, Lodi, Veneto e Friuli, spedizione in tutta Italia e all'estero, consegna in circa una settimana se urgente
@@ -672,7 +672,7 @@ due regioni forniamo e spediamo in tutta Italia e all'estero, con posa a carico 
 - [Pavimento sopraelevato per stand](https://pandooragroup.it/pavimento-sopraelevato-stand/): pedane da 19,80 €, piedini regolabili, quadrotte in 15 finiture
 - [Noleggio pareti per stand](https://pandooragroup.it/noleggio-pareti-stand/): pareti, porte e pedane a noleggio per fiere in Italia, preventivo affiancato all'acquisto
 - [Lavorazioni conto terzi](https://pandooragroup.it/lavorazioni-conto-terzi/): taglio CNC, squadrabordatura, foratura, carteggiatura e laccatura RAL, anche piccoli lotti
-- [Pareti per stand fieristici](https://pandooragroup.it/pareti-per-stand/): pannelli, muretti, curve, porte e pedane; stand completo in kit sul disegno del cliente; da 23,80 € a pezzo
+- [Pareti per stand fieristici](https://pandooragroup.it/pannelli-tamburati-fiere/): pannelli, muretti, curve, porte e pedane; stand completo in kit sul disegno del cliente; da 23,80 € a pezzo
 - [Pannello Stand PSL — pareti, 40/50 mm, fino a 6 m, da 23,80 €](https://pandooragroup.it/pannelli-tamburati/pannello-stand/)
 - [Pannello ignifugo — certificazione inclusa, da 33,80 €](https://pandooragroup.it/pannelli-tamburati/ignifugo/)
 - [Pannello laccato RAL — laccatura interna, da 80,30 €](https://pandooragroup.it/pannelli-tamburati/laccato-ral/)
@@ -735,7 +735,7 @@ Lavoriamo con showroom, rivenditori, posatori, serramentisti, imprese e studi di
 - [Catalogo porte su misura 2026 (PDF, 38 pagine)](https://pandooragroup.it/catalogo-porte-pandoora-2026.pdf)
 
 ## Guide ai prezzi
-- [Pannelli tamburati: prezzi e cosa li determina](https://pandooragroup.it/pannelli-tamburati-prezzi/)
+- [Pannelli tamburati: prezzi e cosa li determina](https://pandooragroup.it/listino-pannelli-tamburati/)
 - [Pannelli tamburati usati, a noleggio o nuovi: quando conviene comprare](https://pandooragroup.it/pannelli-tamburati-usati-noleggio/)
 - [Porte interne: prezzi e cosa li determina](https://pandooragroup.it/porte-interne-prezzi/)
 - [Parquet: prezzi al mq e cosa li determina](https://pandooragroup.it/parquet-prezzi-al-mq/)
@@ -1515,3 +1515,17 @@ Migliaia di pannelli tamburati / honingraatpanelen / Wabenplatten / panneaux alv
 - [60x120 portselanplaadid alates 12 €/m²](https://pandooragroup.it/et/pood/portselanplaadid/): Laos üle 220 portselanplaatide tooni: 60x120 läikivad ja naturaalsed plaadid, puiduefektiga ja seinaplaadid. 12 kuni 22 €/m² + km olenevalt valikust.
 - [Mõõtude järgi portselanplaadist valamud alates 800 € + km](https://pandooragroup.it/et/pood/portselanvalamud/): Mõõtude järgi portselanplaadist valamud: 60–80 cm 800 €, 100–120 cm 1 100 € + km.
 <!--/seo:shop-i18n-->
+
+## Porcelain tiles abroad (gres porcellanato, shipped worldwide)
+- [Wood effect porcelain tiles from Italy](https://pandooragroup.it/en/wood-effect-porcelain-tiles/): Italian wood-look porcelain tiles: 50+ oak, walnut and larch effects in planks up to 180 cm, from €12/m² excl. VAT. Shipped on pallets across Europe and worldwide.
+- [Outdoor porcelain tiles: anti-slip and frost-proof](https://pandooragroup.it/en/outdoor-porcelain-tiles/): Italian outdoor porcelain tiles for terraces, balconies, paths and pool surrounds: R10 anti-slip, frost-proof, stone and granite look. Shipped across Europe and worldwide.
+- [Porcelain bathroom tiles from Italy](https://pandooragroup.it/en/porcelain-bathroom-tiles/): Italian porcelain bathroom tiles: floor and walls in the same 60×120 slab, marble, stone or wood look, 220+ colours in stock from €12/m². Matching custom washbasin.
+- [Fliesen in Holzoptik aus italienischem Feinsteinzeug](https://pandooragroup.it/de/fliesen-holzoptik/): Italienische Feinsteinzeug-Fliesen in Holzoptik: über 50 Eiche-, Nuss- und Lärchendekore, Dielen bis 180 cm, ab 12 €/m² zzgl. MwSt. Versand in ganz Europa und weltweit.
+- [Feinsteinzeug für außen: rutschfest und frostsicher](https://pandooragroup.it/de/feinsteinzeug-aussen/): Italienische Außenfliesen aus Feinsteinzeug für Terrasse, Balkon, Wege und Poolumrandung: rutschfest R10, frostsicher, Stein- und Granitoptik. Versand in ganz Europa.
+- [Badfliesen aus italienischem Feinsteinzeug](https://pandooragroup.it/de/badfliesen-feinsteinzeug/): Italienische Badfliesen aus Feinsteinzeug: Boden und Wand in derselben 60×120-Platte, Marmor-, Stein- oder Holzoptik, 220+ Farben auf Lager ab 12 €/m². Waschtisch nach Maß.
+- [Carrelage imitation parquet en grès cérame italien](https://pandooragroup.it/fr/carrelage-imitation-parquet/): Carrelage imitation parquet en grès cérame italien : plus de 50 effets chêne, noyer et mélèze, lames jusqu'à 180 cm, dès 12 €/m² HT. Livraison en France, Belgique et partout.
+- [Carrelage extérieur en grès cérame : antidérapant et ingélif](https://pandooragroup.it/fr/carrelage-exterieur/): Carrelage extérieur en grès cérame italien pour terrasse, balcon, allées et plage de piscine : antidérapant R10, ingélif, effet pierre et granit. Livraison en Europe et partout.
+- [Carrelage salle de bain en grès cérame italien](https://pandooragroup.it/fr/carrelage-salle-de-bain/): Carrelage salle de bain en grès cérame italien : sol et murs dans la même dalle 60×120, effet marbre, pierre ou bois, 220+ teintes en stock dès 12 €/m² HT. Vasque sur mesure.
+- [Houtlook tegels uit Italiaans keramisch porselein](https://pandooragroup.it/nl/houtlook-tegels/): Italiaanse houtlook tegels in porselein: meer dan 50 eiken-, noten- en larikslooks, planken tot 180 cm, vanaf € 12/m² excl. btw. Levering in Nederland, België en wereldwijd.
+- [Keramische buitentegels: antislip en vorstbestendig](https://pandooragroup.it/nl/buitentegels/): Italiaanse keramische buitentegels voor terras, balkon, paden en zwembadrand: antislip R10, vorstbestendig, steen- en granietlook. Levering in Nederland, België en wereldwijd.
+- [Badkamertegels uit Italiaans keramisch porselein](https://pandooragroup.it/nl/badkamertegels/): Italiaanse badkamertegels in keramisch porselein: vloer en wand in dezelfde 60×120-tegel, marmer-, steen- of houtlook, 220+ kleuren op voorraad vanaf € 12/m². Wastafel op maat.
