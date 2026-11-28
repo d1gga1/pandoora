@@ -388,24 +388,31 @@
    "scelte": {
     "1°": {
      "label": "1ª scelta",
-     "price": 18,
-     "max": 21
+     "price": 15,
+     "lucido": 22
     },
     "1°C": {
      "label": "1ª commerciale (1°C)",
-     "price": 18,
-     "max": 21
+     "price": 15,
+     "lucido": 22
     },
     "2°": {
      "label": "2ª scelta",
      "price": 12,
-     "max": 14
+     "lucido": 18
     },
     "S": {
      "label": "Scelta S",
      "price": 12,
-     "max": 14
+     "lucido": 18
     }
+   },
+   "lucide": {
+    "_nota": "Finiture con prezzo da lucida (chiave \"fin\": non viene tradotta negli shop in lingua)",
+    "fin": [
+     "Lucido",
+     "Lappato"
+    ]
    },
    "order": [
     "1°",
@@ -424,7 +431,8 @@
    ],
    "ivaNote": "IVA esclusa · trasporto a parte · prezzo e m² confermati con l'ordine",
    "lotWhole": 70,
-   "_lotNota": "Partite (lotti): ogni finitura è prodotta in partite. Partita sotto lotWhole m² = si vende solo intera; da lotWhole m² in su si possono ordinare anche quantità parziali (fino ai m² disponibili)."
+   "_lotNota": "Partite (lotti): ogni finitura è prodotta in partite. Partita sotto lotWhole m² = si vende solo intera; da lotWhole m² in su si possono ordinare anche quantità parziali (fino ai m² disponibili).",
+   "_prezziNota": "28/11/2026: prezzo fisso al m² per scelta e finitura. Lucide (Lucido, Lappato): 1ª scelta e 1°C 22 €, 2ª scelta e S 18 €. Opache (Naturale, Satinato, Soft, Rilievo 3D, Colorato): 1ª scelta e 1°C 15 €, 2ª scelta e S 12 €. price = opaca, lucido = lucida."
   },
   "basin": {
    "sizes": [

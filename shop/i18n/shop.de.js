@@ -169,9 +169,15 @@ var PDI=(function(){
   /* ---------- gres porcellanato: prezzo al m² in base alla scelta ---------- */
   function tileSc(p){var T=PR.tile;return T.order.filter(function(k){return p.tile.scelte.indexOf(k)>=0})}
   function tileS(p,k){var T=PR.tile;return T.scelte[k]||T.scelte[tileSc(p)[0]]}
-  function tileFrom(p){return Math.min.apply(null,tileSc(p).map(function(k){return PR.tile.scelte[k].price}))}
+  function tileLux(f){return ((PR.tile.lucide||{}).fin||[]).indexOf(f)>=0}
+  function tileFins(p,k){var L=(p.lots||[]).filter(function(l){return l.fin&&(!k||!l.sc||l.sc===k)}).map(function(l){return l.fin});return L.length?L:(p.tile.fin&&p.tile.fin.length?p.tile.fin:['Naturale'])}
+  /* prezzo al m² per scelta e finitura (28/11/2026): lucide = s.lucido, opache = s.price */
+  function tileRg(p,k){var s=tileS(p,k),a=tileFins(p,k).map(function(f){return tileLux(f)?s.lucido:s.price});return [Math.min.apply(null,a),Math.max.apply(null,a)]}
+  function tilePr(p,k,l){var s=tileS(p,k);return l&&l.fin?(tileLux(l.fin)?s.lucido:s.price):tileRg(p,k)[0]}
+  function tileFrom(p){return Math.min.apply(null,tileSc(p).map(function(k){return tileRg(p,k)[0]}))}
   /* partite (lotti): sotto PR.tile.lotWhole m² la partita si vende solo intera, sopra anche una parte (testi: _seo-tools/partite) */
   var LOTT={"card": "Nur ganze Partie · ", "many": "Verfügbare Partien: ", "one": "Verfügbare Partie: ", "leg": "Partie", "chip": "ganze Partie", "sw": " · ganze Partie", "sp": "aus Partie mit {n} m²", "nw": "Diese Partie hat {n} m² und wird nur komplett verkauft: Unter {w} m² können wir sie nicht teilen, Sie bestellen also alle {n} m².", "ns": "Partie mit {n} m²: ab {w} m² können Sie auch nur einen Teil bestellen, bis zu {n} m²."};/*lott*/
+  var TFIN={l:'Glänzende Oberfläche',o:'Matte Oberfläche'};/*tfin*/
   var nfMq=new Intl.NumberFormat('de-DE',{maximumFractionDigits:2});
   function mqF(v){return nfMq.format(v)}
   function tl(s,o){return s.replace(/\{(\w)\}/g,function(a,k){return o[k]!=null?o[k]:a})}
@@ -180,7 +186,7 @@ var PDI=(function(){
   function lotsFor(p,k){return tLots(p).filter(function(l){return !l.sc||l.sc===k})}
   function curLot(p,c){var L=lotsFor(p,c.sc);return L.length?L[Math.min(Math.max(c.lot|0,0),L.length-1)]:null}
   function lotLine(p){var L=tLots(p);if(!L.length)return '';var v=L.map(function(l){return mqF(l.mq)}).join(' / ')+' m²';return L.every(lotW)?LOTT.card+v:(L.length>1?LOTT.many:LOTT.one)+v}
-  function tileQuote(p,c){var s=tileS(p,c.sc),u=s.price*c.mq,l=curLot(p,c);return{unit:u,lines:[[s.label+' · '+mqF(c.mq)+' m² × '+eur.format(s.price)+'/m²'+(lotW(l)?LOTT.sw:''),u]],note:PR.tile.ivaNote}}
+  function tileQuote(p,c){var s=tileS(p,c.sc),l=curLot(p,c),pr=tilePr(p,c.sc,l),u=pr*c.mq;return{unit:u,lines:[[s.label+' · '+mqF(c.mq)+' m² × '+eur.format(pr)+'/m²'+(lotW(l)?LOTT.sw:''),u]],note:PR.tile.ivaNote}}
   function subName(p){var c=CAT.categories.find(function(x){return x.id===p.cat}),s=c&&c.subs.find(function(x){return x[0]===p.sub});return s?s[1]:(c?c.name:'')}
   function tileCard(p){
     var fav=favs.indexOf(p.id)>=0,t=p.tile,u=pURL(p);
@@ -200,7 +206,7 @@ var PDI=(function(){
     media.className='s-pm-media tile';
     media.innerHTML='<img '+imgAttrs(p,true)+' alt="Feinsteinzeug '+esc(p.name)+'"><span class="s-pm-dims" id="s-pm-dims"></span>';
     var h='<span class="s-card-line"><i></i>'+esc(subName(p))+'</span><h2 id="s-pm-t">'+esc(p.name)+'</h2><p class="s-pm-desc">'+esc(p.desc)+'. Lagerposten: Wir bestätigen die verfügbaren Quadratmeter und den Preis vor der Bestellung.</p>';
-    h+='<fieldset class="s-opt"><legend>Sortierung</legend><div class="s-chips" id="o-sc">'+ks.map(function(k){var s=T.scelte[k];return '<button type="button" class="s-chip" data-v="'+esc(k)+'">'+esc(s.label)+' <em>'+s.price+'–'+s.max+' €/m²</em></button>'}).join('')+'</div><p class="s-note" id="o-sc-n"></p></fieldset>';
+    h+='<fieldset class="s-opt"><legend>Sortierung</legend><div class="s-chips" id="o-sc">'+ks.map(function(k){var s=T.scelte[k];return '<button type="button" class="s-chip" data-v="'+esc(k)+'">'+esc(s.label)+' <em>'+(function(r){return r[0]===r[1]?r[0]:r[0]+'–'+r[1]})(tileRg(p,k))+' €/m²</em></button>'}).join('')+'</div><p class="s-note" id="o-sc-n"></p></fieldset>';
     if(tLots(p).length)h+='<fieldset class="s-opt" id="o-lotf"><legend>'+esc(LOTT.leg)+'</legend><div class="s-chips" id="o-lot"></div><p class="s-note s-lot-n" id="o-lot-n"></p></fieldset>';
     h+='<fieldset class="s-opt" id="o-mqf"><legend>Quadratmeter</legend><div class="s-chips" id="o-mqq">'+T.mqQuick.map(function(v){return '<button type="button" class="s-chip" data-v="'+v+'">'+v+' m²</button>'}).join('')+'</div>'
       +'<div class="s-dims one"><label>Quadratmeter<input type="number" inputmode="numeric" id="o-mq" min="'+T.mqMin+'" max="'+T.mqMax+'" step="1"><small>Rechnen Sie 10% für Zuschnitt und Verschnitt dazu</small></label></div></fieldset>';
@@ -226,7 +232,7 @@ var PDI=(function(){
     }
     function upd(){
       lotUpd();sel('o-sc',c.sc);sel('o-mqq',c.mq);var s=tileS(p,c.sc);
-      $('#o-sc-n',sc).textContent='Da '+eur.format(s.price)+' a '+eur.format(s.max)+' pro m² zzgl. MwSt. je nach Posten: im Warenkorb rechnen wir mit '+eur.format(s.price)+'/m², den Endpreis bestätigen wir Ihnen.';
+      var lt=curLot(p,c),lx=(lt&&lt.fin?[lt.fin]:tileFins(p,c.sc)).every(tileLux);$('#o-sc-n',sc).textContent=(lx?TFIN.l:TFIN.o)+': '+eur.format(tilePr(p,c.sc,lt))+'/m² · '+PR.tile.ivaNote;
       var i=$('#o-mq',sc);if(i&&document.activeElement!==i)i.value=c.mq;
       $('#s-pm-dims').textContent=mqF(c.mq)+' m²';
       var q=tileQuote(p,c);
