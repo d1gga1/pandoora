@@ -30,7 +30,9 @@
   "basin": "<svg viewBox=\"0 0 64 64\"><rect x=\"6\" y=\"20\" width=\"52\" height=\"16\" rx=\"2\"/><path d=\"M18 24h28v8H18z\"/><path d=\"M32 12v8M28 12h8\"/><path d=\"M30 36v20h4V36\"/></svg>",
   "basinS": "<svg viewBox=\"0 0 64 64\"><rect x=\"14\" y=\"22\" width=\"36\" height=\"14\" rx=\"2\"/><path d=\"M22 26h20v6H22z\"/><path d=\"M32 14v8\"/></svg>",
   "basinL": "<svg viewBox=\"0 0 64 64\"><rect x=\"4\" y=\"22\" width=\"56\" height=\"14\" rx=\"2\"/><path d=\"M12 26h40v6H12z\"/><path d=\"M32 14v8\"/></svg>",
-  "basin2": "<svg viewBox=\"0 0 64 64\"><rect x=\"2\" y=\"22\" width=\"60\" height=\"14\" rx=\"2\"/><path d=\"M8 26h20v6H8zM36 26h20v6H36z\"/><path d=\"M18 14v8M46 14v8\"/></svg>"
+  "basin2": "<svg viewBox=\"0 0 64 64\"><rect x=\"2\" y=\"22\" width=\"60\" height=\"14\" rx=\"2\"/><path d=\"M8 26h20v6H8zM36 26h20v6H36z\"/><path d=\"M18 14v8M46 14v8\"/></svg>",
+  "tileslab": "<svg viewBox=\"0 0 64 64\"><rect x=\"14\" y=\"4\" width=\"36\" height=\"56\"/><path d=\"M20 12c6 8 2 16 10 22s4 14 12 20\"/></svg>",
+  "tileout": "<svg viewBox=\"0 0 64 64\"><circle cx=\"46\" cy=\"14\" r=\"6\"/><path d=\"M4 44l14-6 14 6 14-6 14 6M4 54l14-6 14 6 14-6 14 6\"/></svg>"
  },
  "categories": [
   {
@@ -143,24 +145,34 @@
   {
    "id": "gres-porcellanato",
    "name": "Gres porcellanato",
-   "short": "Lastre, effetto legno e rivestimenti a magazzino",
+   "short": "Lastre, grandi formati, effetto legno, esterni e rivestimenti a magazzino",
    "icon": "tile",
-   "intro": "Oltre 220 tonalità di gres porcellanato in lotti di magazzino: lastre 60×120 lucide e naturali, listoni effetto legno e rivestimenti da parete. Prezzo al m² in base alla scelta.",
+   "intro": "Oltre 600 tonalità di gres porcellanato in lotti di magazzino: lastre lucide e naturali dal 20×20 al 120×120, grandi lastre fino a 120×278, listoni effetto legno, lastre da esterno antiscivolo e rivestimenti da parete. Prezzo al m² in base alla scelta.",
    "subs": [
     [
      "lucidi",
-     "Lucidi 60×120",
+     "Lucidi",
      "tilelux"
     ],
     [
      "naturali",
-     "Naturali 60×120",
+     "Naturali",
      "tilestone"
+    ],
+    [
+     "grandi-lastre",
+     "Grandi lastre",
+     "tileslab"
     ],
     [
      "effetto-legno",
      "Effetto legno",
      "tilewood"
+    ],
+    [
+     "esterni",
+     "Esterni antiscivolo",
+     "tileout"
     ],
     [
      "rivestimenti",
