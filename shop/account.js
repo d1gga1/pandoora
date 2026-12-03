@@ -120,24 +120,30 @@
   }
 
   /* ---------------- moduli ---------------- */
+
+  /* PD_CO_I18N: testi del modulo d'ordine nelle lingue principali (03/12/2026). Le altre lingue usano l'inglese. */
+  var COL = String(document.documentElement.lang || 'it').slice(0, 2).toLowerCase();
+  var COT = {"it": {"x": "Chiudi", "coT": "Richiesta d'ordine", "coI": "Inviando la richiesta non pagate ancora nulla e non serve nessuna carta. <b>Per il pagamento vi contatta un nostro gestore dopo l'ordine</b>: insieme confermate ordine, tempi e prezzo (50% di anticipo alla conferma, 50% quando la merce è pronta). Il rilievo delle misure si fa dopo la conferma e l'anticipo.", "sconti": "Sconti", "hai": "Avete già un account?", "acc": "Accedi", "via": "Via e numero civico", "cap": "CAP", "citta": "Città", "prov": "Provincia", "provPh": "es. TV", "paese": "Paese", "paeseV": "Italia", "note": "Note per noi (facoltative)", "noteP": "Misure del vano, piano, orari, richieste…", "crea": "Create il mio account con questi dati: ritrovo ordini, carrello e preferiti", "pw": "Scegliete una password (almeno 8 caratteri)", "nl": "Voglio ricevere la newsletter con offerte e novità", "priv2": "Ho letto l'<a href=\"/privacy/\" target=\"_blank\">informativa privacy</a> e acconsento al trattamento dei dati per gestire la richiesta.", "invia": "Invia la richiesta d'ordine", "consegna": "Consegna", "siete": "Siete", "priv_": "Privato", "az": "Azienda", "prof": "Professionista", "nome1": "Nome", "cogn": "Cognome", "telL": "Telefono", "zona": "Zona <small style=\"font-weight:400;opacity:.7\">(facoltativa: città o provincia)</small>", "zonaPh": "es. Treviso", "rs": "Ragione sociale", "piva": "Partita IVA", "cf": "Codice fiscale", "invio": "Invio in corso…", "ok1": "Ottima scelta", "ordN": "Ordine", "okP": "Avete comprato direttamente da chi produce: niente ricarichi da rivenditore, misure fatte sul vostro vano e una squadra che vi segue fino alla consegna. Vi abbiamo mandato il riepilogo via email.", "st1": "Entro 24 ore lavorative", "st1s": "vi contatta un nostro gestore per rivedere l'ordine e il prezzo e per indicarvi come pagare", "cont": "Continua sullo shop", "dom": "Domande sul prodotto o sul pagamento?", "o": "o", "eCampi": "Compilate i campi evidenziati.", "eMail": "Controllate l'indirizzo email.", "ePriv": "Serve il consenso all'informativa privacy.", "ePw": "La password deve avere almeno 8 caratteri.", "eTel": "Controllate il numero di telefono."}, "en": {"x": "Close", "coT": "Order request", "coI": "Sending the request costs nothing and no card is needed. <b>For payment, one of our managers contacts you after the order</b>: together you confirm the order, lead time and price (50% deposit on confirmation, 50% when the goods are ready). Site measurement is done after confirmation and deposit.", "sconti": "Discounts", "hai": "Already have an account?", "acc": "Log in", "via": "Street and number", "cap": "Postcode", "citta": "City", "prov": "County / region", "provPh": "", "paese": "Country", "paeseV": "", "note": "Notes for us (optional)", "noteP": "Opening sizes, floor, delivery times, requests…", "crea": "Create my account with these details: orders, cart and favourites in one place", "pw": "Choose a password (at least 8 characters)", "nl": "I want to receive the newsletter with offers and news", "priv2": "I have read the <a href=\"/privacy/\" target=\"_blank\">privacy policy</a> and agree to my data being used to handle the request.", "invia": "Send the order request", "consegna": "Delivery", "siete": "You are", "priv_": "Private customer", "az": "Company", "prof": "Professional", "nome1": "First name", "cogn": "Last name", "telL": "Phone", "zona": "Area <small style=\"font-weight:400;opacity:.7\">(optional: city or region)</small>", "zonaPh": "e.g. Brussels", "rs": "Company name", "piva": "VAT number", "cf": "Tax code (optional)", "invio": "Sending…", "ok1": "Great choice", "ordN": "Order", "okP": "You bought directly from the manufacturer: no dealer mark-up, made to your exact sizes and a team that follows you until delivery. We have emailed you a summary.", "st1": "Within 24 working hours", "st1s": "one of our managers contacts you to review order and price and to explain how to pay", "cont": "Back to the shop", "dom": "Questions about the product or payment?", "o": "or", "eCampi": "Please fill in the highlighted fields.", "eMail": "Please check the email address.", "ePriv": "Please accept the privacy policy.", "ePw": "The password must be at least 8 characters.", "eTel": "Please check the phone number."}, "de": {"x": "Schließen", "coT": "Bestellanfrage", "coI": "Mit der Anfrage zahlen Sie noch nichts, eine Karte ist nicht nötig. <b>Für die Zahlung meldet sich nach der Bestellung ein Ansprechpartner bei Ihnen</b>: gemeinsam bestätigen Sie Bestellung, Lieferzeit und Preis (50% Anzahlung bei Bestätigung, 50% wenn die Ware fertig ist). Das Aufmaß erfolgt nach Bestätigung und Anzahlung.", "sconti": "Rabatte", "hai": "Schon ein Konto?", "acc": "Anmelden", "via": "Straße und Hausnummer", "cap": "PLZ", "citta": "Ort", "prov": "Bundesland / Region", "provPh": "", "paese": "Land", "paeseV": "", "note": "Hinweise für uns (optional)", "noteP": "Maße der Öffnung, Stockwerk, Lieferzeiten, Wünsche…", "crea": "Mit diesen Daten mein Konto anlegen: Bestellungen, Warenkorb und Favoriten", "pw": "Passwort wählen (mindestens 8 Zeichen)", "nl": "Ich möchte den Newsletter mit Angeboten und Neuheiten erhalten", "priv2": "Ich habe die <a href=\"/privacy/\" target=\"_blank\">Datenschutzerklärung</a> gelesen und bin mit der Verarbeitung meiner Daten zur Bearbeitung der Anfrage einverstanden.", "invia": "Bestellanfrage senden", "consegna": "Lieferung", "siete": "Sie sind", "priv_": "Privatkunde", "az": "Unternehmen", "prof": "Fachbetrieb", "nome1": "Vorname", "cogn": "Nachname", "telL": "Telefon", "zona": "Gebiet <small style=\"font-weight:400;opacity:.7\">(optional: Stadt oder Region)</small>", "zonaPh": "z. B. München", "rs": "Firmenname", "piva": "USt-IdNr.", "cf": "Steuernummer (optional)", "invio": "Wird gesendet…", "ok1": "Gute Wahl", "ordN": "Bestellung", "okP": "Sie kaufen direkt beim Hersteller: kein Händleraufschlag, Fertigung nach Ihren Maßen und ein Team, das Sie bis zur Lieferung begleitet. Die Zusammenfassung haben wir Ihnen per E-Mail geschickt.", "st1": "Innerhalb von 24 Arbeitsstunden", "st1s": "meldet sich ein Ansprechpartner, prüft Bestellung und Preis und erklärt die Zahlung", "cont": "Weiter im Shop", "dom": "Fragen zum Produkt oder zur Zahlung?", "o": "oder", "eCampi": "Bitte füllen Sie die markierten Felder aus.", "eMail": "Bitte prüfen Sie die E-Mail-Adresse.", "ePriv": "Bitte stimmen Sie der Datenschutzerklärung zu.", "ePw": "Das Passwort muss mindestens 8 Zeichen haben.", "eTel": "Bitte prüfen Sie die Telefonnummer."}, "fr": {"x": "Fermer", "coT": "Demande de commande", "coI": "L'envoi de la demande ne vous engage à aucun paiement et aucune carte n'est demandée. <b>Pour le paiement, un responsable vous contacte après la commande</b> : ensemble vous confirmez commande, délais et prix (50 % d'acompte à la confirmation, 50 % quand la marchandise est prête). La prise de mesures se fait après confirmation et acompte.", "sconti": "Remises", "hai": "Vous avez déjà un compte ?", "acc": "Se connecter", "via": "Rue et numéro", "cap": "Code postal", "citta": "Ville", "prov": "Département / région", "provPh": "", "paese": "Pays", "paeseV": "", "note": "Notes pour nous (facultatives)", "noteP": "Mesures de la baie, étage, horaires, demandes…", "crea": "Créer mon compte avec ces données : commandes, panier et favoris", "pw": "Choisissez un mot de passe (8 caractères minimum)", "nl": "Je souhaite recevoir la newsletter avec offres et nouveautés", "priv2": "J'ai lu la <a href=\"/privacy/\" target=\"_blank\">politique de confidentialité</a> et j'accepte le traitement de mes données pour gérer la demande.", "invia": "Envoyer la demande de commande", "consegna": "Livraison", "siete": "Vous êtes", "priv_": "Particulier", "az": "Entreprise", "prof": "Professionnel", "nome1": "Prénom", "cogn": "Nom", "telL": "Téléphone", "zona": "Zone <small style=\"font-weight:400;opacity:.7\">(facultatif : ville ou région)</small>", "zonaPh": "ex. Lyon", "rs": "Raison sociale", "piva": "N° de TVA", "cf": "Identifiant fiscal (facultatif)", "invio": "Envoi en cours…", "ok1": "Excellent choix", "ordN": "Commande", "okP": "Vous achetez directement au fabricant : pas de marge de revendeur, fabrication à vos mesures et une équipe qui vous suit jusqu'à la livraison. Nous vous avons envoyé le récapitulatif par e-mail.", "st1": "Sous 24 heures ouvrées", "st1s": "un responsable vous contacte pour revoir la commande et le prix et vous indiquer comment payer", "cont": "Continuer sur la boutique", "dom": "Une question sur le produit ou le paiement ?", "o": "ou", "eCampi": "Veuillez remplir les champs en surbrillance.", "eMail": "Vérifiez l'adresse e-mail.", "ePriv": "Veuillez accepter la politique de confidentialité.", "ePw": "Le mot de passe doit comporter au moins 8 caractères.", "eTel": "Vérifiez le numéro de téléphone."}, "es": {"x": "Cerrar", "coT": "Solicitud de pedido", "coI": "Al enviar la solicitud no paga nada y no se necesita tarjeta. <b>Para el pago le contacta uno de nuestros gestores después del pedido</b>: juntos confirman pedido, plazos y precio (50 % de anticipo a la confirmación, 50 % cuando la mercancía está lista). La toma de medidas se hace tras la confirmación y el anticipo.", "sconti": "Descuentos", "hai": "¿Ya tiene una cuenta?", "acc": "Acceder", "via": "Calle y número", "cap": "Código postal", "citta": "Ciudad", "prov": "Provincia / región", "provPh": "", "paese": "País", "paeseV": "", "note": "Notas para nosotros (opcionales)", "noteP": "Medidas del hueco, planta, horarios, peticiones…", "crea": "Crear mi cuenta con estos datos: pedidos, carrito y favoritos", "pw": "Elija una contraseña (mínimo 8 caracteres)", "nl": "Quiero recibir la newsletter con ofertas y novedades", "priv2": "He leído la <a href=\"/privacy/\" target=\"_blank\">política de privacidad</a> y acepto el tratamiento de mis datos para gestionar la solicitud.", "invia": "Enviar la solicitud de pedido", "consegna": "Entrega", "siete": "Usted es", "priv_": "Particular", "az": "Empresa", "prof": "Profesional", "nome1": "Nombre", "cogn": "Apellidos", "telL": "Teléfono", "zona": "Zona <small style=\"font-weight:400;opacity:.7\">(opcional: ciudad o provincia)</small>", "zonaPh": "p. ej. Madrid", "rs": "Razón social", "piva": "NIF-IVA", "cf": "NIF (opcional)", "invio": "Enviando…", "ok1": "Excelente elección", "ordN": "Pedido", "okP": "Ha comprado directamente al fabricante: sin margen de distribuidor, fabricado a sus medidas y un equipo que le acompaña hasta la entrega. Le hemos enviado el resumen por email.", "st1": "En 24 horas laborables", "st1s": "le contacta un gestor para revisar pedido y precio y explicarle cómo pagar", "cont": "Seguir en la tienda", "dom": "¿Preguntas sobre el producto o el pago?", "o": "o", "eCampi": "Rellene los campos marcados.", "eMail": "Compruebe la dirección de email.", "ePriv": "Debe aceptar la política de privacidad.", "ePw": "La contraseña debe tener al menos 8 caracteres.", "eTel": "Compruebe el número de teléfono."}};
+  var T = COT[COL] || COT.en;
+  /* PD_CO_I18N_2 */ var COT2 = {"it": {"steps": "<li><b>Conferma e anticipo del 50%</b><span>l'ordine diventa definitivo</span></li><li><b>Rilievo delle misure</b><span>dopo l'anticipo, per produrre sul vostro vano al millimetro</span></li><li><b>Produzione a Fontanelle (TV)</b><span>nel nostro stabilimento, con i controlli prima della spedizione</span></li><li><b>Saldo del 50% e consegna</b><span>quando la merce è pronta; posa compresa in Veneto e Friuli Venezia Giulia, se l'avete scelta</span></li>", "gar": "Porte con garanzia di 2 anni e 10 anni su cerniere e serratura AGB.", "come": "Ordinate come", "mod": "Modifica", "nuovo": "Nuovo indirizzo", "ritiro": "Ritiro in sede o da concordare", "salva": "Salva nel mio account", "segui": "Segui l'ordine"}, "en": {"steps": "<li><b>Confirmation and 50% deposit</b><span>the order becomes final</span></li><li><b>Measurement</b><span>after the deposit, so we build to your opening to the millimetre</span></li><li><b>Production in Fontanelle (Italy)</b><span>in our own factory, checked before shipping</span></li><li><b>50% balance and delivery</b><span>when the goods are ready; shipping across Europe on a pallet</span></li>", "gar": "Doors with a 2-year warranty and 10 years on AGB hinges and lock.", "come": "Ordering as", "mod": "Edit", "nuovo": "New address", "ritiro": "Collection from our factory or to be agreed", "salva": "Save to my account", "segui": "Track the order"}, "de": {"steps": "<li><b>Bestätigung und 50% Anzahlung</b><span>die Bestellung wird verbindlich</span></li><li><b>Aufmaß</b><span>nach der Anzahlung, damit wir millimetergenau fertigen</span></li><li><b>Fertigung in Fontanelle (Italien)</b><span>im eigenen Werk, mit Kontrolle vor dem Versand</span></li><li><b>50% Restzahlung und Lieferung</b><span>wenn die Ware fertig ist; Versand auf Palette in ganz Europa</span></li>", "gar": "Türen mit 2 Jahren Garantie und 10 Jahren auf AGB-Bänder und -Schloss.", "come": "Sie bestellen als", "mod": "Ändern", "nuovo": "Neue Adresse", "ritiro": "Abholung im Werk oder nach Absprache", "salva": "In meinem Konto speichern", "segui": "Bestellung verfolgen"}, "fr": {"steps": "<li><b>Confirmation et acompte de 50 %</b><span>la commande devient définitive</span></li><li><b>Prise de mesures</b><span>après l'acompte, pour fabriquer au millimètre</span></li><li><b>Fabrication à Fontanelle (Italie)</b><span>dans notre usine, contrôlée avant l'expédition</span></li><li><b>Solde de 50 % et livraison</b><span>quand la marchandise est prête ; expédition sur palette dans toute l'Europe</span></li>", "gar": "Portes garanties 2 ans et 10 ans sur charnières et serrure AGB.", "come": "Vous commandez en tant que", "mod": "Modifier", "nuovo": "Nouvelle adresse", "ritiro": "Retrait à l'usine ou à convenir", "salva": "Enregistrer dans mon compte", "segui": "Suivre la commande"}, "es": {"steps": "<li><b>Confirmación y anticipo del 50 %</b><span>el pedido pasa a ser definitivo</span></li><li><b>Toma de medidas</b><span>tras el anticipo, para fabricar al milímetro</span></li><li><b>Producción en Fontanelle (Italia)</b><span>en nuestra fábrica, con controles antes del envío</span></li><li><b>Saldo del 50 % y entrega</b><span>cuando la mercancía está lista; envío en palé a toda Europa</span></li>", "gar": "Puertas con 2 años de garantía y 10 años en bisagras y cerradura AGB.", "come": "Pide como", "mod": "Modificar", "nuovo": "Nueva dirección", "ritiro": "Recogida en fábrica o a convenir", "salva": "Guardar en mi cuenta", "segui": "Seguir el pedido"}}; Object.assign(T, COT2[COL] || COT2.en);
   function campo(n, lab, o) {
     o = o || {};
     var t = o.type || 'text', v = o.v == null ? '' : o.v, cls = o.w ? ' class="w"' : '';
     if (t === 'textarea') return '<label' + cls + '>' + lab + '<textarea name="' + n + '" maxlength="' + (o.max || 1000) + '" placeholder="' + esc(o.ph || '') + '">' + esc(v) + '</textarea></label>';
-    if (t === 'password') return '<label' + cls + '>' + lab + '<span class="pa-pw"><input name="' + n + '" type="password" autocomplete="' + (o.ac || 'current-password') + '" minlength="8" maxlength="200"' + (o.req === false ? '' : ' required') + '><button type="button" data-pw>Mostra</button></span></label>';
+    if (t === 'password') return '<label' + cls + '>' + lab + '<span class="pa-pw"><input name="' + n + '" type="password" autocomplete="' + (o.ac || 'current-password') + '" minlength="8" maxlength="200"' + (o.req === false ? '' : ' required') + '><button type="button" data-pw>' + ({it:'Mostra',en:'Show',de:'Anzeigen',fr:'Afficher',es:'Mostrar'}[COL] || 'Show') + '</button></span></label>';
     return '<label' + cls + '>' + lab + '<input name="' + n + '" type="' + t + '" value="' + esc(v) + '"' + (o.ac ? ' autocomplete="' + o.ac + '"' : '') + (o.im ? ' inputmode="' + o.im + '"' : '') + (o.ph ? ' placeholder="' + esc(o.ph) + '"' : '') + (o.req ? ' required' : '') + ' maxlength="' + (o.max || 190) + '"></label>';
   }
   function anagraficaHTML(u, conEmail) {
     u = u || {};
     var tipo = u.tipo || 'privato';
-    return '<div class="pa-lab">Siete<div class="pa-seg" data-tipo>' + [['privato', 'Privato'], ['azienda', 'Azienda'], ['professionista', 'Professionista']].map(function (x) {
+    return '<div class="pa-lab">' + T.siete + '<div class="pa-seg" data-tipo>' + [['privato', T.priv_], ['azienda', T.az], ['professionista', T.prof]].map(function (x) {
       return '<button type="button" data-v="' + x[0] + '" aria-pressed="' + (tipo === x[0]) + '">' + x[1] + '</button>'; }).join('') + '</div><input type="hidden" name="tipo" value="' + esc(tipo) + '"></div>'
-      + '<div class="pa-g">' + campo('nome', 'Nome', { v: u.nome, ac: 'given-name', req: 1, max: 80 }) + campo('cognome', 'Cognome', { v: u.cognome, ac: 'family-name', req: 1, max: 80 })
+      + '<div class="pa-g">' + campo('nome', T.nome1, { v: u.nome, ac: 'given-name', req: 1, max: 80 }) + campo('cognome', T.cogn, { v: u.cognome, ac: 'family-name', req: 1, max: 80 })
       + (conEmail ? campo('email', 'Email', { type: 'email', v: u.email, ac: 'email', req: 1 }) : '')
-      + campo('telefono', 'Telefono', { type: 'tel', v: u.telefono, ac: 'tel', im: 'tel', req: 1, max: 40, w: !conEmail ? 0 : 0 })
-      + campo('zona', 'Zona <small style="font-weight:400;opacity:.7">(facoltativa: città o provincia)</small>', { v: u.zona, ac: 'address-level2', max: 120, w: 1, ph: 'es. Treviso' }) + '</div>'
-      + '<div class="pa-g" data-azienda' + (tipo === 'privato' ? ' hidden' : '') + '>' + campo('azienda', 'Ragione sociale', { v: u.azienda, ac: 'organization', w: 1, max: 160 })
-      + campo('piva', 'Partita IVA', { v: u.piva, max: 30 }) + campo('cf', 'Codice fiscale', { v: u.cf, max: 30 }) + '</div>';
+      + campo('telefono', T.telL, { type: 'tel', v: u.telefono, ac: 'tel', im: 'tel', req: 1, max: 40, w: !conEmail ? 0 : 0 })
+      + campo('zona', T.zona, { v: u.zona, ac: 'address-level2', max: 120, w: 1, ph: T.zonaPh }) + '</div>'
+      + '<div class="pa-g" data-azienda' + (tipo === 'privato' ? ' hidden' : '') + '>' + campo('azienda', T.rs, { v: u.azienda, ac: 'organization', w: 1, max: 160 })
+      + campo('piva', T.piva, { v: u.piva, max: 30 }) + campo('cf', T.cf, { v: u.cf, max: 30 }) + '</div>';
   }
   function legaModulo(f) {
     $$('[data-pw]', f).forEach(function (b) { b.onclick = function () { var i = b.previousElementSibling; i.type = i.type === 'password' ? 'text' : 'password'; b.textContent = i.type === 'password' ? 'Mostra' : 'Nascondi'; }; });
@@ -183,7 +189,7 @@
       if (!ok) { i.classList.add('err'); bad = bad || i; }
     });
     if (bad) {
-      erroreModulo(f, { errore: bad.type === 'checkbox' ? 'Serve il consenso all\'informativa privacy.' : bad.type === 'email' ? 'Controllate l\'indirizzo email.' : bad.type === 'password' ? 'La password deve avere almeno 8 caratteri.' : 'Compilate i campi evidenziati.' });
+      erroreModulo(f, { errore: bad.type === 'checkbox' ? T.ePriv : bad.type === 'email' ? T.eMail : bad.type === 'password' ? T.ePw : T.eCampi });
       bad.focus(); return false;
     }
     return true;
@@ -229,7 +235,7 @@
     chiudiFinestra(true);
     mPrima = document.activeElement;
     M = document.createElement('div'); M.className = 'pa-m'; M.setAttribute('role', 'dialog'); M.setAttribute('aria-modal', 'true');
-    M.innerHTML = '<div class="pa-m-box" data-lenis-prevent' + (opz && opz.largo ? ' style="max-width:760px"' : '') + '><button type="button" class="pa-x" aria-label="Chiudi">' + IC.x + '</button><div class="pa-m-c">' + html + '</div></div>';
+    M.innerHTML = '<div class="pa-m-box" data-lenis-prevent' + (opz && opz.largo ? ' style="max-width:760px"' : '') + '><button type="button" class="pa-x" aria-label="' + T.x + '">' + IC.x + '</button><div class="pa-m-c">' + html + '</div></div>';
     document.body.appendChild(M);
     document.documentElement.style.overflow = 'hidden'; window.PDM && window.PDM.stop && window.PDM.stop();
     $('.pa-x', M).onclick = function () { chiudiFinestra(); };
@@ -282,7 +288,7 @@
     var href = 'https://wa.me/' + WA_NUM + '?text=' + encodeURIComponent(testo);
     if (window.pdConRif) href = window.pdConRif(href);
     var d = document.createElement('div'); d.className = 'pa-help'; d.setAttribute('role', 'dialog'); d.setAttribute('aria-label', TC.ah);
-    d.innerHTML = '<button type="button" class="pa-hx" aria-label="Chiudi">' + IC.x + '</button><h4>' + esc(TC.ah) + '</h4><p>' + esc(TC.as) + '</p>'
+    d.innerHTML = '<button type="button" class="pa-hx" aria-label="' + T.x + '">' + IC.x + '</button><h4>' + esc(TC.ah) + '</h4><p>' + esc(TC.as) + '</p>'
       + '<div class="s-btns"><a class="s-btn s-btn-p" target="_blank" rel="noopener" href="' + esc(href) + '">' + esc(TC.wa) + '</a><a class="s-btn s-btn-o" href="tel:' + TEL_NUM + '">' + esc(TC.call) + '</a></div>';
     document.body.appendChild(d);
     requestAnimationFrame(function () { d.classList.add('show'); });
@@ -295,35 +301,35 @@
   /* ---------------- richiesta d'ordine dal carrello ---------------- */
   function riepilogoHTML(o) {
     return '<div class="pa-sum"><ul>' + o.righe.map(function (l) { return '<li><span>' + l.qty + ' × ' + esc(l.name) + '</span><b>' + eur(l.gross) + '</b></li>'; }).join('') + '</ul>'
-      + (o.disc ? '<div class="pa-row" style="color:var(--ok);font-weight:700;margin-bottom:6px"><span>Sconti</span><span>−' + eur(o.disc) + '</span></div>' : '')
-      + '<div class="t"><span>Totale indicativo</span><span>' + eur(o.tot) + '</span></div></div>';
+      + (o.disc ? '<div class="pa-row" style="color:var(--ok);font-weight:700;margin-bottom:6px"><span>' + T.sconti + '</span><span>−' + eur(o.disc) + '</span></div>' : '')
+      + '<div class="t"><span>' + TC.tot + '</span><span>' + eur(o.tot) + '</span></div></div>';
   }
   function indirizzoBreve(i) { return esc([i.via, [i.cap, i.citta].filter(Boolean).join(' ') + (i.provincia ? ' (' + i.provincia + ')' : '')].filter(Boolean).join(', ')); }
   function campiIndirizzo(pref) {
-    return '<div class="pa-g">' + campo(pref + 'via', 'Via e numero civico', { ac: 'street-address', w: 1, req: 1 }) + campo(pref + 'cap', 'CAP', { ac: 'postal-code', im: 'numeric', max: 12, req: 1 })
-      + campo(pref + 'citta', 'Città', { ac: 'address-level2', req: 1, max: 120 }) + campo(pref + 'provincia', 'Provincia', { ac: 'address-level1', max: 80, ph: 'es. TV' })
-      + campo(pref + 'paese', 'Paese', { ac: 'country-name', v: 'Italia', max: 80 }) + '</div>';
+    return '<div class="pa-g">' + campo(pref + 'via', T.via, { ac: 'street-address', w: 1, req: 1 }) + campo(pref + 'cap', T.cap, { ac: 'postal-code', im: 'numeric', max: 12, req: 1 })
+      + campo(pref + 'citta', T.citta, { ac: 'address-level2', req: 1, max: 120 }) + campo(pref + 'provincia', T.prov, { ac: 'address-level1', max: 80, ph: T.provPh })
+      + campo(pref + 'paese', T.paese, { ac: 'country-name', v: T.paeseV, max: 80, req: COL !== 'it' ? 1 : 0 }) + '</div>';
   }
   function checkout() {
     var o = window.PDShop && window.PDShop.ordine ? window.PDShop.ordine() : null;
     if (!o || !o.righe.length) return;
     window.pdEvento && window.pdEvento('checkout', o.righe.length + ' prodotti · ' + Math.round(o.tot || 0) + ' €');
     window.PDShop.chiudiCarrello && window.PDShop.chiudiCarrello();
-    var box = apriFinestra('<h2>Richiesta d\'ordine</h2><p class="pa-sub" style="margin:0">Inviando la richiesta non pagate ancora nulla e non serve nessuna carta. <b>Per il pagamento vi contatta un nostro gestore dopo l\'ordine</b>: insieme confermate ordine, tempi e prezzo (50% di anticipo alla conferma, 50% quando la merce è pronta). Il rilievo delle misure si fa dopo la conferma e l\'anticipo.</p>' + riepilogoHTML(o) + '<div data-co></div>');
+    var box = apriFinestra('<h2>' + T.coT + '</h2><p class="pa-sub" style="margin:0">' + T.coI + '</p>' + riepilogoHTML(o) + '<div data-co></div>');
     var c = $('[data-co]', box);
     CO = o; if (M) M.dataset.co = '1';
     quandoPronto(function () { if (S.utente) { checkoutCliente(c, o); api('bozza', datiBozza(o)); } else checkoutOspite(c, o); });
   }
   function checkoutCliente(c, o) {
     var u = S.utente, ind = S.indirizzi;
-    c.innerHTML = '<form class="pa-f" novalidate><div class="pa-who"><span>Ordinate come <b>' + esc(u.nome + ' ' + u.cognome) + '</b><br><small>' + esc(u.email) + ' · ' + esc(u.telefono || '') + '</small></span><a class="pa-link" href="' + ACC + '#dati">Modifica</a></div>'
-      + '<p class="pa-sec-t">Consegna</p><div class="pa-pick">'
+    c.innerHTML = '<form class="pa-f" novalidate><div class="pa-who"><span>' + T.come + ' <b>' + esc(u.nome + ' ' + u.cognome) + '</b><br><small>' + esc(u.email) + ' · ' + esc(u.telefono || '') + '</small></span><a class="pa-link" href="' + ACC + '#dati">' + T.mod + '</a></div>'
+      + '<p class="pa-sec-t">' + T.consegna + '</p><div class="pa-pick">'
       + ind.map(function (i, k) { return '<label><input type="radio" name="dove" value="' + i.id + '"' + (i.predefinito || k === 0 ? ' checked' : '') + '><span><b>' + esc(i.nome) + '</b>' + (i.etichetta ? ' · ' + esc(i.etichetta) : '') + '<br>' + indirizzoBreve(i) + '</span></label>'; }).join('')
-      + '<label><input type="radio" name="dove" value="nuovo"' + (ind.length ? '' : ' checked') + '><span><b>Nuovo indirizzo</b></span></label>'
-      + '<label><input type="radio" name="dove" value="ritiro"><span><b>Ritiro in sede o da concordare</b><br>Fontanelle (TV)</span></label></div>'
-      + '<div data-nuovo' + (ind.length ? ' hidden' : '') + '>' + campiIndirizzo('i_') + '<label class="pa-chk" style="margin-top:12px"><input type="checkbox" name="salva_indirizzo" checked> Salva nel mio account</label></div>'
-      + campo('note', 'Note per noi (facoltative)', { type: 'textarea', max: 2000, ph: 'Misure del vano, piano, orari, richieste…' })
-      + '<p class="pa-msg" role="alert"></p><button type="submit" class="s-btn s-btn-p">Invia la richiesta d\'ordine</button></form>';
+      + '<label><input type="radio" name="dove" value="nuovo"' + (ind.length ? '' : ' checked') + '><span><b>' + T.nuovo + '</b></span></label>'
+      + '<label><input type="radio" name="dove" value="ritiro"><span><b>' + T.ritiro + '</b><br>Fontanelle (TV)</span></label></div>'
+      + '<div data-nuovo' + (ind.length ? ' hidden' : '') + '>' + campiIndirizzo('i_') + '<label class="pa-chk" style="margin-top:12px"><input type="checkbox" name="salva_indirizzo" checked> ' + T.salva + '</label></div>'
+      + campo('note', T.note, { type: 'textarea', max: 2000, ph: T.noteP })
+      + '<p class="pa-msg" role="alert"></p><button type="submit" class="s-btn s-btn-p">' + T.invia + '</button></form>';
     var f = $('form', c); legaModulo(f);
     var nuovo = $('[data-nuovo]', f);
     $$('[name=dove]', f).forEach(function (r) { r.onchange = function () { nuovo.hidden = valori(f).dove !== 'nuovo'; }; });
@@ -338,7 +344,7 @@
   }
   function checkoutOspite(c, o) {
     var prima = ls('pdCoContatto') || {};
-    c.innerHTML = '<div class="pa-who"><span>Avete già un account?</span><button type="button" class="pa-link" data-login>Accedi</button></div><div data-login-box hidden style="margin-top:14px"></div>'
+    c.innerHTML = '<div class="pa-who"><span>' + T.hai + '</span><button type="button" class="pa-link" data-login>' + T.acc + '</button></div><div data-login-box hidden style="margin-top:14px"></div>'
       + '<form class="pa-f pa-step1" novalidate><h3>' + esc(TC.t1) + '</h3><p class="pa-sub">' + esc(TC.s1) + '</p>'
       + campo('nome', esc(TC.nome), { v: prima.nome, ac: 'name', req: 1, max: 160 })
       + '<div class="pa-g">' + campo('email', 'Email', { type: 'email', v: prima.email, ac: 'email', req: 1 }) + campo('telefono', esc(TC.tel), { type: 'tel', v: prima.telefono, ac: 'tel', im: 'tel', req: 1, max: 40 }) + '</div>'
@@ -352,7 +358,7 @@
     f1.onsubmit = function (e) {
       e.preventDefault(); if (!controllaPrima(f1)) return;
       var v = valori(f1);
-      if (v.telefono.replace(/\D/g, '').length < 6) return erroreModulo(f1, { errore: 'Controllate il numero di telefono.', campo: 'telefono' });
+      if (v.telefono.replace(/\D/g, '').length < 6) return erroreModulo(f1, { errore: T.eTel, campo: 'telefono' });
       var parti = v.nome.split(/\s+/), nome = parti.shift() || '', cognome = parti.join(' ');
       ls('pdCoContatto', { nome: v.nome, email: v.email, telefono: v.telefono });
       attendi(f1, true);
@@ -365,16 +371,16 @@
     };
   }
   function checkoutOspiteDati(c, o, u) {
-    c.innerHTML = '<div class="pa-who"><span>Avete già un account?</span><button type="button" class="pa-link" data-login>Accedi</button></div><div data-login-box hidden style="margin-top:14px"></div>'
+    c.innerHTML = '<div class="pa-who"><span>' + T.hai + '</span><button type="button" class="pa-link" data-login>' + T.acc + '</button></div><div data-login-box hidden style="margin-top:14px"></div>'
       + '<form class="pa-f" novalidate style="margin-top:16px">' + anagraficaHTML(u, true)
-      + '<p class="pa-sec-t">Consegna</p>' + campiIndirizzo('i_')
-      + campo('note', 'Note per noi (facoltative)', { type: 'textarea', max: 2000, ph: 'Misure del vano, piano, orari, richieste…' })
-      + '<label class="pa-chk"><input type="checkbox" name="crea_account"> Create il mio account con questi dati: ritrovo ordini, carrello e preferiti</label>'
-      + '<div data-pw-box hidden>' + campo('password', 'Scegliete una password (almeno 8 caratteri)', { type: 'password', ac: 'new-password', req: false }) + '</div>'
-      + '<label class="pa-chk"><input type="checkbox" name="newsletter"> Voglio ricevere la newsletter con offerte e novità</label>'
-      + '<label class="pa-chk"><input type="checkbox" name="privacy" required checked> Ho letto l\'<a href="/privacy/" target="_blank">informativa privacy</a> e acconsento al trattamento dei dati per gestire la richiesta.</label>'
+      + '<p class="pa-sec-t">' + T.consegna + '</p>' + campiIndirizzo('i_')
+      + campo('note', T.note, { type: 'textarea', max: 2000, ph: T.noteP })
+      + '<label class="pa-chk"><input type="checkbox" name="crea_account"> ' + T.crea + '</label>'
+      + '<div data-pw-box hidden>' + campo('password', T.pw, { type: 'password', ac: 'new-password', req: false }) + '</div>'
+      + '<label class="pa-chk"><input type="checkbox" name="newsletter"> ' + T.nl + '</label>'
+      + '<label class="pa-chk"><input type="checkbox" name="privacy" required checked> ' + T.priv2 + '</label>'
       + '<input name="sito_web" class="pa-trap" tabindex="-1" autocomplete="off" aria-hidden="true">'
-      + '<p class="pa-msg" role="alert"></p><button type="submit" class="s-btn s-btn-p">Invia la richiesta d\'ordine</button></form>';
+      + '<p class="pa-msg" role="alert"></p><button type="submit" class="s-btn s-btn-p">' + T.invia + '</button></form>';
     var f = $('form', c); legaModulo(f);
     var lb = $('[data-login-box]', c);
     $('[data-login]', c).onclick = function () { lb.hidden = !lb.hidden; f.hidden = !lb.hidden; if (!lb.hidden) moduloAccesso(lb, function () { checkoutCliente(c, o); }); };
@@ -389,7 +395,7 @@
     };
   }
   function invioOrdine(f, c, d) {
-    attendi(f, true, 'Invio in corso…');
+    attendi(f, true, T.invio);
     api('ordine', d).then(function (r) {
       attendi(f, false);
       if (r.ok && !r.numero) r = { ok: false, errore: 'L\'ordine non è stato registrato. Riprovate, oppure inviatelo su WhatsApp dal carrello.' };
@@ -408,12 +414,12 @@
       try { localStorage.removeItem('pdAccDirty'); } catch (e) {}
       var box = c.closest('.pa-m-c') || c;
       var nm = (d.nome || '').split(' ')[0];
-      box.innerHTML = '<div class="pa-done"><div class="ic">' + IC.check + '</div><h2>Ottima scelta' + (nm ? ', ' + esc(nm) : '') + '!</h2><div class="num">Ordine ' + esc(r.numero) + '</div>'
-        + '<p class="pa-sub">Avete comprato direttamente da chi produce: niente ricarichi da rivenditore, misure fatte sul vostro vano e una squadra che vi segue fino alla consegna. Vi abbiamo mandato il riepilogo via email.' + (r.account_creato ? '<br><b>Il vostro account è pronto:</b> confermate l\'email dal messaggio che vi abbiamo inviato.' : '') + (r.account_esistente ? '<br>Con questa email esiste già un account: accedete per ritrovare ordini, carrello e preferiti.' : '') + '</p>'
-        + '<ol class="pa-steps"><li><b>Entro 24 ore lavorative</b><span>vi contatta un nostro gestore per rivedere l\'ordine e il prezzo e per indicarvi come pagare</span></li><li><b>Conferma e anticipo del 50%</b><span>l\'ordine diventa definitivo</span></li><li><b>Rilievo delle misure</b><span>dopo l\'anticipo, per produrre sul vostro vano al millimetro</span></li><li><b>Produzione a Fontanelle (TV)</b><span>nel nostro stabilimento, con i controlli prima della spedizione</span></li><li><b>Saldo del 50% e consegna</b><span>quando la merce è pronta; posa compresa in Veneto e Friuli Venezia Giulia, se l\'avete scelta</span></li></ol>'
-        + '<p class="pa-g">Domande sul prodotto o sul pagamento? <a href="https://wa.me/393884706887" target="_blank" rel="noopener">WhatsApp</a> o <a href="tel:+393884706887">+39 388 470 6887</a>.</p>'
-        + '<p class="pa-g">Porte con garanzia di 2 anni e 10 anni su cerniere e serratura AGB.</p>'
-        + '<div class="s-btns">' + (S.utente ? '<a class="s-btn s-btn-p" href="' + ACC + '#ordini">Segui l\'ordine</a>' : '') + '<button type="button" class="s-btn s-btn-o" data-chiudi>Continua sullo shop</button></div></div>';
+      box.innerHTML = '<div class="pa-done"><div class="ic">' + IC.check + '</div><h2>' + T.ok1 + (nm ? ', ' + esc(nm) : '') + '!</h2><div class="num">' + T.ordN + ' ' + esc(r.numero) + '</div>'
+        + '<p class="pa-sub">' + T.okP + (r.account_creato ? '<br><b>Il vostro account è pronto:</b> confermate l\'email dal messaggio che vi abbiamo inviato.' : '') + (r.account_esistente ? '<br>Con questa email esiste già un account: accedete per ritrovare ordini, carrello e preferiti.' : '') + '</p>'
+        + '<ol class="pa-steps"><li><b>' + T.st1 + '</b><span>' + T.st1s + '</span></li>' + T.steps + '</ol>'
+        + '<p class="pa-g">' + T.dom + ' <a href="https://wa.me/393884706887" target="_blank" rel="noopener">WhatsApp</a> ' + T.o + ' <a href="tel:+393884706887">+39 388 470 6887</a>.</p>'
+        + '<p class="pa-g">' + T.gar + '</p>'
+        + '<div class="s-btns">' + (S.utente ? '<a class="s-btn s-btn-p" href="' + ACC + '#ordini">' + T.segui + '</a>' : '') + '<button type="button" class="s-btn s-btn-o" data-chiudi>' + T.cont + '</button></div></div>';
       $('[data-chiudi]', box).onclick = function () { chiudiFinestra(); };
     });
   }

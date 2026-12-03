@@ -155,13 +155,13 @@
             <select id="prodotto" name="Prodotto" required><option value="" selected disabled>Vali…</option><option>Siseuksed</option><option>Lükanduksed / peituksed / tuletõkkeuksed</option><option>Mööblifassaadid ja -detailid</option><option>Värvimine</option><option>Kärgpaneelid messiboksidele</option><option>Muu</option></select></div>
           <div class="qfield"><label for="paese">Tarneriik</label><input type="text" id="paese" name="Paese" value="Eesti"></div>
         </div>
-        <div class="qfield"><label for="messaggio">Kirjelda päringut <b>*</b></label>
-          <textarea id="messaggio" name="Messaggio" placeholder="Mõõdud, kogused, värv (RAL/NCS), mess või objekt, soovitud tarnekuupäev…" required></textarea></div>
+        <div class="qfield"><label for="messaggio">Kirjelda päringut</label>
+          <textarea id="messaggio" name="Messaggio" placeholder="Mõõdud, kogused, värv (RAL/NCS), mess või objekt, soovitud tarnekuupäev…"></textarea></div>
         <div class="qfield"><label for="allegato">Lisa joonised või mõõtmised</label>
           <div class="qfile" id="qFile"><div class="qfile-tx" id="qFileTx">Vali fail<span>PDF, JPG, PNG, DWG, ZIP — max 5 MB</span></div>
             <input type="file" id="allegato" name="attachment" accept=".pdf,.jpg,.jpeg,.png,.dwg,.dxf,.zip"></div></div>
-        <label class="qcheck"><input type="checkbox" id="privacy" required>
-          <span>Olen lugenud ja nõustun oma isikuandmete töötlemisega vastavalt <a href="/privacy/" target="_blank" rel="noopener">isikuandmete kaitse üldmäärusele</a> ainult sellele päringule vastamiseks. <b style="color:#c0392b">*</b></span></label>
+        <label class="qcheck"><input type="hidden" id="privacy" name="Privacy" value="Informativa letta: inviando la richiesta">
+          <span>Olen lugenud ja nõustun oma isikuandmete töötlemisega vastavalt <a href="/privacy/" target="_blank" rel="noopener">isikuandmete kaitse üldmäärusele</a> ainult sellele päringule vastamiseks.</span></label>
         <button class="qsubmit" type="submit" id="qBtn">Saada päring
           <svg viewbox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button>
         <p class="qnote">Päring saadetakse aadressile ordini@pandooragroup.it. Me ei jaga andmeid kolmandate osapooltega.</p>
@@ -271,5 +271,6 @@
 <script src="/lang.js" defer></script>
 <script src="/mobile-nav.js" defer></script>
 <script>/* ripristina il pulsante se si torna indietro dopo l'invio */(function(){var s=[];document.querySelectorAll('form button').forEach(function(b){s.push([b,b.innerHTML]);});addEventListener('pageshow',function(e){if(e.persisted)s.forEach(function(x){x[0].disabled=false;x[0].innerHTML=x[1];});});})();</script>
+<script>/* 03/12/2026: un solo invio del preventivo (dati private_area: invii ripetuti) */(function(){var f=document.getElementById("qForm");if(!f)return;f.addEventListener("submit",function(e){if(e.defaultPrevented)return;if(f.dataset.sent){e.preventDefault();return}f.dataset.sent="1";var b=f.querySelector("[type=submit]");if(b)setTimeout(function(){b.disabled=true;b.style.opacity=".6"},0)})})();</script>
 </body>
 </html>

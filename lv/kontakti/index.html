@@ -155,13 +155,13 @@
             <select id="prodotto" name="Prodotto" required><option value="" selected disabled>Izvēlieties…</option><option>Iekšdurvis</option><option>Bīdāmās / slēptās / ugunsdrošās durvis</option><option>Mēbeļu fasādes un detaļas</option><option>Krāsošana</option><option>Šūnveida paneļi izstāžu stendiem</option><option>Cits</option></select></div>
           <div class="qfield"><label for="paese">Piegādes valsts</label><input type="text" id="paese" name="Paese" value="Latvija"></div>
         </div>
-        <div class="qfield"><label for="messaggio">Aprakstiet pieprasījumu <b>*</b></label>
-          <textarea id="messaggio" name="Messaggio" placeholder="Izmēri, daudzums, krāsa (RAL/NCS), izstāde vai objekts, vēlamais piegādes datums…" required></textarea></div>
+        <div class="qfield"><label for="messaggio">Aprakstiet pieprasījumu</label>
+          <textarea id="messaggio" name="Messaggio" placeholder="Izmēri, daudzums, krāsa (RAL/NCS), izstāde vai objekts, vēlamais piegādes datums…"></textarea></div>
         <div class="qfield"><label for="allegato">Pievienojiet rasējumus vai uzmērījumus</label>
           <div class="qfile" id="qFile"><div class="qfile-tx" id="qFileTx">Izvēlēties failu<span>PDF, JPG, PNG, DWG, ZIP — max 5 MB</span></div>
             <input type="file" id="allegato" name="attachment" accept=".pdf,.jpg,.jpeg,.png,.dwg,.dxf,.zip"></div></div>
-        <label class="qcheck"><input type="checkbox" id="privacy" required>
-          <span>Esmu izlasījis un piekrītu savu personas datu apstrādei saskaņā ar <a href="/privacy/" target="_blank" rel="noopener">VDAR</a> tikai atbildes sniegšanai uz šo pieprasījumu. <b style="color:#c0392b">*</b></span></label>
+        <label class="qcheck"><input type="hidden" id="privacy" name="Privacy" value="Informativa letta: inviando la richiesta">
+          <span>Esmu izlasījis un piekrītu savu personas datu apstrādei saskaņā ar <a href="/privacy/" target="_blank" rel="noopener">VDAR</a> tikai atbildes sniegšanai uz šo pieprasījumu.</span></label>
         <button class="qsubmit" type="submit" id="qBtn">Sūtīt pieprasījumu
           <svg viewbox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button>
         <p class="qnote">Pieprasījums tiek nosūtīts uz ordini@pandooragroup.it. Datus trešajām personām nenododam.</p>
@@ -271,5 +271,6 @@
 <script src="/lang.js" defer></script>
 <script src="/mobile-nav.js" defer></script>
 <script>/* ripristina il pulsante se si torna indietro dopo l'invio */(function(){var s=[];document.querySelectorAll('form button').forEach(function(b){s.push([b,b.innerHTML]);});addEventListener('pageshow',function(e){if(e.persisted)s.forEach(function(x){x[0].disabled=false;x[0].innerHTML=x[1];});});})();</script>
+<script>/* 03/12/2026: un solo invio del preventivo (dati private_area: invii ripetuti) */(function(){var f=document.getElementById("qForm");if(!f)return;f.addEventListener("submit",function(e){if(e.defaultPrevented)return;if(f.dataset.sent){e.preventDefault();return}f.dataset.sent="1";var b=f.querySelector("[type=submit]");if(b)setTimeout(function(){b.disabled=true;b.style.opacity=".6"},0)})})();</script>
 </body>
 </html>

@@ -929,7 +929,7 @@
       var q=norm(i.value.trim());if(q.length<2){f.classList.remove('open');return}
       var words=q.split(/\s+/);
       var res=P.filter(function(p){var h=norm(p.name+' '+(p.desc||'')+' '+(p.tags||[]).join(' ')+' '+catName(p.cat));return words.every(function(w){return h.indexOf(w)>=0})}).slice(0,7);
-      box.innerHTML=res.length?res.map(function(p){return '<a href="?p='+esc(p.id)+'" data-s="'+esc(p.id)+'"><img '+imgAttrs(p)+' alt=""><span><b>'+esc(p.name)+'</b><small>'+esc(catName(p.cat))+'</small></span><em>'+priceTxt(p)+'</em></a>'}).join(''):'<p>Nessun prodotto per «'+esc(i.value)+'». Provate «comodino», «porta laccata» o «top».</p>';
+      box.innerHTML=res.length?res.map(function(p){return '<a href="?p='+esc(p.id)+'" data-s="'+esc(p.id)+'"><img '+imgAttrs(p)+' alt=""><span><b>'+esc(p.name)+'</b><small>'+esc(catName(p.cat))+'</small></span><em>'+priceTxt(p)+'</em></a>'}).join(''):'<p>Nessun prodotto per «'+esc(i.value)+'». Provate «comodino», «porta laccata» o «top».</p>'+'<p class="s-sg-wa"><a href="https://wa.me/393884706887?text='+encodeURIComponent('Pandoora shop: '+i.value)+'" target="_blank" rel="noopener" style="font-weight:700;text-decoration:underline">'+({it:'Non lo trovate? Lo produciamo su misura: chiedete su WhatsApp',en:'Can\'t find it? We make it to measure: ask on WhatsApp',de:'Nicht gefunden? Wir fertigen nach Maß: fragen Sie per WhatsApp',fr:'Introuvable ? Nous le fabriquons sur mesure : demandez sur WhatsApp',es:'¿No lo encuentra? Lo fabricamos a medida: pregunte por WhatsApp',nl:'Niet gevonden? Wij maken het op maat: vraag het via WhatsApp',hr:'Ne nalazite? Izrađujemo po mjeri: pitajte na WhatsAppu',sq:'Nuk e gjeni? E bëjmë me porosi: pyesni në WhatsApp',pl:'Nie znalazłeś? Zrobimy na wymiar: zapytaj na WhatsAppie'})[(document.documentElement.lang||'it').slice(0,2)]||'WhatsApp'+'</a></p>';
       cur=-1;f.classList.add('open');
       $$('[data-s]',box).forEach(function(a){a.onclick=function(e){e.preventDefault();f.classList.remove('open');openProduct(a.dataset.s)}});
     }
@@ -1374,13 +1374,13 @@
       var lang=(navigator.language||'it').slice(-2).toUpperCase(),tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}if(/^Europe\/(Rome|Vatican|San_Marino)$/.test(tz))lang=tz==='Europe/San_Marino'?'SM':'IT';sel.value=G.some(function(c){return c.c===lang})&&lang!=='EN'?lang:'IT';sel.onchange();
     });
     sel.onchange=function(){if(!GEO)return;var c=GEO.find(function(x){return x.c===sel.value}),ps=$('#s-nl-psel',f),pt=$('#s-nl-ptxt',f),it=!!(c&&c.sel);
-      pre.textContent=c&&c.p?c.p:'+';ps.hidden=!it;ps.required=it;pt.hidden=it;pt.required=!it;pt.value='';$('#s-nl-pl',f).textContent=it?'Provincia':'Provincia / regione';
+      pre.textContent=c&&c.p?c.p:'+';ps.hidden=!it;ps.required=false;pt.hidden=it;pt.required=false;pt.value='';$('#s-nl-pl',f).textContent=it?'Provincia':'Provincia / regione';
       ps.innerHTML='<option value="">Scegliete…</option>'+(it?c.prov.map(function(x){return '<option>'+esc(x)+'</option>'}).join(''):'');
       dl.innerHTML=!it&&c?c.prov.map(function(x){return '<option value="'+esc(x)+'">'}).join(''):'';
     };
     f.onsubmit=function(e){
       e.preventDefault();var err=$('.s-nl-err',f),bad=null;
-      $$('input,select',f).forEach(function(i){i.classList.remove('err');if(i.hidden||i.name==='sito_web')return;var ok=i.type==='checkbox'?i.checked:i.value.trim()&&(i.type!=='email'||/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(i.value.trim()))&&(i.type!=='tel'||i.value.replace(/\D/g,'').length>=6);if(!ok){i.classList.add('err');bad=bad||i}});
+      $$('input,select',f).forEach(function(i){i.classList.remove('err');if(i.hidden||i.name==='sito_web'||/^Provincia/.test(i.name))return;var ok=i.type==='checkbox'?i.checked:i.value.trim()&&(i.type!=='email'||/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(i.value.trim()))&&(i.type!=='tel'||i.value.replace(/\D/g,'').length>=6);if(!ok){i.classList.add('err');bad=bad||i}});
       if(bad){err.textContent=bad.type==='checkbox'?'Serve il consenso per iscrivervi.':bad.type==='email'?'Controllate l\'indirizzo email.':bad.type==='tel'?'Controllate il numero di telefono.':'Compilate tutti i campi.';bad.focus();return}
       err.textContent='';nlSend(f);
     };
@@ -1408,7 +1408,7 @@
         .catch(function(){form.submit()});
       return;
     }
-    salvaDb.then(function(){form.submit()});
+    salvaDb.then(function(){/* 03/12/2026: invio in background, il cliente resta sul sito e vede subito il codice */fetch('https://formsubmit.co/ajax/'+(N.notify||MAIL),{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)}).catch(function(){});nlSuccess(f,nome)});
   }
   function nlSuccess(f,nome){
     window.pdEvento&&window.pdEvento('iscrizione','newsletter dal popup');
@@ -1494,3 +1494,6 @@
 var io=new IntersectionObserver(function(es){es.forEach(function(e){st.set(e.target,e.isIntersecting)});var on=false;st.forEach(function(v,k){if(v&&document.contains(k))on=true});document.documentElement.classList.toggle('pd-cta-in',on&&mq.matches)},{rootMargin:'-55% 0px 0px 0px'});
 function scan(){document.querySelectorAll('#s-pm-add').forEach(function(el){if(!st.has(el)){st.set(el,false);io.observe(el)}})}
 scan();[800,2000,4500].forEach(function(t){setTimeout(scan,t)});})();
+
+/* 03/12/2026 (dati private_area): sui campi misura (input number) la rotella del mouse cambiava le misure di 1 mm mentre si scorreva la pagina (es. 825→854 mm). Ora la rotella scorre solo la pagina. */
+(function(){document.addEventListener('wheel',function(e){var a=document.activeElement;if(a&&a.tagName==='INPUT'&&a.type==='number'&&(e.target===a||a.contains(e.target)))a.blur()},{passive:true})})();

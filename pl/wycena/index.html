@@ -145,16 +145,16 @@ ogień</a> — oraz <strong>termin i miejsce dostawy</strong>, do hali albo do m
           <div class="qfield"><label for="quantita">Orientacyjna ilość</label>
             <input type="text" id="quantita" name="Quantita" placeholder="np. 40 płyt · 120 m²"></div>
         </div>
-        <div class="qfield"><label for="messaggio">Opisz swoje zapytanie <b>*</b></label>
-          <textarea id="messaggio" name="Messaggio" placeholder="Wymiary, wykończenia, targi lub wydarzenie, oczekiwana data dostawy, miejsce dostawy…" required></textarea></div>
+        <div class="qfield"><label for="messaggio">Opisz swoje zapytanie</label>
+          <textarea id="messaggio" name="Messaggio" placeholder="Wymiary, wykończenia, targi lub wydarzenie, oczekiwana data dostawy, miejsce dostawy…"></textarea></div>
         <div class="qfield"><label for="allegato">Załącz rysunki lub pomiary</label>
           <div class="qfile" id="qFile">
             <div class="qfile-ic"><svg viewbox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"></path></svg></div>
             <div class="qfile-tx" id="qFileTx">Wybierz plik<span>PDF, JPG, PNG, DWG lub ZIP — maksymalnie 5 MB</span></div>
             <input type="file" id="allegato" name="attachment" accept=".pdf,.jpg,.jpeg,.png,.dwg,.dxf,.zip">
           </div></div>
-        <label class="qcheck"><input type="checkbox" id="privacy" required>
-          <span>Przeczytałem i akceptuję przetwarzanie moich danych osobowych zgodnie z <a href="/privacy/" target="_blank" rel="noopener">RODO</a>, wyłącznie w celu obsługi mojego zapytania ofertowego. <b style="color:#c0392b">*</b></span></label>
+        <label class="qcheck"><input type="hidden" id="privacy" name="Privacy" value="Informativa letta: inviando la richiesta">
+          <span>Przeczytałem i akceptuję przetwarzanie moich danych osobowych zgodnie z <a href="/privacy/" target="_blank" rel="noopener">RODO</a>, wyłącznie w celu obsługi mojego zapytania ofertowego.</span></label>
         <button class="qsubmit" type="submit" id="qBtn">Wyślij zapytanie
           <svg viewbox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
         </button>
@@ -283,5 +283,6 @@ większego wymiaru standardowego.</p>
 <script src="/lang.js" defer></script>
 <script src="/mobile-nav.js" defer></script>
 <script>/* ripristina il pulsante se si torna indietro dopo l'invio */(function(){var s=[];document.querySelectorAll('form button').forEach(function(b){s.push([b,b.innerHTML]);});addEventListener('pageshow',function(e){if(e.persisted)s.forEach(function(x){x[0].disabled=false;x[0].innerHTML=x[1];});});})();</script>
+<script>/* 03/12/2026: un solo invio del preventivo (dati private_area: invii ripetuti) */(function(){var f=document.getElementById("qForm");if(!f)return;f.addEventListener("submit",function(e){if(e.defaultPrevented)return;if(f.dataset.sent){e.preventDefault();return}f.dataset.sent="1";var b=f.querySelector("[type=submit]");if(b)setTimeout(function(){b.disabled=true;b.style.opacity=".6"},0)})})();</script>
 </body>
 </html>

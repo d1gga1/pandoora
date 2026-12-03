@@ -950,7 +950,7 @@ var PDI=(function(){
       var q=norm(i.value.trim());if(q.length<2){f.classList.remove('open');return}
       var words=q.split(/\s+/);
       var res=P.filter(function(p){var h=norm(p.name+' '+(p.desc||'')+' '+(p.tags||[]).join(' ')+' '+catName(p.cat));return words.every(function(w){return h.indexOf(w)>=0})}).slice(0,7);
-      box.innerHTML=res.length?res.map(function(p){return '<a href="?p='+esc(p.id)+'" data-s="'+esc(p.id)+'"><img '+imgAttrs(p)+' alt=""><span><b>'+esc(p.name)+'</b><small>'+esc(catName(p.cat))+'</small></span><em>'+priceTxt(p)+'</em></a>'}).join(''):'<p>Ni izdelkov za »'+esc(i.value)+'«. Poskusite »nočna omarica«, »lakirana vrata« ali »plošča«.</p>';
+      box.innerHTML=res.length?res.map(function(p){return '<a href="?p='+esc(p.id)+'" data-s="'+esc(p.id)+'"><img '+imgAttrs(p)+' alt=""><span><b>'+esc(p.name)+'</b><small>'+esc(catName(p.cat))+'</small></span><em>'+priceTxt(p)+'</em></a>'}).join(''):'<p>Ni izdelkov za »'+esc(i.value)+'«. Poskusite »nočna omarica«, »lakirana vrata« ali »plošča«.</p>'+'<p class="s-sg-wa"><a href="https://wa.me/393884706887?text='+encodeURIComponent('Pandoora shop: '+i.value)+'" target="_blank" rel="noopener" style="font-weight:700;text-decoration:underline">'+({it:'Non lo trovate? Lo produciamo su misura: chiedete su WhatsApp',en:'Can\'t find it? We make it to measure: ask on WhatsApp',de:'Nicht gefunden? Wir fertigen nach Maß: fragen Sie per WhatsApp',fr:'Introuvable ? Nous le fabriquons sur mesure : demandez sur WhatsApp',es:'¿No lo encuentra? Lo fabricamos a medida: pregunte por WhatsApp',nl:'Niet gevonden? Wij maken het op maat: vraag het via WhatsApp',hr:'Ne nalazite? Izrađujemo po mjeri: pitajte na WhatsAppu',sq:'Nuk e gjeni? E bëjmë me porosi: pyesni në WhatsApp',pl:'Nie znalazłeś? Zrobimy na wymiar: zapytaj na WhatsAppie'})[(document.documentElement.lang||'it').slice(0,2)]||'WhatsApp'+'</a></p>';
       cur=-1;f.classList.add('open');
       $$('[data-s]',box).forEach(function(a){a.onclick=function(e){e.preventDefault();f.classList.remove('open');openProduct(a.dataset.s)}});
     }
@@ -1395,41 +1395,41 @@ var PDI=(function(){
       var lang=(navigator.language||'it').slice(-2).toUpperCase(),tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}if(/^Europe\/(Rome|Vatican|San_Marino)$/.test(tz))lang=tz==='Europe/San_Marino'?'SM':'IT';sel.value=G.some(function(c){return c.c===lang})&&lang!=='EN'?lang:'IT';sel.onchange();
     });
     sel.onchange=function(){if(!GEO)return;var c=GEO.find(function(x){return x.c===sel.value}),ps=$('#s-nl-psel',f),pt=$('#s-nl-ptxt',f),it=!!(c&&c.sel);
-      pre.textContent=c&&c.p?c.p:'+';ps.hidden=!it;ps.required=it;pt.hidden=it;pt.required=!it;pt.value='';$('#s-nl-pl',f).textContent=it?'Pokrajina':'Pokrajina / regija';
+      pre.textContent=c&&c.p?c.p:'+';ps.hidden=!it;ps.required=false;pt.hidden=it;pt.required=false;pt.value='';$('#s-nl-pl',f).textContent=it?'Pokrajina':'Pokrajina / regija';
       ps.innerHTML='<option value="">Izberite…</option>'+(it?c.prov.map(function(x){return '<option>'+esc(x)+'</option>'}).join(''):'');
       dl.innerHTML=!it&&c?c.prov.map(function(x){return '<option value="'+esc(x)+'">'}).join(''):'';
     };
     f.onsubmit=function(e){
       e.preventDefault();var err=$('.s-nl-err',f),bad=null;
-      $$('input,select',f).forEach(function(i){i.classList.remove('err');if(i.hidden||i.name==='sito_web')return;var ok=i.type==='checkbox'?i.checked:i.value.trim()&&(i.type!=='email'||/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(i.value.trim()))&&(i.type!=='tel'||i.value.replace(/\D/g,'').length>=6);if(!ok){i.classList.add('err');bad=bad||i}});
+      $$('input,select',f).forEach(function(i){i.classList.remove('err');if(i.hidden||i.name==='sito_web'||/^Provincia/.test(i.name))return;var ok=i.type==='checkbox'?i.checked:i.value.trim()&&(i.type!=='email'||/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(i.value.trim()))&&(i.type!=='tel'||i.value.replace(/\D/g,'').length>=6);if(!ok){i.classList.add('err');bad=bad||i}});
       if(bad){err.textContent=bad.type==='checkbox'?'Za prijavo je potrebno soglasje.':bad.type==='email'?'Preverite e-poštni naslov.':bad.type==='tel'?'Preverite telefonsko številko.':'Izpolnite vsa polja.';bad.focus();return}
       err.textContent='';nlSend(f);
     };
     return NLB;
   }
   function nlSend(f){
-    var N=OF().newsletter||{},g=function(n){return $('[name="'+n+'"]',f).value.trim()},st=GEO&&GEO.find(function(c){return c.c===g('Država')});
-    var nome=g('Ime'),tel=($('#s-nl-pre',f).textContent+' '+g('Telefon')).trim(),prov=$('#s-nl-psel',f).hidden?g('ProvinciaTxt'):g('Pokrajina');
+    var N=OF().newsletter||{},g=function(n){return $('[name="'+n+'"]',f).value.trim()},st=GEO&&GEO.find(function(c){return c.c===g('Stato')});
+    var nome=g('Nome'),tel=($('#s-nl-pre',f).textContent+' '+g('Telefono')).trim(),prov=$('#s-nl-psel',f).hidden?g('ProvinciaTxt'):g('Provincia');
     store('pdNl',{nome:nome,email:g('email'),d:new Date().toISOString().slice(0,10),t:Date.now()});store('pdCode',N.code);
-    var data={_subject:'Nuova iscrizione newsletter: '+nome+' '+g('Priimek')+' ('+(st?st.n:g('Država'))+')',_template:'table',
+    var data={_subject:'Nuova iscrizione newsletter: '+nome+' '+g('Cognome')+' ('+(st?st.n:g('Stato'))+')',_template:'table',
       _next:location.origin+'/shop/grazie-iscrizione/?da='+encodeURIComponent(location.pathname),
       _autoresponse:'Spoštovani '+nome+', hvala za prijavo na novice Pandoora: prijava je potrjena.\n\nTukaj je vaša koda za popust: '+N.code+'\n'+N.perc+'% popusta na vsak izdelek v trgovini: https://pandooragroup.it/sl/trgovina/\nPozor: koda velja '+(N.validDays||7)+' dni od danes.\nVnesite jo v košarico ali jo navedite, ko nam pošljete naročilo.\n\nČe se niste prijavili vi, odgovorite na to e-pošto in vas takoj odjavimo.\n\nPAN.DOOR.A GROUP · Via I Maggio 14, 31043 Fontanelle (TV) · shop@pandooragroup.it · +39 388 470 6887',
-      Nome:nome,Cognome:g('Priimek'),email:g('email'),Telefono:tel,Stato:st?st.n:g('Država'),Provincia:prov,Consenso:'Da, '+new Date().toLocaleString('sl-SI'),Pagina:location.href.split('?')[0],Codice:N.code};
+      Nome:nome,Cognome:g('Cognome'),email:g('email'),Telefono:tel,Stato:st?st.n:g('Stato'),Provincia:prov,Consenso:'Da, '+new Date().toLocaleString('sl-SI'),Pagina:location.href.split('?')[0],Codice:N.code};
     var form=document.createElement('form');form.method='POST';form.action='https://formsubmit.co/'+(N.notify||MAIL);form.style.display='none';
     Object.keys(data).forEach(function(k){var i=document.createElement(k==='_autoresponse'?'textarea':'input');i.name=k;i.value=data[k];form.appendChild(i)});
     document.body.appendChild(form);
     var b=$('button[type="submit"]',f);b.disabled=true;b.textContent='Trenutek…';
     /* salva l'iscritto anche nel database Supabase (si vede nella dashboard private_area); la mail col codice resta quella di sempre */
     var salvaDb=window.PD_NL_TEST?Promise.resolve():Promise.race([new Promise(function(ok){setTimeout(ok,4000)}),fetch('https://nvfbnwioyqifmftrpnbx.supabase.co/functions/v1/pd/clienti',{method:'POST',headers:{'Content-Type':'application/json','X-PD':'1'},
-      body:JSON.stringify({a:'newsletter',origine:'popup',pdv:window.pdVisitatore?window.pdVisitatore():'',nome:nome,cognome:g('Priimek'),email:g('email'),telefono:tel,stato:st?st.n:g('Država'),provincia:prov,pagina:location.href.split('?')[0],consenso:1,sito_web:(($('[name="sito_web"]',f)||{}).value||'')})}).catch(function(){})]);
+      body:JSON.stringify({a:'newsletter',origine:'popup',pdv:window.pdVisitatore?window.pdVisitatore():'',nome:nome,cognome:g('Cognome'),email:g('email'),telefono:tel,stato:st?st.n:g('Stato'),provincia:prov,pagina:location.href.split('?')[0],consenso:1,sito_web:(($('[name="sito_web"]',f)||{}).value||'')})}).catch(function(){})]);
     if(window.PD_NL_TEST){window.PD_NL_TEST(data,form);return}
     if(N.endpoint){ // il vostro script sull'hosting Aruba: mail grafica da PAN.DOOR.A GROUP + avviso a voi + elenco iscritti
-      Promise.race([new Promise(function(_,ko){setTimeout(function(){ko(new Error('timeout'))},9000)}),fetch(N.endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({nome:nome,cognome:g('Priimek'),email:g('email'),telefono:tel,stato:st?st.n:g('Država'),provincia:prov,pagina:location.href.split('?')[0],consenso:true,sito_web:(($('[name="sito_web"]',f)||{}).value||'')})})])
+      Promise.race([new Promise(function(_,ko){setTimeout(function(){ko(new Error('timeout'))},9000)}),fetch(N.endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({nome:nome,cognome:g('Cognome'),email:g('email'),telefono:tel,stato:st?st.n:g('Stato'),provincia:prov,pagina:location.href.split('?')[0],consenso:true,sito_web:(($('[name="sito_web"]',f)||{}).value||'')})})])
         .then(function(r){return r.json()}).then(function(j){if(!j||!j.ok)throw new Error((j&&j.errore)||'errore');nlSuccess(f,nome)})
         .catch(function(){form.submit()});
       return;
     }
-    salvaDb.then(function(){form.submit()});
+    salvaDb.then(function(){/* 03/12/2026: invio in background, il cliente resta sul sito e vede subito il codice */fetch('https://formsubmit.co/ajax/'+(N.notify||MAIL),{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)}).catch(function(){});nlSuccess(f,nome)});
   }
   function nlSuccess(f,nome){
     window.pdEvento&&window.pdEvento('iscrizione','newsletter dal popup');
@@ -1515,3 +1515,6 @@ var PDI=(function(){
 var io=new IntersectionObserver(function(es){es.forEach(function(e){st.set(e.target,e.isIntersecting)});var on=false;st.forEach(function(v,k){if(v&&document.contains(k))on=true});document.documentElement.classList.toggle('pd-cta-in',on&&mq.matches)},{rootMargin:'-55% 0px 0px 0px'});
 function scan(){document.querySelectorAll('#s-pm-add').forEach(function(el){if(!st.has(el)){st.set(el,false);io.observe(el)}})}
 scan();[800,2000,4500].forEach(function(t){setTimeout(scan,t)});})();
+
+/* 03/12/2026 (dati private_area): sui campi misura (input number) la rotella del mouse cambiava le misure di 1 mm mentre si scorreva la pagina (es. 825→854 mm). Ora la rotella scorre solo la pagina. */
+(function(){document.addEventListener('wheel',function(e){var a=document.activeElement;if(a&&a.tagName==='INPUT'&&a.type==='number'&&(e.target===a||a.contains(e.target)))a.blur()},{passive:true})})();

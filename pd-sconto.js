@@ -6,6 +6,10 @@
   if (window.__pdSconto) return; window.__pdSconto = 1;
   try { if (window.top !== window.self) return; } catch (e) { return; }
   if (/^\/(shop|private_area)(\/|$)/.test(location.pathname)) return;
+  /* 03/12/2026 (dati private_area): niente popup sconto shop sulle pagine B2B/fiere/lavoro e per chi arriva da Google Ads.
+     Su queste pagine 528 persone in 30 giorni lo chiudevano subito: era solo attrito prima del preventivo. */
+  try { if (/[?&](gclid|gbraid|wbraid)=/.test(location.search) || /utm_medium=(cpc|ppc|paid)/i.test(location.search)) sessionStorage.setItem('pdAds', '1'); if (sessionStorage.getItem('pdAds')) return; } catch (e) {}
+  if (/(pannell|tamburat|fiere|fiera|stand|allestiment|listino|verniciatura|laccatura|conto-terzi|componenti|agent|lavora-con-noi|offerta-lavoro|calendario|calcolatore|noleggio|pedane|pavimento-sopraelevato|referenze|certificazioni|honeycomb|waben|messe|alveol|panel|panneau|trade-fair|exhibition|job|career|preventivo|contatti|quote|angebot|devis|presupuesto)/i.test(location.pathname)) return;
   var LS = window.localStorage, SS = window.sessionStorage;
   function get(k) { try { return JSON.parse(LS.getItem(k) || 'null'); } catch (e) { return null; } }
   function put(k, v) { try { LS.setItem(k, JSON.stringify(v)); } catch (e) {} }
@@ -81,7 +85,7 @@
     var f = BOX.querySelector('form'), sel = f.querySelector('[name="Stato"]');
     sel.onchange = function () {
       if (!GEO) return; var c = GEO.find(function (x) { return x.c === sel.value; }), ps = f.querySelector('#pdsc-psel'), pt = f.querySelector('#pdsc-ptxt'), it = !!(c && c.sel);
-      f.querySelector('#pdsc-pre').textContent = c && c.p ? c.p : '+'; ps.hidden = !it; ps.required = it; pt.hidden = it; pt.required = !it; pt.value = '';
+      f.querySelector('#pdsc-pre').textContent = c && c.p ? c.p : '+'; ps.hidden = !it; ps.required = false; pt.hidden = it; pt.required = false; pt.value = '';
       f.querySelector('#pdsc-pl').textContent = it ? 'Provincia' : 'Provincia / regione';
       ps.innerHTML = '<option value="">Scegliete\u2026</option>' + (it ? c.prov.map(function (x) { return '<option>' + esc(x) + '</option>'; }).join('') : '');
     };
@@ -92,7 +96,7 @@
     f.onsubmit = function (e) {
       e.preventDefault(); var er = f.querySelector('.pdsc-e'), bad = null;
       f.querySelectorAll('input,select').forEach(function (i) {
-        i.classList.remove('err'); if (i.hidden || i.name === 'sito_web') return;
+        i.classList.remove('err'); if (i.hidden || i.name === 'sito_web' || /^Provincia/.test(i.name)) return;
         var v = i.value.trim(), ok = i.type === 'checkbox' ? i.checked : v && (i.type !== 'email' || /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)) && (i.type !== 'tel' || v.replace(/\D/g, '').length >= 6);
         if (!ok) { i.classList.add('err'); bad = bad || i; }
       });
@@ -117,7 +121,8 @@
         Nome: nome, Cognome: g('Cognome'), email: g('email'), Telefono: tel, Stato: stato, Provincia: prov, Consenso: 'S\u00ec, ' + new Date().toLocaleString('it-IT'), Pagina: pagina, Codice: N.code };
       var fm = document.createElement('form'); fm.method = 'POST'; fm.action = 'https://formsubmit.co/' + N.notify; fm.style.display = 'none';
       Object.keys(data).forEach(function (k) { var i = document.createElement(k === '_autoresponse' ? 'textarea' : 'input'); i.name = k; i.value = data[k]; fm.appendChild(i); });
-      document.body.appendChild(fm); db.then(function () { fm.submit(); });
+      /* 03/12/2026: invio in background, niente uscita verso formsubmit.co: il codice compare subito qui */
+      db.then(function () { fetch('https://formsubmit.co/ajax/' + N.notify, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) }).catch(function () {}); done(f, nome); });
     }
     if (!N.endpoint) return fallback();
     Promise.race([new Promise(function (_, ko) { setTimeout(function () { ko(new Error('timeout')); }, 9000); }),

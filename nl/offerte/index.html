@@ -147,16 +147,16 @@ tussenpersoon: het antwoord komt van de werkplaats.</p>
           <div class="qfield"><label for="quantita">Indicatieve hoeveelheid</label>
             <input type="text" id="quantita" name="Quantita" placeholder="bijv. 40 panelen · 120 m²"></div>
         </div>
-        <div class="qfield"><label for="messaggio">Beschrijf uw aanvraag <b>*</b></label>
-          <textarea id="messaggio" name="Messaggio" placeholder="Afmetingen, afwerkingen, beurs of evenement, gewenste leverdatum, leverlocatie…" required></textarea></div>
+        <div class="qfield"><label for="messaggio">Beschrijf uw aanvraag</label>
+          <textarea id="messaggio" name="Messaggio" placeholder="Afmetingen, afwerkingen, beurs of evenement, gewenste leverdatum, leverlocatie…"></textarea></div>
         <div class="qfield"><label for="allegato">Voeg tekeningen of opmetingen toe</label>
           <div class="qfile" id="qFile">
             <div class="qfile-ic"><svg viewbox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"></path></svg></div>
             <div class="qfile-tx" id="qFileTx">Kies een bestand<span>PDF, JPG, PNG, DWG of ZIP — maximaal 5 MB</span></div>
             <input type="file" id="allegato" name="attachment" accept=".pdf,.jpg,.jpeg,.png,.dwg,.dxf,.zip">
           </div></div>
-        <label class="qcheck"><input type="checkbox" id="privacy" required>
-          <span>Ik heb de verwerking van mijn persoonsgegevens gelezen en aanvaard deze conform de <a href="/privacy/" target="_blank" rel="noopener">AVG</a>, uitsluitend om mijn offerteaanvraag te behandelen. <b style="color:#c0392b">*</b></span></label>
+        <label class="qcheck"><input type="hidden" id="privacy" name="Privacy" value="Informativa letta: inviando la richiesta">
+          <span>Ik heb de verwerking van mijn persoonsgegevens gelezen en aanvaard deze conform de <a href="/privacy/" target="_blank" rel="noopener">AVG</a>, uitsluitend om mijn offerteaanvraag te behandelen.</span></label>
         <button class="qsubmit" type="submit" id="qBtn">Aanvraag verzenden
           <svg viewbox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
         </button>
@@ -286,5 +286,6 @@ standaardmaat.</p>
 <script src="/lang.js" defer></script>
 <script src="/mobile-nav.js" defer></script>
 <script>/* ripristina il pulsante se si torna indietro dopo l'invio */(function(){var s=[];document.querySelectorAll('form button').forEach(function(b){s.push([b,b.innerHTML]);});addEventListener('pageshow',function(e){if(e.persisted)s.forEach(function(x){x[0].disabled=false;x[0].innerHTML=x[1];});});})();</script>
+<script>/* 03/12/2026: un solo invio del preventivo (dati private_area: invii ripetuti) */(function(){var f=document.getElementById("qForm");if(!f)return;f.addEventListener("submit",function(e){if(e.defaultPrevented)return;if(f.dataset.sent){e.preventDefault();return}f.dataset.sent="1";var b=f.querySelector("[type=submit]");if(b)setTimeout(function(){b.disabled=true;b.style.opacity=".6"},0)})})();</script>
 </body>
 </html>

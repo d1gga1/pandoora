@@ -342,7 +342,7 @@ body:has(.pdlang.open) .pf-wa,body:has(.pdlang.open) .pf-top-btn{opacity:0;trans
       <h2>I tuoi dati</h2>
       <p class="qsub">I campi con <b style="color:#c0392b">*</b> sono obbligatori.</p>
 
-      <div class="qmsg ko" id="qErr">
+      <div class="qmsg ko" id="qErr" role="alert">
         <span>⚠️</span><span id="qErrTx">Controlla i campi evidenziati e riprova.</span>
       </div>
 
@@ -399,8 +399,8 @@ body:has(.pdlang.open) .pf-wa,body:has(.pdlang.open) .pf-top-btn{opacity:0;trans
         </div>
 
         <div class="qfield">
-          <label for="messaggio">Descrivi la richiesta <b>*</b></label>
-          <textarea id="messaggio" name="Messaggio" placeholder="Misure, finiture, fiera o evento di destinazione, data di consegna desiderata, luogo di consegna…" required></textarea>
+          <label for="messaggio">Descrivi la richiesta</label>
+          <textarea id="messaggio" name="Messaggio" placeholder="Misure, finiture, fiera o evento di destinazione, data di consegna desiderata, luogo di consegna…"></textarea>
         </div>
 
         <div class="qfield">
@@ -415,8 +415,8 @@ body:has(.pdlang.open) .pf-wa,body:has(.pdlang.open) .pf-top-btn{opacity:0;trans
         </div>
 
         <label class="qcheck">
-          <input type="checkbox" id="privacy" required>
-          <span>Ho letto e accetto il trattamento dei dati personali secondo il <a href="/privacy/" target="_blank" rel="noopener">GDPR</a>, per la sola gestione della mia richiesta di preventivo. <b style="color:#c0392b">*</b></span>
+          <input type="hidden" id="privacy" name="Privacy" value="Informativa letta: inviando la richiesta">
+          <span>Ho letto e accetto il trattamento dei dati personali secondo il <a href="/privacy/" target="_blank" rel="noopener">GDPR</a>, per la sola gestione della mia richiesta di preventivo.</span>
         </label>
 
         <button class="qsubmit" type="submit" id="qBtn">
@@ -656,5 +656,6 @@ addEventListener('scroll',function(){t.classList.toggle('scrolled',scrollY>40)},
 <script src="/mobile-nav.js" defer></script>
 <script>/* ripristina il pulsante se si torna indietro dopo l'invio */(function(){var s=[];document.querySelectorAll('form button').forEach(function(b){s.push([b,b.innerHTML]);});addEventListener('pageshow',function(e){if(e.persisted)s.forEach(function(x){x[0].disabled=false;x[0].innerHTML=x[1];});});})();</script>
 <script>/* pd-prefill: messaggio precompilato dal modello porta scelto */(function(){try{var m=new URLSearchParams(location.search).get("m"),t=document.getElementById("messaggio");if(m&&t&&!t.value){t.value=m.slice(0,300);}}catch(e){}})();</script>
+<script>/* 03/12/2026: un solo invio del preventivo (dati private_area: invii ripetuti) */(function(){var f=document.getElementById("qForm");if(!f)return;f.addEventListener("submit",function(e){if(e.defaultPrevented)return;if(f.dataset.sent){e.preventDefault();return}f.dataset.sent="1";var b=f.querySelector("[type=submit]");if(b)setTimeout(function(){b.disabled=true;b.style.opacity=".6"},0)})})();</script>
 </body>
 </html>

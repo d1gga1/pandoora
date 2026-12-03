@@ -155,13 +155,13 @@
             <select id="prodotto" name="Prodotto" required><option value="" selected disabled>Välj…</option><option>Innerdörrar</option><option>Skjutdörrar / dolda dörrar / branddörrar</option><option>Köksluckor och möbeldelar</option><option>Lackering</option><option>Bikakepaneler för mässmontrar</option><option>Annat</option></select></div>
           <div class="qfield"><label for="paese">Leveransland</label><input type="text" id="paese" name="Paese" value="Sverige"></div>
         </div>
-        <div class="qfield"><label for="messaggio">Beskriv förfrågan <b>*</b></label>
-          <textarea id="messaggio" name="Messaggio" placeholder="Mått, antal, kulör (RAL/NCS), mässa eller byggarbetsplats, önskat leveransdatum…" required></textarea></div>
+        <div class="qfield"><label for="messaggio">Beskriv förfrågan</label>
+          <textarea id="messaggio" name="Messaggio" placeholder="Mått, antal, kulör (RAL/NCS), mässa eller byggarbetsplats, önskat leveransdatum…"></textarea></div>
         <div class="qfield"><label for="allegato">Bifoga ritningar eller mått</label>
           <div class="qfile" id="qFile"><div class="qfile-tx" id="qFileTx">Välj fil<span>PDF, JPG, PNG, DWG, ZIP — max 5 MB</span></div>
             <input type="file" id="allegato" name="attachment" accept=".pdf,.jpg,.jpeg,.png,.dwg,.dxf,.zip"></div></div>
-        <label class="qcheck"><input type="checkbox" id="privacy" required>
-          <span>Jag har läst och godkänner behandlingen av mina personuppgifter enligt <a href="/privacy/" target="_blank" rel="noopener">GDPR</a>, enbart för att besvara denna förfrågan. <b style="color:#c0392b">*</b></span></label>
+        <label class="qcheck"><input type="hidden" id="privacy" name="Privacy" value="Informativa letta: inviando la richiesta">
+          <span>Jag har läst och godkänner behandlingen av mina personuppgifter enligt <a href="/privacy/" target="_blank" rel="noopener">GDPR</a>, enbart för att besvara denna förfrågan.</span></label>
         <button class="qsubmit" type="submit" id="qBtn">Skicka förfrågan
           <svg viewbox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button>
         <p class="qnote">Förfrågan skickas till ordini@pandooragroup.it. Vi delar inte uppgifterna med tredje part.</p>
@@ -271,5 +271,6 @@
 <script src="/lang.js" defer></script>
 <script src="/mobile-nav.js" defer></script>
 <script>/* ripristina il pulsante se si torna indietro dopo l'invio */(function(){var s=[];document.querySelectorAll('form button').forEach(function(b){s.push([b,b.innerHTML]);});addEventListener('pageshow',function(e){if(e.persisted)s.forEach(function(x){x[0].disabled=false;x[0].innerHTML=x[1];});});})();</script>
+<script>/* 03/12/2026: un solo invio del preventivo (dati private_area: invii ripetuti) */(function(){var f=document.getElementById("qForm");if(!f)return;f.addEventListener("submit",function(e){if(e.defaultPrevented)return;if(f.dataset.sent){e.preventDefault();return}f.dataset.sent="1";var b=f.querySelector("[type=submit]");if(b)setTimeout(function(){b.disabled=true;b.style.opacity=".6"},0)})})();</script>
 </body>
 </html>

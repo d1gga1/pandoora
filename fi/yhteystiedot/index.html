@@ -155,13 +155,13 @@
             <select id="prodotto" name="Prodotto" required><option value="" selected disabled>Valitse…</option><option>Väliovet</option><option>Liukuovet / piilo-ovet / palo-ovet</option><option>Keittiön ovet ja kalusteosat</option><option>Maalaus</option><option>Kennolevyt messuosastoille</option><option>Muu</option></select></div>
           <div class="qfield"><label for="paese">Toimitusmaa</label><input type="text" id="paese" name="Paese" value="Suomi"></div>
         </div>
-        <div class="qfield"><label for="messaggio">Kuvaile pyyntöä <b>*</b></label>
-          <textarea id="messaggio" name="Messaggio" placeholder="Mitat, määrät, väri (RAL/NCS), messut tai työmaa, toivottu toimituspäivä…" required></textarea></div>
+        <div class="qfield"><label for="messaggio">Kuvaile pyyntöä</label>
+          <textarea id="messaggio" name="Messaggio" placeholder="Mitat, määrät, väri (RAL/NCS), messut tai työmaa, toivottu toimituspäivä…"></textarea></div>
         <div class="qfield"><label for="allegato">Liitä piirustukset tai mittaukset</label>
           <div class="qfile" id="qFile"><div class="qfile-tx" id="qFileTx">Valitse tiedosto<span>PDF, JPG, PNG, DWG, ZIP — max 5 MB</span></div>
             <input type="file" id="allegato" name="attachment" accept=".pdf,.jpg,.jpeg,.png,.dwg,.dxf,.zip"></div></div>
-        <label class="qcheck"><input type="checkbox" id="privacy" required>
-          <span>Olen lukenut ja hyväksyn henkilötietojeni käsittelyn <a href="/privacy/" target="_blank" rel="noopener">GDPR:n</a> mukaisesti ainoastaan tähän pyyntöön vastaamiseksi. <b style="color:#c0392b">*</b></span></label>
+        <label class="qcheck"><input type="hidden" id="privacy" name="Privacy" value="Informativa letta: inviando la richiesta">
+          <span>Olen lukenut ja hyväksyn henkilötietojeni käsittelyn <a href="/privacy/" target="_blank" rel="noopener">GDPR:n</a> mukaisesti ainoastaan tähän pyyntöön vastaamiseksi.</span></label>
         <button class="qsubmit" type="submit" id="qBtn">Lähetä pyyntö
           <svg viewbox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button>
         <p class="qnote">Pyyntö lähetetään osoitteeseen ordini@pandooragroup.it. Emme luovuta tietoja kolmansille osapuolille.</p>
@@ -271,5 +271,6 @@
 <script src="/lang.js" defer></script>
 <script src="/mobile-nav.js" defer></script>
 <script>/* ripristina il pulsante se si torna indietro dopo l'invio */(function(){var s=[];document.querySelectorAll('form button').forEach(function(b){s.push([b,b.innerHTML]);});addEventListener('pageshow',function(e){if(e.persisted)s.forEach(function(x){x[0].disabled=false;x[0].innerHTML=x[1];});});})();</script>
+<script>/* 03/12/2026: un solo invio del preventivo (dati private_area: invii ripetuti) */(function(){var f=document.getElementById("qForm");if(!f)return;f.addEventListener("submit",function(e){if(e.defaultPrevented)return;if(f.dataset.sent){e.preventDefault();return}f.dataset.sent="1";var b=f.querySelector("[type=submit]");if(b)setTimeout(function(){b.disabled=true;b.style.opacity=".6"},0)})})();</script>
 </body>
 </html>

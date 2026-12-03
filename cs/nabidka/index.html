@@ -146,16 +146,16 @@ výkres, <strong>množství</strong>, <strong>povrch</strong>,
           <div class="qfield"><label for="quantita">Orientační množství</label>
             <input type="text" id="quantita" name="Quantita" placeholder="např. 40 panelů · 120 m²"></div>
         </div>
-        <div class="qfield"><label for="messaggio">Popište svůj dotaz <b>*</b></label>
-          <textarea id="messaggio" name="Messaggio" placeholder="Rozměry, povrchy, veletrh nebo akce, požadované datum dodání, místo dodání…" required></textarea></div>
+        <div class="qfield"><label for="messaggio">Popište svůj dotaz</label>
+          <textarea id="messaggio" name="Messaggio" placeholder="Rozměry, povrchy, veletrh nebo akce, požadované datum dodání, místo dodání…"></textarea></div>
         <div class="qfield"><label for="allegato">Přiložte výkresy nebo zaměření</label>
           <div class="qfile" id="qFile">
             <div class="qfile-ic"><svg viewbox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"></path></svg></div>
             <div class="qfile-tx" id="qFileTx">Vyberte soubor<span>PDF, JPG, PNG, DWG nebo ZIP — maximálně 5 MB</span></div>
             <input type="file" id="allegato" name="attachment" accept=".pdf,.jpg,.jpeg,.png,.dwg,.dxf,.zip">
           </div></div>
-        <label class="qcheck"><input type="checkbox" id="privacy" required>
-          <span>Přečetl jsem si a souhlasím se zpracováním svých osobních údajů podle <a href="/privacy/" target="_blank" rel="noopener">GDPR</a>, výhradně za účelem vyřízení mé žádosti o nabídku. <b style="color:#c0392b">*</b></span></label>
+        <label class="qcheck"><input type="hidden" id="privacy" name="Privacy" value="Informativa letta: inviando la richiesta">
+          <span>Přečetl jsem si a souhlasím se zpracováním svých osobních údajů podle <a href="/privacy/" target="_blank" rel="noopener">GDPR</a>, výhradně za účelem vyřízení mé žádosti o nabídku.</span></label>
         <button class="qsubmit" type="submit" id="qBtn">Odeslat žádost
           <svg viewbox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
         </button>
@@ -283,5 +283,6 @@ rozměru.</p>
 <script src="/lang.js" defer></script>
 <script src="/mobile-nav.js" defer></script>
 <script>/* ripristina il pulsante se si torna indietro dopo l'invio */(function(){var s=[];document.querySelectorAll('form button').forEach(function(b){s.push([b,b.innerHTML]);});addEventListener('pageshow',function(e){if(e.persisted)s.forEach(function(x){x[0].disabled=false;x[0].innerHTML=x[1];});});})();</script>
+<script>/* 03/12/2026: un solo invio del preventivo (dati private_area: invii ripetuti) */(function(){var f=document.getElementById("qForm");if(!f)return;f.addEventListener("submit",function(e){if(e.defaultPrevented)return;if(f.dataset.sent){e.preventDefault();return}f.dataset.sent="1";var b=f.querySelector("[type=submit]");if(b)setTimeout(function(){b.disabled=true;b.style.opacity=".6"},0)})})();</script>
 </body>
 </html>

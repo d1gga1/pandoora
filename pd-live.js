@@ -16,6 +16,8 @@
   var q = location.search;
   if (/[?&]pdlive=no\b/.test(q)) set('pd_live_off', '1');
   if (/[?&]pdlive=si\b/.test(q)) del('pd_live_off');
+  /* 03/12/2026: chi è entrato nella private_area da questo browser è dello staff: non lo contiamo (falsava le statistiche) */
+  if (get('pdAdmT') && !/[?&]pdlive=si\b/.test(q)) set('pd_live_off', '1');
   if (get('pd_live_off') || navigator.webdriver) return;
   if (!window.PD_LIVE_URL && !/(^|\.)pandooragroup\.it$/.test(location.hostname)) return;
 
