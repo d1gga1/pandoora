@@ -1387,6 +1387,15 @@ a.s-add,.shop a.s-add{text-decoration:none;color:#fff}
 /* 4 categorie nella home dello shop: l'ultima occupa due colonne, niente buchi nella griglia */
 .s-tiles>.s-tile:nth-child(4):last-child{grid-column:span 2}
 @media (max-width:700px){.s-tiles>.s-tile:nth-child(4):last-child{grid-column:auto}}
+/* gres: formati dello stesso colore (04/12/2026) */
+.s-fam{margin-top:10px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:rgba(0,0,0,.025);font-size:13px}
+.s-fam b{display:block;margin-bottom:6px}
+.s-fam ul{list-style:none;margin:0 0 6px;padding:0;display:grid;gap:4px}
+.s-fam li{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.s-fam li span{flex:1}
+.s-fam .s-link{background:none;border:0;padding:0;cursor:pointer;font:inherit;text-decoration:underline;color:inherit}
+.s-card .s-fmts{font-weight:600}
+.s-so{color:#9a5b00;font-weight:700}
 
 /* partite gres (23/11/2026) */
 .s-card .s-dim.s-lot{display:block;margin-top:2px;color:var(--ink);font-weight:700}.s-card .s-dim.s-lot.whole{color:#9a5b00}
