@@ -39,6 +39,14 @@
   + '.pdm-burger:active{transform:scale(.93)}'
   + '.pdm-burger span{display:block;width:20px;height:2px;border-radius:2px;background:#fff;transition:transform .3s,opacity .3s}'
   + '@media(max-width:1080px){.pdm-burger{display:flex}}'
+  + '.pdm-deskbtn{position:fixed;top:19px;right:24px;z-index:9997;display:none;align-items:center;gap:9px;height:40px;padding:0 17px 0 14px;border-radius:999px;'
+  + 'border:1px solid rgba(255,255,255,.22);background:rgba(14,20,34,.78);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);'
+  + 'color:#fff;font:600 13px/1 Manrope,system-ui,-apple-system,sans-serif;letter-spacing:.4px;cursor:pointer;box-shadow:0 8px 26px rgba(0,0,0,.25);transition:background .25s,transform .25s}'
+  + '.pdm-deskbtn:hover{background:rgba(14,20,34,.95);transform:translateY(-1px)}'
+  + '.pdm-deskbtn:focus-visible{outline:2px solid #5b8def;outline-offset:3px}'
+  + '.pdm-deskbtn.inl{position:relative;top:auto;right:auto;box-shadow:none}'
+  + '.pdm-db-ic{display:flex;flex-direction:column;gap:3px}.pdm-db-ic i{display:block;width:16px;height:2px;border-radius:2px;background:#fff}'
+  + 'body.pdm-open .pdm-deskbtn{opacity:0;pointer-events:none}'
 
   + '.pdm-scrim{position:fixed;inset:0;z-index:100000;background:rgba(6,10,18,.55);'
   + '-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);opacity:0;visibility:hidden;'
@@ -177,6 +185,35 @@
       t.addEventListener('click', toggle, false);
     });
     panel.id = 'pdm-panel';
+
+    /* desktop: se la pagina non ha un menu completo, mostra un pulsante "Menu" */
+    var MENU_LBL = {de:'Menü',fr:'Menu',es:'Menú',pt:'Menu',nl:'Menu',pl:'Menu',cs:'Menu',sk:'Menu',sl:'Meni',hr:'Izbornik',sr:'Meni',sq:'Menu',el:'Μενού',tr:'Menü',ar:'القائمة',zh:'菜单',ro:'Meniu',hu:'Menü',bg:'Меню',sv:'Meny',da:'Menu',no:'Meny',fi:'Valikko',lt:'Meniu',lv:'Izvēlne',et:'Menüü',en:'Menu'}[PD_LANG] || 'Menu';
+    var db = el('button','pdm-deskbtn','<span class="pdm-db-ic" aria-hidden="true"><i></i><i></i><i></i></span><span>'+MENU_LBL+'</span>');
+    db.type='button'; db.setAttribute('aria-label',OPEN_TXT); db.setAttribute('aria-controls','pdm-panel'); db.setAttribute('aria-expanded','false');
+    db.addEventListener('click', toggle, false);
+    triggers.push(db);
+    var isHome = /^\/([a-z]{2}\/)?$/.test(location.pathname);
+    function fullNav(){
+      var navs=[].slice.call(document.querySelectorAll('.topnav, header nav, nav#nav, .nav-links'));
+      for(var i=0;i<navs.length;i++){
+        var n=0; [].slice.call(navs[i].querySelectorAll('a')).forEach(function(a){ if(a.offsetWidth && !/indietro|back|retour|zur(ü|u)ck|atr(á|a)s|terug|wstecz|zpět|späť|nazaj|natrag|nazad|prapa|πίσω|geri|înapoi|vissza|назад|tillbaka|tilbage|takaisin|atgal|atpakaļ|tagasi|preventiv|quote|angebot|devis|presupuesto/i.test(a.textContent)) n++; });
+        if(n>=3) return true;
+      }
+      return false;
+    }
+    var tb = document.querySelector('.topbar');
+    if(tb){ var tn = tb.querySelector('.topnav'); db.classList.add('inl'); if(tn){ tn.insertBefore(db, tn.firstChild); } else { tb.appendChild(db); db.style.marginLeft='14px'; } }
+    else { document.body.appendChild(db); }
+    function placeDesk(){
+      var need = window.innerWidth > 1080 && !isHome && !fullNav();
+      db.style.display = need ? 'inline-flex' : 'none';
+      if(!need || db.classList.contains('inl')) return;
+      var sb = document.querySelector('.pdshop--fixed');
+      var right = 24;
+      if(sb){ var r = sb.getBoundingClientRect(); if(r.width && r.top < 90) right = Math.round(window.innerWidth - r.left + 14); }
+      db.style.right = right + 'px';
+    }
+    placeDesk(); window.addEventListener('resize', placeDesk); window.addEventListener('load', function(){ placeDesk(); setTimeout(placeDesk, 1200); });
 
     cl.addEventListener('click', function(e){ e.preventDefault(); close(); });
     scrim.addEventListener('click', close);

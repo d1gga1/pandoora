@@ -97,7 +97,7 @@
     box.style.cssText = 'position:fixed;left:16px;bottom:16px;z-index:2147483000;max-width:400px;' +
       'background:#040A14;color:#f3f4f6;border:1px solid rgba(255,255,255,.14);border-radius:12px;' +
       'padding:16px 18px;font:14px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.35)';
-    if (window.innerWidth < 520) box.style.cssText += ';left:12px;right:12px;bottom:12px;max-width:none';
+    if (window.innerWidth < 520) box.style.cssText += ';left:10px;right:10px;bottom:10px;max-width:none;padding:12px 14px;font-size:12.5px;line-height:1.4';
     var bt = 'cursor:pointer;border-radius:8px;padding:9px 16px;font:600 14px system-ui,-apple-system,Segoe UI,Roboto,sans-serif;';
     box.innerHTML =
       '<p style="margin:0 0 12px">' + t[0] + ' <a href="' + t[4] + '" style="color:#9ec5ff;text-decoration:underline">' + t[3] + '</a></p>' +
@@ -109,6 +109,7 @@
       var b = e.target.closest('button[data-c]');
       if (b) decidi(b.getAttribute('data-c') === '1');
     });
+    if (window.innerWidth < 520) { var bs = box.querySelectorAll('button'); for (var bi = 0; bi < bs.length; bi++) { bs[bi].style.flex = '1'; bs[bi].style.minHeight = '42px'; } }
     if (!document.getElementById('pd-ck-cur')) { var cs = document.createElement('style'); cs.id = 'pd-ck-cur'; cs.textContent = '[aria-label="Cookie"],[aria-label="Cookie"] *{cursor:auto!important}[aria-label="Cookie"] button,[aria-label="Cookie"] a{cursor:pointer!important}'; document.head.appendChild(cs); }
     document.body.appendChild(box);
   }

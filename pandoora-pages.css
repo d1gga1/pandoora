@@ -320,3 +320,11 @@ body:has(.pdlang.open) .pf-wa,body:has(.pdlang.open) .pf-top-btn{opacity:0;trans
 /* Pulsante secondario (es. "Chiama ora") leggibile sul box scuro finale */
 .pg-cta .pg-btn-s{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.4)}
 .pg-cta .pg-btn-s:hover{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.7)}
+
+/* mobile: tabelle a 2 colonne senza scorrimento orizzontale (05/12/2026) */
+@media(max-width:640px){
+  .pg-table:not(:has(tr > :nth-child(3))){min-width:0}
+  .pg-table:not(:has(tr > :nth-child(3))) td:first-child,.pg-table:not(:has(tr > :nth-child(3))) th{white-space:normal;width:38%}
+  .pg-table th,.pg-table td{padding:12px 12px}
+  .pg-table{font-size:14px}
+}
