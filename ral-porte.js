@@ -36,21 +36,22 @@
   var st={r:'7016',m:'2-bugne',w:'#f4f1ea'},sw=$$('.rp-sw');
   function find(r){return sw.filter(function(b){return b.dataset.r===r})[0]}
   function upd(push){
-    var b=find(st.r),mb=$('.rp-m[data-m="'+st.m+'"]'),txt='Vorrei un preventivo per porte laccate RAL '+st.r+' ('+b.dataset.n+'), modello '+mb.textContent+'. Numero di porte e misure: ';
+    var b=find(st.r),mb=$('.rp-m[data-m="'+st.m+'"]'),ds=box.dataset,txt=ds.msg?ds.msg.replace('{r}',st.r).replace('{m}',mb.textContent)+' ':'Vorrei un preventivo per porte laccate RAL '+st.r+' ('+b.dataset.n+'), modello '+mb.textContent+'. Numero di porte e misure: ';
     sw.forEach(function(x){x.setAttribute('aria-pressed',x===b)});
     $$('.rp-m').forEach(function(x){x.setAttribute('aria-pressed',x===mb)});
     $$('.rp-w').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.w===st.w)});
     stage.style.setProperty('--wall',st.w);
     $('.rp-code').textContent='RAL '+st.r;$('.rp-name').textContent=b.dataset.n;$('.rp-chip').style.background=b.dataset.h;
-    $('.rp-price').textContent='Da '+mb.dataset.p+' € + IVA, montata in Veneto e Friuli';
-    $('.rp-wa').href='https://wa.me/393884706887?text='+encodeURIComponent(txt);$('.rp-pv').href='/preventivo/?m='+encodeURIComponent(txt);
-    cv.setAttribute('aria-label','Porta '+mb.textContent+' nel colore RAL '+st.r+' '+b.dataset.n);
+    $('.rp-price').textContent=ds.price?ds.price.replace('{p}',mb.dataset.p):'Da '+mb.dataset.p+' € + IVA, montata in Veneto e Friuli';
+    $('.rp-wa').href='https://wa.me/393884706887?text='+encodeURIComponent(txt);$('.rp-pv').href=ds.pv?ds.pv+(ds.pm?'?m='+encodeURIComponent(txt):''):'/preventivo/?m='+encodeURIComponent(txt);
+    cv.setAttribute('aria-label',mb.textContent+' RAL '+st.r+' '+b.dataset.n);
     paint(st.m,b.dataset.h);
     if(push)try{var u=new URL(location.href);u.searchParams.set('ral',st.r);history.replaceState(null,'',u)}catch(e){}
   }
   sw.forEach(function(b){b.addEventListener('click',function(){st.r=b.dataset.r;upd(true)})});
   $$('.rp-m').forEach(function(b){b.addEventListener('click',function(){st.m=b.dataset.m;upd()})});
   $$('.rp-w').forEach(function(b){b.addEventListener('click',function(){st.w=b.dataset.w;upd()})});
+  [].forEach.call(document.querySelectorAll('.rp-go'),function(a){a.addEventListener('click',function(){st.r=a.dataset.r;upd(true)})});
   var q=$('.rp-q'),fam='';
   function filt(){
     var v=q.value.toLowerCase().replace(/ral/g,'').trim(),n=0;
