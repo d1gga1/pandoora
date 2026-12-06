@@ -1,5 +1,5 @@
 /* Natale: tema festivo dal 1 dicembre al 7 gennaio (anteprima: ?natale=1, spento: ?natale=0) */
-(function(){try{var q=location.search,n=new Date(),m=n.getMonth(),g=n.getDate();var on=/[?&]natale=1/.test(q)||(!/[?&]natale=0/.test(q)&&(m===11||(m===0&&g<=7)));if(!on)return;var go=function(){var e=document.createElement('script');e.src='/shop/natale.js?v=1';e.async=true;document.head.appendChild(e)};if(document.body)go();else document.addEventListener('DOMContentLoaded',go)}catch(e){}})();
+(function(){try{var q=location.search,n=new Date(),m=n.getMonth(),g=n.getDate();var on=/[?&]natale=1/.test(q)||(!/[?&]natale=0/.test(q)&&(m===11||(m===0&&g<=7)));if(!on)return;var go=function(){var e=document.createElement('script');e.src='/shop/natale.js?v=3';e.async=true;document.head.appendChild(e)};if(document.body)go();else document.addEventListener('DOMContentLoaded',go)}catch(e){}})();
 /* Pandoora Shop — catalogo, configuratore, carrello e motion design.
    Dati: /shop/data/catalog.json (categorie) + /shop/data/products.json (prodotti e regole prezzi).
    Con Supabase cambierà solo loadData(). */

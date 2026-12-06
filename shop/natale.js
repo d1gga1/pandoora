@@ -58,7 +58,7 @@
     /* neve */
     '.xm-snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:58;transition:opacity .8s}',
     'html.xm-nosnow .xm-snow{opacity:0}',
-    '.xm-tog{position:fixed;left:18px;bottom:18px;z-index:80;width:42px;height:42px;border-radius:50%;border:1px solid var(--line,#e3e1dc);background:rgba(255,255,255,.92);backdrop-filter:blur(8px);color:var(--ink,#0d1524);display:grid;place-items:center;cursor:pointer;box-shadow:0 10px 24px -12px rgba(13,21,36,.35);transition:transform .3s cubic-bezier(.34,1.56,.64,1),background .3s,color .3s}',
+    '.xm-tog{position:fixed;left:18px;bottom:80px;z-index:80;width:42px;height:42px;border-radius:50%;border:1px solid var(--line,#e3e1dc);background:rgba(255,255,255,.92);backdrop-filter:blur(8px);color:var(--ink,#0d1524);display:grid;place-items:center;cursor:pointer;box-shadow:0 10px 24px -12px rgba(13,21,36,.35);transition:transform .3s cubic-bezier(.34,1.56,.64,1),background .3s,color .3s}',
     '.xm-tog:hover{transform:scale(1.08) rotate(30deg)}',
     '.xm-tog svg{width:20px;height:20px}',
     'html.xm-nosnow .xm-tog{color:#9aa0a8}',
@@ -198,6 +198,125 @@
       last = v;
     }).observe(cartN, { childList: true, characterData: true, subtree: true });
   }
+
+  /* ---------------- slitta di Babbo Natale con le porte ---------------- */
+  (function () {
+    if (RM || !Element.prototype.animate) return;
+    var key = 'pd-xm-sleigh', seen = false;
+    try { seen = sessionStorage.getItem(key) === '1'; } catch (e) {}
+    if (!isHome && seen) return;           /* home: a ogni visita; altre pagine: una volta per sessione */
+    var deer = function (x, dl) {
+      return '<g transform="translate(' + x + ' 0)">' +
+        '<g class="xm-leg" style="animation-delay:' + dl + 's"><path d="M18 76 L12 98" /></g>' +
+        '<g class="xm-leg b" style="animation-delay:' + dl + 's"><path d="M26 77 L30 99" /></g>' +
+        '<g class="xm-leg" style="animation-delay:' + (dl - .2) + 's"><path d="M46 76 L52 97" /></g>' +
+        '<g class="xm-leg b" style="animation-delay:' + (dl - .2) + 's"><path d="M54 75 L48 98" /></g>' +
+        '<path d="M6 66 Q2 60 8 60" stroke="#6e4524" stroke-width="3" fill="none" stroke-linecap="round"/>' +
+        '<ellipse cx="34" cy="70" rx="28" ry="11.5" fill="#8a5a32"/>' +
+        '<ellipse cx="34" cy="74" rx="20" ry="5.5" fill="#b07a4a" opacity=".55"/>' +
+        '<path d="M54 64 Q60 52 66 44 L74 48 Q68 58 62 70 Z" fill="#8a5a32"/>' +
+        '<ellipse cx="74" cy="44" rx="10" ry="6.5" transform="rotate(18 74 44)" fill="#8a5a32"/>' +
+        '<circle cx="83" cy="47.5" r="2.4" fill="#3b2414"/>' +
+        '<circle cx="73" cy="41" r="1.3" fill="#1b120a"/>' +
+        '<path d="M66 38 L62 30" stroke="#6e4524" stroke-width="3" stroke-linecap="round"/>' +
+        '<path d="M70 38 Q70 24 62 18 M68 28 L76 22 M66 22 L60 14 M70 33 Q80 22 84 14 M78 22 L86 22" stroke="#c8a56e" stroke-width="2.2" fill="none" stroke-linecap="round"/>' +
+        '<path d="M57 63 Q63 66 66 60" stroke="#c0392b" stroke-width="3.5" fill="none" stroke-linecap="round"/>' +
+        '<circle cx="62" cy="67" r="2.6" fill="#e9c27a"/>' +
+        '</g>';
+    };
+    var door = function (x, h, tilt) {
+      var w = 25, y = 76 - h;
+      return '<g transform="rotate(' + tilt + ' ' + (x + w / 2) + ' 76)">' +
+        '<rect x="' + (x + 2) + '" y="' + (y + 2) + '" width="' + w + '" height="' + h + '" rx="1.5" fill="rgba(13,21,36,.18)"/>' +
+        '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="1.5" fill="#ffffff" stroke="#a9a091" stroke-width="1.6"/>' +
+        '<rect x="' + (x + w - 3) + '" y="' + (y + 1) + '" width="2" height="' + (h - 2) + '" fill="#e6e1d8"/>' +
+        '<rect x="' + (x + 4) + '" y="' + (y + 5) + '" width="' + (w - 9) + '" height="' + (h * .42) + '" rx="1" fill="none" stroke="#cfc7b9" stroke-width="1.3"/>' +
+        '<rect x="' + (x + 4) + '" y="' + (y + h * .5 + 3) + '" width="' + (w - 9) + '" height="' + (h * .42) + '" rx="1" fill="none" stroke="#cfc7b9" stroke-width="1.3"/>' +
+        '<circle cx="' + (x + w - 6) + '" cy="' + (y + h * .5) + '" r="1.6" fill="#5d6470"/>' +
+        '<rect x="' + (x + w - 12) + '" y="' + (y + h * .5 - 1.2) + '" width="7" height="2.4" rx="1.2" fill="#5d6470"/></g>';
+    };
+    var svg =
+      '<svg viewBox="0 -36 560 166" aria-hidden="true">' +
+      /* redini */
+      '<path d="M178 70 Q214 84 252 68 Q296 82 344 68 Q388 82 434 68" stroke="#c8a56e" stroke-width="1.4" fill="none"/>' +
+      deer(232, 0) + deer(324, -.15) + deer(416, -.3) +
+      /* porte nel cassone */
+      door(30, 84, -6) + door(58, 94, -2) + door(86, 90, 2) + door(114, 82, 6) +
+      /* Babbo Natale */
+      '<g><ellipse cx="160" cy="62" rx="16" ry="17" fill="#c0392b"/>' +
+      '<path d="M146 66 h28" stroke="#fbfaf7" stroke-width="4"/>' +
+      '<circle cx="164" cy="38" r="9.5" fill="#f2c9a5"/>' +
+      '<path d="M154 40 Q156 56 166 58 Q176 54 174 40 Q170 46 164 46 Q158 46 154 40 Z" fill="#fbfaf7"/>' +
+      '<path d="M154 33 Q158 18 170 20 Q182 22 186 34 L174 30 Q168 30 154 33 Z" fill="#c0392b"/>' +
+      '<circle cx="187" cy="35" r="3.6" fill="#fbfaf7"/>' +
+      '<rect x="152" y="29.5" width="22" height="5.5" rx="2.7" fill="#fbfaf7"/>' +
+      '<circle cx="168" cy="38" r="1.2" fill="#3b2414"/>' +
+      '<path d="M170 60 Q178 64 180 70" stroke="#c0392b" stroke-width="6" stroke-linecap="round" fill="none"/><circle cx="180" cy="70" r="3.4" fill="#1d2433"/></g>' +
+      /* slitta */
+      '<path d="M22 72 H170 Q186 72 190 56 Q193 44 204 46 Q196 52 198 64 Q198 98 156 100 H44 Q24 100 22 84 Z" fill="#c0392b"/>' +
+      '<path d="M22 72 H170 Q186 72 190 56 Q193 44 204 46" stroke="#e9c27a" stroke-width="3" fill="none" stroke-linecap="round"/>' +
+      '<path d="M40 86 Q60 80 78 86 T116 86 T154 86" stroke="#9f2a1e" stroke-width="2" fill="none"/>' +
+      '<path d="M56 100 V114 M150 100 V114" stroke="#c8a56e" stroke-width="3.5"/>' +
+      '<path d="M14 114 H176 Q200 114 204 100 Q206 92 214 94" stroke="#c8a56e" stroke-width="4" fill="none" stroke-linecap="round"/>' +
+      '</svg>';
+    var css2 = '.xm-sleigh{position:fixed;left:0;top:clamp(120px,22vh,230px);width:clamp(320px,38vw,580px);z-index:57;pointer-events:none;will-change:transform;filter:drop-shadow(0 14px 14px rgba(13,21,36,.22))}' +
+      '.xm-sleigh svg{display:block;width:100%;height:auto;overflow:visible}' +
+      '.xm-sleigh .xm-bob{animation:xmBob 1.1s ease-in-out infinite}' +
+      '.xm-leg path{stroke:#6e4524;stroke-width:3.6;stroke-linecap:round;fill:none}' +
+      '.xm-leg{transform-box:fill-box;transform-origin:50% 0;animation:xmGal .55s ease-in-out infinite alternate}' +
+      '.xm-leg.b{animation-direction:alternate-reverse}' +
+      '@keyframes xmGal{from{transform:rotate(-26deg)}to{transform:rotate(22deg)}}' +
+      '@keyframes xmBob{0%,100%{transform:translateY(0) rotate(-1.5deg)}50%{transform:translateY(-7px) rotate(1deg)}}' +
+      '.xm-trail{position:fixed;z-index:56;pointer-events:none;width:8px;height:8px;margin:-4px 0 0 -4px;background:var(--c);-webkit-mask:' + STAR + ' center/contain no-repeat;mask:' + STAR + ' center/contain no-repeat}';
+    var st2 = d.createElement('style'); st2.textContent = css2; d.head.appendChild(st2);
+
+    function fly() {
+      var w = d.createElement('div'); w.className = 'xm-sleigh'; w.setAttribute('aria-hidden', 'true');
+      w.innerHTML = '<div class="xm-bob">' + svg + '</div>';
+      body.appendChild(w);
+      var sw = w.offsetWidth, vw = innerWidth, dur = Math.max(7000, Math.min(11000, vw * 6.5));
+      var an = w.animate([
+        { transform: 'translate(' + (-sw - 40) + 'px, 60px) rotate(-6deg)' },
+        { transform: 'translate(' + (vw * .25 - sw / 2) + 'px, 10px) rotate(-3deg)', offset: .3 },
+        { transform: 'translate(' + (vw * .6 - sw / 2) + 'px, -6px) rotate(-1deg)', offset: .62 },
+        { transform: 'translate(' + (vw + 40) + 'px, -70px) rotate(-8deg)' }
+      ], { duration: dur, easing: 'cubic-bezier(.45,.05,.55,.95)' });
+      var on = true, lastT = 0;
+      (function trail(t) {
+        if (!on) return;
+        if (!d.hidden && t - lastT > 55) {
+          lastT = t;
+          var r = w.getBoundingClientRect(), p = d.createElement('i'), c = COLORS[(Math.random() * 4) | 0];
+          p.className = 'xm-trail';
+          p.style.cssText = 'left:' + (r.left + r.width * .06) + 'px;top:' + (r.top + r.height * (.72 + Math.random() * .18)) + 'px;--c:' + (c[0] === '#fff4dc' ? '#e9c27a' : c[0]);
+          body.appendChild(p);
+          p.animate([{ transform: 'scale(1) rotate(0)', opacity: .95 }, { transform: 'translate(' + (-20 - Math.random() * 30) + 'px,' + (14 + Math.random() * 26) + 'px) scale(.2) rotate(120deg)', opacity: 0 }],
+            { duration: 1100 + Math.random() * 600, easing: 'ease-out' }).onfinish = function () { p.remove(); };
+        }
+        requestAnimationFrame(trail);
+      })(0);
+      an.onfinish = function () { on = false; w.remove(); };
+      try { sessionStorage.setItem(key, '1'); } catch (e) {}
+    }
+    /* aspetta che popup/finestre (newsletter, carrello, menu) siano chiusi e che la scheda sia visibile */
+    var vis = function (el) { if (!el) return false; var r = el.getBoundingClientRect(); return r.width > 0 && r.height > 0 && getComputedStyle(el).visibility !== 'hidden'; };
+    var busy = function () {
+      if (d.hidden) return true;
+      if (vis(d.querySelector('.s-nl')) || vis(d.querySelector('.s-pm.open')) || body.classList.contains('s-cart-open')) return true;
+      var m = d.querySelectorAll('[aria-modal="true"],dialog[open]');
+      for (var i = 0; i < m.length; i++) if (vis(m[i])) return true;
+      return false;
+    };
+    var go = function () {
+      var tries = 0, wasBusy = false;
+      setTimeout(function chk() {
+        if (busy()) { wasBusy = true; if (++tries < 240) setTimeout(chk, 1000); return; }
+        if (wasBusy) { wasBusy = false; setTimeout(chk, 1400); return; }
+        fly();
+      }, isHome ? 6500 : 3000);
+    };
+    if (d.readyState === 'complete') go(); else addEventListener('load', go);
+  })();
 
   /* ---------------- neve ---------------- */
   if (RM) return;
