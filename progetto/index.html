@@ -119,6 +119,17 @@ img{max-width:100%;display:block}
 .sdot::after{content:"";position:absolute;left:50%;top:6px;width:3px;height:6px;border-radius:2px;background:#fff;transform:translateX(-50%);animation:sc 1.6s ease-in-out infinite}
 @keyframes sc{0%{opacity:0;transform:translate(-50%,0)}40%{opacity:1}100%{opacity:0;transform:translate(-50%,11px)}}
 
+/* progetti porte: foto verticali intere, mai tagliate */
+.phero.is-portrait .phero-bg{background:#0b1120}
+.phero.is-portrait .phero-bg::before{content:"";position:absolute;inset:-40px;background:var(--hero-src) center/cover;filter:blur(28px) brightness(.45);transform:scale(1.1)}
+.phero.is-portrait .phero-bg img{position:relative;object-fit:contain;object-position:right center;transform:none;animation:none;padding:90px 6vw 30px 0;box-sizing:border-box}
+.phero.is-portrait .phero-bg::after{background:linear-gradient(90deg,rgba(8,13,23,.85) 0%,rgba(8,13,23,.45) 45%,rgba(8,13,23,0) 70%),linear-gradient(180deg,transparent 70%,rgba(8,13,23,.8))}
+@media(max-width:760px){.phero.is-portrait .phero-bg img{object-position:center top;padding:80px 0 0}}
+.ocard.is-portrait{background:#0b1120}
+.ocard.is-portrait::before{content:"";position:absolute;inset:-30px;background:var(--card-src) center/cover;filter:blur(20px) brightness(.5)}
+.ocard.is-portrait img{position:relative;object-fit:contain}
+.ocard.is-portrait:hover img{transform:scale(1.03)}
+
 /* intro */
 .pintro{max-width:1200px;margin:0 auto;padding:90px 40px 30px;display:grid;grid-template-columns:1fr 1.3fr;gap:56px}
 .pintro .lead-k{font-size:11px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
@@ -299,7 +310,7 @@ body:has(.pdlang.open) .pf-wa,body:has(.pdlang.open) .pf-top-btn{opacity:0;trans
 <section class="other">
   <div class="other-in">
     <h3>Altri progetti</h3>
-    <p class="sub">Scopri gli altri allestimenti firmati Pan.door.a</p>
+    <p class="sub">Scopri gli altri lavori firmati Pan.door.a</p>
     <div class="other-grid" id="otherGrid"></div>
   </div>
 </section>
@@ -318,6 +329,54 @@ const CDN="/assets/wp/";
 function img(path,w){return CDN+path+"?w="+(w||1200)+"&ssl=1";}
 
 const PROJECTS={
+  bugne:{
+    portrait:true,
+    title:["Porte laccate bianche","3 bugne · Treviso"],
+    cat:"Porte interne su misura · Treviso",
+    accent:"#8fa3b8",
+    meta:[["Lavoro","Produzione, trasporto e posa"],["Prodotto","Porte laccate"],["Modello","3 bugne"],["Luogo","Provincia di Treviso"]],
+    head:"Porte interne laccate bianche con tre bugne, prodotte su misura nel nostro stabilimento e montate in un'abitazione della provincia di Treviso.",
+    body:[
+      "Per questa casa in <b>provincia di Treviso</b> abbiamo prodotto e installato porte interne <b>laccate bianche a tre bugne</b>: un disegno classico, alleggerito da riquadri dalle linee essenziali che danno movimento all'anta senza appesantire l'ambiente.",
+      "La <b>laccatura opaca</b> viene eseguita nel nostro reparto di verniciatura, sull'anta, sul telaio e sui coprifili, così colore e grado di opacità sono identici in ogni elemento della porta.",
+      "Le porte montano <b>cerniere a scomparsa</b> e maniglie quadrate su rosetta: a porta chiusa non si vede ferramenta sul telaio e resta in vista solo il disegno delle bugne.",
+      "Dalla produzione su misura al trasporto e al montaggio in cantiere abbiamo seguito tutto internamente, con un unico referente per il cliente."
+    ],
+    stats:[["3","bugne per anta"],["100%","laccate in sede"],["1","unico referente"]],
+    images:[["2026/12/laccate-3-bugne1.jpeg"],["2026/12/laccate-3-bugne2.jpeg"],["2026/12/laccate-3-bugne3.jpeg"],["2026/12/laccate-3-bugne4.jpeg"]]
+  },
+  palissandro:{
+    portrait:true,
+    title:["Porte palissandro white","Pordenone"],
+    cat:"Porte interne su misura · Pordenone",
+    accent:"#b9a48a",
+    meta:[["Lavoro","Produzione, trasporto e posa"],["Prodotto","Porte laminate"],["Finitura","Palissandro white"],["Luogo","Provincia di Pordenone"]],
+    head:"Porte interne laminate in finitura palissandro white, cieche e con vetro satinato, prodotte nel nostro stabilimento e montate in un'abitazione della provincia di Pordenone.",
+    body:[
+      "Per questa casa in <b>provincia di Pordenone</b> abbiamo prodotto e installato le porte interne in <b>laminato palissandro white</b>: un legno chiaro con venatura orizzontale, caldo ma luminoso, che si abbina bene al pavimento in rovere e alle pareti bianche.",
+      "Il progetto unisce più versioni dello stesso modello: <b>porte cieche</b> per bagno e camere, porte con <b>grande specchiatura in vetro satinato</b> per gli ambienti giorno che hanno bisogno di luce, e una porta con <b>vetro verticale stretto</b> laterale.",
+      "Telaio, coprifili e fermavetro sono nella <b>stessa finitura dell'anta</b>, così la venatura continua senza stacchi di colore anche nei dettagli, come si vede nelle foto ravvicinate degli angoli.",
+      "Abbiamo seguito tutto internamente, dalla produzione su misura al trasporto e al montaggio in cantiere, con un unico referente per il cliente."
+    ],
+    stats:[["3","versioni dello stesso modello"],["100%","prodotte in sede"],["1","unico referente"]],
+    images:[["2026/12/palissandro1.jpeg"],["2026/12/palissandro2.jpeg"],["2026/12/palissandro3.jpeg"],["2026/12/palissandro4.jpeg"],["2026/12/palissandro5.jpeg"],["2026/12/palissandro6.jpeg"],["2026/12/palissandro7.jpeg"],["2026/12/palissandro8.jpeg"],["2026/12/palissandro9.jpeg"],["2026/12/palissandro10.jpeg"],["2026/12/palissandro11.jpeg"]]
+  },
+  cordenons:{
+    portrait:true,
+    title:["Porte bianche","Cordenons (PN)"],
+    cat:"Porte interne su misura · Cordenons",
+    accent:"#c0392b",
+    meta:[["Lavoro","Produzione, trasporto e posa"],["Prodotto","Porte laminate bianche"],["Quantità","6 porte su misura"],["Luogo","Cordenons (PN)"]],
+    head:"Sei porte interne su misura in laminato bianco, prodotte nel nostro stabilimento e montate a Cordenons, in provincia di Pordenone.",
+    body:[
+      "Per questa abitazione di <b>Cordenons (PN)</b> abbiamo prodotto e installato <b>sei porte interne su misura</b>, tutte in laminato bianco, distribuite lungo il corridoio e nel disimpegno della zona notte.",
+      "Ogni anta è stata realizzata sulle misure reali dei vani rilevate in cantiere, con <b>telaio e coprifili coordinati</b> nella stessa finitura: il risultato è una sequenza di porte pulita e uniforme, che si fonde con le pareti chiare e il parquet.",
+      "Il <b>laminato</b> è una scelta pratica per gli ambienti di passaggio: resiste a urti e graffi, si pulisce con un panno umido e mantiene il bianco nel tempo senza ritocchi.",
+      "Dalla produzione al trasporto e al montaggio abbiamo seguito tutto internamente, con un unico referente per il cliente dall'ordine alla consegna finita."
+    ],
+    stats:[["6","porte su misura"],["100%","prodotte in sede"],["1","unico referente"]],
+    images:[["2026/12/cordenons1.jpeg"],["2026/12/cordenons2.jpeg"],["2026/12/cordenons3.jpeg"],["2026/12/cordenons4.jpeg"],["2026/12/cordenons5.jpeg"]]
+  },
   febalcasa:{
     title:["Colombini Group","FebalCasa"],
     cat:"Salone del Mobile · Milano",
@@ -376,7 +435,7 @@ const PROJECTS={
     images:[["2026/05/america.jpeg"],["2026/05/america2.jpeg"],["2026/05/america3.jpeg"],["2026/05/america4.jpeg"],["2026/05/america5.jpeg"],["2026/05/america6.jpeg"]]
   }
 };
-const ORDER=["febalcasa","airways","technogym","romani"];
+const ORDER=["bugne","palissandro","cordenons","febalcasa","airways","technogym","romani"];
 
 function getSlug(){
   const q=new URLSearchParams(location.search).get('p');
@@ -390,6 +449,7 @@ document.title=P.title.join(' ')+" — Pan.door.a";
 // hero
 document.getElementById('heroImg').src=img(P.images[0][0],1800);
 document.getElementById('heroImg').alt=P.title.join(' ');
+if(P.portrait){const h=document.querySelector('.phero');h.classList.add('is-portrait');h.style.setProperty('--hero-src','url("'+img(P.images[0][0],1800)+'")');}
 document.getElementById('heroCat').textContent=P.cat;
 document.getElementById('heroTitle').innerHTML=P.title.map(t=>'<span class="l"><span class="w">'+t+'</span></span>').join('');
 document.getElementById('heroMeta').innerHTML=P.meta.map(m=>'<div class="pm"><span class="k">'+m[0]+'</span><span class="v">'+m[1]+'</span></div>').join('');
@@ -404,7 +464,7 @@ const gal=document.getElementById('gallery');
 P.images.forEach((im,i)=>{
   const f=document.createElement('figure');
   f.dataset.i=i;
-  f.innerHTML='<img src="'+img(im[0]" alt="'+P.title.join(' ')+' '+(i+1)+'" loading="lazy" decoding="async"><span class="zoom"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></span>';
+  f.innerHTML='<img src="'+img(im[0],900)+'" alt="'+P.title.join(' ')+' '+(i+1)+'" loading="lazy" decoding="async"><span class="zoom"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></span>';
   f.addEventListener('click',()=>openLb(i));
   gal.appendChild(f);
 });
@@ -417,8 +477,8 @@ const og=document.getElementById('otherGrid');
 ORDER.filter(s=>s!==slug).forEach(s=>{
   const pr=PROJECTS[s];
   const a=document.createElement('a');
-  a.className='ocard';a.href='/progetto/?p='+s;
-  a.innerHTML='<img src="'+img(pr.images[0][0]" alt="'+pr.title.join(' ')+'" loading="lazy" decoding="async"><div class="ocard-info"><div><span>'+pr.cat.split('·')[0].trim()+'</span><h4>'+pr.title.join(' ')+'</h4></div><span class="ocard-go"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>';
+  a.className='ocard'+(pr.portrait?' is-portrait':'');a.href='/progetto/?p='+s;if(pr.portrait)a.style.setProperty('--card-src','url("'+img(pr.images[0][0],900)+'")');
+  a.innerHTML='<img src="'+img(pr.images[0][0],900)+'" alt="'+pr.title.join(' ')+'" loading="lazy" decoding="async"><div class="ocard-info"><div><span>'+pr.cat.split('·')[0].trim()+'</span><h4>'+pr.title.join(' ')+'</h4></div><span class="ocard-go"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>';
   og.appendChild(a);
 });
 

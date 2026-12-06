@@ -120,6 +120,17 @@ img{max-width:100%;display:block}
 .sdot::after{content:"";position:absolute;left:50%;top:6px;width:3px;height:6px;border-radius:2px;background:#fff;transform:translateX(-50%);animation:sc 1.6s ease-in-out infinite}
 @keyframes sc{0%{opacity:0;transform:translate(-50%,0)}40%{opacity:1}100%{opacity:0;transform:translate(-50%,11px)}}
 
+/* progetti porte: foto verticali intere, mai tagliate */
+.phero.is-portrait .phero-bg{background:#0b1120}
+.phero.is-portrait .phero-bg::before{content:"";position:absolute;inset:-40px;background:var(--hero-src) center/cover;filter:blur(28px) brightness(.45);transform:scale(1.1)}
+.phero.is-portrait .phero-bg img{position:relative;object-fit:contain;object-position:right center;transform:none;animation:none;padding:90px 6vw 30px 0;box-sizing:border-box}
+.phero.is-portrait .phero-bg::after{background:linear-gradient(90deg,rgba(8,13,23,.85) 0%,rgba(8,13,23,.45) 45%,rgba(8,13,23,0) 70%),linear-gradient(180deg,transparent 70%,rgba(8,13,23,.8))}
+@media(max-width:760px){.phero.is-portrait .phero-bg img{object-position:center top;padding:80px 0 0}}
+.ocard.is-portrait{background:#0b1120}
+.ocard.is-portrait::before{content:"";position:absolute;inset:-30px;background:var(--card-src) center/cover;filter:blur(20px) brightness(.5)}
+.ocard.is-portrait img{position:relative;object-fit:contain}
+.ocard.is-portrait:hover img{transform:scale(1.03)}
+
 /* intro */
 .pintro{max-width:1200px;margin:0 auto;padding:90px 40px 30px;display:grid;grid-template-columns:1fr 1.3fr;gap:56px}
 .pintro .lead-k{font-size:11px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
@@ -319,6 +330,39 @@ const CDN="/assets/wp/";
 function img(path,w){return CDN+path+"?w="+(w||1200)+"&ssl=1";}
 
 const PROJECTS={
+  bugne:{
+    portrait:true,
+    title:["White lacquered doors", "3 panels · Treviso"],
+    cat:"Custom interior doors · Treviso",
+    accent:"#8fa3b8",
+    meta:[["Work", "Production, delivery and installation"], ["Product", "Lacquered doors"], ["Model", "3 raised panels"], ["Location", "Province of Treviso"]],
+    head:"White lacquered interior doors with three panels, made to measure in our factory and installed in a home in the province of Treviso.",
+    body:["For this home in the <b>province of Treviso</b> we made and installed <b>white lacquered three-panel</b> interior doors: a classic design, lightened by clean-lined panels that give the leaf character without weighing down the room.", "The <b>matt lacquer</b> is applied in our own paint shop to the leaf, frame and architraves, so colour and gloss level match exactly on every part of the door.", "The doors have <b>concealed hinges</b> and square handles on roses: with the door closed no hardware shows on the frame, only the panel design.", "We handled everything in-house, from custom production and delivery to on-site installation, with a single point of contact for the client."],
+    stats:[["3", "panels per leaf"], ["100%", "lacquered in-house"], ["1", "single contact"]],
+    images:[["2026/12/laccate-3-bugne1.jpeg"], ["2026/12/laccate-3-bugne2.jpeg"], ["2026/12/laccate-3-bugne3.jpeg"], ["2026/12/laccate-3-bugne4.jpeg"]]
+  },
+  palissandro:{
+    portrait:true,
+    title:["Palissandro white doors", "Pordenone"],
+    cat:"Custom interior doors · Pordenone",
+    accent:"#b9a48a",
+    meta:[["Work", "Production, delivery and installation"], ["Product", "Laminate doors"], ["Finish", "Palissandro white"], ["Location", "Province of Pordenone"]],
+    head:"Laminate interior doors in palissandro white, solid and with frosted glass, made in our factory and installed in a home in the province of Pordenone.",
+    body:["For this home in the <b>province of Pordenone</b> we made and installed interior doors in <b>palissandro white laminate</b>: a light wood with horizontal grain, warm yet bright, that pairs well with the oak floor and white walls.", "The project combines several versions of the same model: <b>solid doors</b> for bathroom and bedrooms, doors with a <b>large frosted glass panel</b> for living areas that need light, and a door with a <b>narrow vertical glass</b> strip.", "Frame, architraves and glazing beads are in the <b>same finish as the leaf</b>, so the grain runs on without colour breaks even in the details, as the close-up photos of the corners show.", "We handled everything in-house, from custom production and delivery to on-site installation, with a single point of contact for the client."],
+    stats:[["3", "versions of one model"], ["100%", "made in-house"], ["1", "single contact"]],
+    images:[["2026/12/palissandro1.jpeg"], ["2026/12/palissandro2.jpeg"], ["2026/12/palissandro3.jpeg"], ["2026/12/palissandro4.jpeg"], ["2026/12/palissandro5.jpeg"], ["2026/12/palissandro6.jpeg"], ["2026/12/palissandro7.jpeg"], ["2026/12/palissandro8.jpeg"], ["2026/12/palissandro9.jpeg"], ["2026/12/palissandro10.jpeg"], ["2026/12/palissandro11.jpeg"]]
+  },
+  cordenons:{
+    portrait:true,
+    title:["White doors", "Cordenons (PN)"],
+    cat:"Custom interior doors · Cordenons",
+    accent:"#c0392b",
+    meta:[["Work", "Production, delivery and installation"], ["Product", "White laminate doors"], ["Quantity", "6 custom doors"], ["Location", "Cordenons (PN)"]],
+    head:"Six custom white laminate interior doors, made in our factory and installed in Cordenons, in the province of Pordenone.",
+    body:["For this home in <b>Cordenons (PN)</b> we made and installed <b>six custom interior doors</b>, all in white laminate, along the corridor and the bedroom hallway.", "Each leaf was made to the real opening sizes measured on site, with <b>matching frame and architraves</b> in the same finish: the result is a clean, uniform row of doors that blends with the light walls and parquet.", "<b>Laminate</b> is a practical choice for busy areas: it resists knocks and scratches, cleans with a damp cloth and keeps its white over time without touch-ups.", "We handled everything in-house from production and delivery to installation, with a single point of contact from order to finished delivery."],
+    stats:[["6", "custom doors"], ["100%", "made in-house"], ["1", "single contact"]],
+    images:[["2026/12/cordenons1.jpeg"], ["2026/12/cordenons2.jpeg"], ["2026/12/cordenons3.jpeg"], ["2026/12/cordenons4.jpeg"], ["2026/12/cordenons5.jpeg"]]
+  },
   febalcasa:{
     title:["Colombini Group","FebalCasa"],
     cat:"Salone del Mobile · Milano",
@@ -377,7 +421,7 @@ const PROJECTS={
     images:[["2026/05/america.jpeg"],["2026/05/america2.jpeg"],["2026/05/america3.jpeg"],["2026/05/america4.jpeg"],["2026/05/america5.jpeg"],["2026/05/america6.jpeg"]]
   }
 };
-const ORDER=["febalcasa","airways","technogym","romani"];
+const ORDER=["bugne","palissandro","cordenons","febalcasa","airways","technogym","romani"];
 
 function getSlug(){
   const q=new URLSearchParams(location.search).get('p');
@@ -391,6 +435,7 @@ document.title=P.title.join(' ')+" — Pan.door.a";
 // hero
 document.getElementById('heroImg').src=img(P.images[0][0],1800);
 document.getElementById('heroImg').alt=P.title.join(' ');
+if(P.portrait){const h=document.querySelector('.phero');h.classList.add('is-portrait');h.style.setProperty('--hero-src','url("'+img(P.images[0][0],1800)+'")');}
 document.getElementById('heroCat').textContent=P.cat;
 document.getElementById('heroTitle').innerHTML=P.title.map(t=>'<span class="l"><span class="w">'+t+'</span></span>').join('');
 document.getElementById('heroMeta').innerHTML=P.meta.map(m=>'<div class="pm"><span class="k">'+m[0]+'</span><span class="v">'+m[1]+'</span></div>').join('');
@@ -405,7 +450,7 @@ const gal=document.getElementById('gallery');
 P.images.forEach((im,i)=>{
   const f=document.createElement('figure');
   f.dataset.i=i;
-  f.innerHTML='<img src="'+img(im[0]" alt="'+P.title.join(' ')+' '+(i+1)+'" loading="lazy" decoding="async"><span class="zoom"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></span>';
+  f.innerHTML='<img src="'+img(im[0],900)+'" alt="'+P.title.join(' ')+' '+(i+1)+'" loading="lazy" decoding="async"><span class="zoom"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></span>';
   f.addEventListener('click',()=>openLb(i));
   gal.appendChild(f);
 });
@@ -418,8 +463,8 @@ const og=document.getElementById('otherGrid');
 ORDER.filter(s=>s!==slug).forEach(s=>{
   const pr=PROJECTS[s];
   const a=document.createElement('a');
-  a.className='ocard';a.href='/en/project/?p='+s;
-  a.innerHTML='<img src="'+img(pr.images[0][0]" alt="'+pr.title.join(' ')+'" loading="lazy" decoding="async"><div class="ocard-info"><div><span>'+pr.cat.split('·')[0].trim()+'</span><h4>'+pr.title.join(' ')+'</h4></div><span class="ocard-go"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>';
+  a.className='ocard'+(pr.portrait?' is-portrait':'');if(pr.portrait)a.style.setProperty('--card-src','url("'+img(pr.images[0][0],900)+'")');a.href='/en/project/?p='+s;
+  a.innerHTML='<img src="'+img(pr.images[0][0],900)+'" alt="'+pr.title.join(' ')+'" loading="lazy" decoding="async"><div class="ocard-info"><div><span>'+pr.cat.split('·')[0].trim()+'</span><h4>'+pr.title.join(' ')+'</h4></div><span class="ocard-go"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>';
   og.appendChild(a);
 });
 

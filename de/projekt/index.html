@@ -119,6 +119,17 @@ img{max-width:100%;display:block}
 .sdot::after{content:"";position:absolute;left:50%;top:6px;width:3px;height:6px;border-radius:2px;background:#fff;transform:translateX(-50%);animation:sc 1.6s ease-in-out infinite}
 @keyframes sc{0%{opacity:0;transform:translate(-50%,0)}40%{opacity:1}100%{opacity:0;transform:translate(-50%,11px)}}
 
+/* progetti porte: foto verticali intere, mai tagliate */
+.phero.is-portrait .phero-bg{background:#0b1120}
+.phero.is-portrait .phero-bg::before{content:"";position:absolute;inset:-40px;background:var(--hero-src) center/cover;filter:blur(28px) brightness(.45);transform:scale(1.1)}
+.phero.is-portrait .phero-bg img{position:relative;object-fit:contain;object-position:right center;transform:none;animation:none;padding:90px 6vw 30px 0;box-sizing:border-box}
+.phero.is-portrait .phero-bg::after{background:linear-gradient(90deg,rgba(8,13,23,.85) 0%,rgba(8,13,23,.45) 45%,rgba(8,13,23,0) 70%),linear-gradient(180deg,transparent 70%,rgba(8,13,23,.8))}
+@media(max-width:760px){.phero.is-portrait .phero-bg img{object-position:center top;padding:80px 0 0}}
+.ocard.is-portrait{background:#0b1120}
+.ocard.is-portrait::before{content:"";position:absolute;inset:-30px;background:var(--card-src) center/cover;filter:blur(20px) brightness(.5)}
+.ocard.is-portrait img{position:relative;object-fit:contain}
+.ocard.is-portrait:hover img{transform:scale(1.03)}
+
 /* intro */
 .pintro{max-width:1200px;margin:0 auto;padding:90px 40px 30px;display:grid;grid-template-columns:1fr 1.3fr;gap:56px}
 .pintro .lead-k{font-size:11px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
@@ -318,6 +329,39 @@ const CDN="/assets/wp/";
 function img(path,w){return CDN+path+"?w="+(w||1200)+"&ssl=1";}
 
 const PROJECTS={
+  bugne:{
+    portrait:true,
+    title:["Weiß lackierte Türen", "3 Kassetten · Treviso"],
+    cat:"Innentüren nach Maß · Treviso",
+    accent:"#8fa3b8",
+    meta:[["Leistung", "Fertigung, Transport und Montage"], ["Produkt", "Lackierte Türen"], ["Modell", "3 Kassetten"], ["Ort", "Provinz Treviso"]],
+    head:"Weiß lackierte Innentüren mit drei Kassetten, nach Maß in unserem Werk gefertigt und in einem Wohnhaus in der Provinz Treviso montiert.",
+    body:["Für dieses Haus in der <b>Provinz Treviso</b> haben wir <b>weiß lackierte Innentüren mit drei Kassetten</b> gefertigt und montiert: ein klassisches Design, aufgelockert durch schlichte Felder, die dem Türblatt Struktur geben, ohne den Raum zu beschweren.", "Die <b>matte Lackierung</b> erfolgt in unserer eigenen Lackiererei auf Türblatt, Zarge und Bekleidungen – Farbe und Glanzgrad sind an jedem Teil identisch.", "Die Türen haben <b>verdeckt liegende Bänder</b> und eckige Drücker auf Rosette: Bei geschlossener Tür ist am Rahmen kein Beschlag sichtbar, nur das Kassettenbild.", "Von der Maßfertigung über den Transport bis zur Montage vor Ort haben wir alles selbst übernommen, mit einem einzigen Ansprechpartner für den Kunden."],
+    stats:[["3", "Kassetten pro Türblatt"], ["100%", "im eigenen Werk lackiert"], ["1", "Ansprechpartner"]],
+    images:[["2026/12/laccate-3-bugne1.jpeg"], ["2026/12/laccate-3-bugne2.jpeg"], ["2026/12/laccate-3-bugne3.jpeg"], ["2026/12/laccate-3-bugne4.jpeg"]]
+  },
+  palissandro:{
+    portrait:true,
+    title:["Türen Palisander weiß", "Pordenone"],
+    cat:"Innentüren nach Maß · Pordenone",
+    accent:"#b9a48a",
+    meta:[["Leistung", "Fertigung, Transport und Montage"], ["Produkt", "Laminattüren"], ["Oberfläche", "Palisander weiß"], ["Ort", "Provinz Pordenone"]],
+    head:"Laminat-Innentüren in Palisander weiß, glatt und mit satiniertem Glas, in unserem Werk gefertigt und in einem Wohnhaus in der Provinz Pordenone montiert.",
+    body:["Für dieses Haus in der <b>Provinz Pordenone</b> haben wir Innentüren in <b>Laminat Palisander weiß</b> gefertigt und montiert: ein helles Holzdekor mit horizontaler Maserung, warm und zugleich hell, passend zum Eichenboden und den weißen Wänden.", "Das Projekt kombiniert mehrere Ausführungen desselben Modells: <b>glatte Türen</b> für Bad und Schlafzimmer, Türen mit <b>großem Satinatoglas</b> für Wohnräume, die Licht brauchen, und eine Tür mit <b>schmalem senkrechtem Glasstreifen</b>.", "Zarge, Bekleidungen und Glasleisten sind in <b>derselben Oberfläche wie das Türblatt</b>: Die Maserung läuft ohne Farbsprünge durch, wie die Detailfotos der Ecken zeigen.", "Von der Maßfertigung über den Transport bis zur Montage vor Ort haben wir alles selbst übernommen, mit einem einzigen Ansprechpartner für den Kunden."],
+    stats:[["3", "Ausführungen eines Modells"], ["100%", "im eigenen Werk"], ["1", "Ansprechpartner"]],
+    images:[["2026/12/palissandro1.jpeg"], ["2026/12/palissandro2.jpeg"], ["2026/12/palissandro3.jpeg"], ["2026/12/palissandro4.jpeg"], ["2026/12/palissandro5.jpeg"], ["2026/12/palissandro6.jpeg"], ["2026/12/palissandro7.jpeg"], ["2026/12/palissandro8.jpeg"], ["2026/12/palissandro9.jpeg"], ["2026/12/palissandro10.jpeg"], ["2026/12/palissandro11.jpeg"]]
+  },
+  cordenons:{
+    portrait:true,
+    title:["Weiße Türen", "Cordenons (PN)"],
+    cat:"Innentüren nach Maß · Cordenons",
+    accent:"#c0392b",
+    meta:[["Leistung", "Fertigung, Transport und Montage"], ["Produkt", "Weiße Laminattüren"], ["Menge", "6 Türen nach Maß"], ["Ort", "Cordenons (PN)"]],
+    head:"Sechs weiße Laminat-Innentüren nach Maß, in unserem Werk gefertigt und in Cordenons in der Provinz Pordenone montiert.",
+    body:["Für dieses Haus in <b>Cordenons (PN)</b> haben wir <b>sechs Innentüren nach Maß</b> in weißem Laminat gefertigt und montiert, entlang des Flurs und im Schlafbereich.", "Jedes Türblatt wurde nach den auf der Baustelle gemessenen Öffnungen gefertigt, mit <b>Zarge und Bekleidungen in derselben Oberfläche</b>: eine saubere, einheitliche Türenreihe, die mit den hellen Wänden und dem Parkett verschmilzt.", "<b>Laminat</b> ist für Durchgangsbereiche praktisch: stoß- und kratzfest, mit einem feuchten Tuch zu reinigen und dauerhaft weiß ohne Nacharbeiten.", "Von der Fertigung über den Transport bis zur Montage haben wir alles selbst übernommen, mit einem Ansprechpartner von der Bestellung bis zur Übergabe."],
+    stats:[["6", "Türen nach Maß"], ["100%", "im eigenen Werk"], ["1", "Ansprechpartner"]],
+    images:[["2026/12/cordenons1.jpeg"], ["2026/12/cordenons2.jpeg"], ["2026/12/cordenons3.jpeg"], ["2026/12/cordenons4.jpeg"], ["2026/12/cordenons5.jpeg"]]
+  },
   febalcasa:{
     title:["Colombini Group","FebalCasa"],
     cat:"Salone del Mobile · Milano",
@@ -376,7 +420,7 @@ const PROJECTS={
     images:[["2026/05/america.jpeg"],["2026/05/america2.jpeg"],["2026/05/america3.jpeg"],["2026/05/america4.jpeg"],["2026/05/america5.jpeg"],["2026/05/america6.jpeg"]]
   }
 };
-const ORDER=["febalcasa","airways","technogym","romani"];
+const ORDER=["bugne","palissandro","cordenons","febalcasa","airways","technogym","romani"];
 
 function getSlug(){
   const q=new URLSearchParams(location.search).get('p');
@@ -390,6 +434,7 @@ document.title=P.title.join(' ')+" — Pan.door.a";
 // hero
 document.getElementById('heroImg').src=img(P.images[0][0],1800);
 document.getElementById('heroImg').alt=P.title.join(' ');
+if(P.portrait){const h=document.querySelector('.phero');h.classList.add('is-portrait');h.style.setProperty('--hero-src','url("'+img(P.images[0][0],1800)+'")');}
 document.getElementById('heroCat').textContent=P.cat;
 document.getElementById('heroTitle').innerHTML=P.title.map(t=>'<span class="l"><span class="w">'+t+'</span></span>').join('');
 document.getElementById('heroMeta').innerHTML=P.meta.map(m=>'<div class="pm"><span class="k">'+m[0]+'</span><span class="v">'+m[1]+'</span></div>').join('');
@@ -404,7 +449,7 @@ const gal=document.getElementById('gallery');
 P.images.forEach((im,i)=>{
   const f=document.createElement('figure');
   f.dataset.i=i;
-  f.innerHTML='<img src="'+img(im[0]" alt="'+P.title.join(' ')+' '+(i+1)+'" loading="lazy" decoding="async"><span class="zoom"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></span>';
+  f.innerHTML='<img src="'+img(im[0],900)+'" alt="'+P.title.join(' ')+' '+(i+1)+'" loading="lazy" decoding="async"><span class="zoom"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></span>';
   f.addEventListener('click',()=>openLb(i));
   gal.appendChild(f);
 });
@@ -417,8 +462,8 @@ const og=document.getElementById('otherGrid');
 ORDER.filter(s=>s!==slug).forEach(s=>{
   const pr=PROJECTS[s];
   const a=document.createElement('a');
-  a.className='ocard';a.href='/de/projekt/?p='+s;
-  a.innerHTML='<img src="'+img(pr.images[0][0]" alt="'+pr.title.join(' ')+'" loading="lazy" decoding="async"><div class="ocard-info"><div><span>'+pr.cat.split('·')[0].trim()+'</span><h4>'+pr.title.join(' ')+'</h4></div><span class="ocard-go"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>';
+  a.className='ocard'+(pr.portrait?' is-portrait':'');if(pr.portrait)a.style.setProperty('--card-src','url("'+img(pr.images[0][0],900)+'")');a.href='/de/projekt/?p='+s;
+  a.innerHTML='<img src="'+img(pr.images[0][0],900)+'" alt="'+pr.title.join(' ')+'" loading="lazy" decoding="async"><div class="ocard-info"><div><span>'+pr.cat.split('·')[0].trim()+'</span><h4>'+pr.title.join(' ')+'</h4></div><span class="ocard-go"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>';
   og.appendChild(a);
 });
 

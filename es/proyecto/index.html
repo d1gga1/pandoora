@@ -119,6 +119,17 @@ img{max-width:100%;display:block}
 .sdot::after{content:"";position:absolute;left:50%;top:6px;width:3px;height:6px;border-radius:2px;background:#fff;transform:translateX(-50%);animation:sc 1.6s ease-in-out infinite}
 @keyframes sc{0%{opacity:0;transform:translate(-50%,0)}40%{opacity:1}100%{opacity:0;transform:translate(-50%,11px)}}
 
+/* progetti porte: foto verticali intere, mai tagliate */
+.phero.is-portrait .phero-bg{background:#0b1120}
+.phero.is-portrait .phero-bg::before{content:"";position:absolute;inset:-40px;background:var(--hero-src) center/cover;filter:blur(28px) brightness(.45);transform:scale(1.1)}
+.phero.is-portrait .phero-bg img{position:relative;object-fit:contain;object-position:right center;transform:none;animation:none;padding:90px 6vw 30px 0;box-sizing:border-box}
+.phero.is-portrait .phero-bg::after{background:linear-gradient(90deg,rgba(8,13,23,.85) 0%,rgba(8,13,23,.45) 45%,rgba(8,13,23,0) 70%),linear-gradient(180deg,transparent 70%,rgba(8,13,23,.8))}
+@media(max-width:760px){.phero.is-portrait .phero-bg img{object-position:center top;padding:80px 0 0}}
+.ocard.is-portrait{background:#0b1120}
+.ocard.is-portrait::before{content:"";position:absolute;inset:-30px;background:var(--card-src) center/cover;filter:blur(20px) brightness(.5)}
+.ocard.is-portrait img{position:relative;object-fit:contain}
+.ocard.is-portrait:hover img{transform:scale(1.03)}
+
 /* intro */
 .pintro{max-width:1200px;margin:0 auto;padding:90px 40px 30px;display:grid;grid-template-columns:1fr 1.3fr;gap:56px}
 .pintro .lead-k{font-size:11px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
@@ -318,6 +329,39 @@ const CDN="/assets/wp/";
 function img(path,w){return CDN+path+"?w="+(w||1200)+"&ssl=1";}
 
 const PROJECTS={
+  bugne:{
+    portrait:true,
+    title:["Puertas lacadas blancas", "3 cuarterones · Treviso"],
+    cat:"Puertas de interior a medida · Treviso",
+    accent:"#8fa3b8",
+    meta:[["Trabajo", "Fabricación, transporte e instalación"], ["Producto", "Puertas lacadas"], ["Modelo", "3 cuarterones"], ["Lugar", "Provincia de Treviso"]],
+    head:"Puertas de interior lacadas en blanco con tres cuarterones, fabricadas a medida en nuestra fábrica e instaladas en una vivienda de la provincia de Treviso.",
+    body:["Para esta casa en la <b>provincia de Treviso</b> fabricamos e instalamos puertas de interior <b>lacadas en blanco con tres cuarterones</b>: un diseño clásico, aligerado por recuadros de líneas sencillas que dan carácter a la hoja sin recargar el ambiente.", "El <b>lacado mate</b> se realiza en nuestro propio taller de pintura sobre la hoja, el marco y los tapajuntas: el color y el nivel de brillo son idénticos en cada pieza.", "Las puertas llevan <b>bisagras ocultas</b> y manillas cuadradas sobre roseta: con la puerta cerrada no se ve herraje en el marco, solo el dibujo de los cuarterones.", "Desde la fabricación a medida y el transporte hasta la instalación en obra lo gestionamos todo internamente, con un único interlocutor para el cliente."],
+    stats:[["3", "cuarterones por hoja"], ["100%", "lacadas en fábrica"], ["1", "único interlocutor"]],
+    images:[["2026/12/laccate-3-bugne1.jpeg"], ["2026/12/laccate-3-bugne2.jpeg"], ["2026/12/laccate-3-bugne3.jpeg"], ["2026/12/laccate-3-bugne4.jpeg"]]
+  },
+  palissandro:{
+    portrait:true,
+    title:["Puertas palisandro blanco", "Pordenone"],
+    cat:"Puertas de interior a medida · Pordenone",
+    accent:"#b9a48a",
+    meta:[["Trabajo", "Fabricación, transporte e instalación"], ["Producto", "Puertas laminadas"], ["Acabado", "Palisandro blanco"], ["Lugar", "Provincia de Pordenone"]],
+    head:"Puertas de interior laminadas en palisandro blanco, ciegas y con vidrio satinado, fabricadas en nuestra fábrica e instaladas en una vivienda de la provincia de Pordenone.",
+    body:["Para esta casa en la <b>provincia de Pordenone</b> fabricamos e instalamos puertas de interior en <b>laminado palisandro blanco</b>: una madera clara de veta horizontal, cálida y luminosa, que combina bien con el suelo de roble y las paredes blancas.", "El proyecto reúne varias versiones del mismo modelo: <b>puertas ciegas</b> para baño y dormitorios, puertas con <b>gran vidrio satinado</b> para las zonas de día que necesitan luz y una puerta con <b>vidrio vertical estrecho</b>.", "Marco, tapajuntas y junquillos tienen el <b>mismo acabado que la hoja</b>: la veta continúa sin saltos de color incluso en los detalles, como se ve en las fotos de cerca de las esquinas.", "Desde la fabricación a medida y el transporte hasta la instalación en obra lo gestionamos todo internamente, con un único interlocutor para el cliente."],
+    stats:[["3", "versiones de un modelo"], ["100%", "fabricadas en casa"], ["1", "único interlocutor"]],
+    images:[["2026/12/palissandro1.jpeg"], ["2026/12/palissandro2.jpeg"], ["2026/12/palissandro3.jpeg"], ["2026/12/palissandro4.jpeg"], ["2026/12/palissandro5.jpeg"], ["2026/12/palissandro6.jpeg"], ["2026/12/palissandro7.jpeg"], ["2026/12/palissandro8.jpeg"], ["2026/12/palissandro9.jpeg"], ["2026/12/palissandro10.jpeg"], ["2026/12/palissandro11.jpeg"]]
+  },
+  cordenons:{
+    portrait:true,
+    title:["Puertas blancas", "Cordenons (PN)"],
+    cat:"Puertas de interior a medida · Cordenons",
+    accent:"#c0392b",
+    meta:[["Trabajo", "Fabricación, transporte e instalación"], ["Producto", "Puertas laminadas blancas"], ["Cantidad", "6 puertas a medida"], ["Lugar", "Cordenons (PN)"]],
+    head:"Seis puertas de interior a medida en laminado blanco, fabricadas en nuestra fábrica e instaladas en Cordenons, provincia de Pordenone.",
+    body:["Para esta casa en <b>Cordenons (PN)</b> fabricamos e instalamos <b>seis puertas de interior a medida</b> en laminado blanco, a lo largo del pasillo y la zona de dormitorios.", "Cada hoja se fabricó con las medidas reales de los huecos tomadas en obra, con <b>marco y tapajuntas a juego</b>: una secuencia de puertas limpia y uniforme que se integra con las paredes claras y el parquet.", "El <b>laminado</b> es una opción práctica para zonas de paso: resiste golpes y arañazos, se limpia con un paño húmedo y mantiene el blanco sin retoques.", "Desde la fabricación y el transporte hasta la instalación lo gestionamos todo internamente, con un único interlocutor del pedido a la entrega final."],
+    stats:[["6", "puertas a medida"], ["100%", "fabricadas en casa"], ["1", "único interlocutor"]],
+    images:[["2026/12/cordenons1.jpeg"], ["2026/12/cordenons2.jpeg"], ["2026/12/cordenons3.jpeg"], ["2026/12/cordenons4.jpeg"], ["2026/12/cordenons5.jpeg"]]
+  },
   febalcasa:{
     title:["Colombini Group","FebalCasa"],
     cat:"Salone del Mobile · Milano",
@@ -376,7 +420,7 @@ const PROJECTS={
     images:[["2026/05/america.jpeg"],["2026/05/america2.jpeg"],["2026/05/america3.jpeg"],["2026/05/america4.jpeg"],["2026/05/america5.jpeg"],["2026/05/america6.jpeg"]]
   }
 };
-const ORDER=["febalcasa","airways","technogym","romani"];
+const ORDER=["bugne","palissandro","cordenons","febalcasa","airways","technogym","romani"];
 
 function getSlug(){
   const q=new URLSearchParams(location.search).get('p');
@@ -390,6 +434,7 @@ document.title=P.title.join(' ')+" — Pan.door.a";
 // hero
 document.getElementById('heroImg').src=img(P.images[0][0],1800);
 document.getElementById('heroImg').alt=P.title.join(' ');
+if(P.portrait){const h=document.querySelector('.phero');h.classList.add('is-portrait');h.style.setProperty('--hero-src','url("'+img(P.images[0][0],1800)+'")');}
 document.getElementById('heroCat').textContent=P.cat;
 document.getElementById('heroTitle').innerHTML=P.title.map(t=>'<span class="l"><span class="w">'+t+'</span></span>').join('');
 document.getElementById('heroMeta').innerHTML=P.meta.map(m=>'<div class="pm"><span class="k">'+m[0]+'</span><span class="v">'+m[1]+'</span></div>').join('');
@@ -404,7 +449,7 @@ const gal=document.getElementById('gallery');
 P.images.forEach((im,i)=>{
   const f=document.createElement('figure');
   f.dataset.i=i;
-  f.innerHTML='<img src="'+img(im[0]" alt="'+P.title.join(' ')+' '+(i+1)+'" loading="lazy" decoding="async"><span class="zoom"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></span>';
+  f.innerHTML='<img src="'+img(im[0],900)+'" alt="'+P.title.join(' ')+' '+(i+1)+'" loading="lazy" decoding="async"><span class="zoom"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></span>';
   f.addEventListener('click',()=>openLb(i));
   gal.appendChild(f);
 });
@@ -417,8 +462,8 @@ const og=document.getElementById('otherGrid');
 ORDER.filter(s=>s!==slug).forEach(s=>{
   const pr=PROJECTS[s];
   const a=document.createElement('a');
-  a.className='ocard';a.href='/es/proyecto/?p='+s;
-  a.innerHTML='<img src="'+img(pr.images[0][0]" alt="'+pr.title.join(' ')+'" loading="lazy" decoding="async"><div class="ocard-info"><div><span>'+pr.cat.split('·')[0].trim()+'</span><h4>'+pr.title.join(' ')+'</h4></div><span class="ocard-go"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>';
+  a.className='ocard'+(pr.portrait?' is-portrait':'');if(pr.portrait)a.style.setProperty('--card-src','url("'+img(pr.images[0][0],900)+'")');a.href='/es/proyecto/?p='+s;
+  a.innerHTML='<img src="'+img(pr.images[0][0],900)+'" alt="'+pr.title.join(' ')+'" loading="lazy" decoding="async"><div class="ocard-info"><div><span>'+pr.cat.split('·')[0].trim()+'</span><h4>'+pr.title.join(' ')+'</h4></div><span class="ocard-go"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>';
   og.appendChild(a);
 });
 
