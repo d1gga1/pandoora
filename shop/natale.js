@@ -337,16 +337,29 @@
         '<circle cx="110" cy="108" r="3" fill="url(#xsGold)"/><circle cx="60" cy="108" r="2" fill="url(#xsGold)"/><circle cx="160" cy="108" r="2" fill="url(#xsGold)"/>' +
         '<path d="M24 70 C26 62 32 58 38 60" stroke="#ff9d8f" stroke-width="2" fill="none" opacity=".55" stroke-linecap="round"/>' +
         '<path d="M60 86 L180 86" stroke="#ff9d8f" stroke-width="2" opacity=".35" stroke-linecap="round"/>';
-      var team =
+      var banner =
+      /* corde dalla slitta allo striscione */
+      '<path d="M24 92 C4 84 -10 70 -26 62" stroke="#8a6a38" stroke-width="1.6" fill="none"/>' +
+      '<path d="M22 118 C4 124 -10 132 -26 134" stroke="#8a6a38" stroke-width="1.6" fill="none"/>' +
+      /* stoffa che sventola */
+      '<path fill="#fbfaf7" stroke="#c0392b" stroke-width="3" d="M-30 60 C-70 52 -110 68 -150 60 C-180 54 -205 62 -226 58 L-226 134 C-205 138 -180 130 -150 136 C-110 144 -70 128 -30 136 Z"><animate attributeName="d" values="M-30 60 C-70 52 -110 68 -150 60 C-180 54 -205 62 -226 58 L-226 134 C-205 138 -180 130 -150 136 C-110 144 -70 128 -30 136 Z;M-30 60 C-70 68 -110 52 -150 62 C-180 68 -205 56 -226 64 L-226 140 C-205 132 -180 142 -150 138 C-110 128 -70 144 -30 136 Z;M-30 60 C-70 52 -110 68 -150 60 C-180 54 -205 62 -226 58 L-226 134 C-205 138 -180 130 -150 136 C-110 144 -70 128 -30 136 Z" dur="1.3s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/></path>' +
+      '<path fill="none" stroke="#e9c27a" stroke-width="1" opacity=".9" d="M-30 60 C-70 52 -110 68 -150 60 C-180 54 -205 62 -226 58 L-226 134 C-205 138 -180 130 -150 136 C-110 144 -70 128 -30 136 Z" transform="translate(0 0)"><animate attributeName="d" values="M-30 60 C-70 52 -110 68 -150 60 C-180 54 -205 62 -226 58 L-226 134 C-205 138 -180 130 -150 136 C-110 144 -70 128 -30 136 Z;M-30 60 C-70 68 -110 52 -150 62 C-180 68 -205 56 -226 64 L-226 140 C-205 132 -180 142 -150 138 C-110 128 -70 144 -30 136 Z;M-30 60 C-70 52 -110 68 -150 60 C-180 54 -205 62 -226 58 L-226 134 C-205 138 -180 130 -150 136 C-110 144 -70 128 -30 136 Z" dur="1.3s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/></path>' +
+      /* logo */
+      '<g><animateTransform attributeName="transform" type="translate" values="0 0;0 3;0 0" dur="1.3s" repeatCount="indefinite"/>' +
+      '<image href="/pandoora_logo.webp" x="-178" y="64" width="102" height="68" preserveAspectRatio="xMidYMid meet"/></g>' +
+      /* asta dorata */
+      '<path d="M-28 54 V142" stroke="url(#xsGoldL)" stroke-width="4" stroke-linecap="round"/>' +
+      '<circle cx="-28" cy="53" r="3.5" fill="url(#xsGold)"/><circle cx="-28" cy="143" r="3.5" fill="url(#xsGold)"/>';
+    var team =
         deer(492, -14, .86, -0.30, true) + deer(352, -10, .86, -0.12, true) +   /* coppia lontana */
         reinsFar +
         deer(458, 14, 1, -0.22, false) + deer(318, 18, 1, -0.05, false) + /* coppia vicina */
         reinsNear;
-      return '<svg viewBox="0 -62 625 224" aria-hidden="true">' + defs + team + sleigh + '</svg>';
+      return '<svg viewBox="-236 -62 861 224" aria-hidden="true">' + defs + banner + team + sleigh + '</svg>';
     }
     
     var svg = buildSleighSVG();
-    var css2 = '.xm-sleigh{position:fixed;left:0;top:clamp(120px,22vh,230px);width:clamp(360px,44vw,660px);z-index:57;pointer-events:none;will-change:transform;filter:drop-shadow(0 14px 14px rgba(13,21,36,.22))}' +
+    var css2 = '.xm-sleigh{position:fixed;left:0;top:clamp(120px,22vh,230px);width:clamp(470px,58vw,880px);z-index:57;pointer-events:none;will-change:transform;filter:drop-shadow(0 14px 14px rgba(13,21,36,.22))}' +
       '.xm-sleigh svg{display:block;width:100%;height:auto;overflow:visible}' +
       '.xm-sleigh .xm-bob{animation:xmBob 1.6s ease-in-out infinite}' +
             '@keyframes xmBob{0%,100%{transform:translateY(0) rotate(-1.5deg)}50%{transform:translateY(-7px) rotate(1deg)}}' +
