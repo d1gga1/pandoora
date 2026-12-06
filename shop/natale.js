@@ -204,69 +204,152 @@
     if (RM || !Element.prototype.animate) return;
     var key = 'pd-xm-sleigh', seen = false;
     try { seen = sessionStorage.getItem(key) === '1'; } catch (e) {}
-    if (!isHome && seen) return;           /* home: a ogni visita; altre pagine: una volta per sessione */
-    var deer = function (x, dl) {
-      return '<g transform="translate(' + x + ' 0)">' +
-        '<g class="xm-leg" style="animation-delay:' + dl + 's"><path d="M18 76 L12 98" /></g>' +
-        '<g class="xm-leg b" style="animation-delay:' + dl + 's"><path d="M26 77 L30 99" /></g>' +
-        '<g class="xm-leg" style="animation-delay:' + (dl - .2) + 's"><path d="M46 76 L52 97" /></g>' +
-        '<g class="xm-leg b" style="animation-delay:' + (dl - .2) + 's"><path d="M54 75 L48 98" /></g>' +
-        '<path d="M6 66 Q2 60 8 60" stroke="#6e4524" stroke-width="3" fill="none" stroke-linecap="round"/>' +
-        '<ellipse cx="34" cy="70" rx="28" ry="11.5" fill="#8a5a32"/>' +
-        '<ellipse cx="34" cy="74" rx="20" ry="5.5" fill="#b07a4a" opacity=".55"/>' +
-        '<path d="M54 64 Q60 52 66 44 L74 48 Q68 58 62 70 Z" fill="#8a5a32"/>' +
-        '<ellipse cx="74" cy="44" rx="10" ry="6.5" transform="rotate(18 74 44)" fill="#8a5a32"/>' +
-        '<circle cx="83" cy="47.5" r="2.4" fill="#3b2414"/>' +
-        '<circle cx="73" cy="41" r="1.3" fill="#1b120a"/>' +
-        '<path d="M66 38 L62 30" stroke="#6e4524" stroke-width="3" stroke-linecap="round"/>' +
-        '<path d="M70 38 Q70 24 62 18 M68 28 L76 22 M66 22 L60 14 M70 33 Q80 22 84 14 M78 22 L86 22" stroke="#c8a56e" stroke-width="2.2" fill="none" stroke-linecap="round"/>' +
-        '<path d="M57 63 Q63 66 66 60" stroke="#c0392b" stroke-width="3.5" fill="none" stroke-linecap="round"/>' +
-        '<circle cx="62" cy="67" r="2.6" fill="#e9c27a"/>' +
-        '</g>';
-    };
-    var door = function (x, h, tilt) {
-      var w = 25, y = 76 - h;
-      return '<g transform="rotate(' + tilt + ' ' + (x + w / 2) + ' 76)">' +
-        '<rect x="' + (x + 2) + '" y="' + (y + 2) + '" width="' + w + '" height="' + h + '" rx="1.5" fill="rgba(13,21,36,.18)"/>' +
-        '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="1.5" fill="#ffffff" stroke="#a9a091" stroke-width="1.6"/>' +
-        '<rect x="' + (x + w - 3) + '" y="' + (y + 1) + '" width="2" height="' + (h - 2) + '" fill="#e6e1d8"/>' +
-        '<rect x="' + (x + 4) + '" y="' + (y + 5) + '" width="' + (w - 9) + '" height="' + (h * .42) + '" rx="1" fill="none" stroke="#cfc7b9" stroke-width="1.3"/>' +
-        '<rect x="' + (x + 4) + '" y="' + (y + h * .5 + 3) + '" width="' + (w - 9) + '" height="' + (h * .42) + '" rx="1" fill="none" stroke="#cfc7b9" stroke-width="1.3"/>' +
-        '<circle cx="' + (x + w - 6) + '" cy="' + (y + h * .5) + '" r="1.6" fill="#5d6470"/>' +
-        '<rect x="' + (x + w - 12) + '" y="' + (y + h * .5 - 1.2) + '" width="7" height="2.4" rx="1.2" fill="#5d6470"/></g>';
-    };
-    var svg =
-      '<svg viewBox="0 -36 560 166" aria-hidden="true">' +
-      /* redini */
-      '<path d="M178 70 Q214 84 252 68 Q296 82 344 68 Q388 82 434 68" stroke="#c8a56e" stroke-width="1.4" fill="none"/>' +
-      deer(232, 0) + deer(324, -.15) + deer(416, -.3) +
-      /* porte nel cassone */
-      door(30, 84, -6) + door(58, 94, -2) + door(86, 90, 2) + door(114, 82, 6) +
-      /* Babbo Natale */
-      '<g><ellipse cx="160" cy="62" rx="16" ry="17" fill="#c0392b"/>' +
-      '<path d="M146 66 h28" stroke="#fbfaf7" stroke-width="4"/>' +
-      '<circle cx="164" cy="38" r="9.5" fill="#f2c9a5"/>' +
-      '<path d="M154 40 Q156 56 166 58 Q176 54 174 40 Q170 46 164 46 Q158 46 154 40 Z" fill="#fbfaf7"/>' +
-      '<path d="M154 33 Q158 18 170 20 Q182 22 186 34 L174 30 Q168 30 154 33 Z" fill="#c0392b"/>' +
-      '<circle cx="187" cy="35" r="3.6" fill="#fbfaf7"/>' +
-      '<rect x="152" y="29.5" width="22" height="5.5" rx="2.7" fill="#fbfaf7"/>' +
-      '<circle cx="168" cy="38" r="1.2" fill="#3b2414"/>' +
-      '<path d="M170 60 Q178 64 180 70" stroke="#c0392b" stroke-width="6" stroke-linecap="round" fill="none"/><circle cx="180" cy="70" r="3.4" fill="#1d2433"/></g>' +
-      /* slitta */
-      '<path d="M22 72 H170 Q186 72 190 56 Q193 44 204 46 Q196 52 198 64 Q198 98 156 100 H44 Q24 100 22 84 Z" fill="#c0392b"/>' +
-      '<path d="M22 72 H170 Q186 72 190 56 Q193 44 204 46" stroke="#e9c27a" stroke-width="3" fill="none" stroke-linecap="round"/>' +
-      '<path d="M40 86 Q60 80 78 86 T116 86 T154 86" stroke="#9f2a1e" stroke-width="2" fill="none"/>' +
-      '<path d="M56 100 V114 M150 100 V114" stroke="#c8a56e" stroke-width="3.5"/>' +
-      '<path d="M14 114 H176 Q200 114 204 100 Q206 92 214 94" stroke="#c8a56e" stroke-width="4" fill="none" stroke-linecap="round"/>' +
-      '</svg>';
-    var css2 = '.xm-sleigh{position:fixed;left:0;top:clamp(120px,22vh,230px);width:clamp(320px,38vw,580px);z-index:57;pointer-events:none;will-change:transform;filter:drop-shadow(0 14px 14px rgba(13,21,36,.22))}' +
+    var EVERY = 10000;                     /* passa di nuovo 10 secondi dopo l'uscita dallo schermo */
+    function buildSleighSVG() {
+      var SPL = 'calcMode="spline" keyTimes="0;.25;.5;.75;1" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1"';
+      var DUR = 0.58;
+      function rot(vals, begin) {
+        return '<animateTransform attributeName="transform" type="rotate" values="' + vals + '" dur="' + DUR + 's" begin="' + begin.toFixed(2) + 's" repeatCount="indefinite" ' + SPL + '/>';
+      }
+      /* zampa a due segmenti: perno (px,py), angoli coscia e stinco */
+      function leg(px, py, up, low, ph, fill, front) {
+        var u = front ? 'M-5.5 -2 C-6 8 -4.5 16 -3 24 L3.5 24 C5 15 6.5 7 6 -2 Z' : 'M-8 -4 C-9 8 -6 17 -2.5 25 L4 25 C6 15 8 6 7 -4 Z';
+        var L = front ? 24 : 25;
+        return '<g transform="translate(' + px + ' ' + py + ')"><g>' + rot(up, ph) +
+          '<path d="' + u + '" fill="' + fill + '"/>' +
+          '<g transform="translate(0.5 ' + (L - 1) + ')"><g>' + rot(low, ph) +
+          '<path d="M-3 0 C-3 8 -2.2 15 -1.8 21 L2.2 21 C2.6 15 3.2 8 3.2 0 Z" fill="' + fill + '"/>' +
+          '<path d="M-2.6 20 L3 20 L3.8 25 Q0.6 26.5 -3 25 Z" fill="#1c1410"/>' +
+          '<path d="M-2.2 15.5 Q0.5 17.5 3 15.5" stroke="#efe6d8" stroke-width="1.6" fill="none" opacity=".75"/>' +
+          '</g></g></g></g>';
+      }
+      /* angoli galoppo (rotazione positiva = zoccolo all'indietro) */
+      var FU = '-48;-8;28;8;-48', FL = '-6;0;8;95;-6';
+      var HU = '30;-12;-42;-6;30', HL = '6;-28;-55;-8;6';
+      function deer(x, y, s, ph, far) {
+        var dk = far ? '#3e2716' : '#4c301b', mid = far ? '#5e3d22' : '#7a5030';
+        var g = '<g transform="translate(' + x + ' ' + y + ') scale(' + s + ')"' + (far ? ' filter="url(#xsFar)"' : '') + '>' +
+          '<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 -2;0 0" dur="' + DUR + 's" begin="' + ph.toFixed(2) + 's" repeatCount="indefinite" ' + SPL + '/>' +
+          /* zampe lontane */
+          leg(84, 58, FU, FL, ph - DUR * .18, dk, true) + leg(28, 54, HU, HL, ph - DUR * .2, dk, false) +
+          /* coda */
+          '<path d="M14 42 C8 38 6 42 8 47 C11 46 13 45 14 44Z" fill="#efe6d8"/>' +
+          /* corpo */
+          '<path d="M15 50 C12 38 24 31 42 32 C58 33 70 31 80 28 C86 24 90 17 94 9 L106 15 C104 24 99 33 95 44 C92 54 90 61 85 66 C78 71 66 72 52 71 C40 71 30 70 23 66 C17 62 15 57 15 50Z" fill="url(#xsFur)"/>' +
+          '<path d="M24 66 C34 71 52 72 68 71 C78 70 85 66 88 60 C80 64 68 66 54 66 C42 66 32 65 24 66Z" fill="#cfb08a" opacity=".55"/>' +
+          '<path d="M20 34 C32 30 50 32 64 31 C72 30 80 28 84 25" stroke="#3a2414" stroke-width="3" fill="none" opacity=".35" stroke-linecap="round"/>' +
+          '<ellipse cx="19" cy="49" rx="6.5" ry="9" fill="#efe6d8" opacity=".9"/>' +
+          '<path d="M88 30 C92 36 96 42 95 50 C99 42 102 34 104 24" fill="#e8dcc6" opacity=".75"/>' +
+          /* finimenti */
+          '<path d="M86 22 C92 26 100 26 104 22" stroke="#7a1d14" stroke-width="5" fill="none" stroke-linecap="round"/>' +
+          '<circle cx="90" cy="28" r="3" fill="url(#xsGold)"/><circle cx="96" cy="29.5" r="3" fill="url(#xsGold)"/><circle cx="102" cy="27" r="3" fill="url(#xsGold)"/>' +
+          '<path d="M78 30 C80 44 82 56 84 64" stroke="#7a1d14" stroke-width="4.5" fill="none"/>' +
+          '<path d="M78 30 C80 44 82 56 84 64" stroke="#e9c27a" stroke-width="1" fill="none" stroke-dasharray="2 5"/>' +
+          /* testa */
+          '<g transform="translate(100 12)"><g><animateTransform attributeName="transform" type="rotate" values="-4;5;-4" dur="' + DUR + 's" begin="' + ph.toFixed(2) + 's" repeatCount="indefinite"/>' +
+          '<path d="M-4 -12 C-10 -22 -6 -34 2 -44 M-4 -24 C-12 -30 -16 -34 -14 -42 M0 -34 C6 -38 10 -44 10 -50 M-1 -40 C-6 -46 -6 -52 -4 -56" stroke="url(#xsAnt)" stroke-width="3" fill="none" stroke-linecap="round"/>' +
+          '<path d="M4 -12 C6 -22 14 -30 22 -36 M10 -24 C16 -24 22 -28 24 -32 M14 -30 C14 -38 12 -42 10 -46" stroke="url(#xsAnt)" stroke-width="2.6" fill="none" stroke-linecap="round" opacity=".9"/>' +
+          '<path d="M-8 -2 C-6 -12 4 -14 14 -10 C22 -7 28 -2 31 3 C33 7 30 10 26 10 C18 11 8 11 2 12 C-4 13 -9 7 -8 -2Z" fill="url(#xsHead)"/>' +
+          '<path d="M18 5 C22 9 27 10 30 7" stroke="#2a1a10" stroke-width="1" fill="none" opacity=".6"/>' +
+          '<ellipse cx="29.5" cy="3.5" rx="3" ry="2.6" fill="#1c1410"/><ellipse cx="28.6" cy="2.6" rx=".9" ry=".6" fill="#fff" opacity=".6"/>' +
+          '<path d="M-6 -6 C-14 -12 -18 -10 -16 -4 C-12 -3 -8 -3 -6 -4Z" fill="#6a4428"/><path d="M-8 -6 C-12 -9 -15 -8 -14 -5Z" fill="#c9a57e"/>' +
+          '<ellipse cx="9" cy="-4" rx="2.5" ry="2.1" fill="#120c08"/><circle cx="9.8" cy="-4.7" r=".8" fill="#fff"/>' +
+          '<path d="M6 -7 C8 -9 11 -8 12 -6" stroke="#2a1a10" stroke-width=".8" fill="none"/>' +
+          '<path d="M8 6 C14 8 22 8 28 6 L26 10 C18 11 12 11 8 10Z" fill="#e8dcc6" opacity=".6"/>' +
+          '</g></g>' +
+          /* zampe vicine */
+          leg(80, 60, FU, FL, ph, mid, true) + leg(24, 55, HU, HL, ph - DUR * .02, mid, false) +
+          '</g></g>';
+        return g;
+      }
+      function door(x, h, tilt) {
+        var w = 50, y = 88 - h;
+        return '<g transform="rotate(' + tilt + ' ' + (x + w / 2) + ' 88)">' +
+          '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="1.2" fill="url(#xsDoor)" stroke="#9e958a" stroke-width="1.3"/>' +
+          '<rect x="' + (x + w - 3) + '" y="' + (y + 1) + '" width="2.2" height="' + (h - 2) + '" fill="#dcd6cc"/>' +
+          '<rect x="' + (x + 4) + '" y="' + (y + 5) + '" width="' + (w - 9) + '" height="' + (h * .4) + '" rx="1" fill="none" stroke="#c9c1b3" stroke-width="1.2"/>' +
+          '<rect x="' + (x + 4) + '" y="' + (y + h * .5 + 3) + '" width="' + (w - 9) + '" height="' + (h * .4) + '" rx="1" fill="none" stroke="#c9c1b3" stroke-width="1.2"/>' +
+          '<path d="M' + (x + 3) + ' ' + (y + 4) + ' l3 ' + (h * .35) + '" stroke="#fff" stroke-width="2" opacity=".8"/>' +
+          '<circle cx="' + (x + w - 5.5) + '" cy="' + (y + h * .5) + '" r="1.7" fill="#4a4f58"/>' +
+          '<rect x="' + (x + w - 12) + '" y="' + (y + h * .5 - 1.3) + '" width="7" height="2.6" rx="1.3" fill="url(#xsSteel)"/></g>';
+      }
+      var defs = '<defs>' +
+        '<linearGradient id="xsFur" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a3820"/><stop offset=".45" stop-color="#8a5a34"/><stop offset="1" stop-color="#b58a5c"/></linearGradient>' +
+        '<linearGradient id="xsHead" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6e4628"/><stop offset=".6" stop-color="#93633b"/><stop offset="1" stop-color="#a87a50"/></linearGradient>' +
+        '<linearGradient id="xsAnt" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#8a6a48"/><stop offset="1" stop-color="#e8d6b4"/></linearGradient>' +
+        '<radialGradient id="xsGold" cx="35%" cy="35%" r="65%"><stop offset="0" stop-color="#fff3c8"/><stop offset=".5" stop-color="#e2b45a"/><stop offset="1" stop-color="#8a6420"/></radialGradient>' +
+        '<linearGradient id="xsGoldL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbe7a8"/><stop offset=".5" stop-color="#d4a548"/><stop offset="1" stop-color="#8a6420"/></linearGradient>' +
+        '<linearGradient id="xsRed" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0574a"/><stop offset=".35" stop-color="#b8281c"/><stop offset="1" stop-color="#5e110a"/></linearGradient>' +
+        '<linearGradient id="xsCoat" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e2493b"/><stop offset=".6" stop-color="#b3241a"/><stop offset="1" stop-color="#6e140c"/></linearGradient>' +
+        '<linearGradient id="xsFurW" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d9d6d0"/></linearGradient>' +
+        '<radialGradient id="xsSkin" cx="40%" cy="40%" r="70%"><stop offset="0" stop-color="#fbd9bd"/><stop offset="1" stop-color="#d99c78"/></radialGradient>' +
+        '<linearGradient id="xsDoor" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset=".7" stop-color="#f6f4ef"/><stop offset="1" stop-color="#e4dfd6"/></linearGradient>' +
+        '<linearGradient id="xsSteel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9ced6"/><stop offset="1" stop-color="#5d6470"/></linearGradient>' +
+        '<radialGradient id="xsGlow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffe6a8" stop-opacity=".9"/><stop offset="1" stop-color="#ffe6a8" stop-opacity="0"/></radialGradient>' +
+        '<filter id="xsFar" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values=".74 0 0 0 0  0 .72 0 0 0  0 0 .70 0 0  0 0 0 1 0"/></filter>' +
+        '</defs>';
+      var reinsFar = '<path d="M226 66 C272 70 310 54 366 40 C404 50 440 46 492 34" stroke="#4a1a10" stroke-width="1.6" fill="none" opacity=".7"/>';
+      var reinsNear = '<path d="M228 70 C268 86 300 80 334 70 C372 82 414 78 462 66" stroke="#6e1f14" stroke-width="2" fill="none"/>' +
+        '<path d="M228 70 C268 86 300 80 334 70 C372 82 414 78 462 66" stroke="#e9c27a" stroke-width=".8" fill="none" stroke-dasharray="1.5 7"/>';
+      var sleigh =
+        /* bagliore magico sotto la slitta */
+        '<ellipse cx="130" cy="150" rx="130" ry="14" fill="url(#xsGlow)" opacity=".8"/>' +
+        /* pattini */
+        '<path d="M60 124 C58 132 58 140 60 146 M110 124 V146 M170 124 C172 132 172 140 170 146" stroke="url(#xsGoldL)" stroke-width="4" fill="none"/>' +
+        '<path d="M6 146 L206 146 C232 146 248 132 250 114 C251 102 241 98 236 106 C233 111 238 116 242 113" stroke="url(#xsGoldL)" stroke-width="5" fill="none" stroke-linecap="round"/>' +
+        '<path d="M6 146 L206 146 C232 146 248 132 250 114" stroke="#fff6d8" stroke-width="1.2" fill="none" opacity=".7"/>' +
+        /* porte (dietro la sponda) legate col nastro */
+        door(40, 116, -4) + door(96, 124, 3) +
+        '<path d="M38 36 C80 32 118 32 148 38" stroke="#b8281c" stroke-width="5" fill="none"/>' +
+        '<path d="M38 36 C80 32 118 32 148 38" stroke="#e0574a" stroke-width="1.5" fill="none" opacity=".8"/>' +
+        '<g transform="translate(93 32) scale(1.3)"><path d="M0 0 C-10 -10 -18 -6 -14 2 C-10 6 -4 3 0 0 C4 3 10 6 14 2 C18 -6 10 -10 0 0Z" fill="#c0392b" stroke="#7a1d14" stroke-width=".8"/><path d="M0 0 L-6 12 M0 0 L6 12" stroke="#b8281c" stroke-width="3" stroke-linecap="round"/><circle r="2.6" fill="#9f2a1e"/></g>' +
+        /* Babbo Natale */
+        '<g>' +
+        '<path d="M150 82 C146 60 156 42 176 40 C196 40 206 56 204 82Z" fill="url(#xsCoat)"/>' +
+        '<path d="M174 42 C172 56 172 70 174 82" stroke="#fff" stroke-width="6" opacity=".95"/>' +
+        '<path d="M154 70 H202" stroke="#1d1b1a" stroke-width="6"/><rect x="170" y="66" width="9" height="8" rx="1" fill="none" stroke="url(#xsGoldL)" stroke-width="2"/>' +
+        /* braccio che tiene le redini */
+        '<path d="M196 52 C210 56 218 62 224 68" stroke="url(#xsCoat)" stroke-width="11" stroke-linecap="round" fill="none"/>' +
+        '<path d="M219 64 C223 66 226 69 226 71" stroke="#fff" stroke-width="6" stroke-linecap="round"/>' +
+        '<ellipse cx="229" cy="70" rx="5.5" ry="4.5" fill="#2a1d14"/>' +
+        /* testa */
+        '<circle cx="180" cy="24" r="13" fill="url(#xsSkin)"/>' +
+        '<ellipse cx="187" cy="27" rx="3.4" ry="2.6" fill="#e78b78" opacity=".8"/>' +
+        '<ellipse cx="189.5" cy="24" rx="3" ry="2.6" fill="#e59a80"/>' +
+        '<path d="M182 19 Q185 17.5 188 19" stroke="#3b2414" stroke-width="1.3" fill="none" stroke-linecap="round"/>' +
+        '<path d="M180 15.5 Q185 13 190 15.5" stroke="#f4f2ee" stroke-width="2.4" fill="none" stroke-linecap="round"/>' +
+        /* barba */
+        '<path d="M166 24 C164 40 170 54 182 58 C190 60 198 52 198 40 C198 32 196 28 194 26 C190 30 184 31 178 30 C172 30 168 28 166 24Z" fill="url(#xsFurW)"/>' +
+        '<path d="M172 36 C174 44 178 50 182 54 M180 34 C182 42 186 48 190 50 M188 32 C190 38 194 42 196 44" stroke="#cfcac2" stroke-width="1" fill="none" opacity=".8"/>' +
+        '<path d="M180 29 C184 31 190 31 194 28 C196 30 196 32 192 33 C188 34 184 33 180 31Z" fill="#fff"/>' +
+        /* cappello mosso dal vento */
+        '<g><animateTransform attributeName="transform" type="rotate" values="0 178 14;-5 178 14;2 178 14;0 178 14" dur="1.6s" repeatCount="indefinite"/>' +
+        '<path d="M166 16 C168 4 180 -2 194 4 C186 0 170 0 156 2 C146 4 138 10 134 18 C142 12 152 12 166 16Z" fill="url(#xsCoat)"/>' +
+        '<circle cx="133" cy="19" r="5.5" fill="url(#xsFurW)"/>' +
+        '</g>' +
+        '<rect x="163" y="10" width="34" height="9" rx="4.5" fill="url(#xsFurW)"/>' +
+        '</g>' +
+        /* cassa della slitta */
+        '<path d="M20 124 C10 104 8 72 22 54 C30 44 46 46 48 60 C50 72 58 82 82 82 L168 82 C190 82 200 72 206 58 C212 44 228 42 232 54 C234 62 226 68 220 63 C216 92 202 122 170 126 L42 126 C30 126 23 126 20 124Z" fill="url(#xsRed)"/>' +
+        '<path d="M22 54 C30 44 46 46 48 60 C50 72 58 82 82 82 L168 82 C190 82 200 72 206 58 C212 44 228 42 232 54 C234 62 226 68 220 63" stroke="url(#xsGoldL)" stroke-width="3.2" fill="none" stroke-linecap="round"/>' +
+        '<path d="M36 96 L196 96 C190 112 182 118 168 120 L46 120 C38 116 36 106 36 96Z" fill="none" stroke="url(#xsGoldL)" stroke-width="1.6" opacity=".9"/>' +
+        '<path d="M70 108 C80 98 92 98 98 106 C104 114 116 114 122 106 C128 98 140 98 150 108" stroke="url(#xsGoldL)" stroke-width="1.6" fill="none"/>' +
+        '<circle cx="110" cy="108" r="3" fill="url(#xsGold)"/><circle cx="60" cy="108" r="2" fill="url(#xsGold)"/><circle cx="160" cy="108" r="2" fill="url(#xsGold)"/>' +
+        '<path d="M24 70 C26 62 32 58 38 60" stroke="#ff9d8f" stroke-width="2" fill="none" opacity=".55" stroke-linecap="round"/>' +
+        '<path d="M60 86 L180 86" stroke="#ff9d8f" stroke-width="2" opacity=".35" stroke-linecap="round"/>';
+      var team =
+        deer(492, -14, .86, -0.30, true) + deer(352, -10, .86, -0.12, true) +   /* coppia lontana */
+        reinsFar +
+        deer(458, 14, 1, -0.22, false) + deer(318, 18, 1, -0.05, false) + /* coppia vicina */
+        reinsNear;
+      return '<svg viewBox="0 -62 625 224" aria-hidden="true">' + defs + team + sleigh + '</svg>';
+    }
+    
+    var svg = buildSleighSVG();
+    var css2 = '.xm-sleigh{position:fixed;left:0;top:clamp(120px,22vh,230px);width:clamp(360px,44vw,660px);z-index:57;pointer-events:none;will-change:transform;filter:drop-shadow(0 14px 14px rgba(13,21,36,.22))}' +
       '.xm-sleigh svg{display:block;width:100%;height:auto;overflow:visible}' +
-      '.xm-sleigh .xm-bob{animation:xmBob 1.1s ease-in-out infinite}' +
-      '.xm-leg path{stroke:#6e4524;stroke-width:3.6;stroke-linecap:round;fill:none}' +
-      '.xm-leg{transform-box:fill-box;transform-origin:50% 0;animation:xmGal .55s ease-in-out infinite alternate}' +
-      '.xm-leg.b{animation-direction:alternate-reverse}' +
-      '@keyframes xmGal{from{transform:rotate(-26deg)}to{transform:rotate(22deg)}}' +
-      '@keyframes xmBob{0%,100%{transform:translateY(0) rotate(-1.5deg)}50%{transform:translateY(-7px) rotate(1deg)}}' +
+      '.xm-sleigh .xm-bob{animation:xmBob 1.6s ease-in-out infinite}' +
+            '@keyframes xmBob{0%,100%{transform:translateY(0) rotate(-1.5deg)}50%{transform:translateY(-7px) rotate(1deg)}}' +
       '.xm-trail{position:fixed;z-index:56;pointer-events:none;width:8px;height:8px;margin:-4px 0 0 -4px;background:var(--c);-webkit-mask:' + STAR + ' center/contain no-repeat;mask:' + STAR + ' center/contain no-repeat}';
     var st2 = d.createElement('style'); st2.textContent = css2; d.head.appendChild(st2);
 
@@ -295,7 +378,7 @@
         }
         requestAnimationFrame(trail);
       })(0);
-      an.onfinish = function () { on = false; w.remove(); };
+      an.onfinish = function () { on = false; w.remove(); wait(EVERY); };
       try { sessionStorage.setItem(key, '1'); } catch (e) {}
     }
     /* aspetta che popup/finestre (newsletter, carrello, menu) siano chiusi e che la scheda sia visibile */
@@ -307,14 +390,15 @@
       for (var i = 0; i < m.length; i++) if (vis(m[i])) return true;
       return false;
     };
-    var go = function () {
-      var tries = 0, wasBusy = false;
+    var wait = function (ms) {
+      var wasBusy = false;
       setTimeout(function chk() {
-        if (busy()) { wasBusy = true; if (++tries < 240) setTimeout(chk, 1000); return; }
+        if (busy()) { wasBusy = true; setTimeout(chk, 1000); return; }
         if (wasBusy) { wasBusy = false; setTimeout(chk, 1400); return; }
         fly();
-      }, isHome ? 6500 : 3000);
+      }, ms);
     };
+    var go = function () { wait(isHome ? 6500 : 3000); };
     if (d.readyState === 'complete') go(); else addEventListener('load', go);
   })();
 
