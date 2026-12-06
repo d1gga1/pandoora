@@ -96,3 +96,6 @@ _hosting-aruba/
 
 # codice Supabase (solo in locale)
 _supabase/
+
+# materiale pagina Facebook (non pubblicare)
+_facebook/
