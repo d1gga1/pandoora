@@ -9,7 +9,7 @@
 <meta name="description" content="La fiche détaillée d'un aménagement réalisé par Pan.door.a : client, événement, surface, savoir-faire et galerie photo du projet.">
 <link rel="canonical" href="https://pandooragroup.it/fr/projet/">
 <meta name="robots" content="noindex,follow">
-<meta name="googlebot" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="googlebot" content="noindex,follow">
 <meta name="author" content="PAN.DOOR.A. S.r.l.">
 <meta name="publisher" content="PAN.DOOR.A. S.r.l.">
 <meta name="theme-color" content="#040A14">
@@ -352,6 +352,17 @@ const PROJECTS={
     stats:[["3", "versions d'un même modèle"], ["100%", "fabriquées chez nous"], ["1", "interlocuteur unique"]],
     images:[["2026/12/palissandro1.jpeg"], ["2026/12/palissandro2.jpeg"], ["2026/12/palissandro3.jpeg"], ["2026/12/palissandro4.jpeg"], ["2026/12/palissandro5.jpeg"], ["2026/12/palissandro6.jpeg"], ["2026/12/palissandro7.jpeg"], ["2026/12/palissandro8.jpeg"], ["2026/12/palissandro9.jpeg"], ["2026/12/palissandro10.jpeg"], ["2026/12/palissandro11.jpeg"]]
   },
+  casier:{
+    portrait:true,
+    title:["Portes palissandre blanc", "Casier (Trévise)"],
+    cat:"Portes intérieures sur mesure · Casier",
+    accent:"#b9a48a",
+    meta:[["Travaux", "Fabrication, transport et pose"], ["Produit", "Portes stratifiées"], ["Finition", "Palissandre blanc"], ["Lieu", "Casier (Trévise)"]],
+    head:"Portes intérieures stratifiées palissandre blanc, fabriquées dans notre usine et posées dans un logement de Casier, dans la province de Trévise.",
+    body:["Pour ce logement de <b>Casier, dans la province de Trévise</b>, nous avons fabriqué et posé des portes intérieures en <b>stratifié palissandre blanc</b> : un bois clair au veinage horizontal qui illumine le couloir et s'accorde au sol en terre cuite, au parquet des chambres et aux murs blancs.", "Ce sont des <b>portes pleines et lisses</b>, identiques pour toutes les pièces donnant sur le couloir : le veinage horizontal se répète d'un vantail à l'autre et relie des pièces aux sols différents.", "Huisserie et chambranles sont dans la <b>même finition que le vantail</b>. Les <b>charnières invisibles</b> disparaissent une fois la porte fermée ; poignées et rosaces rondes sont satinées.", "De la fabrication sur mesure au transport et à la pose sur chantier, nous avons tout géré en interne, avec un interlocuteur unique pour le client."],
+    stats:[["1", "finition pour tout le logement"], ["100%", "fabriquées chez nous"], ["1", "interlocuteur unique"]],
+    images:[["2026/12/casier1.jpeg"], ["2026/12/casier2.jpeg"], ["2026/12/casier3.jpeg"], ["2026/12/casier4.jpeg"], ["2026/12/casier5.jpeg"]]
+  },
   cordenons:{
     portrait:true,
     title:["Portes blanches", "Cordenons (PN)"],
@@ -421,7 +432,7 @@ const PROJECTS={
     images:[["2026/05/america.jpeg"],["2026/05/america2.jpeg"],["2026/05/america3.jpeg"],["2026/05/america4.jpeg"],["2026/05/america5.jpeg"],["2026/05/america6.jpeg"]]
   }
 };
-const ORDER=["bugne","palissandro","cordenons","febalcasa","airways","technogym","romani"];
+const ORDER=["bugne","palissandro","casier","cordenons","febalcasa","airways","technogym","romani"];
 
 function getSlug(){
   const q=new URLSearchParams(location.search).get('p');

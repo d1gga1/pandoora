@@ -1405,3 +1405,40 @@ fieldset.s-opt[disabled] .s-chips,fieldset.s-opt[disabled] .s-dims{opacity:.45;p
 .sp-lot{margin:8px 0 0;font-size:14px;line-height:1.45}.sp-lot.whole b{color:#9a5b00}
 .sp-lots td b{font-variant-numeric:tabular-nums;white-space:nowrap}
 /* /partite */
+
+/* ---------- 07/12/2026: avviso muro oltre 200 mm + lavori dal vero ---------- */
+.s-warn.up{background:#fdf0ee;border-left:4px solid var(--red);padding:12px 14px;font-size:14px;line-height:1.5}
+.s-warn.up b{color:var(--red)}
+.s-check.lock{cursor:default;border-color:var(--red)}
+.s-check.lock input{opacity:1}
+.pdp-realchip{display:flex;align-items:center;gap:14px;width:100%;margin:0 0 14px;padding:10px 14px;border:1.5px solid var(--line);border-radius:14px;background:#fff;color:var(--ink);font:800 14.5px/1.35 var(--body);text-decoration:none;transition:border-color .2s}
+.pdp-realchip:hover{border-color:var(--ink)}
+.pdp-realchip span:first-child{display:flex;flex:none}
+.pdp-realchip img{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid #fff;margin-inline-start:-12px}
+.pdp-realchip img:first-child{margin-inline-start:0}
+.pdp-realchip i{margin-inline-start:auto;font-style:normal;color:var(--red)}
+.pdp-thumbs .pdp-realth img{object-fit:cover}
+.pdp-real{padding-block:20px 48px}
+.pdp-real-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:22px}
+.pdp-real-c{display:block;border-radius:var(--r-md);overflow:hidden;background:var(--soft);color:var(--ink);text-decoration:none;max-width:560px}
+.pdp-real-ph{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:4px;aspect-ratio:9/8;overflow:hidden}
+.pdp-real-ph img{width:100%;height:100%;min-height:0;object-fit:cover;transition:transform .6s var(--out)}
+.pdp-real-ph span{overflow:hidden;min-height:0}
+.pdp-real-ph span:first-child{grid-row:1/3}
+.pdp-real-c:hover .pdp-real-ph span:first-child img{transform:scale(1.04)}
+.pdp-real-tx{padding:18px 20px 20px}
+.pdp-real-tx small{display:block;font:800 12.5px var(--body);color:var(--mute)}
+.pdp-real-tx b{display:block;font:800 18px/1.3 var(--body);margin:4px 0 10px}
+.pdp-real-tx em{font:800 14px var(--body);color:var(--red)}
+
+/* ---------- 07/12/2026: avviso -5% piccolo, non copre la pagina ---------- */
+.s-nl-tz{position:fixed;left:18px;bottom:18px;z-index:60;width:min(340px,calc(100vw - 36px));display:flex;align-items:flex-start;gap:14px;padding:16px 46px 16px 16px;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:18px;box-shadow:0 14px 40px rgba(13,21,36,.16);transform:translateY(24px);opacity:0;transition:transform .35s var(--out),opacity .35s}
+.s-nl-tz.on{transform:none;opacity:1}
+.tz-p{flex:none;background:var(--red);color:#fff;font:800 17px/1 var(--body);border-radius:12px;padding:12px 10px}
+.s-nl-tz strong{display:block;font:800 14.5px/1.3 var(--body)}
+.tz-go{border:0;background:none;padding:8px 0 4px;font:800 14px var(--body);color:var(--red);text-decoration:underline;text-underline-offset:3px;text-align:start;cursor:pointer}
+.tz-x{position:absolute;top:2px;right:2px;width:44px;height:44px;border:0;background:none;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--mute)}
+.tz-x svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2}
+body:has(.pdp-bar.on:not(.off)) .s-nl-tz{bottom:96px}
+@media (max-width:640px){.s-nl-tz{left:12px;bottom:12px;width:calc(100vw - 100px);padding:12px 42px 10px 12px;gap:10px}.tz-p{font-size:15px;padding:10px 8px}.s-nl-tz strong{font-size:13.5px}body:has(.pdp-bar.on:not(.off)) .s-nl-tz{bottom:104px}}
+.pd-cta-in .s-nl-tz{opacity:0!important;pointer-events:none!important}

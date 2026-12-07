@@ -16,6 +16,7 @@
     {h:'/pannelli-tamburati/', t:'Pannelli Tamburati', s:'Allestimenti fieristici'},
     {h:'/listino-pannelli-tamburati/', t:'Schede Tecniche',   s:'Specifiche e materiali'},
     {h:'/porte/',              t:'Porte',             s:'26 modelli'},
+    {h:'/i-nostri-lavori/',    t:'I nostri lavori',   s:'Mappa e foto dei montaggi'},
     {h:'/pavimentazioni/',     t:'Pavimentazioni',    s:'Parquet in rovere'},
     {h:'/componenti-per-mobili/',         t:'Componenti',        s:'Pedane e accessori'},
     {h:'/verniciatura/',       t:'Verniciatura',      s:'Laccatura e lucidatura'}

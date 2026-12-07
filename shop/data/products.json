@@ -84,9 +84,6 @@
       "laminata": 30,
       "laccata": 50,
       "pantografata": 50
-     },
-     "addOpen": {
-      "filo-muro": 30
      }
     }
    ],
@@ -118,7 +115,7 @@
     "wallMin": 90,
     "wallMax": 450,
     "stdWall": 110,
-    "stipitiOver": 140
+    "stipitiOver": 200
    },
    "ivaNote": "IVA esclusa · trasporto e montaggio esclusi",
    "services": [
@@ -171,7 +168,7 @@
     }
    ],
    "_servizi": "Listino 16/11/2026: prezzo base senza trasporto e montaggio (laminata 245, laccata/pantografata 445, filo muro grezzo 445, filo muro laccato 645). Solo Veneto e FVG: trasporto e montaggio +150 (395 / 595), oppure solo consegna compresa. Altre regioni ed estero: spedizione a preventivo. Ritiro in sede gratuito.",
-   "_listino": "Listino 10/11/2026: battente e scorrevole interno muro = prezzo linea; scorrevole esterno muro e sistema Magic +200; filo muro grezzo = laminata +200, filo muro laccato = laminata +400 (= laccata +200); a libro +180; vetro +150; allargamento muri >200 mm +30 laminata/filo muro, +50 laccata. Senza montaggio e trasporto: -150. Variante economica battente laminata bianca 95 € senza montaggio e trasporto. Aggiornamento 16/11/2026: rototraslante +190; porte alte +35% (anta 2150–2500 mm) e +60% (oltre 2500 mm).",
+   "_listino": "Listino 10/11/2026: battente e scorrevole interno muro = prezzo linea; scorrevole esterno muro e sistema Magic +200; filo muro grezzo = laminata +200, filo muro laccato = laminata +400 (= laccata +200); a libro +180; vetro +150; allargamento muri >200 mm +30 laminata e filo muro grezza, +50 laccata (anche filo muro laccata). Senza montaggio e trasporto: -150. Variante economica battente laminata bianca 95 € senza montaggio e trasporto. Aggiornamento 16/11/2026: rototraslante +190; porte alte +35% (anta 2150–2500 mm) e +60% (oltre 2500 mm).",
    "altezze": [
     {
      "from": 2150,

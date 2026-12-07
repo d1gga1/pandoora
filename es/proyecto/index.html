@@ -9,7 +9,7 @@
 <meta name="description" content="La ficha detallada de un montaje realizado por Pan.door.a: cliente, evento, superficie, oficio y galería fotográfica del proyecto.">
 <link rel="canonical" href="https://pandooragroup.it/es/proyecto/">
 <meta name="robots" content="noindex,follow">
-<meta name="googlebot" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="googlebot" content="noindex,follow">
 <meta name="author" content="PAN.DOOR.A. S.r.l.">
 <meta name="publisher" content="PAN.DOOR.A. S.r.l.">
 <meta name="theme-color" content="#040A14">
@@ -351,6 +351,17 @@ const PROJECTS={
     stats:[["3", "versiones de un modelo"], ["100%", "fabricadas en casa"], ["1", "único interlocutor"]],
     images:[["2026/12/palissandro1.jpeg"], ["2026/12/palissandro2.jpeg"], ["2026/12/palissandro3.jpeg"], ["2026/12/palissandro4.jpeg"], ["2026/12/palissandro5.jpeg"], ["2026/12/palissandro6.jpeg"], ["2026/12/palissandro7.jpeg"], ["2026/12/palissandro8.jpeg"], ["2026/12/palissandro9.jpeg"], ["2026/12/palissandro10.jpeg"], ["2026/12/palissandro11.jpeg"]]
   },
+  casier:{
+    portrait:true,
+    title:["Puertas palisandro blanco", "Casier (Treviso)"],
+    cat:"Puertas de interior a medida · Casier",
+    accent:"#b9a48a",
+    meta:[["Trabajo", "Fabricación, transporte e instalación"], ["Producto", "Puertas laminadas"], ["Acabado", "Palisandro blanco"], ["Lugar", "Casier (Treviso)"]],
+    head:"Puertas de interior laminadas en palisandro blanco, fabricadas en nuestra fábrica e instaladas en una vivienda de Casier, en la provincia de Treviso.",
+    body:["Para esta vivienda de <b>Casier, en la provincia de Treviso</b>, fabricamos e instalamos puertas de interior en <b>laminado palisandro blanco</b>: una madera clara de veta horizontal que da luz al pasillo y combina con el suelo de barro cocido, la madera de los dormitorios y las paredes blancas.", "Son <b>puertas ciegas y lisas</b>, iguales para todas las estancias que dan al pasillo: la veta horizontal se repite de una hoja a otra y une habitaciones con suelos distintos.", "Marco y tapajuntas tienen el <b>mismo acabado que la hoja</b>. Las <b>bisagras ocultas</b> desaparecen con la puerta cerrada; manillas y bocallaves redondas son satinadas.", "Desde la fabricación a medida y el transporte hasta la instalación en obra lo gestionamos todo internamente, con un único interlocutor para el cliente."],
+    stats:[["1", "acabado para toda la casa"], ["100%", "fabricadas en casa"], ["1", "único interlocutor"]],
+    images:[["2026/12/casier1.jpeg"], ["2026/12/casier2.jpeg"], ["2026/12/casier3.jpeg"], ["2026/12/casier4.jpeg"], ["2026/12/casier5.jpeg"]]
+  },
   cordenons:{
     portrait:true,
     title:["Puertas blancas", "Cordenons (PN)"],
@@ -420,7 +431,7 @@ const PROJECTS={
     images:[["2026/05/america.jpeg"],["2026/05/america2.jpeg"],["2026/05/america3.jpeg"],["2026/05/america4.jpeg"],["2026/05/america5.jpeg"],["2026/05/america6.jpeg"]]
   }
 };
-const ORDER=["bugne","palissandro","cordenons","febalcasa","airways","technogym","romani"];
+const ORDER=["bugne","palissandro","casier","cordenons","febalcasa","airways","technogym","romani"];
 
 function getSlug(){
   const q=new URLSearchParams(location.search).get('p');

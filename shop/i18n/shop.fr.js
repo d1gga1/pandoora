@@ -126,11 +126,12 @@ var PDI=(function(){
   function fmGrezza(c){var o=opening(c.open);return !!(o&&o.grezza&&c.fmFin==='grezza')}
   function hSur(c){var A=PR.door.altezze||[],h=doorGeom(c).lh;if(!(h>0))return null;for(var i=0;i<A.length;i++){var r=A[i];if(h>=r.from&&(r.to==null||h<=r.to))return{perc:r.perc,h:h}}return null}
   function doorQuote(p,c){
+    wallFix(c);
     var D=PR.door, op=opening(c.open)||D.openings[0], lines=[], gz=fmGrezza(c), base=gz?D.lines[op.grezza.line]:D.lines[p.line];
     var b=Math.max(base,op.min||0)+(op.add||0);
     lines.push([gz?op.grezza.label:p.lineLabel+' · '+op.label,b]);
     var hs=hSur(c);if(hs)lines.push(['Porte haute : vantail H '+hs.h+' mm (+'+hs.perc+'%)',Math.round(b*hs.perc/100)]);
-    D.extras.forEach(function(x){if(c.ex&&c.ex[x.id]&&extraOk(x,c))lines.push([x.label,xadd(x,p.line,c.open)])});
+    D.extras.forEach(function(x){if(c.ex&&c.ex[x.id]&&extraOk(x,c))lines.push([x.label,xadd(x,gz?'laminata':p.line,c.open)])});
     if(c.size==='custom'){var fm=D.fuoriMisura,add=(fm.add||0)+Math.round(b*(fm.perc||0)/100);lines.push([fm.label+' '+c.vw+'×'+c.vh+' mm, mur '+c.wall+(add?'':' · sans supplément'),add])}
     var sv=service(c.serv);if(sv)lines.push([sv.line||sv.label,sv.add||0,sv.add?'':(sv.tag||'compreso')]);else lines.push(['Livraison et pose',0,'esclusi']);
     var tot=lines.reduce(function(a,l){return a+l[1]},0);
@@ -152,6 +153,8 @@ var PDI=(function(){
     var box=$('#o-serv',fs);box.innerHTML=c.reg?ok.map(function(x){return '<button type="button" class="s-chip s-serv-c'+(x.badge?' hot':'')+'" data-v="'+x.id+'" aria-pressed="'+(x.id===c.serv)+'">'+(x.badge?'<span class="sv-b">'+esc(x.badge)+'</span>':'')+'<span class="sv-t">'+esc(x.label)+'</span><span class="sv-s">'+esc(x.sub)+'</span><em>'+(x.add?'+'+eur.format(x.add):esc(x.tag||'compreso'))+'</em></button>'}).join(''):'';
     var n=$('#o-serv-n',fs),sv=service(c.serv);n.textContent=sv?sv.note:'Prix sans livraison ni pose. Choisissez la région pour voir les options de livraison.'}
   function servBind(sc,c,upd){var fs=sc.querySelector('.s-serv');if(!fs)return;fs.onclick=function(e){var b=e.target.closest&&e.target.closest('.s-chip');if(!b)return;if(b.dataset.reg){c.reg=b.dataset.reg;c.serv='';}else if(b.dataset.v)c.serv=b.dataset.v;upd()}}
+  /* muro oltre tech.stipitiOver (200 mm): allargamento stipiti obbligatorio, aggiunto e tolto da solo */
+  function wallFix(c){if(!c.ex)c.ex={};var on=c.wall>PR.door.tech.stipitiOver;if(on&&!c.ex.stipiti){c.ex.stipiti=true;c.stAuto=1}else if(!on&&c.stAuto){delete c.ex.stipiti;delete c.stAuto}return on}
   function extraOk(x,c){return !x.onlyFor||x.onlyFor.indexOf(c.open)>=0}
   function furnQuote(p,c){
     var F=PR.furniture, lines=[], s;
@@ -849,14 +852,16 @@ var PDI=(function(){
       var fmb=$('#o-fm',sc);if(fmb){fmb.hidden=c.open!=='filo-muro';if(!c.fmFin)c.fmFin='laccata';sel('o-fmfin',c.fmFin)}
       var rlp=$('#o-ral',sc);if(rlp)rlp.hidden=fmGrezza(c);
       var op=opening(c.open);$('#o-open-n',sc).textContent=op.note+(op.min>D.lines[p.line]?' · à partir de '+eur.format(op.min):'');
-      $$('.s-check',sc).forEach(function(l){var x=D.extras.find(function(e){return e.id===l.dataset.x}),ok=extraOk(x,c);l.classList.toggle('off',!ok);l.setAttribute('aria-disabled',String(!ok));var i2=l.querySelector('input');i2.disabled=!ok;i2.checked=!!(c.ex[x.id]&&ok)});
+      var over=wallFix(c);
+      $$('.s-check',sc).forEach(function(l){var x=D.extras.find(function(e){return e.id===l.dataset.x}),ok=extraOk(x,c);l.classList.toggle('off',!ok);l.setAttribute('aria-disabled',String(!ok));var i2=l.querySelector('input');var lk=over&&x.id==='stipiti';i2.disabled=!ok||lk;i2.checked=!!(c.ex[x.id]&&ok);l.classList.toggle('lock',lk);var em=l.querySelector('em');if(em)em.textContent='+'+eur.format(xadd(x,fmGrezza(c)?'laminata':p.line,c.open))});
       var cu=c.size==='custom';$('#o-cust',sc).hidden=!cu;$('#o-wall-std',sc).hidden=cu;
       if(!cu){c.w=+c.size;stdVano(c)}
       ['vw','vh','wall'].forEach(function(k){var i=$('#o-'+k,sc);if(i&&document.activeElement!==i)i.value=c[k]});var w2=$('#o-wall2',sc);if(document.activeElement!==w2)w2.value=c.wall;
       var g=doorGeom(c);
       var hn=$('#o-hnote',sc);if(hn){var hs0=hSur(c);hn.innerHTML=hs0?'Vantail haut '+g.lh+' mm: <b>+'+hs0.perc+'%</b> sur le prix de la porte (de 2150 à 2500 mm +35%, au-delà de 2500 mm +60%).':'Porte '+g.lh+' mm de haut : <b>sans supplément</b>. Jusqu\'à 2150 mm de vantail, le hors standard coûte le même prix que le standard.'}
       var wn=$('#o-wall-n',sc);
-      if(c.wall>T.stipitiOver&&!c.ex.stipiti&&c.open==='battente'){wn.hidden=false;wn.innerHTML='Mur de '+c.wall+' mm : il faut une extension de '+g.ext+' mm sur l\'huisserie. Nous vous conseillons l\'<button type="button" id="o-addst">élargissement d\'huisserie</button>.';$('#o-addst',sc).onclick=function(){c.ex.stipiti=true;upd()}}
+      var stx=D.extras.find(function(x){return x.id==='stipiti'});wn.classList.toggle('up',over);
+      if(over&&stx){wn.hidden=false;wn.setAttribute('role','status');var wt=esc('Le prix augmente de %p car votre mur fait %w mm d\'épaisseur : au-delà de 200 mm (20 cm), l\'élargissement d\'huisserie est nécessaire, nous l\'avons déjà sélectionné pour vous.').replace('%p','<b>'+eur.format(xadd(stx,fmGrezza(c)?'laminata':p.line,c.open))+'</b>').replace('%w','<b>'+c.wall+'</b>');if(wn.innerHTML!==wt)wn.innerHTML=wt}
       else if(c.wall<T.jamb&&c.open==='battente'){wn.hidden=false;wn.textContent='Mur plus fin que l\'huisserie de '+T.jamb+' mm : l\'huisserie dépasse de '+(T.jamb-c.wall)+' mm, les chambranles couvrent le jeu. Nous le vérifions lors du relevé.'}
       else wn.hidden=true;
       $('#s-calc',sc).innerHTML='<b>Ce que nous fabriquons pour cette ouverture'+(c.open==='battente'?'':' <small style="font-weight:600;opacity:.7">(indicatif)</small>')+'</b><dl><dt>Porte</dt><dd>'+g.lw+' × '+g.lh+' mm</dd>'+(c.open==='filo-muro'?'':'<dt>Huisserie extérieure</dt><dd>'+g.fw+' × '+g.fh+' mm</dd><dt>Encombrement chambranles</dt><dd>'+g.ow+' × '+g.oh+' mm</dd>')+'<dt>Passage libre</dt><dd>'+g.lp+' mm</dd>'+(c.open==='battente'?'<dt>Huisserie + extension</dt><dd>'+g.jamb+(g.ext?' + '+g.ext:'')+' = '+c.wall+' mm</dd>':'')+'</dl><button type="button" class="s-link" id="s-calc-draw">Voir le plan coté</button>';
@@ -1251,7 +1256,7 @@ var PDI=(function(){
   }
   function pdpRecent(id){
     var r=(store('pdRecent')||[]).filter(function(x){return x!==id});r.unshift(id);store('pdRecent',r.slice(0,12));
-    var box=$('#pdp-recent');if(!box)return;var list=r.slice(1).map(byId).filter(Boolean).slice(0,4);
+    var box=$('#pdp-recent');if(!box)return;var list=r.slice(1).map(byId).filter(function(q){return q&&(q.type==='door'||(byId(id)||{}).type!=='door')}).slice(0,4);
     if(!list.length){box.closest('section').hidden=true;return}
     box.innerHTML=list.map(function(q){return card(q)}).join('');box.closest('section').hidden=false;bindCards(box);
   }
@@ -1494,6 +1499,17 @@ var PDI=(function(){
     var pill=$('.s-nl-pill');if(pill)pill.classList.remove('on');
   }
   function nlClose(){if(!NLB)return;NLB.classList.remove('show');document.documentElement.style.overflow='';window.PDM&&window.PDM.start();setTimeout(function(){NLB.classList.remove('open')},RM?0:400);nlPill()}
+  /* 07/12/2026: avviso piccolo in basso al posto del popup a tutto schermo; il modulo si apre solo se lo tocca il cliente */
+  function nlTeaser(){
+    var m=nlBuild(),h=$('#s-nl-t',m),b=$('form .s-btn',m),n=$('.s-nl-no',m),N=OF().newsletter||{};if(!N.perc)return;
+    store('pdNlSeen',Date.now());try{sessionStorage.setItem('pdNlS','1')}catch(e){}
+    var t=document.createElement('aside');t.className='s-nl-tz';t.setAttribute('aria-label',h?h.textContent:'');
+    t.innerHTML='<b class="tz-p">−'+N.perc+'%</b><div><strong>'+esc(h?h.textContent:'')+'</strong><button type="button" class="tz-go">'+esc(b?b.textContent:'')+'</button></div><button type="button" class="tz-x" aria-label="'+esc(n?n.textContent:'')+'">'+IC.x+'</button>';
+    document.body.appendChild(t);
+    function off(){t.classList.remove('on');setTimeout(function(){t.remove()},350)}
+    $('.tz-go',t).onclick=function(){off();nlOpen('teaser')};$('.tz-x',t).onclick=function(){off();nlPill()};
+    requestAnimationFrame(function(){requestAnimationFrame(function(){t.classList.add('on')})});
+  }
   function nlPill(){
     if(nlDone()||document.body.dataset.page==='nl-thanks')return;var N=OF().newsletter||{};if(!N.perc)return;
     var p=$('.s-nl-pill');if(!p){p=document.createElement('button');p.type='button';p.className='s-nl-pill';p.innerHTML='<b>−'+N.perc+'%</b><span>avec la newsletter</span>';p.onclick=function(){nlOpen('pill')};document.body.appendChild(p)}
@@ -1508,8 +1524,8 @@ var PDI=(function(){
     try{if(localStorage.getItem('pdAccT')||sessionStorage.getItem('pdAccT')||localStorage.getItem('pdHaAcc'))return}catch(e){} /* ha un account: è già registrato, niente popup automatico */
     var seen=+store('pdNlSeen')||0,ss=false;try{ss=!!sessionStorage.getItem('pdNlS')}catch(e){}
     if(ss){nlPill();return} /* compare a ogni nuova visita (una volta per visita), non più ogni 3 giorni */
-    var fired=false;function fire(){if(fired||nlDone())return;if(document.querySelector('[aria-label="Cookie"]')||document.body.classList.contains('s-cart-open')||document.querySelector('.s-pm.open,#s-toast.show')||/^(INPUT|SELECT|TEXTAREA)$/.test((document.activeElement||{}).tagName||'')||document.getElementById('s-sheet')&&document.getElementById('s-sheet').classList.contains('open')){setTimeout(fire,4000);return}fired=true;nlOpen('auto')}
-    setTimeout(fire,5000);
+    var fired=false;function fire(){if(fired||nlDone())return;if(document.querySelector('[aria-label="Cookie"]')||document.body.classList.contains('s-cart-open')||document.querySelector('.s-pm.open,#s-toast.show')||/^(INPUT|SELECT|TEXTAREA)$/.test((document.activeElement||{}).tagName||'')||document.getElementById('s-sheet')&&document.getElementById('s-sheet').classList.contains('open')){setTimeout(fire,4000);return}fired=true;nlTeaser()}
+    setTimeout(fire,15000);
     addEventListener('scroll',function sc(){if(scrollY>(document.documentElement.scrollHeight-innerHeight)*.45){removeEventListener('scroll',sc);setTimeout(fire,600)}},{passive:true});
     if(FINE)document.addEventListener('mouseout',function(e){if(!e.relatedTarget&&e.clientY<8)fire()});
   }
@@ -1560,3 +1576,6 @@ scan();[800,2000,4500].forEach(function(t){setTimeout(scan,t)});})();
 
 /* 03/12/2026 (dati private_area): sui campi misura (input number) la rotella del mouse cambiava le misure di 1 mm mentre si scorreva la pagina (es. 825→854 mm). Ora la rotella scorre solo la pagina. */
 (function(){document.addEventListener('wheel',function(e){var a=document.activeElement;if(a&&a.tagName==='INPUT'&&a.type==='number'&&(e.target===a||a.contains(e.target)))a.blur()},{passive:true})})();
+
+/* 07/12/2026: lavori realizzati (foto dal vero) nelle schede porta: dati in /shop/data/lavori.json */
+(function(){function go(){if(!document.querySelector('main.pdp'))return;var s=document.createElement('script');s.src='/shop/lavori.js?v=1';s.defer=true;document.body.appendChild(s)}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go()})();

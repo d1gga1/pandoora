@@ -58,6 +58,9 @@
     + '.pdsc-code button{border:1.5px solid #0d1524;background:#fff;border-radius:100px;padding:8px 14px;font:800 13px sans-serif;cursor:pointer}'
     + '.pdsc-pill{position:fixed;left:16px;bottom:16px;z-index:2147482000;display:flex;align-items:center;gap:8px;border:0;border-radius:100px;padding:8px 16px 8px 8px;background:#0d1524;color:#fff;font:700 13px sans-serif;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.25)}'
     + '.pdsc-pill b{background:#c8352b;border-radius:100px;padding:6px 10px}'
+    + '.pdsc-tz{position:fixed;left:16px;bottom:16px;z-index:2147482000;box-sizing:border-box;width:min(340px,calc(100vw - 32px));display:flex;align-items:flex-start;gap:14px;padding:16px 46px 16px 16px;background:#fff;color:#0d1524;border:1px solid #e4e0d8;border-radius:18px;box-shadow:0 14px 40px rgba(13,21,36,.16);font-family:Manrope,system-ui,sans-serif;transform:translateY(24px);opacity:0;transition:transform .35s,opacity .35s}.pdsc-tz.on{transform:none;opacity:1}'
+    + '.pdsc-tz>b{flex:none;background:#c8352b;color:#fff;font:800 17px/1 Manrope,sans-serif;border-radius:12px;padding:12px 10px}.pdsc-tz strong{display:block;font:800 14.5px/1.3 Manrope,sans-serif}.pdsc-tz .go{border:0;background:none;padding:8px 0 4px;font:800 14px Manrope,sans-serif;color:#c8352b;text-decoration:underline;text-underline-offset:3px;cursor:pointer}.pdsc-tz .x{position:absolute;top:2px;right:2px;width:44px;height:44px;border:0;background:none;font:400 24px/1 sans-serif;color:#6b7380;cursor:pointer}'
+    + '@media(max-width:640px){.pdsc-tz{left:12px;bottom:74px;width:calc(100vw - 100px);padding:12px 42px 10px 12px;gap:10px}.pdsc-tz>b{font-size:15px;padding:10px 8px}.pdsc-tz strong{font-size:13.5px}}'
     + '@media(max-width:720px){.pdsc-box{grid-template-columns:1fr;top:auto;bottom:0;left:0;width:100%;max-height:92%;border-radius:22px 22px 0 0;transform:translateY(30px)}.pdsc.show .pdsc-box{transform:none}'
     + '.pdsc-vis{padding:22px 20px;gap:10px}.pdsc-vis ul{display:none}.pdsc-vis b.big{font-size:64px}.pdsc-f{padding:20px 18px 18px}}';
 
@@ -157,6 +160,15 @@
     p.style.display = '';
   }
 
+  /* 07/12/2026: avviso piccolo in basso a sinistra, la pagina resta leggibile; il modulo si apre solo se lo tocca il visitatore */
+  function teaser() {
+    build(); var t = document.createElement('aside'); t.className = 'pdsc-tz'; t.setAttribute('aria-label', 'Sconto newsletter');
+    t.innerHTML = '<b>\u2212' + N.perc + '%</b><div><strong>' + esc(testi().h) + '</strong><button type="button" class="go">Ricevi il codice</button></div><button type="button" class="x" aria-label="Chiudi">\u00d7</button>';
+    document.body.appendChild(t);
+    function off() { t.classList.remove('on'); setTimeout(function () { t.remove(); }, 350); }
+    t.querySelector('.go').onclick = function () { off(); open(); }; t.querySelector('.x').onclick = function () { off(); pill(); };
+    requestAnimationFrame(function () { requestAnimationFrame(function () { t.classList.add('on'); }); });
+  }
   function fire() {
     if (fired || registrato()) return;
     if (document.querySelector('[aria-label="Cookie"]')) { setTimeout(fire, 4000); return; }   // prima la scelta sui cookie, poi il popup
@@ -164,10 +176,10 @@
     try { SS.setItem('pdNlSite', '1'); } catch (e) {}
     fetch('/shop/data/products.json').then(function (r) { return r.json(); }).then(function (P) {
       var c = P && ((P.pricing && P.pricing.offers) || P.offers || {}).newsletter; if (c) { for (var k in c) if (c[k] !== '' && c[k] != null) N[k] = c[k]; }
-    }).catch(function () {}).then(function () { if (N.perc) open(); });
+    }).catch(function () {}).then(function () { if (N.perc) teaser(); });
   }
   function start() {
-    setTimeout(fire, 5000);
+    setTimeout(fire, 15000);
     addEventListener('scroll', function sc() { if (scrollY > (document.documentElement.scrollHeight - innerHeight) * .45) { removeEventListener('scroll', sc); setTimeout(fire, 600); } }, { passive: true });
     if (matchMedia('(hover:hover) and (pointer:fine)').matches) document.addEventListener('mouseout', function (e) { if (!e.relatedTarget && e.clientY < 8) fire(); });
   }
