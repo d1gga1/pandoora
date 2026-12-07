@@ -70,7 +70,7 @@
       + '<span class="pdshop-ar" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>'
       + '</span>'
       + '<span class="pdshop-new" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1l2.8 8.2L23 12l-8.2 2.8L12 23l-2.8-8.2L1 12l8.2-2.8z"/></svg>NEW</span>';
-    var bar = document.querySelector('header.topbar, .topbar');
+    var bar = document.querySelector('header.topbar, .topbar, header.hh');
     if(bar){
       /* figlio diretto della barra: prima del blocco che contiene il pulsante preventivo, o prima del menu */
       var ref = bar.querySelector('.nav-cta') || bar.querySelector('.burger');
