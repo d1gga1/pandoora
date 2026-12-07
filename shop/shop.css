@@ -548,8 +548,8 @@ html.pd-intro,html.pd-intro body{overflow:hidden}
 .si-bar i{display:block;height:100%;background:var(--oak);transform:scaleX(0);transform-origin:0 50%}
 .si-c small{font-size:13px;letter-spacing:.3px;opacity:.6}
 /* passaggio tra pagine */
-.s-wipe{position:fixed;inset:0;z-index:999;background:var(--ink);transform:scaleY(0);transform-origin:50% 100%;pointer-events:none;display:flex;align-items:center;justify-content:center}
-.s-wipe img{height:32px;width:auto;filter:brightness(0) invert(1)}
+.s-wipe{position:fixed;inset:0;z-index:999;background:#fff;transform:scaleY(0);transform-origin:50% 100%;pointer-events:none;display:flex;align-items:center;justify-content:center}
+.s-wipe img{width:min(78vw,520px);height:auto;max-height:70vh}
 .s-wipe span{opacity:0}
 html.pd-wipe .s-wipe{transform:none}
 html.pd-wipe .s-wipe span{opacity:1}
