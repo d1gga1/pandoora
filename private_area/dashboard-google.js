@@ -18,10 +18,10 @@
       '<h3>Indicizzazione su Google · <span id="gg-dom"></span></h3>' +
       '<p class="muted small" style="margin:6px 0 14px">Controlla le pagine della sitemap con Search Console e vi dice quali <b>non</b> sono ancora su Google. ' +
       'Google non permette di chiedere l\'indicizzazione via API: per quelle pagine usate "Apri in Search Console" → <i>Richiedi indicizzazione</i>. ' +
-      'Il sito ha circa 20.000 pagine in 28 lingue e Google fa circa 2.000 controlli al giorno: scegliete la lingua da controllare (di solito prima l\'italiano).</p>' +
+      'Google fa circa 2.000 controlli al giorno: con "Tutte le lingue" si parte dalle pagine mai controllate, italiano per primo; se il limite finisce, si riprende il giorno dopo.</p>' +
       '<div id="gg-kpi" class="mini-kpi" style="grid-template-columns:repeat(5,1fr);margin-bottom:14px"></div>' +
       '<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">' +
-        '<label class="small">Lingua <select id="gg-lg" style="' + inp + '"><option value="it">Italiano</option><option value="">Tutte le lingue</option>' +
+        '<label class="small">Lingua <select id="gg-lg" style="' + inp + '"><option value="">Tutte le lingue</option><option value="it">Italiano</option>' +
           'en de fr es pt nl pl cs sk sl hr sr sq ro hu bg el tr ar zh sv da no fi et lt lv'.split(' ').map(function (l) { return '<option value="' + l + '">' + l.toUpperCase() + '</option>'; }).join('') + '</select></label>' +
         '<button id="gg-tutto" class="btn">Controlla le pagine</button>' +
         '<button id="gg-stop" class="ghost" hidden>Ferma</button>' +
@@ -70,13 +70,18 @@
   function carica() {
     return api('google_stato').then(function (r) { if (!r.ok) throw new Error(r.errore); msg(''); mostra(r); }).catch(function (e) { if (e.message !== 'accesso') msg(e.message, true); });
   }
+  function finito(fatti, r) {
+    var s = $('#gg-lg'), t = fatti ? 'Fatto: ' + fatti + ' pagine controllate.' : 'Niente da controllare: le pagine sono già state controllate di recente.';
+    if (!s.value || !r.mai) return t;
+    return (fatti ? t + ' ' : '') + 'Le pagine in "' + s.options[s.selectedIndex].text + '" sono tutte controllate. Nelle altre lingue ne restano ' + NF.format(r.mai) + ' mai controllate: scegliete "Tutte le lingue" e ripremete "Controlla le pagine".';
+  }
   function giro(fatti) {
     if (ferma) { fine('Fermato: ' + fatti + ' pagine controllate.'); return; }
     api('google_controlla', { quanti: 30, lingua: $('#gg-lg').value }).then(function (r) {
       if (!r.ok) throw new Error(r.errore);
       fatti += r.controllati; mostra(r);
       if (r.fermato) { fine(r.fermato, true); return; }
-      if (!r.controllati) { fine(fatti ? 'Fatto: ' + fatti + ' pagine controllate.' : 'Niente da controllare: le pagine sono già state controllate di recente.'); return; }
+      if (!r.controllati) { fine(finito(fatti, r)); return; }
       msg('Controllo in corso… ' + fatti + ' pagine controllate (restano ' + r.mai + ' mai controllate).');
       giro(fatti);
     }).catch(function (e) { fine(e.message, true); });
