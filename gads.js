@@ -1,5 +1,6 @@
-/* Pan.door.a — Google Ads: consenso cookie (Consent Mode v2) + misurazione conversioni.
+/* Pan.door.a — Google Ads + Google Analytics: consenso cookie (Consent Mode v2) + misurazione conversioni.
    Finché il visitatore non accetta, Google non salva cookie (solo segnali anonimi senza cookie).
+   Google Analytics (contenitore GTM, proprietà "pandoorahub") si carica solo dopo "Accetta".
    Per riaprire la scelta dei cookie: link con href="#cookie" oppure window.pdCookie().
    Conversioni:
      Richiesta preventivo -> pagine di ringraziamento dei form (/grazie/, /en/thank-you/, ...)
@@ -10,7 +11,7 @@
   if (window.__pdAds) return; window.__pdAds = 1;
   if (!/(^|\.)pandooragroup\.it$/.test(location.hostname)) return;   // niente tag in locale o in anteprima
 
-  var ADS = 'AW-17515912171';
+  var ADS = 'AW-17515912171', GTM = 'GTM-MWLLV73G', GA = 'G-3WC8J49Y3X';
   var LABEL = {
     preventivo: 'ie3PCLWkv7AdEOu3nqBB',
     telefono:   'aCXlCJKlv7AdEOu3nqBB',
@@ -22,11 +23,11 @@
   var leggi = function () {
     try {
       var v = JSON.parse(localStorage.getItem(KEY) || 'null');
-      if (v && v.v === 2 && (v.s === 'granted' || v.s === 'denied') && Date.now() - v.t < DURATA) return v.s;   // v: 2 = testo del banner con le statistiche dettagliate
+      if (v && v.v === 3 && (v.s === 'granted' || v.s === 'denied') && Date.now() - v.t < DURATA) return v.s;   // v: 3 = testo del banner con Google Analytics
     } catch (e) {}
     return null;
   };
-  var salva = function (s) { try { localStorage.setItem(KEY, JSON.stringify({ s: s, t: Date.now(), v: 2 })); } catch (e) {} };
+  var salva = function (s) { try { localStorage.setItem(KEY, JSON.stringify({ s: s, t: Date.now(), v: 3 })); } catch (e) {} };
 
   /* ── Google tag con consenso negato di default ────────── */
   window.dataLayer = window.dataLayer || [];
@@ -46,6 +47,16 @@
   var s = document.createElement('script');
   s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ADS;
   (document.head || document.documentElement).appendChild(s);
+
+  /* ── Google Analytics: solo con il consenso ───────────── */
+  var analytics = function (si) {
+    window['ga-disable-' + GA] = !si;   // se il consenso viene revocato, Analytics smette subito
+    if (!si || document.getElementById('pd-gtm')) return;
+    var g = document.createElement('script');
+    g.id = 'pd-gtm'; g.async = true; g.src = 'https://www.googletagmanager.com/gtm.js?id=' + GTM;
+    (document.head || document.documentElement).appendChild(g);
+  };
+  if (scelta === 'granted') analytics(true);
 
   var conv = function (label) { gtag('event', 'conversion', { send_to: ADS + '/' + label }); };
 
@@ -69,11 +80,11 @@
   /* ── banner cookie ────────────────────────────────────── */
   var lang = (document.documentElement.lang || 'it').slice(0, 2).toLowerCase();
   var T = {
-    it: ['Usiamo i cookie di Google Ads per misurare i nostri annunci e, se accetti, registriamo come navighi nel sito (clic, prodotti e scelte, moduli iniziati: mai quello che scrivi) per migliorarlo e assisterti meglio. Puoi accettare o rifiutare: il sito funziona comunque.', 'Accetta', 'Rifiuta', 'Privacy', '/privacy/'],
-    en: ['We use Google Ads cookies to measure our ads and, if you accept, we record how you browse the site (clicks, products and options, forms started: never what you type) to improve it and help you better. You can accept or decline: the site works either way.', 'Accept', 'Decline', 'Privacy', '/privacy/'],
-    de: ['Wir verwenden Google-Ads-Cookies, um unsere Anzeigen zu messen, und – wenn Sie zustimmen – erfassen wir, wie Sie die Website nutzen (Klicks, Produkte und Auswahl, begonnene Formulare: nie, was Sie eingeben), um sie zu verbessern und Sie besser zu beraten. Sie können annehmen oder ablehnen: die Website funktioniert in beiden Fällen.', 'Akzeptieren', 'Ablehnen', 'Datenschutz', '/privacy/'],
-    fr: ['Nous utilisons les cookies Google Ads pour mesurer nos annonces et, si vous acceptez, nous enregistrons votre navigation sur le site (clics, produits et options, formulaires commencés : jamais ce que vous écrivez) pour l’améliorer et mieux vous aider. Vous pouvez accepter ou refuser : le site fonctionne dans les deux cas.', 'Accepter', 'Refuser', 'Confidentialité', '/privacy/'],
-    es: ['Usamos cookies de Google Ads para medir nuestros anuncios y, si acepta, registramos cómo navega por el sitio (clics, productos y opciones, formularios empezados: nunca lo que escribe) para mejorarlo y ayudarle mejor. Puede aceptar o rechazar: el sitio funciona igualmente.', 'Aceptar', 'Rechazar', 'Privacidad', '/privacy/']
+    it: ['Usiamo i cookie di Google Ads e Google Analytics per misurare annunci e visite e, se accetti, registriamo come navighi nel sito (clic, prodotti e scelte, moduli iniziati: mai quello che scrivi) per migliorarlo e assisterti meglio. Puoi accettare o rifiutare: il sito funziona comunque.', 'Accetta', 'Rifiuta', 'Privacy', '/privacy/'],
+    en: ['We use Google Ads and Google Analytics cookies to measure our ads and visits and, if you accept, we record how you browse the site (clicks, products and options, forms started: never what you type) to improve it and help you better. You can accept or decline: the site works either way.', 'Accept', 'Decline', 'Privacy', '/privacy/'],
+    de: ['Wir verwenden Cookies von Google Ads und Google Analytics, um unsere Anzeigen und Besuche zu messen, und – wenn Sie zustimmen – erfassen wir, wie Sie die Website nutzen (Klicks, Produkte und Auswahl, begonnene Formulare: nie, was Sie eingeben), um sie zu verbessern und Sie besser zu beraten. Sie können annehmen oder ablehnen: die Website funktioniert in beiden Fällen.', 'Akzeptieren', 'Ablehnen', 'Datenschutz', '/privacy/'],
+    fr: ['Nous utilisons les cookies Google Ads et Google Analytics pour mesurer nos annonces et les visites et, si vous acceptez, nous enregistrons votre navigation sur le site (clics, produits et options, formulaires commencés : jamais ce que vous écrivez) pour l’améliorer et mieux vous aider. Vous pouvez accepter ou refuser : le site fonctionne dans les deux cas.', 'Accepter', 'Refuser', 'Confidentialité', '/privacy/'],
+    es: ['Usamos cookies de Google Ads y Google Analytics para medir nuestros anuncios y las visitas y, si acepta, registramos cómo navega por el sitio (clics, productos y opciones, formularios empezados: nunca lo que escribe) para mejorarlo y ayudarle mejor. Puede aceptar o rechazar: el sitio funciona igualmente.', 'Aceptar', 'Rechazar', 'Privacidad', '/privacy/']
   };
   var t = T[lang] || T.en;
 
@@ -86,6 +97,7 @@
     gtag('consent', 'update', ok
       ? { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted' }
       : { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied' });
+    analytics(ok);
     chiudi();
   };
   function apri() {

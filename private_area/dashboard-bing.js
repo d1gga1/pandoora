@@ -154,7 +154,7 @@
   function rMostra(r) {
     if (!r.rendimento) { $('#br-t').textContent = 'Prima va aggiornata la funzione "pd" su Supabase.'; $('#br-agg').disabled = $('#br-mail').disabled = true; return; }
     rAcceso = r.acceso;
-    $('#br-t').innerHTML = (r.acceso ? '<b style="color:var(--good)">Acceso</b>' : '<b>Spento</b>') + ' · controllo ogni giorno alle 7, email a ' + esc(r.email) + ' il lunedì e quando spunta un errore nuovo';
+    $('#br-t').innerHTML = (r.acceso ? '<b style="color:var(--good)">Acceso</b>' : '<b>Spento</b>') + ' · controllo ogni giorno alle 7, email a ' + esc(r.email) + ' il lunedì (Google e Bing insieme) e quando spunta un errore nuovo';
     $('#br-auto').hidden = false; $('#br-auto').textContent = r.acceso ? 'Spegni' : 'Accendi';
     rMsg(r.esito || r.messaggio, !!r.esito);
     var d = r.dati; if (!d) { $('#br-dati').innerHTML = '<p class="small muted mt">Nessun dato: premete "Aggiorna i dati".</p>'; return; }

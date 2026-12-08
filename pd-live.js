@@ -200,7 +200,7 @@
      ogni clic, sezioni lette, scelte nei configuratori, carrello, moduli iniziati / inviati / abbandonati.
      Nei moduli NON si registra mai cosa viene scritto nei campi di testo: solo quali campi sono stati compilati. */
   var consenso = function () {
-    try { var c = JSON.parse(localStorage.getItem('pd_consent') || 'null'); return !!(c && c.v === 2 && c.s === 'granted' && Date.now() - c.t < 180 * 864e5); } catch (e) { return false; }
+    try { var c = JSON.parse(localStorage.getItem('pd_consent') || 'null'); return !!(c && c.v >= 2 && c.s === 'granted' && Date.now() - c.t < 180 * 864e5); } catch (e) { return false; }
   };
   var dett = function (tipo, x) {
     if (!consenso()) return;
