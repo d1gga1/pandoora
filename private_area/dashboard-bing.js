@@ -25,6 +25,9 @@
         '<button id="bg-invia" class="btn">Invia i prossimi 100 a Bing</button>' +
         '<button id="bg-agg" class="ghost">Aggiorna</button>' +
       '</div>' +
+      '<h3 class="mt">Invio automatico</h3>' +
+      '<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><span id="bg-auto-t" class="small"></span><button id="bg-auto" class="ghost" hidden></button></div>' +
+      '<p id="bg-auto-u" class="small muted" style="margin:6px 0 0"></p>' +
       '<h3 class="mt">Reinvia pagine a Bing</h3>' +
       '<p class="muted small" style="margin:6px 0 10px">Rimanda a Bing anche le pagine già inviate, quando volete. Si parte da quelle mandate da più tempo, fino al numero in "Quanti" e alla quota del giorno.</p>' +
       '<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">' +
@@ -67,7 +70,18 @@
     }).catch(function (e) { if (e.message !== 'accesso') return carica().then(function () { msg(e.message, true); }); })
       .then(function () { if (/…$/.test(b.textContent)) b.textContent = testo; $('#bg-reinvia').disabled = $('#bg-re-link').disabled = quotaOggi < 1; });
   }
+  var autoAcceso = false;
+  function mostraAuto(x) {
+    var b = $('#bg-auto'); b.hidden = !x; b.disabled = false;
+    if (!x) { $('#bg-auto-t').textContent = 'Prima va aggiornata la funzione "pd" su Supabase.'; return; }
+    autoAcceso = x.acceso;
+    $('#bg-auto-t').innerHTML = x.acceso ? '<b style="color:var(--good)">Acceso</b> · ogni giorno alle 6, tutte le pagine' : '<b>Spento</b> · se lo accendete, ogni giorno alle 6 manda tutte le pagine';
+    b.textContent = x.acceso ? 'Spegni' : 'Accendi';
+    $('#bg-auto-u').textContent = x.quando ? 'Ultimo: ' + dt(x.quando) + ' · ' + x.esito : '';
+    $('#bg-auto-u').style.color = x.quando && !x.completo ? 'var(--bad)' : '';
+  }
   function mostra(r) {
+    mostraAuto(r.auto);
     var q = r.quota;
     $('#bg-dom').textContent = r.dominio || '';
     $('#bg-kpi').innerHTML = [
@@ -75,7 +89,7 @@
       ['Da inviare', NF.format(r.restano || 0)], ['Quota Bing oggi', q ? NF.format(q.giorno) : '?']
     ].map(function (k) { return '<div><b>' + k[1] + '</b><span class="muted small" style="display:block">' + k[0] + '</span></div>'; }).join('');
     $('#bg-prossimi').innerHTML = (r.prossimi || []).length ? r.prossimi.map(esc).join('<br>') + (r.restano > r.prossimi.length ? '<br>…' : '') : 'Nessuno: lista finita.';
-    $('#bg-storico').innerHTML = (r.storico || []).length ? r.storico.map(function (s) { return dt(s.inviato) + ' · <b>' + s.n + '</b> link' + (s.tipo === 'reinvio' ? ' <span class="muted">(reinvio)</span>' : ''); }).join('<br>') : '<span class="muted">Ancora nessuno.</span>';
+    $('#bg-storico').innerHTML = (r.storico || []).length ? r.storico.map(function (s) { return dt(s.inviato) + ' · <b>' + s.n + '</b> link' + (s.tipo === 'auto' ? ' <span class="muted">(automatico)</span>' : s.tipo === 'reinvio' ? ' <span class="muted">(reinvio)</span>' : ''); }).join('<br>') : '<span class="muted">Ancora nessuno.</span>';
     var n = Math.min(+$('#bg-n').value || 10000, r.restano || 0, q ? q.giorno : 10000);
     $('#bg-invia').textContent = n ? 'Invia i prossimi ' + n + ' a Bing' : (r.restano && q && q.giorno < 1 ? 'Quota di oggi finita: riprovate domani' : 'Niente da inviare');
     $('#bg-invia').disabled = !n;
@@ -102,6 +116,11 @@
       if (!r.ok) throw new Error(r.errore);
       esito(r);
     }).catch(function (e) { if (e.message !== 'accesso') { msg(e.message, true); carica().then(function () { msg(e.message, true); }); } });
+  });
+  $('#bg-auto').addEventListener('click', function () {
+    var b = this; b.disabled = true;
+    api('bing_auto', { acceso: !autoAcceso }).then(function (r) { if (!r.ok) throw new Error(r.errore); mostraAuto(r.auto); msg(r.auto.acceso ? 'Invio automatico acceso.' : 'Invio automatico spento.'); })
+      .catch(function (e) { b.disabled = false; if (e.message !== 'accesso') msg(e.message, true); });
   });
   $('#bg-reinvia').addEventListener('click', function () { reinvia({ lingua: $('#bg-lingua').value, parola: $('#bg-parola').value }, this); });
   $('#bg-re-link').addEventListener('click', function () {
