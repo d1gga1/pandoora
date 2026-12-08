@@ -20,7 +20,7 @@
   /* ---------------- stile ---------------- */
   var css = [
     /* luci */
-    '.xm-lights{position:absolute;left:0;right:0;top:100%;height:30px;pointer-events:none;z-index:2;overflow:visible}',
+    '.xm-lights{position:absolute;left:0;right:0;top:100%;height:30px;pointer-events:none;z-index:2;overflow-x:clip;overflow-y:visible}',
     '.xm-lights svg{position:absolute;left:0;top:0;width:100%;height:30px;overflow:visible}',
     '.xm-lights path{fill:none;stroke:#3b4250;stroke-width:1.3;opacity:.75}',
     '.xm-b{position:absolute;width:7px;height:11px;margin-left:-3.5px;border-radius:50% 50% 50% 50%/62% 62% 38% 38%;background:var(--c);box-shadow:0 0 7px 2px var(--g);animation:xmTw var(--t,2.6s) ease-in-out infinite;animation-delay:var(--dl);transform-origin:50% -3px}',

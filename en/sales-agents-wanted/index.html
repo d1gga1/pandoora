@@ -510,5 +510,6 @@
 
 <script>/* 03/12/2026: evita invii multipli della candidatura (dati private_area: 26 invii in 1 minuto) */(function(){var f=document.getElementById("jForm");if(!f)return;f.addEventListener("submit",function(e){if(f.dataset.sent){e.preventDefault();return}f.dataset.sent="1";var b=f.querySelector("[type=submit]");if(b)setTimeout(function(){b.disabled=true;b.style.opacity=".6";b.textContent="\u23F3 "+b.textContent},0)})})();</script>
 <script src="/pd-moduli.js" defer></script>
+<script src="/pd-tel.js" defer></script>
 </body>
 </html>

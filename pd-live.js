@@ -5,6 +5,8 @@
 (function () {
   if (window.__pdLive) return; window.__pdLive = 1;
   try { if (window.top !== window.self) return; } catch (e) { return; }   // non contare le pagine dentro un iframe
+  // controllo del numero di telefono anche nei moduli che si aprono dopo (shop, account, popup): si carica solo quando serve
+  try { document.addEventListener('focusin', function (e) { var x = e.target, f = x && x.form; if (window.__pdTel || window.__pdTelReq || !f || !f.querySelector('input[type=tel]') || /^\/private_area/.test(location.pathname)) return; window.__pdTelReq = 1; var s = document.createElement('script'); s.src = '/pd-tel.js'; document.head.appendChild(s); }); } catch (e) {}
   // popup −5% newsletter sulle pagine italiane del sito (nello shop c'è già quello di shop.js)
   try { if (!/^\/(shop|private_area)(\/|$)/.test(location.pathname) && /^it/i.test(document.documentElement.lang || '')) { var pdsc = document.createElement('script'); pdsc.src = '/pd-sconto.js?v=2'; pdsc.defer = true; (document.head || document.documentElement).appendChild(pdsc); } } catch (e) {}
   var URL_ = window.PD_LIVE_URL || 'https://nvfbnwioyqifmftrpnbx.supabase.co/functions/v1/pd/s';

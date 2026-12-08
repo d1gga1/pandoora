@@ -472,7 +472,7 @@ body:has(.pdlang.open) .pf-wa,body:has(.pdlang.open) .pf-top-btn{opacity:0;trans
       <p class="sub">Parlez-nous de votre projet : nous vous répondons avec une solution sur mesure.</p>
       <div class="field"><label>Nom</label><input type="text" placeholder="Votre nom" id="f-name"></div>
       <div class="field"><label>E-mail</label><input type="email" placeholder="nom@entreprise.fr" id="f-email"></div>
-      <div class="field"><label>Téléphone</label><input type="text" placeholder="+39" id="f-phone"></div>
+      <div class="field"><label>Téléphone *</label><input type="tel" autocomplete="tel" required id="f-phone"></div>
       <div class="field"><label>Message</label><textarea placeholder="Décrivez votre aménagement, quantités, dimensions…" id="f-msg"></textarea></div>
       <button class="send-btn" id="f-send">Envoyer la demande</button>
       <div class="form-ok" id="f-ok">✓ Demande envoyée. Nous vous recontacterons bientôt.</div>
@@ -1071,5 +1071,6 @@ window.addEventListener('hashchange',()=>{
 })();
 </script>
 
+<script src="/pd-tel.js" defer></script>
 </body>
 </html>

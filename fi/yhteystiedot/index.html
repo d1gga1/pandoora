@@ -148,7 +148,7 @@
         </div>
         <div class="qrow">
           <div class="qfield"><label for="email">E-mail <b>*</b></label><input type="email" id="email" name="Email" required></div>
-          <div class="qfield"><label for="telefono">Puhelin</label><input type="tel" id="telefono" name="Telefono"></div>
+          <div class="qfield"><label for="telefono">Puhelin <b>*</b></label><input type="tel" id="telefono" name="Telefono" autocomplete="tel" required></div>
         </div>
         <div class="qrow">
           <div class="qfield"><label for="prodotto">Mitä pyyntö koskee? <b>*</b></label>
@@ -273,5 +273,6 @@
 <script>/* ripristina il pulsante se si torna indietro dopo l'invio */(function(){var s=[];document.querySelectorAll('form button').forEach(function(b){s.push([b,b.innerHTML]);});addEventListener('pageshow',function(e){if(e.persisted)s.forEach(function(x){x[0].disabled=false;x[0].innerHTML=x[1];});});})();</script>
 <script>/* 03/12/2026: un solo invio del preventivo (dati private_area: invii ripetuti) */(function(){var f=document.getElementById("qForm");if(!f)return;f.addEventListener("submit",function(e){if(e.defaultPrevented)return;if(f.dataset.sent){e.preventDefault();return}f.dataset.sent="1";var b=f.querySelector("[type=submit]");if(b)setTimeout(function(){b.disabled=true;b.style.opacity=".6"},0)})})();</script>
 <script src="/pd-moduli.js" defer></script>
+<script src="/pd-tel.js" defer></script>
 </body>
 </html>

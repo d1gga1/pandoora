@@ -161,6 +161,10 @@
             <input type="email" id="demail" name="Email" placeholder="mario@email.it" required>
           </div>
         </div>
+          <div class="qfield">
+            <label for="dtel">Telefono <b>*</b></label>
+            <input type="tel" id="dtel" name="Telefono" autocomplete="tel" required>
+          </div>
         <div class="qrow">
           <div class="qfield">
             <label for="dtipo">Chi siete <b>*</b></label>
@@ -390,5 +394,6 @@
 <script src="/mobile-nav.js" defer></script>
 <script>/* ripristina il pulsante se si torna indietro dopo l'invio */(function(){var s=[];document.querySelectorAll('form button').forEach(function(b){s.push([b,b.innerHTML]);});addEventListener('pageshow',function(e){if(e.persisted)s.forEach(function(x){x[0].disabled=false;x[0].innerHTML=x[1];});});})();</script>
 <script src="/pd-moduli.js" defer></script>
+<script src="/pd-tel.js" defer></script>
 </body>
 </html>

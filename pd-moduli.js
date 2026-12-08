@@ -35,6 +35,9 @@
   var LG = (document.documentElement.lang || 'it').slice(0, 2).toLowerCase(); if (LG === 'nb') LG = 'no';
   var forms = [].filter.call(document.querySelectorAll('form[action]'), function (f) { return /\/pd\/modulo$/.test(f.getAttribute('action')); });
 
+  /* telefoni piccoli: i campi non escono mai dal bordo dello schermo */
+  if (forms.length) { var css = document.createElement('style'); css.textContent = 'form[action$="/pd/modulo"] :is(div,label,input:not(.hp):not([name=_honey]),select,textarea){min-width:0;max-width:100%;box-sizing:border-box}'; document.head.appendChild(css); }
+
   function riassunto(f) {
     var r = [];
     new FormData(f).forEach(function (v, k) {
@@ -85,7 +88,7 @@
         .then(function (r) { return r.json(); })
         .then(function (j) {
           if (!j || !j.ok || j.modulo !== 1) throw new Error('non arrivato');
-          clearTimeout(tm); evento('Richiesta arrivata: ' + location.pathname);
+          clearTimeout(tm);   // l'arrivo lo segna il server nelle "Ultime azioni"
           location.href = next;
         })
         .catch(function () { clearTimeout(tm); ripristina(); evento('INVIO NON RIUSCITO: ' + location.pathname); avviso(f); });
