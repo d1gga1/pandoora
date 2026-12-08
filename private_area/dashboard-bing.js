@@ -135,8 +135,47 @@
     if (!confirm('Cancellare lo storico degli invii? Al prossimo clic i link verranno mandati di nuovo dall\'inizio della lista.')) return;
     api('bing_azzera', {}).then(function (r) { if (!r.ok) throw new Error(r.errore); carica(); }).catch(function (e) { msg(e.message, true); });
   });
+  /* ---------- Rendimento: occasioni, errori, cali (08/12/2026) ---------- */
+  box.insertAdjacentHTML('beforeend',
+    '<div class="card mt" style="max-width:860px">' +
+      '<h3>Rendimento su Bing</h3>' +
+      '<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:8px"><span id="br-t" class="small"></span><button id="br-auto" class="ghost" hidden></button></div>' +
+      '<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px"><button id="br-agg" class="btn">Aggiorna i dati</button><button id="br-mail" class="ghost">Mandami l\'email adesso</button></div>' +
+      '<p id="br-msg" class="small" style="margin:12px 0 0" role="status" hidden></p>' +
+      '<div id="br-dati"></div>' +
+    '</div>');
+  var rAcceso = false;
+  var rMsg = function (t, male) { var p = $('#br-msg'); p.hidden = !t; p.textContent = t || ''; p.style.color = male ? 'var(--bad)' : 'var(--good)'; };
+  function rVoce(u, sotto) {
+    var nome = esc(u.replace(/^https?:\/\/[^/]+/, '') || '/');
+    return '<div style="border-top:1px solid var(--line);padding:8px 0;word-break:break-word">' + (/^https?:\/\//.test(u) ? '<a target="_blank" rel="noopener" style="color:inherit" href="' + esc(u) + '"><b>' + nome + '</b></a>' : nome) + '<span class="muted" style="display:block">' + sotto + '</span></div>';
+  }
+  function rSez(titolo, voci, vuoto) { return '<h3 class="mt">' + titolo + '</h3><div class="small" style="margin-top:6px;max-height:50vh;overflow:auto">' + (voci.join('') || '<span class="muted">' + vuoto + '</span>') + '</div>'; }
+  function rMostra(r) {
+    if (!r.rendimento) { $('#br-t').textContent = 'Prima va aggiornata la funzione "pd" su Supabase.'; $('#br-agg').disabled = $('#br-mail').disabled = true; return; }
+    rAcceso = r.acceso;
+    $('#br-t').innerHTML = (r.acceso ? '<b style="color:var(--good)">Acceso</b>' : '<b>Spento</b>') + ' · controllo ogni giorno alle 7, email a ' + esc(r.email) + ' il lunedì e quando spunta un errore nuovo';
+    $('#br-auto').hidden = false; $('#br-auto').textContent = r.acceso ? 'Spegni' : 'Accendi';
+    rMsg(r.esito || r.messaggio, !!r.esito);
+    var d = r.dati; if (!d) { $('#br-dati').innerHTML = '<p class="small muted mt">Nessun dato: premete "Aggiorna i dati".</p>'; return; }
+    $('#br-dati').innerHTML = '<p class="small muted" style="margin:12px 0">Letti il ' + dt(r.quando) + '</p>' +
+      '<div class="mini-kpi" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr))">' + [['Clic in 7 giorni', d.adesso.clic, d.prima.clic], ['Visualizzazioni in 7 giorni', d.adesso.viste, d.prima.viste]].map(function (k) {
+        return '<div><b>' + NF.format(k[1]) + '</b><span class="muted small" style="display:block">' + k[0] + ' (prima ' + NF.format(k[2]) + ')</span></div>'; }).join('') +
+        '<div><b>' + NF.format(d.n_errori) + '</b><span class="muted small" style="display:block">Pagine con errori</span></div></div>' +
+      rSez('Pagine da migliorare', d.occasioni.map(function (o) { return rVoce(o.url, 'Posizione ' + NF.format(o.pos) + ' · vista ' + NF.format(o.viste) + ' volte · ' + NF.format(o.clic) + ' clic in 28 giorni<br>' + esc(o.cosa) + (o.ricerche.length ? '<br>Ricerche: ' + esc(o.ricerche.join(', ')) : '')); }), 'Nessuna con abbastanza dati.') +
+      rSez('Pagine in calo', d.cali.map(function (c) { return rVoce(c.url, esc(c.testo)); }), 'Nessun calo importante.') +
+      rSez('Errori' + (d.n_errori > d.errori.length ? ' (primi ' + d.errori.length + ')' : ''), d.errori.map(function (e) { return rVoce(e.url, esc(e.problema) + (e.in_sitemap ? ' · <b>è nella sitemap</b>' : '')); }), 'Nessun errore.');
+  }
+  function rApi(a, corpo, b, attesa) {
+    var testo = b && b.textContent; if (b) { b.disabled = true; if (attesa) b.textContent = attesa; }
+    return api(a, corpo).then(function (r) { if (!r.ok) throw new Error(r.errore); if (b && attesa) b.textContent = testo; if (b) b.disabled = false; rMostra(r); })
+      .catch(function (e) { if (b) { b.disabled = false; if (attesa) b.textContent = testo; } if (e.message !== 'accesso') rMsg(e.message, true); });
+  }
+  $('#br-agg').addEventListener('click', function () { rApi('bing_rend_aggiorna', {}, this, 'Leggo i dati…'); });
+  $('#br-mail').addEventListener('click', function () { rApi('bing_rend_email', {}, this, 'Invio…'); });
+  $('#br-auto').addEventListener('click', function () { rApi('bing_rend_auto', { acceso: !rAcceso }, this); });
   var fatto = false;
-  function apri(t) { if (t !== 'bing') return; fatto = true; carica(); }
+  function apri(t) { if (t !== 'bing') return; fatto = true; carica(); rApi('bing_rendimento'); }
   document.addEventListener('pd-tab', function (e) { apri(e.detail); });
   var att = $('.tabs button.on'); if (att) apri(att.dataset.tab);
 })();
