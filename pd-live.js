@@ -67,10 +67,16 @@
     var d = { e: e, v: vid, s: sess.id, p: percorso(), t: (document.title || '').slice(0, 200) };
     if (extra) for (var k in extra) d[k] = extra[k];
     var body = JSON.stringify(d);
+    /* 08/12/2026: prima fetch, poi sendBeacon. I blocca-pubblicità fermano i "beacon" verso altri domini senza dirlo al sito:
+       clic su WhatsApp e visite di quelle persone andavano persi */
+    var beacon = function () { try { navigator.sendBeacon && navigator.sendBeacon(URL_, new Blob([body], { type: 'text/plain' })); } catch (x) {} };
     try {
-      if (navigator.sendBeacon && navigator.sendBeacon(URL_, new Blob([body], { type: 'text/plain' }))) return;
+      if (window.fetch && window.Request && 'keepalive' in Request.prototype) {
+        fetch(URL_, { method: 'POST', body: body, mode: 'no-cors', credentials: 'omit', keepalive: true, headers: { 'Content-Type': 'text/plain' } }).catch(beacon);
+        return;
+      }
     } catch (x) {}
-    try { fetch(URL_, { method: 'POST', body: body, mode: 'no-cors', keepalive: true, headers: { 'Content-Type': 'text/plain' } }); } catch (x) {}
+    beacon();
   };
 
   /* pagina vista */
