@@ -117,15 +117,15 @@
     var b = f.querySelector('.pdsc-b'); b.disabled = true; b.textContent = 'Un attimo\u2026';
     put('pdNl', { nome: nome, email: g('email'), d: new Date().toISOString().slice(0, 10), t: Date.now() }); put('pdCode', N.code);
     var db = Promise.race([new Promise(function (ok) { setTimeout(ok, 4000); }), fetch(DB, { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-PD': '1' },
-      body: JSON.stringify({ a: 'newsletter', origine: 'popup-sito', pdv: window.pdVisitatore ? window.pdVisitatore() : '', nome: nome, cognome: g('Cognome'), email: g('email'), telefono: tel, stato: stato, provincia: prov, pagina: pagina, consenso: 1, sito_web: hp }) }).catch(function () {})]);
+      body: JSON.stringify({ a: 'newsletter', origine: 'popup-sito', mail: 1, lingua: 'it', pdv: window.pdVisitatore ? window.pdVisitatore() : '', nome: nome, cognome: g('Cognome'), email: g('email'), telefono: tel, stato: stato, provincia: prov, pagina: pagina, consenso: 1, sito_web: hp }) }).catch(function () {})]);
     function fallback() {   // se lo script Aruba non risponde: FormSubmit (mail col codice + avviso a voi), come nello shop
       var data = { _subject: 'Nuova iscrizione newsletter (sito): ' + nome + ' ' + g('Cognome') + ' (' + stato + ')', _template: 'table', _next: location.origin + '/shop/grazie-iscrizione/?da=/shop/',
         _autoresponse: 'Gentile ' + nome + ', grazie per esservi iscritti alla newsletter di Pandoora.\n\nEcco il vostro codice sconto: ' + N.code + '\n' + N.perc + '% di sconto su ogni prodotto dello shop: https://pandooragroup.it/shop/\nIl codice vale ' + N.validDays + ' giorni da oggi.\n\nPAN.DOOR.A GROUP \u00b7 Via I Maggio 14, 31043 Fontanelle (TV) \u00b7 shop@pandooragroup.it \u00b7 +39 388 470 6887',
         Nome: nome, Cognome: g('Cognome'), email: g('email'), Telefono: tel, Stato: stato, Provincia: prov, Consenso: 'S\u00ec, ' + new Date().toLocaleString('it-IT'), Pagina: pagina, Codice: N.code };
-      var fm = document.createElement('form'); fm.method = 'POST'; fm.action = 'https://formsubmit.co/' + N.notify; fm.style.display = 'none';
+      var fm = document.createElement('form'); fm.method = 'POST'; fm.action = ''; fm.style.display = 'none';
       Object.keys(data).forEach(function (k) { var i = document.createElement(k === '_autoresponse' ? 'textarea' : 'input'); i.name = k; i.value = data[k]; fm.appendChild(i); });
       /* 03/12/2026: invio in background, niente uscita verso formsubmit.co: il codice compare subito qui */
-      db.then(function () { fetch('https://formsubmit.co/ajax/' + N.notify, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) }).catch(function () {}); done(f, nome); });
+      db.then(function () { done(f, nome); });
     }
     if (!N.endpoint) return fallback();
     Promise.race([new Promise(function (_, ko) { setTimeout(function () { ko(new Error('timeout')); }, 9000); }),

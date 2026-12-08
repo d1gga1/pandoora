@@ -173,7 +173,7 @@
     <div class="qcard" style="margin-top:26px">
       <h3 style="margin:0 0 6px">Candidature agent commercial – Luxembourg</h3>
       <p class="qsub">Les champs marqués <b style="color:#c0392b">*</b> sont obligatoires.</p>
-      <form id="jForm" action="https://formsubmit.co/ordini@pandooragroup.it" method="POST" enctype="multipart/form-data">
+      <form id="jForm" action="https://nvfbnwioyqifmftrpnbx.supabase.co/functions/v1/pd/modulo" method="POST" enctype="multipart/form-data">
         <input type="hidden" name="_subject" value="Nouvelle candidature agent Luxembourg depuis le site (FR)">
         <input type="hidden" name="_template" value="table">
         <input type="hidden" name="_captcha" value="false">
@@ -425,5 +425,6 @@
 <script src="/lang.js" defer></script>
 <script src="/mobile-nav.js" defer></script>
 <script>/* 03/12/2026: evita invii multipli della candidatura (dati private_area: 26 invii in 1 minuto) */(function(){var f=document.getElementById("jForm");if(!f)return;f.addEventListener("submit",function(e){if(f.dataset.sent){e.preventDefault();return}f.dataset.sent="1";var b=f.querySelector("[type=submit]");if(b)setTimeout(function(){b.disabled=true;b.style.opacity=".6";b.textContent="\u23F3 "+b.textContent},0)})})();</script>
+<script src="/pd-moduli.js" defer></script>
 </body>
 </html>

@@ -216,7 +216,7 @@
     <div class="qcard" style="margin-top:26px">
       <h3 style="margin:0 0 6px">Richiesta per general contractor e imprese</h3>
       <p class="qsub">Modulo riservato ad aziende e professionisti. I campi con <b style="color:#c0392b">*</b> sono obbligatori.</p>
-      <form id="bForm" action="https://formsubmit.co/ordini@pandooragroup.it" method="POST" enctype="multipart/form-data">
+      <form id="bForm" action="https://nvfbnwioyqifmftrpnbx.supabase.co/functions/v1/pd/modulo" method="POST" enctype="multipart/form-data">
         <input type="hidden" name="_subject" value="Nuova richiesta general contractor/impresa dal sito">
         <input type="hidden" name="_template" value="table">
         <input type="hidden" name="_captcha" value="false">
@@ -523,5 +523,6 @@
 <script src="/lang.js" defer></script>
 <script src="/mobile-nav.js" defer></script>
 <script>/* ripristina il pulsante se si torna indietro dopo l'invio */(function(){var s=[];document.querySelectorAll('form button').forEach(function(b){s.push([b,b.innerHTML]);});addEventListener('pageshow',function(e){if(e.persisted)s.forEach(function(x){x[0].disabled=false;x[0].innerHTML=x[1];});});})();</script>
+<script src="/pd-moduli.js" defer></script>
 </body>
 </html>

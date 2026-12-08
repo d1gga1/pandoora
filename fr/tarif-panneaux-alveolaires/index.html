@@ -990,9 +990,9 @@ sendBtn.addEventListener('click',(e)=>{
   const msg=(document.getElementById('f-msg')||{}).value||'';
   const payload={name:name,email:email,phone:phone,message:msg,_subject:'Demande depuis le tarif panneaux alvéolaires'+' — '+name,_template:'table',_captcha:'false',page:location.href};
   sendBtn.disabled=true;
-  fetch('https://formsubmit.co/ajax/ordini@pandooragroup.it',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload)})
+  fetch('https://nvfbnwioyqifmftrpnbx.supabase.co/functions/v1/pd/modulo',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload)})
    .then(r=>{if(!r.ok)throw 0;return r.json();})
-   .then(()=>{document.getElementById('f-ok').classList.add('show');document.querySelectorAll('.contact input,.contact textarea').forEach(el=>el.value='');})
+   .then(j=>{if(!j||!j.ok||j.modulo!==1)throw 0;document.getElementById('f-ok').classList.add('show');document.querySelectorAll('.contact input,.contact textarea').forEach(el=>el.value='');})
    .catch(()=>{alert("L'envoi a échoué : votre messagerie va s'ouvrir avec la demande déjà remplie.");location.href='mailto:ordini@pandooragroup.it?subject='+encodeURIComponent(payload._subject)+'&body='+encodeURIComponent(msg+'\n\n'+name+'\n'+email+'\n'+phone);})
    .finally(()=>{sendBtn.disabled=false;});
 });

@@ -1,0 +1,95 @@
+/* PAN.DOOR.A — invio dei moduli (preventivi, B2B, agenti, candidature), 08/12/2026.
+   Prima passavano da FormSubmit (servizio esterno, spesso fermo): ora vanno alla Edge Function "pd/modulo" su Supabase,
+   che li salva nel database e li spedisce da/a ordini@pandooragroup.it. La pagina di ringraziamento compare SOLO se la
+   richiesta è arrivata davvero; altrimenti i dati restano nel modulo e si propone WhatsApp o email già compilati. */
+(function () {
+  var API = window.PD_MOD_API || 'https://nvfbnwioyqifmftrpnbx.supabase.co/functions/v1/pd/modulo';
+  var TX = {
+    it: 'Invio non riuscito. I vostri dati sono ancora qui: riprovate, oppure inviateci la richiesta già compilata con:',
+    en: 'Your request could not be sent. Your details are still here: try again, or send us the pre-filled request via:',
+    fr: 'L’envoi n’a pas abouti. Vos données sont toujours là : réessayez ou envoyez-nous la demande préremplie par :',
+    de: 'Die Anfrage konnte nicht gesendet werden. Ihre Angaben sind noch da: Versuchen Sie es erneut oder senden Sie uns die ausgefüllte Anfrage per:',
+    es: 'No se ha podido enviar. Sus datos siguen aquí: inténtelo de nuevo o envíenos la solicitud ya rellenada por:',
+    pt: 'Não foi possível enviar. Os seus dados continuam aqui: tente novamente ou envie-nos o pedido já preenchido por:',
+    nl: 'Verzenden is niet gelukt. Uw gegevens staan er nog: probeer het opnieuw of stuur ons de ingevulde aanvraag via:',
+    da: 'Forespørgslen kunne ikke sendes. Dine oplysninger er her stadig: prøv igen, eller send os den udfyldte forespørgsel via:',
+    sv: 'Förfrågan kunde inte skickas. Dina uppgifter finns kvar: försök igen eller skicka den ifyllda förfrågan via:',
+    no: 'Forespørselen kunne ikke sendes. Opplysningene dine er fortsatt her: prøv igjen, eller send oss den utfylte forespørselen via:',
+    fi: 'Lähetys ei onnistunut. Tietosi ovat yhä tässä: yritä uudelleen tai lähetä valmiiksi täytetty pyyntö:',
+    et: 'Saatmine ebaõnnestus. Teie andmed on alles: proovige uuesti või saatke eeltäidetud päring:',
+    lv: 'Nosūtīt neizdevās. Jūsu dati joprojām ir šeit: mēģiniet vēlreiz vai nosūtiet aizpildīto pieprasījumu, izmantojot:',
+    lt: 'Išsiųsti nepavyko. Jūsų duomenys išliko: bandykite dar kartą arba atsiųskite užpildytą užklausą per:',
+    pl: 'Nie udało się wysłać. Dane nadal są w formularzu: proszę spróbować ponownie lub wysłać wypełnione zapytanie przez:',
+    cs: 'Odeslání se nezdařilo. Vaše údaje zůstaly vyplněné: zkuste to znovu nebo nám pošlete předvyplněnou poptávku přes:',
+    sk: 'Odoslanie sa nepodarilo. Vaše údaje zostali vyplnené: skúste to znova alebo nám pošlite predvyplnený dopyt cez:',
+    sl: 'Pošiljanje ni uspelo. Vaši podatki so še tukaj: poskusite znova ali nam pošljite izpolnjeno povpraševanje prek:',
+    hr: 'Slanje nije uspjelo. Vaši su podaci još ovdje: pokušajte ponovno ili nam pošaljite ispunjeni upit putem:',
+    sr: 'Slanje nije uspelo. Vaši podaci su još ovde: pokušajte ponovo ili nam pošaljite popunjen upit putem:',
+    hu: 'A küldés nem sikerült. Adatai megmaradtak: próbálja újra, vagy küldje el a kitöltött ajánlatkérést:',
+    ro: 'Trimiterea nu a reușit. Datele dvs. sunt încă aici: încercați din nou sau trimiteți-ne cererea completată prin:',
+    bg: 'Изпращането не беше успешно. Данните ви са запазени тук: опитайте отново или ни изпратете попълненото запитване чрез:',
+    el: 'Η αποστολή απέτυχε. Τα στοιχεία σας παραμένουν εδώ: δοκιμάστε ξανά ή στείλτε μας το συμπληρωμένο αίτημα μέσω:',
+    sq: 'Dërgimi nuk u krye. Të dhënat tuaja janë ende këtu: provoni përsëri ose na dërgoni kërkesën e plotësuar me:',
+    tr: 'Gönderilemedi. Bilgileriniz hâlâ burada: tekrar deneyin veya doldurulmuş talebinizi şuradan gönderin:'
+  };
+  var LG = (document.documentElement.lang || 'it').slice(0, 2).toLowerCase(); if (LG === 'nb') LG = 'no';
+  var forms = [].filter.call(document.querySelectorAll('form[action]'), function (f) { return /\/pd\/modulo$/.test(f.getAttribute('action')); });
+
+  function riassunto(f) {
+    var r = [];
+    new FormData(f).forEach(function (v, k) {
+      if (k.charAt(0) === '_' || k === 'Privacy' || typeof v !== 'string' || !v.trim()) return;
+      r.push(k + ': ' + v.trim());
+    });
+    return r.join('\n').slice(0, 1500);
+  }
+  function avviso(f) {
+    var d = f.querySelector('.pd-mod-err');
+    if (!d) {
+      d = document.createElement('div'); d.className = 'pd-mod-err'; d.setAttribute('role', 'alert');
+      d.style.cssText = 'grid-column:1/-1;margin:14px 0;padding:16px 18px;border:2px solid #c0392b;border-radius:14px;background:#fff;color:#0d1524;font:600 15px/1.5 Manrope,system-ui,sans-serif';
+      f.appendChild(d);
+    }
+    d.textContent = TX[LG] || TX.en;
+    var riga = document.createElement('div'), tx = riassunto(f);
+    riga.style.cssText = 'display:flex;flex-wrap:wrap;gap:10px;margin-top:12px';
+    [['WhatsApp', 'https://wa.me/393884706887?text=' + encodeURIComponent(tx), '#128c4b'],
+     ['Email', 'mailto:ordini@pandooragroup.it?subject=' + encodeURIComponent((f.querySelector('[name="_subject"]') || {}).value || 'pandooragroup.it') + '&body=' + encodeURIComponent(tx), '#0d1524']].forEach(function (x) {
+      var a = document.createElement('a'); a.href = x[1]; a.textContent = x[0];
+      if (x[0] === 'WhatsApp') { a.target = '_blank'; a.rel = 'noopener'; }
+      a.style.cssText = 'padding:11px 22px;border-radius:100px;color:#fff;text-decoration:none;font-weight:800;background:' + x[2];
+      riga.appendChild(a);
+    });
+    d.appendChild(riga); d.hidden = false;
+    d.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+  function evento(x) { if (window.pdEvento) window.pdEvento('preventivo', x); }
+
+  forms.forEach(function (f) {
+    var b = f.querySelector('[type=submit]'), testo = b ? b.innerHTML : '', occupato = false;
+    var ripristina = function () { occupato = false; delete f.dataset.sent; if (b) { b.disabled = false; b.style.opacity = ''; b.innerHTML = testo; } };
+    /* su window: dopo i controlli della pagina sui campi. Se hanno già bloccato l'invio non facciamo niente */
+    window.addEventListener('submit', function (e) {
+      if (e.target !== f || e.defaultPrevented) return;
+      e.preventDefault();
+      if (occupato) return;
+      occupato = true;
+      var vecchio = f.querySelector('.pd-mod-err'); if (vecchio) vecchio.hidden = true;
+      if (b) setTimeout(function () { if (occupato) { b.disabled = true; b.style.opacity = '.6'; } }, 0);
+      var dati = new FormData(f), next = (f.querySelector('[name="_next"]') || {}).value || '/';
+      dati.set('_lingua', LG); dati.set('_pagina', location.pathname);
+      if (window.pdVisitatore) dati.set('_pdv', window.pdVisitatore() || '');
+      var ctl = window.AbortController ? new AbortController() : null;
+      var tm = setTimeout(function () { if (ctl) ctl.abort(); }, 60000);
+      fetch(API, { method: 'POST', body: dati, headers: { Accept: 'application/json' }, signal: ctl ? ctl.signal : undefined })
+        .then(function (r) { return r.json(); })
+        .then(function (j) {
+          if (!j || !j.ok || j.modulo !== 1) throw new Error('non arrivato');
+          clearTimeout(tm); evento('Richiesta arrivata: ' + location.pathname);
+          location.href = next;
+        })
+        .catch(function () { clearTimeout(tm); ripristina(); evento('INVIO NON RIUSCITO: ' + location.pathname); avviso(f); });
+    });
+    window.addEventListener('pageshow', function (e) { if (e.persisted) ripristina(); });
+  });
+})();

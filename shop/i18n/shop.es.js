@@ -1406,7 +1406,7 @@ var PDI=(function(){
     f.onsubmit=function(e){e.preventDefault();var msg=$('.pdp-rev-msg',f);if(!v){msg.textContent='Elige una valoración de 1 a 5 estrellas.';return}
       var fd=new FormData(f),o={};fd.forEach(function(val,k){o[k]=val});o._subject='Nuova recensione da verificare: '+p.name+' ('+v+'/5)';o._template='table';o._captcha='false';o.Prodotto=p.name+' · '+location.href.split('?')[0];
       var bt=$('button[type="submit"]',f);bt.disabled=true;msg.textContent='Enviando…';
-      fetch('https://formsubmit.co/ajax/'+((OF().newsletter||{}).notify||MAIL),{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(o)}).then(function(r){return r.json()}).then(function(){f.innerHTML='<p class="pdp-rev-ok">'+IC.check+'¡Gracias! Tu opinión ha llegado: la publicaremos después de verificar el pedido.</p>'}).catch(function(){bt.disabled=false;msg.innerHTML='No se pudo enviar. Escríbenos a <a href="mailto:'+MAIL+'">'+MAIL+'</a>.'});
+      o._a='shop';fetch('https://nvfbnwioyqifmftrpnbx.supabase.co/functions/v1/pd/modulo',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(o)}).then(function(r){return r.json()}).then(function(j){if(!j||!j.ok||j.modulo!==1)throw new Error('invio');f.innerHTML='<p class="pdp-rev-ok">'+IC.check+'¡Gracias! Tu opinión ha llegado: la publicaremos después de verificar el pedido.</p>'}).catch(function(){bt.disabled=false;msg.innerHTML='No se pudo enviar. Escríbenos a <a href="mailto:'+MAIL+'">'+MAIL+'</a>.'});
     };
   }
   function initProductPage(){
@@ -1472,21 +1472,21 @@ var PDI=(function(){
       _next:location.origin+'/shop/grazie-iscrizione/?da='+encodeURIComponent(location.pathname),
       _autoresponse:'Hola '+nome+', gracias por suscribirte a la newsletter de Pandoora: la suscripción está confirmada.\n\nAquí tienes tu código de descuento: '+N.code+'\n'+N.perc+'% de descuento en cada producto de la tienda: https://pandooragroup.it/es/tienda/\nAtención: el código es válido '+(N.validDays||7)+' días desde hoy.\nIntrodúcelo en el carrito o indícalo cuando nos envíes el pedido.\n\nSi no te has suscrito tú, responde a este email y te damos de baja enseguida.\n\nPAN.DOOR.A GROUP · Via I Maggio 14, 31043 Fontanelle (TV), Italia · shop@pandooragroup.it · +39 388 470 6887',
       Nome:nome,Cognome:g('Cognome'),email:g('email'),Telefono:tel,Stato:st?st.n:g('Stato'),Provincia:prov,Consenso:'Sí, '+new Date().toLocaleString('es-ES'),Pagina:location.href.split('?')[0],Codice:N.code};
-    var form=document.createElement('form');form.method='POST';form.action='https://formsubmit.co/'+(N.notify||MAIL);form.style.display='none';
+    var form=document.createElement('form');form.method='POST';form.action='';form.style.display='none';
     Object.keys(data).forEach(function(k){var i=document.createElement(k==='_autoresponse'?'textarea':'input');i.name=k;i.value=data[k];form.appendChild(i)});
     document.body.appendChild(form);
     var b=$('button[type="submit"]',f);b.disabled=true;b.textContent='Un momento…';
     /* salva l'iscritto anche nel database Supabase (si vede nella dashboard private_area); la mail col codice resta quella di sempre */
     var salvaDb=window.PD_NL_TEST?Promise.resolve():Promise.race([new Promise(function(ok){setTimeout(ok,4000)}),fetch('https://nvfbnwioyqifmftrpnbx.supabase.co/functions/v1/pd/clienti',{method:'POST',headers:{'Content-Type':'application/json','X-PD':'1'},
-      body:JSON.stringify({a:'newsletter',origine:'popup',pdv:window.pdVisitatore?window.pdVisitatore():'',nome:nome,cognome:g('Cognome'),email:g('email'),telefono:tel,stato:st?st.n:g('Stato'),provincia:prov,pagina:location.href.split('?')[0],consenso:1,sito_web:(($('[name="sito_web"]',f)||{}).value||'')})}).catch(function(){})]);
+      body:JSON.stringify({a:'newsletter',origine:'popup',mail:1,lingua:(document.documentElement.lang||'it').slice(0,2),pdv:window.pdVisitatore?window.pdVisitatore():'',nome:nome,cognome:g('Cognome'),email:g('email'),telefono:tel,stato:st?st.n:g('Stato'),provincia:prov,pagina:location.href.split('?')[0],consenso:1,sito_web:(($('[name="sito_web"]',f)||{}).value||'')})}).catch(function(){})]);
     if(window.PD_NL_TEST){window.PD_NL_TEST(data,form);return}
     if(N.endpoint){ // il vostro script sull'hosting Aruba: mail grafica da PAN.DOOR.A GROUP + avviso a voi + elenco iscritti
       Promise.race([new Promise(function(_,ko){setTimeout(function(){ko(new Error('timeout'))},9000)}),fetch(N.endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({nome:nome,cognome:g('Cognome'),email:g('email'),telefono:tel,stato:st?st.n:g('Stato'),provincia:prov,pagina:location.href.split('?')[0],consenso:true,sito_web:(($('[name="sito_web"]',f)||{}).value||'')})})])
         .then(function(r){return r.json()}).then(function(j){if(!j||!j.ok)throw new Error((j&&j.errore)||'errore');nlSuccess(f,nome)})
-        .catch(function(){form.submit()});
+        .catch(function(){nlSuccess(f,nome)});
       return;
     }
-    salvaDb.then(function(){/* 03/12/2026: invio in background, il cliente resta sul sito e vede subito il codice */fetch('https://formsubmit.co/ajax/'+(N.notify||MAIL),{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)}).catch(function(){});nlSuccess(f,nome)});
+    salvaDb.then(function(){/* 03/12/2026: invio in background, il cliente resta sul sito e vede subito il codice */nlSuccess(f,nome)});
   }
   function nlSuccess(f,nome){
     window.pdEvento&&window.pdEvento('iscrizione','newsletter dal popup');
