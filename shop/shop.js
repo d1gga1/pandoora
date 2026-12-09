@@ -302,7 +302,7 @@
   function openBasin(p,m,media,sc,ft){
     var K=PR.basin,c=defaultCfg(p),q=bQ(p),view='foto';
     media.className='s-pm-media basin';
-    media.innerHTML='<img '+imgAttrs(p,true)+' alt="'+esc(p.name)+'"><div class="s-pm-draw" hidden></div><span class="s-pm-dims" id="s-pm-dims"></span>';
+    media.innerHTML='<img '+imgAttrs(p,true)+' alt="'+esc(p.alt||p.name)+'"><div class="s-pm-draw" hidden></div><span class="s-pm-dims" id="s-pm-dims"></span>';
     var h='<span class="s-card-line"><i></i>'+esc(subName(p))+'</span><h2 id="s-pm-t">'+esc(p.name)+'</h2><p class="s-pm-desc">'+esc(p.desc)+'. Realizzato con le lastre di gres porcellanato, spigoli uniti a 45°.</p>';
     if(q)h+='<fieldset class="s-opt"><legend>Lunghezza <small>'+K.big.min+'–'+K.big.max+' cm, anche oltre</small></legend><div class="s-chips" id="o-bw">'+[150,180,250].map(function(w){return '<button type="button" class="s-chip" data-v="'+w+'">'+w+' cm</button>'}).join('')+'</div><div class="s-dims one"><label>Lunghezza (cm)<input type="number" inputmode="numeric" id="o-w" min="'+K.big.min+'" max="'+K.big.max+'"></label></div></fieldset>'
       +'<fieldset class="s-opt"><legend>Lavabo</legend><div class="s-chips" id="o-dbl"><button type="button" class="s-chip" data-v="0">Singolo</button><button type="button" class="s-chip" data-v="1">Doppio</button></div></fieldset>';
@@ -559,7 +559,7 @@
     var dims=p.type==='cube'?'<span class="s-dim">'+s.w+' × '+s.d+' × '+s.h+' cm · '+p.preset.cols*p.preset.rows+' vani</span>':s?'<span class="s-dim">'+s.w+' × '+s.d+' × '+s.h+' cm'+(p.std.length>1?' · '+p.std.length+' misure':'')+'</span>':'<span class="s-dim">L 60–90 × H 210 cm · anche fuori misura</span>';
     var sw='<span class="s-swatches">'+(p.finishes||[]).slice(0,5).map(function(f){return '<i title="'+esc(f)+'" style="background:'+swatch(f)+'"></i>'}).join('')+'</span>';
     return '<article class="s-card" data-type="'+p.type+'"'+(p.ap||p.amb?' data-amb="1"':'')+' data-id="'+esc(p.id)+'">'
-      +'<a class="s-card-img" href="'+pURL(p)+'" tabindex="-1" aria-label="Apri '+esc(p.name)+'"><img '+(p._thumb?'src="'+p._thumb+'"':imgAttrs(p))+' alt="'+esc(p.name)+'" loading="lazy" decoding="async"><span class="glare"></span>'
+      +'<a class="s-card-img" href="'+pURL(p)+'" tabindex="-1" aria-label="Apri '+esc(p.name)+'"><img '+(p._thumb?'src="'+p._thumb+'"':imgAttrs(p))+' alt="'+esc(p.alt||p.name)+'" loading="lazy" decoding="async"><span class="glare"></span>'
       +(p.badge?'<span class="s-badge">'+esc(p.badge)+'</span>':'')+(p.custom||p.type==='door'?'<span class="s-badge g r2">Su misura</span>':'')
       +'<span class="s-card-q">'+IC.eye+'Scopri e configura</span></a>'
       +top+'<h3><a href="'+pURL(p)+'">'+esc(p.name)+'</a></h3><p class="s-desc">'+esc(p.desc||'')+'</p>'+dims+sw
@@ -728,7 +728,7 @@
     if(p.type==='tile'){openTile(p,m,media,sc,ft);return}
     if(p.type==='basin'){openBasin(p,m,media,sc,ft);return}
     media.className='s-pm-media'+(p.type==='door'?' door':'');
-    media.innerHTML='<img '+imgAttrs(p,true)+' alt="'+esc(p.name)+'">'+(p.type==='door'&&p.line!=='laminata'?'<canvas class="s-pm-tint" data-src="'+esc(p.imgLg)+'" aria-hidden="true"></canvas>':'')+'<span class="s-pm-dims" id="s-pm-dims"></span><span class="s-pm-ral" id="s-pm-ral"></span>';
+    media.innerHTML='<img '+imgAttrs(p,true)+' alt="'+esc(p.alt||p.name)+'">'+(p.type==='door'&&p.line!=='laminata'?'<canvas class="s-pm-tint" data-src="'+esc(p.imgLg)+'" aria-hidden="true"></canvas>':'')+'<span class="s-pm-dims" id="s-pm-dims"></span><span class="s-pm-ral" id="s-pm-ral"></span>';
     var html='';
     if(p.type==='door'){
       html+='<span class="s-card-line"><i></i>'+esc(p.lineLabel)+'</span><h2 id="s-pm-t">'+esc(p.name)+'</h2><p class="s-pm-desc">'+esc(p.desc)+'. '+esc(p.long)+'</p>';
@@ -800,7 +800,7 @@
     if(p.onlyOpen)c.open=p.onlyOpen;
     media.className='s-pm-media door'+(p.opaque?' opaque':'');
     media.innerHTML='<div class="s-pm-views" role="tablist"><button type="button" role="tab" data-view="foto" aria-selected="true">Foto</button><button type="button" role="tab" data-view="disegno" aria-selected="false">Disegno quotato</button></div>'
-      +'<div class="s-pm-photo"><img '+imgAttrs(p,true)+' alt="'+esc(p.name)+'">'+(p.line!=='laminata'&&(!p.opaque||p.tint)?'<canvas class="s-pm-tint" data-src="'+esc(p.imgLg)+'" aria-hidden="true"></canvas>':'')+'</div>'
+      +'<div class="s-pm-photo"><img '+imgAttrs(p,true)+' alt="'+esc(p.alt||p.name)+'">'+(p.line!=='laminata'&&(!p.opaque||p.tint)?'<canvas class="s-pm-tint" data-src="'+esc(p.imgLg)+'" aria-hidden="true"></canvas>':'')+'</div>'
       +'<div class="s-pm-draw" hidden></div><span class="s-pm-dims" id="s-pm-dims"></span><span class="s-pm-ral" id="s-pm-ral"></span>'
       +'<button type="button" class="s-pm-sheetbtn" id="s-sheet-open"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M4 9h16M9 9v11"/></svg>Scheda tecnica completa</button>';
     var html='<span class="s-card-line"><i></i>'+esc(p.lineLabel)+'</span><h2 id="s-pm-t">'+esc(p.name)+'</h2><p class="s-pm-desc">'+esc(p.desc)+'. '+esc(p.long)+'</p>';
