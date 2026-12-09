@@ -13931,5 +13931,458 @@
 ],
 "rank": 5031
 }
+],
+"battenti": {
+"porta-bianco": {
+"img": "/shop/img/porte/aperture/battente/bianco_min.webp?v=1",
+"imgLg": "/shop/img/porte/aperture/battente/bianco.webp?v=1",
+"imgFb": "/shop/img/porte/bianco.webp?v=3",
+"opaque": true,
+"tint": true,
+"amb": true,
+"photos": [
+{
+"src": "/shop/img/porte/bianco.webp?v=3",
+"thumb": "/shop/img/porte/bianco_min.webp?v=3",
+"label": "Anta di fronte",
+"fit": "contain",
+"alt": "Porta Bianco vista di fronte"
+},
+{
+"src": "/shop/img/porte/bianco-ambiente.webp",
+"thumb": "/shop/img/porte/bianco-ambiente_min.webp",
+"label": "In ambiente",
+"alt": "Porta Bianco laminata bianca liscia in un ingresso moderno con parete grigia"
+},
+{
+"src": "/shop/img/porte/bianco-prospettiva.webp",
+"thumb": "/shop/img/porte/bianco-prospettiva_min.webp",
+"label": "Prospettiva",
+"alt": "Porta Bianco laminata vista di tre quarti, con coprifili bianchi e maniglia cromo-satinata"
+},
+{
+"src": "/shop/img/porte/bianco-aperta-cerniere-agb.webp",
+"thumb": "/shop/img/porte/bianco-aperta-cerniere-agb_min.webp",
+"label": "Aperta",
+"alt": "Porta Bianco aperta con le tre cerniere a scomparsa AGB",
+"pos": "55% 50%"
+},
+{
+"src": "/shop/img/porte/bianco-serratura-magnetica-agb.webp",
+"thumb": "/shop/img/porte/bianco-serratura-magnetica-agb_min.webp",
+"label": "Serratura",
+"alt": "Dettaglio serratura magnetica AGB e maniglia cromo-satinata della Porta Bianco",
+"pos": "72% 50%"
+}
 ]
+},
+"porta-bianco-matrix": {
+"img": "/shop/img/porte/aperture/battente/bianco-matrix_min.webp?v=1",
+"imgLg": "/shop/img/porte/aperture/battente/bianco-matrix.webp?v=1",
+"imgFb": "/shop/img/porte/bianco-matrix.webp?v=3",
+"opaque": true,
+"tint": true,
+"amb": true,
+"photos": [
+{
+"src": "/shop/img/porte/bianco-matrix.webp?v=3",
+"thumb": "/shop/img/porte/bianco-matrix_min.webp?v=3",
+"label": "Anta di fronte",
+"fit": "contain",
+"alt": "Porta Bianco Matrix vista di fronte"
+}
+]
+},
+"porta-grigio-baltimora": {
+"img": "/shop/img/porte/aperture/battente/grigio-baltimora_min.webp?v=1",
+"imgLg": "/shop/img/porte/aperture/battente/grigio-baltimora.webp?v=1",
+"imgFb": "/shop/img/porte/grigio-baltimora.webp?v=3",
+"opaque": true,
+"tint": true,
+"amb": true,
+"photos": [
+{
+"src": "/shop/img/porte/grigio-baltimora.webp?v=3",
+"thumb": "/shop/img/porte/grigio-baltimora_min.webp?v=3",
+"label": "Anta di fronte",
+"fit": "contain",
+"alt": "Porta Grigio Baltimora vista di fronte"
+}
+]
+},
+"porta-palissandro-white": {
+"img": "/shop/img/porte/aperture/battente/palissandro-white_min.webp?v=1",
+"imgLg": "/shop/img/porte/aperture/battente/palissandro-white.webp?v=1",
+"imgFb": "/shop/img/porte/palissandro-white.webp?v=3",
+"opaque": true,
+"tint": true,
+"amb": true,
+"photos": [
+{
+"src": "/shop/img/porte/palissandro-white.webp?v=3",
+"thumb": "/shop/img/porte/palissandro-white_min.webp?v=3",
+"label": "Anta di fronte",
+"fit": "contain",
+"alt": "Porta Palissandro White vista di fronte"
+}
+]
+},
+"porta-2-bugne": {
+"img": "/shop/img/porte/aperture/battente/2-bugne_min.webp?v=1",
+"imgLg": "/shop/img/porte/aperture/battente/2-bugne.webp?v=1",
+"imgFb": "/shop/img/porte/2-bugne.webp?v=3",
+"opaque": true,
+"tint": true,
+"amb": true,
+"photos": [
+{
+"src": "/shop/img/porte/2-bugne.webp?v=3",
+"thumb": "/shop/img/porte/2-bugne_min.webp?v=3",
+"label": "Anta di fronte",
+"fit": "contain",
+"alt": "Porta 2 Bugne vista di fronte"
+}
+]
+},
+"porta-3-bugne-freeze": {
+"img": "/shop/img/porte/aperture/battente/3-bugne-freeze_min.webp?v=1",
+"imgLg": "/shop/img/porte/aperture/battente/3-bugne-freeze.webp?v=1",
+"imgFb": "/shop/img/porte/3-bugne-freeze.webp?v=3",
+"opaque": true,
+"tint": true,
+"amb": true,
+"photos": [
+{
+"src": "/shop/img/porte/3-bugne-freeze.webp?v=3",
+"thumb": "/shop/img/porte/3-bugne-freeze_min.webp?v=3",
+"label": "Anta di fronte",
+"fit": "contain",
+"alt": "Porta 3 Bugne Freeze vista di fronte"
+}
+]
+},
+"porta-essential-y": {
+"img": "/shop/img/porte/aperture/battente/essential-y_min.webp?v=1",
+"imgLg": "/shop/img/porte/aperture/battente/essential-y.webp?v=1",
+"imgFb": "/shop/img/porte/essential-y.webp?v=3",
+"opaque": true,
+"tint": true,
+"amb": true,
+"photos": [
+{
+"src": "/shop/img/porte/essential-y.webp?v=3",
+"thumb": "/shop/img/porte/essential-y_min.webp?v=3",
+"label": "Anta di fronte",
+"fit": "contain",
+"alt": "Porta Essential Y vista di fronte"
+}
+]
+},
+"porta-horizon": {
+"img": "/shop/img/porte/aperture/battente/horizon_min.webp?v=1",
+"imgLg": "/shop/img/porte/aperture/battente/horizon.webp?v=1",
+"imgFb": "/shop/img/porte/horizon.webp?v=3",
+"opaque": true,
+"tint": true,
+"amb": true,
+"photos": [
+{
+"src": "/shop/img/porte/horizon.webp?v=3",
+"thumb": "/shop/img/porte/horizon_min.webp?v=3",
+"label": "Anta di fronte",
+"fit": "contain",
+"alt": "Porta Horizon vista di fronte"
+}
+]
+},
+"porta-panto-1": {
+"img": "/shop/img/porte/aperture/battente/panto-1_min.webp?v=1",
+"imgLg": "/shop/img/porte/aperture/battente/panto-1.webp?v=1",
+"imgFb": "/shop/img/porte/panto-1.webp?v=3",
+"opaque": true,
+"tint": true,
+"amb": true,
+"photos": [
+{
+"src": "/shop/img/porte/panto-1.webp?v=3",
+"thumb": "/shop/img/porte/panto-1_min.webp?v=3",
+"label": "Anta di fronte",
+"fit": "contain",
+"alt": "Porta Pantografata 1 Bugna vista di fronte"
+}
+]
+},
+"porta-panto-2": {
+"img": "/shop/img/porte/aperture/battente/panto-2_min.webp?v=1",
+"imgLg": "/shop/img/porte/aperture/battente/panto-2.webp?v=1",
+"imgFb": "/shop/img/porte/panto-2.webp?v=3",
+"opaque": true,
+"tint": true,
+"amb": true,
+"photos": [
+{
+"src": "/shop/img/porte/panto-2.webp?v=3",
+"thumb": "/shop/img/porte/panto-2_min.webp?v=3",
+"label": "Anta di fronte",
+"fit": "contain",
+"alt": "Porta Pantografata 2 Bugne vista di fronte"
+}
+]
+},
+"porta-panto-3": {
+"img": "/shop/img/porte/aperture/battente/panto-3_min.webp?v=1",
+"imgLg": "/shop/img/porte/aperture/battente/panto-3.webp?v=1",
+"imgFb": "/shop/img/porte/panto-3.webp?v=3",
+"opaque": true,
+"tint": true,
+"amb": true,
+"photos": [
+{
+"src": "/shop/img/porte/panto-3.webp?v=3",
+"thumb": "/shop/img/porte/panto-3_min.webp?v=3",
+"label": "Anta di fronte",
+"fit": "contain",
+"alt": "Porta Pantografata 3 Bugne vista di fronte"
+}
+]
+},
+"porta-axis": {
+"img": "/shop/img/porte/aperture/battente/axis_min.webp?v=1",
+"imgLg": "/shop/img/porte/aperture/battente/axis.webp?v=1",
+"imgFb": "/shop/img/porte/axis.webp?v=3",
+"opaque": true,
+"tint": true,
+"amb": true,
+"photos": [
+{
+"src": "/shop/img/porte/axis.webp?v=3",
+"thumb": "/shop/img/porte/axis_min.webp?v=3",
+"label": "Anta di fronte",
+"fit": "contain",
+"alt": "Porta Axis vista di fronte"
+}
+]
+},
+"porta-trama": {
+"img": "/shop/img/porte/aperture/battente/trama_min.webp?v=1",
+"imgLg": "/shop/img/porte/aperture/battente/trama.webp?v=1",
+"imgFb": "/shop/img/porte/trama.webp?v=3",
+"opaque": true,
+"tint": true,
+"amb": true,
+"photos": [
+{
+"src": "/shop/img/porte/trama.webp?v=3",
+"thumb": "/shop/img/porte/trama_min.webp?v=3",
+"label": "Anta di fronte",
+"fit": "contain",
+"alt": "Porta Trama vista di fronte"
+}
+]
+},
+"porta-alba": {
+"img": "/shop/img/porte/aperture/battente/alba_min.webp?v=1",
+"imgLg": "/shop/img/porte/aperture/battente/alba.webp?v=1",
+"imgFb": "/shop/img/porte/alba.webp?v=3",
+"opaque": true,
+"tint": true,
+"amb": true,
+"photos": [
+{
+"src": "/shop/img/porte/alba.webp?v=3",
+"thumb": "/shop/img/porte/alba_min.webp?v=3",
+"label": "Anta di fronte",
+"fit": "contain",
+"alt": "Porta Alba vista di fronte"
+}
+]
+},
+"porta-arche": {
+"img": "/shop/img/porte/aperture/battente/arche_min.webp?v=1",
+"imgLg": "/shop/img/porte/aperture/battente/arche.webp?v=1",
+"imgFb": "/shop/img/porte/arche.webp?v=3",
+"opaque": true,
+"tint": true,
+"amb": true,
+"photos": [
+{
+"src": "/shop/img/porte/arche.webp?v=3",
+"thumb": "/shop/img/porte/arche_min.webp?v=3",
+"label": "Anta di fronte",
+"fit": "contain",
+"alt": "Porta Archè vista di fronte"
+}
+]
+},
+"porta-zig-zag": {
+"img": "/shop/img/porte/aperture/battente/zig-zag_min.webp?v=1",
+"imgLg": "/shop/img/porte/aperture/battente/zig-zag.webp?v=1",
+"imgFb": "/shop/img/porte/zig-zag.webp?v=3",
+"opaque": true,
+"tint": true,
+"amb": true,
+"photos": [
+{
+"src": "/shop/img/porte/zig-zag.webp?v=3",
+"thumb": "/shop/img/porte/zig-zag_min.webp?v=3",
+"label": "Anta di fronte",
+"fit": "contain",
+"alt": "Porta Zig-Zag vista di fronte"
+}
+]
+},
+"porta-tilt": {
+"img": "/shop/img/porte/aperture/battente/tilt_min.webp?v=1",
+"imgLg": "/shop/img/porte/aperture/battente/tilt.webp?v=1",
+"imgFb": "/shop/img/porte/tilt.webp?v=3",
+"opaque": true,
+"tint": true,
+"amb": true,
+"photos": [
+{
+"src": "/shop/img/porte/tilt.webp?v=3",
+"thumb": "/shop/img/porte/tilt_min.webp?v=3",
+"label": "Anta di fronte",
+"fit": "contain",
+"alt": "Porta Tilt vista di fronte"
+}
+]
+},
+"porta-morph": {
+"img": "/shop/img/porte/aperture/battente/morph_min.webp?v=1",
+"imgLg": "/shop/img/porte/aperture/battente/morph.webp?v=1",
+"imgFb": "/shop/img/porte/morph.webp?v=3",
+"opaque": true,
+"tint": true,
+"amb": true,
+"photos": [
+{
+"src": "/shop/img/porte/morph.webp?v=3",
+"thumb": "/shop/img/porte/morph_min.webp?v=3",
+"label": "Anta di fronte",
+"fit": "contain",
+"alt": "Porta Morph vista di fronte"
+}
+]
+},
+"porta-aurea": {
+"img": "/shop/img/porte/aperture/battente/aurea_min.webp?v=1",
+"imgLg": "/shop/img/porte/aperture/battente/aurea.webp?v=1",
+"imgFb": "/shop/img/porte/aurea.webp?v=3",
+"opaque": true,
+"tint": true,
+"amb": true,
+"photos": [
+{
+"src": "/shop/img/porte/aurea.webp?v=3",
+"thumb": "/shop/img/porte/aurea_min.webp?v=3",
+"label": "Anta di fronte",
+"fit": "contain",
+"alt": "Porta Aurea vista di fronte"
+}
+]
+},
+"porta-doppia-2-bugne": {
+"img": "/shop/img/porte/aperture/battente/doppia-2-bugne_min.webp?v=1",
+"imgLg": "/shop/img/porte/aperture/battente/doppia-2-bugne.webp?v=1",
+"imgFb": "/shop/img/porte/doppia-2-bugne.webp?v=3",
+"opaque": true,
+"tint": true,
+"amb": true,
+"photos": [
+{
+"src": "/shop/img/porte/doppia-2-bugne.webp?v=3",
+"thumb": "/shop/img/porte/doppia-2-bugne_min.webp?v=3",
+"label": "Anta di fronte",
+"fit": "contain",
+"alt": "Porta Doppia 2 Bugne vista di fronte"
+}
+]
+},
+"porta-doppia-3-bugne": {
+"img": "/shop/img/porte/aperture/battente/doppia-3-bugne_min.webp?v=1",
+"imgLg": "/shop/img/porte/aperture/battente/doppia-3-bugne.webp?v=1",
+"imgFb": "/shop/img/porte/doppia-3-bugne.webp?v=3",
+"opaque": true,
+"tint": true,
+"amb": true,
+"photos": [
+{
+"src": "/shop/img/porte/doppia-3-bugne.webp?v=3",
+"thumb": "/shop/img/porte/doppia-3-bugne_min.webp?v=3",
+"label": "Anta di fronte",
+"fit": "contain",
+"alt": "Porta Doppia 3 Bugne vista di fronte"
+}
+]
+},
+"porta-doppia-3-bugne-curva": {
+"img": "/shop/img/porte/aperture/battente/doppia-3-bugne-curva_min.webp?v=1",
+"imgLg": "/shop/img/porte/aperture/battente/doppia-3-bugne-curva.webp?v=1",
+"imgFb": "/shop/img/porte/doppia-3-bugne-curva.webp?v=3",
+"opaque": true,
+"tint": true,
+"amb": true,
+"photos": [
+{
+"src": "/shop/img/porte/doppia-3-bugne-curva.webp?v=3",
+"thumb": "/shop/img/porte/doppia-3-bugne-curva_min.webp?v=3",
+"label": "Anta di fronte",
+"fit": "contain",
+"alt": "Porta Doppia 3 Bugne Curva vista di fronte"
+}
+]
+},
+"porta-doppia-4-bugne": {
+"img": "/shop/img/porte/aperture/battente/doppia-4-bugne_min.webp?v=1",
+"imgLg": "/shop/img/porte/aperture/battente/doppia-4-bugne.webp?v=1",
+"imgFb": "/shop/img/porte/doppia-4-bugne.webp?v=3",
+"opaque": true,
+"tint": true,
+"amb": true,
+"photos": [
+{
+"src": "/shop/img/porte/doppia-4-bugne.webp?v=3",
+"thumb": "/shop/img/porte/doppia-4-bugne_min.webp?v=3",
+"label": "Anta di fronte",
+"fit": "contain",
+"alt": "Porta Doppia 4 Bugne vista di fronte"
+}
+]
+},
+"porta-diagona": {
+"img": "/shop/img/porte/aperture/battente/diagona_min.webp?v=1",
+"imgLg": "/shop/img/porte/aperture/battente/diagona.webp?v=1",
+"imgFb": "/shop/img/porte/diagona.webp?v=3",
+"opaque": true,
+"tint": true,
+"amb": true,
+"photos": [
+{
+"src": "/shop/img/porte/diagona.webp?v=3",
+"thumb": "/shop/img/porte/diagona_min.webp?v=3",
+"label": "Anta di fronte",
+"fit": "contain",
+"alt": "Porta Diagona vista di fronte"
+}
+]
+},
+"porta-ellis": {
+"img": "/shop/img/porte/aperture/battente/ellis_min.webp?v=1",
+"imgLg": "/shop/img/porte/aperture/battente/ellis.webp?v=1",
+"imgFb": "/shop/img/porte/ellis.webp?v=3",
+"opaque": true,
+"tint": true,
+"amb": true,
+"photos": [
+{
+"src": "/shop/img/porte/ellis.webp?v=3",
+"thumb": "/shop/img/porte/ellis_min.webp?v=3",
+"label": "Anta di fronte",
+"fit": "contain",
+"alt": "Porta Ellis vista di fronte"
+}
+]
+}
+}
 }

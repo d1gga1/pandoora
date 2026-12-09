@@ -558,7 +558,7 @@
     if(p.type==='cube'){var cc=cubeDefault(p),cd=cubeDims(cc);p._thumb=svgURI(cubeSVG(cc));s={w:cd.w,d:cc.depth,h:cd.h};p.std=null}
     var dims=p.type==='cube'?'<span class="s-dim">'+s.w+' × '+s.d+' × '+s.h+' cm · '+p.preset.cols*p.preset.rows+' vani</span>':s?'<span class="s-dim">'+s.w+' × '+s.d+' × '+s.h+' cm'+(p.std.length>1?' · '+p.std.length+' misure':'')+'</span>':'<span class="s-dim">L 60–90 × H 210 cm · anche fuori misura</span>';
     var sw='<span class="s-swatches">'+(p.finishes||[]).slice(0,5).map(function(f){return '<i title="'+esc(f)+'" style="background:'+swatch(f)+'"></i>'}).join('')+'</span>';
-    return '<article class="s-card" data-type="'+p.type+'"'+(p.ap?' data-amb="1"':'')+' data-id="'+esc(p.id)+'">'
+    return '<article class="s-card" data-type="'+p.type+'"'+(p.ap||p.amb?' data-amb="1"':'')+' data-id="'+esc(p.id)+'">'
       +'<a class="s-card-img" href="'+pURL(p)+'" tabindex="-1" aria-label="Apri '+esc(p.name)+'"><img '+(p._thumb?'src="'+p._thumb+'"':imgAttrs(p))+' alt="'+esc(p.name)+'" loading="lazy" decoding="async"><span class="glare"></span>'
       +(p.badge?'<span class="s-badge">'+esc(p.badge)+'</span>':'')+(p.custom||p.type==='door'?'<span class="s-badge g r2">Su misura</span>':'')
       +'<span class="s-card-q">'+IC.eye+'Scopri e configura</span></a>'
@@ -1550,7 +1550,7 @@
     Promise.all([fetch('/shop/data/catalog.json',{cache:'no-cache'}).then(function(r){return r.json()}),fetch('/shop/data/products.json',{cache:'no-cache'}).then(function(r){return r.json()}),/^it/.test(document.documentElement.lang||'it')?fetch('/shop/data/porte-aperture.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).catch(function(){return null}):null]).then(function(r){
       CAT=r[0];P=r[1].products||[];PR=r[1].pricing;
       /* 08/12/2026: porte per tipo di apertura (solo italiano), da _seo-tools/shop_aperture.py */
-      if(r[2]){var bs={};r[2].products.forEach(function(q){bs[q.base]=1});P.forEach(function(p){if(bs[p.id])p.subs=(p.subs||[]).filter(function(x){return x!=='scorrevoli'})});P=P.concat(r[2].products);PR.door.openings=PR.door.openings.concat(r[2].openings);CAT.categories.forEach(function(c){if(c.id==='porte-per-interni')c.subs=c.subs.concat(r[2].subs)})}
+      if(r[2]){var BT=r[2].battenti||{};P.forEach(function(p){var o=BT[p.id];if(o){var ph=o.photos;Object.keys(o).forEach(function(k){p[k]=o[k]})}});var bs={};r[2].products.forEach(function(q){bs[q.base]=1});P.forEach(function(p){if(bs[p.id])p.subs=(p.subs||[]).filter(function(x){return x!=='scorrevoli'})});P=P.concat(r[2].products);PR.door.openings=PR.door.openings.concat(r[2].openings);CAT.categories.forEach(function(c){if(c.id==='porte-per-interni')c.subs=c.subs.concat(r[2].subs)})}
       initSearch();
       var pg=document.body.dataset.page;
       if(pg==='cat')initCat();else if(pg==='product')initProductPage();else if(pg==='nl-thanks')initThanks();else if(pg!=='account'&&pg!=='info')initHome();
