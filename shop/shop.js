@@ -104,13 +104,13 @@
   function r9(x){return Math.max(9,Math.ceil(x/10)*10-1)}
   function opening(id){return PR.door.openings.find(function(o){return o.id===id})}
   function xadd(x,line,open){if(x.addOpen&&open&&x.addOpen[open]!=null)return x.addOpen[open];if(x.addLine&&line&&x.addLine[line]!=null)return x.addLine[line];return x.add}
-  function fmGrezza(c){var o=opening(c.open);return !!(o&&o.grezza&&c.fmFin==='grezza')}
+  function fmGrezza(c){var o=opening(c.open);return !!(o&&o.grezza&&(c.fmFin==='grezza'||c.fmFin==='tupan'))}
   function hSur(c){var A=PR.door.altezze||[],h=doorGeom(c).lh;if(!(h>0))return null;for(var i=0;i<A.length;i++){var r=A[i];if(h>=r.from&&(r.to==null||h<=r.to))return{perc:r.perc,h:h}}return null}
   function doorQuote(p,c){
     wallFix(c);
     var D=PR.door, op=opening(c.open)||D.openings[0], lines=[], gz=fmGrezza(c), base=gz?D.lines[op.grezza.line]:D.lines[p.line];
     var b=Math.max(base,op.min||0)+(op.add||0);
-    lines.push([gz?op.grezza.label:p.lineLabel+' · '+op.label,b]);
+    lines.push([gz?(c.fmFin==='tupan'?'Filo muro con foglio Tupan':op.grezza.label):p.lineLabel+' · '+op.label,b]);
     var hs=hSur(c);if(hs)lines.push(['Porta alta: anta H '+hs.h+' mm (+'+hs.perc+'%)',Math.round(b*hs.perc/100)]);
     D.extras.forEach(function(x){if(c.ex&&c.ex[x.id]&&extraOk(x,c))lines.push([x.label,xadd(x,gz?'laminata':p.line,c.open)])});
     if(c.size==='custom'){var fm=D.fuoriMisura,add=(fm.add||0)+Math.round(b*(fm.perc||0)/100);lines.push([fm.label+' '+c.vw+'×'+c.vh+' mm, muro '+c.wall+(add?'':' · nessun sovrapprezzo'),add])}
@@ -448,7 +448,7 @@
       +'<rect width="1680" height="1190" fill="#fff"/>';
     var op=opening(c.open);
     o+='<text x="50" y="58" class="tt">'+esc(p.name.toUpperCase())+' – SU MISURA</text>';
-    o+='<text x="50" y="92" class="tl">'+esc(p.lineLabel)+' – '+(right?'Destra':'Sinistra')+' – '+(p.line==='laminata'?esc(p.finishes[0]):fmGrezza(c)?'grezza da pitturare':'laccata RAL '+esc(c.ral||'—'))+' – '+esc(op.label.toLowerCase())+'   |   Misura vano: H '+g.vh+' × L '+g.vw+' × muro '+g.wall+' mm</text>';
+    o+='<text x="50" y="92" class="tl">'+esc(p.lineLabel)+' – '+(right?'Destra':'Sinistra')+' – '+(p.line==='laminata'?esc(p.finishes[0]):fmGrezza(c)?(c.fmFin==='tupan'?'con foglio Tupan':'grezza da pitturare'):'laccata RAL '+esc(c.ral||'—'))+' – '+esc(op.label.toLowerCase())+'   |   Misura vano: H '+g.vh+' × L '+g.vw+' × muro '+g.wall+' mm</text>';
     if(bat){
       // sezione orizzontale
       o+='<text x="34" y="140" class="th">Sezione orizzontale – completa (mm)</text>';
@@ -532,7 +532,7 @@
       return [c.cols+'×'+c.rows+' vani da '+c.cube+' cm',D.w+'×'+c.depth+'×'+D.h+' cm',c.fin==='Laccato RAL'?'RAL '+(c.ral||''):c.fin].concat(ins).concat(b&&b.id!=='nessuna'?[b.label]:[]).join(' · ')}
     if(p.type==='door'){
       var op=opening(c.open), ex=PR.door.extras.filter(function(x){return c.ex&&c.ex[x.id]&&extraOk(x,c)}).map(function(x){return x.label.split(' (')[0]});
-      var g=doorGeom(c);return [op.label+(c.hand==='sx'?' sinistra':' destra'), c.size==='custom'?'vano '+c.vw+'×'+c.vh+' mm, muro '+c.wall+' mm (anta '+g.lw+'×'+g.lh+')':c.w+'×'+PR.door.height+' cm, muro '+c.wall+' mm', p.line==='laminata'?p.finishes[0]:fmGrezza(c)?'grezza da pitturare':'RAL '+(c.ral||'da scegliere')].concat(ex).concat(service(c.serv)?[service(c.serv).label]:['senza trasporto e montaggio']).join(' · ');
+      var g=doorGeom(c);return [op.label+(c.hand==='sx'?' sinistra':' destra'), c.size==='custom'?'vano '+c.vw+'×'+c.vh+' mm, muro '+c.wall+' mm (anta '+g.lw+'×'+g.lh+')':c.w+'×'+PR.door.height+' cm, muro '+c.wall+' mm', p.line==='laminata'?p.finishes[0]:fmGrezza(c)?(c.fmFin==='tupan'?'con foglio Tupan':'grezza da pitturare'):'RAL '+(c.ral||'da scegliere')].concat(ex).concat(service(c.serv)?[service(c.serv).label]:['senza trasporto e montaggio']).join(' · ');
     }
     var s=c.size==='custom'?{w:c.w,d:c.d,h:c.h}:(p.std[c.size|0]||p.std[0]);
     return s.w+'×'+s.d+'×'+s.h+' cm'+(c.size==='custom'?' (su misura)':'')+' · '+(c.fin==='Laccato RAL'?'RAL '+(c.ral||'da scegliere'):c.fin);
@@ -807,7 +807,7 @@
     html+=inclHTML(p);
     html+=servHTML();
     html+='<fieldset class="s-opt"><legend>Apertura</legend><div class="s-chips" id="o-open">'+D.openings.filter(function(o){return p.ap?o.id===p.onlyOpen:!o.only}).map(function(o){var dis=(o.onlyLacc&&p.line==='laminata')||(p.onlyOpen&&o.id!==p.onlyOpen);return '<button type="button" class="s-chip" data-v="'+o.id+'"'+(dis?' disabled':'')+'>'+esc(o.label)+'</button>'}).join('')+'</div><p class="s-note" id="o-open-n"></p></fieldset>';
-    var fmo=opening('filo-muro');if(fmo&&fmo.grezza&&p.line!=='laminata')html+='<fieldset class="s-opt" id="o-fm" hidden><legend>Finitura filo muro</legend><div class="s-chips" id="o-fmfin"><button type="button" class="s-chip" data-v="grezza">Grezza, da pitturare <em>'+eur.format(D.lines[fmo.grezza.line]+(fmo.add||0))+'</em></button><button type="button" class="s-chip" data-v="laccata">Laccata RAL <em>'+eur.format(D.lines[p.line]+(fmo.add||0))+'</em></button></div><p class="s-note">Grezza: pronta da pitturare insieme alla parete. Laccata: in qualsiasi tinta RAL, anche su campione.</p></fieldset>';
+    var fmo=opening('filo-muro');if(fmo&&fmo.grezza&&p.line!=='laminata')html+='<fieldset class="s-opt" id="o-fm" hidden><legend>Finitura filo muro</legend><div class="s-chips" id="o-fmfin"><button type="button" class="s-chip" data-v="grezza">Grezza, da pitturare <em>'+eur.format(D.lines[fmo.grezza.line]+(fmo.add||0))+'</em></button><button type="button" class="s-chip" data-v="tupan">Con foglio Tupan <em>'+eur.format(D.lines[fmo.grezza.line]+(fmo.add||0))+'</em></button><button type="button" class="s-chip" data-v="laccata">Laccata RAL <em>'+eur.format(D.lines[p.line]+(fmo.add||0))+'</em></button></div><p class="s-note">Grezza: pronta da pitturare insieme alla parete. Con foglio Tupan: stesso prezzo della grezza. Laccata: in qualsiasi tinta RAL, anche su campione.</p></fieldset>';
     html+='<fieldset class="s-opt"><legend>Verso <small>visto dal lato in cui la porta si apre</small></legend><div class="s-chips" id="o-hand"><button type="button" class="s-chip" data-v="sx">Sinistra · cerniere a sinistra</button><button type="button" class="s-chip" data-v="dx">Destra · cerniere a destra</button></div></fieldset>';
     html+='<fieldset class="s-opt"><legend>Misura <small>standard: anta × 210 cm</small></legend><p class="s-fm-promo"><b>Fuori misura? È il nostro mestiere.</b> Larghezza al centimetro senza sovrapprezzo, altezza allo stesso prezzo fino a 2150 mm di anta.</p><div class="s-chips" id="o-size">'+D.widths.map(function(w){return '<button type="button" class="s-chip" data-v="'+w+'">'+w+' cm</button>'}).join('')+'<button type="button" class="s-chip" data-v="custom">Su misura del vano</button></div>'
       +'<div id="o-cust" hidden><p class="s-note" style="margin:12px 0 0">Misurate il vano a muro finito (intonaco o cartongesso già fatti). Calcoliamo noi telaio, anta e coprifili.</p><div class="s-dims">'
