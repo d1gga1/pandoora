@@ -1449,3 +1449,9 @@ body:has(.pdp-bar.on:not(.off)) .s-nl-tz{bottom:96px}
 .s-card[data-type="door"][data-amb]:hover .s-card-img img{transform:scale(1.04)}
 .pdp-stage .s-pm-media.door.opaque>img{object-fit:cover;padding:0}
 .s-pm-media.opaque .s-pm-photo .s-pm-tint{object-fit:cover;padding:0}
+/* 09/12/2026: foto ambientate delle porte sempre intere nella scheda (prima il riquadro le ritagliava sopra e sotto) */
+.pdp-stage .s-pm-media.door.opaque,.s-pm-media.door.opaque{background:radial-gradient(120% 90% at 50% 40%,#a29a8f 0%,#91887c 70%,#867d72 100%)}
+.s-pm-media.door.opaque .s-pm-sheetbtn{top:16px;bottom:auto}   /* il logo Pandoora sta in basso a destra nella foto */
+.pdp-stage .s-pm-media.door.opaque>img,.s-pm-media.door.opaque .s-pm-photo img,.s-pm-media.door.opaque .s-pm-photo .s-pm-tint{object-fit:contain!important;padding:0!important;object-position:50% 50%}
+.pdp-stage:has(.s-pm-media.door.opaque){aspect-ratio:3/4}
+@media(max-width:700px){.s-pm-media.door.opaque .s-pm-sheetbtn{top:62px;right:12px}}
