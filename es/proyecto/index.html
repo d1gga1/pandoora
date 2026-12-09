@@ -329,6 +329,105 @@ const CDN="/assets/wp/";
 function img(path,w){return CDN+path+"?w="+(w||1200)+"&ssl=1";}
 
 const PROJECTS={
+  oderzo:{
+    portrait:true,
+    title:["Puertas correderas lacadas", "2 plafones · Oderzo (Treviso)"],
+    cat:"Puertas de interior a medida · Oderzo",
+    accent:"#9aa7b4",
+    meta:[["Trabajo", "Fabricación, transporte e instalación"], ["Producto", "Puertas lacadas correderas empotradas"], ["Modelo", "2 plafones"], ["Lugar", "Oderzo (Treviso)"]],
+    head:"Puertas correderas empotradas lacadas en blanco con dos plafones, fabricadas a medida en nuestra fábrica e instaladas en una casa de Oderzo, en la provincia de Treviso.",
+    body:["Para esta casa de <b>Oderzo, en la provincia de Treviso</b>, fabricamos e instalamos <b>puertas correderas empotradas</b>: la hoja entra en el muro, así con la puerta abierta el paso queda libre y no hace falta espacio de apertura.", "El modelo es la <b>puerta lacada blanca de 2 plafones</b>: dos cuarterones grabados dan un diseño clásico pero limpio, repetido en toda la casa. En una estancia montamos la misma puerta en <b>versión lisa</b>.", "El <b>lacado mate</b> se realiza en nuestra propia sección de pintura sobre la hoja y los tapajuntas, así el blanco es idéntico en cada elemento. Los <b>tiradores redondos embutidos</b> quedan enrasados y dejan correr la hoja hasta el fondo.", "Desde la fabricación a medida y el transporte hasta la instalación en obra lo gestionamos todo internamente, con un único interlocutor para el cliente."],
+    stats:[["2", "plafones por hoja"], ["100%", "lacadas en casa"], ["1", "único interlocutor"]],
+    images:[["2026/12/porta-scorrevole-laccata-2-bugne-oderzo-1.jpeg"], ["2026/12/porta-scorrevole-laccata-2-bugne-oderzo-2.jpeg"], ["2026/12/porta-scorrevole-laccata-2-bugne-oderzo-3.jpeg"], ["2026/12/porta-scorrevole-laccata-2-bugne-oderzo-4.jpeg"], ["2026/12/porta-scorrevole-laccata-2-bugne-oderzo-5.jpeg"], ["2026/12/porta-scorrevole-laccata-2-bugne-oderzo-6.jpeg"], ["2026/12/porta-scorrevole-laccata-2-bugne-oderzo-7.jpeg"], ["2026/12/porta-scorrevole-laccata-2-bugne-oderzo-8.jpeg"], ["2026/12/porta-scorrevole-laccata-2-bugne-oderzo-9.jpeg"], ["2026/12/porta-scorrevole-laccata-2-bugne-oderzo-10.jpeg"]]
+  },
+  udine:{
+    portrait:true,
+    title:["Puertas laminadas blancas", "Udine"],
+    cat:"Puertas de interior a medida · Udine",
+    accent:"#7f8c8d",
+    meta:[["Trabajo", "Fabricación, transporte e instalación"], ["Producto", "Puertas laminadas blancas"], ["Versiones", "Abatibles y corredera empotrada"], ["Lugar", "Udine"]],
+    head:"Puertas de interior en laminado blanco liso, fabricadas a medida en nuestra fábrica e instaladas en un piso de Udine.",
+    body:["Para este piso de <b>Udine</b> fabricamos e instalamos puertas de interior en <b>laminado blanco liso</b>: un acabado práctico y resistente, que se limpia con un paño húmedo y se mantiene blanco con el tiempo.", "Las puertas abatibles tienen <b>marco y tapajuntas con el mismo acabado que la hoja</b> y manillas cuadradas satinadas sobre roseta: en el pasillo forman una secuencia de puertas limpia y uniforme junto al suelo de madera.", "Junto a las abatibles montamos también una <b>puerta corredera empotrada</b> que entra en el muro, en el mismo blanco.", "Desde la fabricación a medida y el transporte hasta la instalación en obra lo gestionamos todo internamente, con un único interlocutor para el cliente."],
+    stats:[["1", "acabado para toda la casa"], ["100%", "fabricadas en casa"], ["1", "único interlocutor"]],
+    images:[["2026/12/porte-bianche-laminate-udine-1.jpeg"], ["2026/12/porte-bianche-laminate-udine-2.jpeg"]]
+  },
+  venezia:{
+    portrait:true,
+    title:["Puerta lacada fresada", "Venecia"],
+    cat:"Puertas de interior a medida · Venecia",
+    accent:"#a89f91",
+    meta:[["Trabajo", "Fabricación, transporte e instalación"], ["Producto", "Puerta lacada fresada"], ["Diseño", "Horizon"], ["Lugar", "Venecia"]],
+    head:"Puerta de interior lacada en blanco con una ranura horizontal fresada, fabricada a medida en nuestra fábrica e instalada en una vivienda de Venecia.",
+    body:["Para esta vivienda de <b>Venecia</b> fabricamos e instalamos una <b>puerta de interior lacada en blanco con una única ranura horizontal</b>, fresada a la altura de la manilla: un trazo sencillo que divide la hoja y le da un aire moderno.", "El <b>lacado mate</b> se realiza en nuestra propia sección de pintura sobre hoja, marco y tapajuntas, así el blanco es idéntico en cada elemento y resalta sobre el suelo de barro cocido.", "La puerta lleva <b>bisagras ocultas</b> y una manilla cuadrada satinada sobre roseta, con bocallave a juego.", "Desde la fabricación a medida y el transporte hasta la instalación en obra lo gestionamos todo internamente, con un único interlocutor para el cliente."],
+    stats:[["1", "ranura horizontal"], ["100%", "lacada en casa"], ["1", "único interlocutor"]],
+    images:[["2026/12/porta-laccata-horizon-venezia-1.jpeg"]]
+  },
+  casarsa:{
+    portrait:true,
+    title:["Puertas lacadas Horizon", "Casarsa della Delizia (Pordenone)"],
+    cat:"Puertas de interior a medida · Casarsa",
+    accent:"#b0a48f",
+    meta:[["Trabajo", "Fabricación, transporte e instalación"], ["Producto", "Puertas lacadas fresadas"], ["Modelo", "Horizon"], ["Lugar", "Casarsa della Delizia (Pordenone)"]],
+    head:"Puertas de interior lacadas en blanco Horizon con una ranura horizontal a la altura de la manilla, fabricadas a medida e instaladas en una casa de Casarsa della Delizia, provincia de Pordenone.",
+    body:["Para esta casa de <b>Casarsa della Delizia</b> fabricamos e instalamos <b>puertas lacadas en blanco Horizon</b>: una única ranura horizontal fresada divide la hoja a la altura de la manilla y le da un aire limpio y moderno.", "El <b>lacado mate</b> de hoja, marco y tapajuntas se hace en nuestra sección de pintura; las puertas llevan <b>manillas cuadradas satinadas sobre roseta</b> con bocallave a juego.", "Desde la fabricación a medida y el transporte hasta la instalación en obra lo gestionamos todo internamente, con un único interlocutor para el cliente."],
+    stats:[["1", "ranura horizontal"], ["100%", "fabricadas en casa"], ["1", "único interlocutor"]],
+    images:[["2026/12/porta-laccata-horizon-casarsa-della-delizia-1.jpeg"], ["2026/12/porta-laccata-horizon-casarsa-della-delizia-2.jpeg"], ["2026/12/porta-laccata-horizon-casarsa-della-delizia-3.jpeg"], ["2026/12/porta-laccata-horizon-casarsa-della-delizia-4.jpeg"], ["2026/12/porta-laccata-horizon-casarsa-della-delizia-5.jpeg"], ["2026/12/porta-laccata-horizon-casarsa-della-delizia-6.jpeg"]]
+  },
+  arche:{
+    portrait:true,
+    title:["Puertas lacadas Archè", "Casier (Treviso)"],
+    cat:"Puertas de interior a medida · Casier",
+    accent:"#8d9aa6",
+    meta:[["Trabajo", "Fabricación, transporte e instalación"], ["Producto", "Puertas lacadas fresadas"], ["Versiones", "Abatible y corredera empotrada"], ["Lugar", "Casier (Treviso)"]],
+    head:"Puertas de interior lacadas en blanco Archè con líneas inclinadas fresadas, fabricadas a medida en nuestra fábrica e instaladas en una casa de Casier, provincia de Treviso.",
+    body:["Para esta casa de <b>Casier, junto a Treviso</b>, fabricamos e instalamos <b>puertas Archè lacadas en blanco</b>: líneas inclinadas fresadas se cruzan por toda la hoja y dan movimiento a una puerta blanca.", "El mismo modelo se montó como <b>puerta abatible</b>, con manilla cuadrada sobre roseta, y como <b>corredera empotrada</b> con tirador redondo embutido. El lacado se hace en nuestra propia sección de pintura.", "Desde la fabricación a medida y el transporte hasta la instalación en obra lo gestionamos todo internamente, con un único interlocutor para el cliente."],
+    stats:[["2", "versiones: abatible y corredera"], ["100%", "fabricadas en casa"], ["1", "único interlocutor"]],
+    images:[["2026/12/porta-laccata-arche-casier-1.jpeg"], ["2026/12/porta-laccata-arche-casier-2.jpeg"], ["2026/12/porta-laccata-arche-casier-3.jpeg"], ["2026/12/porta-laccata-arche-casier-4.jpeg"], ["2026/12/porta-laccata-arche-casier-5.jpeg"]]
+  },
+  brugnera:{
+    portrait:true,
+    title:["Puertas laminadas blancas", "Brugnera (Pordenone)"],
+    cat:"Puertas de interior a medida · Brugnera",
+    accent:"#9a9a8e",
+    meta:[["Trabajo", "Fabricación, transporte e instalación"], ["Producto", "Puertas laminadas blancas"], ["Versión", "Abatible"], ["Lugar", "Brugnera (Pordenone)"]],
+    head:"Puertas de interior en laminado blanco liso, fabricadas a medida en nuestra fábrica e instaladas en una vivienda de Brugnera, provincia de Pordenone.",
+    body:["Para esta vivienda de <b>Brugnera</b> fabricamos e instalamos puertas de interior en <b>laminado blanco liso</b>: un acabado práctico y resistente, que se limpia con un paño húmedo y se mantiene blanco con el tiempo.", "Marco y tapajuntas tienen el <b>mismo acabado que la hoja</b>; las manillas sobre roseta redonda son satinadas. A lo largo del pasillo todas las puertas son iguales y combinan con el parquet.", "Desde la fabricación a medida y el transporte hasta la instalación en obra lo gestionamos todo internamente, con un único interlocutor para el cliente."],
+    stats:[["1", "acabado para toda la casa"], ["100%", "fabricadas en casa"], ["1", "único interlocutor"]],
+    images:[["2026/12/porte-bianche-laminate-brugnera-1.jpeg"], ["2026/12/porte-bianche-laminate-brugnera-2.jpeg"], ["2026/12/porte-bianche-laminate-brugnera-3.jpeg"], ["2026/12/porte-bianche-laminate-brugnera-4.jpeg"], ["2026/12/porte-bianche-laminate-brugnera-5.jpeg"], ["2026/12/porte-bianche-laminate-brugnera-6.jpeg"], ["2026/12/porte-bianche-laminate-brugnera-7.jpeg"]]
+  },
+  padova:{
+    portrait:true,
+    title:["Puertas lacadas de 2 plafones", "Padua"],
+    cat:"Puertas de interior a medida · Padua",
+    accent:"#7d6e5d",
+    meta:[["Trabajo", "Fabricación, transporte e instalación"], ["Producto", "Puertas lacadas"], ["Modelo", "2 plafones"], ["Lugar", "Padua"]],
+    head:"Puertas de interior lacadas en blanco de dos plafones, fabricadas a medida en nuestra fábrica e instaladas en una vivienda de Padua.",
+    body:["Para esta vivienda de <b>Padua</b> fabricamos e instalamos <b>puertas lacadas en blanco de dos plafones</b>: un diseño clásico que combina con el suelo de madera y las paredes de color.", "El <b>lacado mate</b> de hoja, marco y tapajuntas se hace en nuestra sección de pintura; las puertas son abatibles, con manillas sobre roseta redonda.", "Desde la fabricación a medida y el transporte hasta la instalación en obra lo gestionamos todo internamente, con un único interlocutor para el cliente."],
+    stats:[["2", "plafones por hoja"], ["100%", "fabricadas en casa"], ["1", "único interlocutor"]],
+    images:[["2026/12/porta-laccata-2-bugne-padova-1.jpeg"]]
+  },
+  padova2:{
+    portrait:true,
+    title:["Puertas correderas lacadas Freeze", "3 plafones · Padua"],
+    cat:"Puertas de interior a medida · Padua",
+    accent:"#a39b8b",
+    meta:[["Trabajo", "Fabricación, transporte e instalación"], ["Producto", "Puertas lacadas correderas empotradas"], ["Modelo", "3 Bugne Freeze"], ["Lugar", "Padua"]],
+    head:"Puertas correderas empotradas lacadas en blanco, modelo 3 Bugne Freeze, fabricadas a medida en nuestra fábrica e instaladas en una vivienda de Padua.",
+    body:["Para esta vivienda de <b>Padua</b> fabricamos e instalamos <b>puertas correderas empotradas</b>, modelo <b>3 Bugne Freeze</b>: tres plafones en relieve y un lacado blanco con ligera textura de madera dan a la puerta un carácter clásico.", "La hoja entra en el muro y deja libre el paso, también en el baño; los <b>tiradores redondos embutidos</b> quedan enrasados. El lacado se hace en nuestra sección de pintura.", "Desde la fabricación a medida y el transporte hasta la instalación en obra lo gestionamos todo internamente, con un único interlocutor para el cliente."],
+    stats:[["3", "plafones por hoja"], ["100%", "fabricadas en casa"], ["1", "único interlocutor"]],
+    images:[["2026/12/porta-scorrevole-3-bugne-freeze-padova-1.jpeg"], ["2026/12/porta-scorrevole-3-bugne-freeze-padova-2.jpeg"], ["2026/12/porta-scorrevole-3-bugne-freeze-padova-3.jpeg"]]
+  },
+  prata:{
+    portrait:true,
+    title:["Puertas laminadas blancas", "Prata di Pordenone"],
+    cat:"Puertas de interior a medida · Prata di Pordenone",
+    accent:"#8f9ba3",
+    meta:[["Trabajo", "Fabricación, transporte e instalación"], ["Producto", "Puertas laminadas blancas"], ["Versión", "Abatible"], ["Lugar", "Prata di Pordenone"]],
+    head:"Puertas de interior en laminado blanco liso, fabricadas a medida en nuestra fábrica e instaladas en una vivienda de Prata di Pordenone, provincia de Pordenone.",
+    body:["Para esta vivienda de <b>Prata di Pordenone</b> fabricamos e instalamos puertas de interior en <b>laminado blanco liso</b>: un acabado práctico y resistente, que se limpia con un paño húmedo y se mantiene blanco con el tiempo.", "Marco y tapajuntas tienen el <b>mismo acabado que la hoja</b>; las <b>bisagras ocultas</b> no se ven con la puerta cerrada y las manillas sobre roseta redonda son satinadas.", "Desde la fabricación a medida y el transporte hasta la instalación en obra lo gestionamos todo internamente, con un único interlocutor para el cliente."],
+    stats:[["1", "acabado para toda la casa"], ["100%", "fabricadas en casa"], ["1", "único interlocutor"]],
+    images:[["2026/12/porte-bianche-laminate-prata-di-pordenone-1.jpeg"], ["2026/12/porte-bianche-laminate-prata-di-pordenone-2.jpeg"], ["2026/12/porte-bianche-laminate-prata-di-pordenone-3.jpeg"]]
+  },
   bugne:{
     portrait:true,
     title:["Puertas lacadas blancas", "3 cuarterones · Treviso"],
@@ -431,7 +530,7 @@ const PROJECTS={
     images:[["2026/05/america.jpeg"],["2026/05/america2.jpeg"],["2026/05/america3.jpeg"],["2026/05/america4.jpeg"],["2026/05/america5.jpeg"],["2026/05/america6.jpeg"]]
   }
 };
-const ORDER=["bugne","palissandro","casier","cordenons","febalcasa","airways","technogym","romani"];
+const ORDER=["oderzo","udine","venezia","casarsa","arche","brugnera","padova","padova2","prata","bugne","palissandro","casier","cordenons","febalcasa","airways","technogym","romani"];
 
 function getSlug(){
   const q=new URLSearchParams(location.search).get('p');
