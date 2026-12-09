@@ -1442,3 +1442,10 @@ fieldset.s-opt[disabled] .s-chips,fieldset.s-opt[disabled] .s-dims{opacity:.45;p
 body:has(.pdp-bar.on:not(.off)) .s-nl-tz{bottom:96px}
 @media (max-width:640px){.s-nl-tz{left:12px;bottom:12px;width:calc(100vw - 100px);padding:12px 42px 10px 12px;gap:10px}.tz-p{font-size:15px;padding:10px 8px}.s-nl-tz strong{font-size:13.5px}body:has(.pdp-bar.on:not(.off)) .s-nl-tz{bottom:104px}}
 .pd-cta-in .s-nl-tz{opacity:0!important;pointer-events:none!important}
+
+/* 08/12/2026: porte per tipo di apertura, foto ambientate */
+.s-card[data-type="door"][data-amb] .s-card-img{aspect-ratio:3/4}
+.s-card[data-type="door"][data-amb] .s-card-img img{object-fit:cover;padding:0;transform-origin:50% 50%}
+.s-card[data-type="door"][data-amb]:hover .s-card-img img{transform:scale(1.04)}
+.pdp-stage .s-pm-media.door.opaque>img{object-fit:cover;padding:0}
+.s-pm-media.opaque .s-pm-photo .s-pm-tint{object-fit:cover;padding:0}

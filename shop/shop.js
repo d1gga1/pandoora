@@ -55,15 +55,15 @@
     function loadImg(u){return new Promise(function(ok,ko){var im=new Image();im.decoding='async';im.onload=function(){ok(im)};im.onerror=ko;im.src=u})}
     function prep(src){
       if(cache[src])return cache[src];
-      var mu=src.replace(/\.webp(\?.*)?$/,'_metal.png$1');
+      var mu=/\/aperture\//.test(src)?src.replace(/[^\/]+\.webp(\?.*)?$/,'_metal.png$1'):src.replace(/\.webp(\?.*)?$/,'_metal.png$1');
       return cache[src]=Promise.all([loadImg(src),loadImg(mu).catch(function(){return null})]).then(function(r){
-        var im=r[0],W=im.naturalWidth,H=im.naturalHeight,cv=document.createElement('canvas');cv.width=W;cv.height=H;
+        if(!r[1]&&/\/aperture\//.test(src))throw new Error('no-mask');var im=r[0],W=im.naturalWidth,H=im.naturalHeight,cv=document.createElement('canvas');cv.width=W;cv.height=H;
         var cx=cv.getContext('2d',{willReadFrequently:true});cx.drawImage(im,0,0);
         var px=cx.getImageData(0,0,W,H).data,n=W*H,Ls=new Float32Array(n),hist=new Uint32Array(1001),cnt=0,keep=null;
-        for(var i=0,j=0;i<n;i++,j+=4){var Y=0.2126*LIN[px[j]]+0.7152*LIN[px[j+1]]+0.0722*LIN[px[j+2]],L=y2L(Y);Ls[i]=L;if(px[j+3]>128){hist[Math.round(L*10)]++;cnt++}}
+        if(r[1]){var mc=document.createElement('canvas');mc.width=W;mc.height=H;var mx=mc.getContext('2d',{willReadFrequently:true});mx.drawImage(r[1],0,0,W,H);var md=mx.getImageData(0,0,W,H).data;keep=new Uint8Array(n);for(var z=0;z<n;z++)keep[z]=md[z*4]}for(var i=0,j=0;i<n;i++,j+=4){var Y=0.2126*LIN[px[j]]+0.7152*LIN[px[j+1]]+0.0722*LIN[px[j+2]],L=y2L(Y);Ls[i]=L;if(px[j+3]>128&&(!keep||keep[i]<128)){hist[Math.round(L*10)]++;cnt++}}
         var acc=0,t=cnt*0.7,Lref=90;for(var h=0;h<=1000;h++){acc+=hist[h];if(acc>=t){Lref=h/10;break}}
         var dq=new Uint16Array(n);for(i=0;i<n;i++){var d=Ls[i]-Lref;d=d<-100?-100:d>100?100:d;dq[i]=Math.round((d+100)*10)}
-        if(r[1]){var mc=document.createElement('canvas');mc.width=W;mc.height=H;var mx=mc.getContext('2d',{willReadFrequently:true});mx.drawImage(r[1],0,0,W,H);var md=mx.getImageData(0,0,W,H).data;keep=new Uint8Array(n);for(i=0;i<n;i++)keep[i]=md[i*4]}
+        
         return{W:W,H:H,px:px,dq:dq,keep:keep};
       });
     }
@@ -558,7 +558,7 @@
     if(p.type==='cube'){var cc=cubeDefault(p),cd=cubeDims(cc);p._thumb=svgURI(cubeSVG(cc));s={w:cd.w,d:cc.depth,h:cd.h};p.std=null}
     var dims=p.type==='cube'?'<span class="s-dim">'+s.w+' × '+s.d+' × '+s.h+' cm · '+p.preset.cols*p.preset.rows+' vani</span>':s?'<span class="s-dim">'+s.w+' × '+s.d+' × '+s.h+' cm'+(p.std.length>1?' · '+p.std.length+' misure':'')+'</span>':'<span class="s-dim">L 60–90 × H 210 cm · anche fuori misura</span>';
     var sw='<span class="s-swatches">'+(p.finishes||[]).slice(0,5).map(function(f){return '<i title="'+esc(f)+'" style="background:'+swatch(f)+'"></i>'}).join('')+'</span>';
-    return '<article class="s-card" data-type="'+p.type+'" data-id="'+esc(p.id)+'">'
+    return '<article class="s-card" data-type="'+p.type+'"'+(p.ap?' data-amb="1"':'')+' data-id="'+esc(p.id)+'">'
       +'<a class="s-card-img" href="'+pURL(p)+'" tabindex="-1" aria-label="Apri '+esc(p.name)+'"><img '+(p._thumb?'src="'+p._thumb+'"':imgAttrs(p))+' alt="'+esc(p.name)+'" loading="lazy" decoding="async"><span class="glare"></span>'
       +(p.badge?'<span class="s-badge">'+esc(p.badge)+'</span>':'')+(p.custom||p.type==='door'?'<span class="s-badge g r2">Su misura</span>':'')
       +'<span class="s-card-q">'+IC.eye+'Scopri e configura</span></a>'
@@ -732,7 +732,7 @@
     var html='';
     if(p.type==='door'){
       html+='<span class="s-card-line"><i></i>'+esc(p.lineLabel)+'</span><h2 id="s-pm-t">'+esc(p.name)+'</h2><p class="s-pm-desc">'+esc(p.desc)+'. '+esc(p.long)+'</p>';
-      html+='<fieldset class="s-opt"><legend>Apertura</legend><div class="s-chips" id="o-open">'+PR.door.openings.map(function(o){var dis=o.onlyLacc&&p.line==='laminata';return '<button type="button" class="s-chip" data-v="'+o.id+'"'+(dis?' disabled title="Solo per porte laccate"':'')+'>'+esc(o.label)+'</button>'}).join('')+'</div><p class="s-note" id="o-open-n"></p></fieldset>';
+      html+='<fieldset class="s-opt"><legend>Apertura</legend><div class="s-chips" id="o-open">'+PR.door.openings.filter(function(o){return p.ap?o.id===p.onlyOpen:!o.only}).map(function(o){var dis=o.onlyLacc&&p.line==='laminata';return '<button type="button" class="s-chip" data-v="'+o.id+'"'+(dis?' disabled title="Solo per porte laccate"':'')+'>'+esc(o.label)+'</button>'}).join('')+'</div><p class="s-note" id="o-open-n"></p></fieldset>';
       html+='<fieldset class="s-opt"><legend>Larghezza anta <small>altezza '+PR.door.height+' cm</small></legend><div class="s-chips" id="o-size">'+PR.door.widths.map(function(w){return '<button type="button" class="s-chip" data-v="'+w+'">'+w+' cm</button>'}).join('')+'<button type="button" class="s-chip" data-v="custom">Fuori misura</button></div>'
         +'<div class="s-dims two" id="o-cust" hidden><label>Larghezza (cm)<input type="number" inputmode="numeric" id="o-w" min="'+PR.door.fuoriMisura.wMin+'" max="'+PR.door.fuoriMisura.wMax+'"><small>'+PR.door.fuoriMisura.wMin+'–'+PR.door.fuoriMisura.wMax+'</small></label><label>Altezza (cm)<input type="number" inputmode="numeric" id="o-h" min="'+PR.door.fuoriMisura.hMin+'" max="'+PR.door.fuoriMisura.hMax+'"><small>'+PR.door.fuoriMisura.hMin+'–'+PR.door.fuoriMisura.hMax+'</small></label></div><p class="s-note" id="o-cust-n" hidden>'+esc(PR.door.fuoriMisura.note)+'</p></fieldset>';
       html+='<fieldset class="s-opt"><legend>Opzioni</legend>'+PR.door.extras.map(function(x){return '<label class="s-check" data-x="'+x.id+'"><input type="checkbox" value="'+x.id+'">'+esc(x.label)+'<em>+'+eur.format(xadd(x,p.line))+'</em></label>'}).join('')+'</fieldset>';
@@ -800,13 +800,13 @@
     if(p.onlyOpen)c.open=p.onlyOpen;
     media.className='s-pm-media door'+(p.opaque?' opaque':'');
     media.innerHTML='<div class="s-pm-views" role="tablist"><button type="button" role="tab" data-view="foto" aria-selected="true">Foto</button><button type="button" role="tab" data-view="disegno" aria-selected="false">Disegno quotato</button></div>'
-      +'<div class="s-pm-photo"><img '+imgAttrs(p,true)+' alt="'+esc(p.name)+'">'+(p.line!=='laminata'&&!p.opaque?'<canvas class="s-pm-tint" data-src="'+esc(p.imgLg)+'" aria-hidden="true"></canvas>':'')+'</div>'
+      +'<div class="s-pm-photo"><img '+imgAttrs(p,true)+' alt="'+esc(p.name)+'">'+(p.line!=='laminata'&&(!p.opaque||p.tint)?'<canvas class="s-pm-tint" data-src="'+esc(p.imgLg)+'" aria-hidden="true"></canvas>':'')+'</div>'
       +'<div class="s-pm-draw" hidden></div><span class="s-pm-dims" id="s-pm-dims"></span><span class="s-pm-ral" id="s-pm-ral"></span>'
       +'<button type="button" class="s-pm-sheetbtn" id="s-sheet-open"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M4 9h16M9 9v11"/></svg>Scheda tecnica completa</button>';
     var html='<span class="s-card-line"><i></i>'+esc(p.lineLabel)+'</span><h2 id="s-pm-t">'+esc(p.name)+'</h2><p class="s-pm-desc">'+esc(p.desc)+'. '+esc(p.long)+'</p>';
     html+=inclHTML(p);
     html+=servHTML();
-    html+='<fieldset class="s-opt"><legend>Apertura</legend><div class="s-chips" id="o-open">'+D.openings.map(function(o){var dis=(o.onlyLacc&&p.line==='laminata')||(p.onlyOpen&&o.id!==p.onlyOpen);return '<button type="button" class="s-chip" data-v="'+o.id+'"'+(dis?' disabled':'')+'>'+esc(o.label)+'</button>'}).join('')+'</div><p class="s-note" id="o-open-n"></p></fieldset>';
+    html+='<fieldset class="s-opt"><legend>Apertura</legend><div class="s-chips" id="o-open">'+D.openings.filter(function(o){return p.ap?o.id===p.onlyOpen:!o.only}).map(function(o){var dis=(o.onlyLacc&&p.line==='laminata')||(p.onlyOpen&&o.id!==p.onlyOpen);return '<button type="button" class="s-chip" data-v="'+o.id+'"'+(dis?' disabled':'')+'>'+esc(o.label)+'</button>'}).join('')+'</div><p class="s-note" id="o-open-n"></p></fieldset>';
     var fmo=opening('filo-muro');if(fmo&&fmo.grezza&&p.line!=='laminata')html+='<fieldset class="s-opt" id="o-fm" hidden><legend>Finitura filo muro</legend><div class="s-chips" id="o-fmfin"><button type="button" class="s-chip" data-v="grezza">Grezza, da pitturare <em>'+eur.format(D.lines[fmo.grezza.line]+(fmo.add||0))+'</em></button><button type="button" class="s-chip" data-v="laccata">Laccata RAL <em>'+eur.format(D.lines[p.line]+(fmo.add||0))+'</em></button></div><p class="s-note">Grezza: pronta da pitturare insieme alla parete. Laccata: in qualsiasi tinta RAL, anche su campione.</p></fieldset>';
     html+='<fieldset class="s-opt"><legend>Verso <small>visto dal lato in cui la porta si apre</small></legend><div class="s-chips" id="o-hand"><button type="button" class="s-chip" data-v="sx">Sinistra · cerniere a sinistra</button><button type="button" class="s-chip" data-v="dx">Destra · cerniere a destra</button></div></fieldset>';
     html+='<fieldset class="s-opt"><legend>Misura <small>standard: anta × 210 cm</small></legend><p class="s-fm-promo"><b>Fuori misura? È il nostro mestiere.</b> Larghezza al centimetro senza sovrapprezzo, altezza allo stesso prezzo fino a 2150 mm di anta.</p><div class="s-chips" id="o-size">'+D.widths.map(function(w){return '<button type="button" class="s-chip" data-v="'+w+'">'+w+' cm</button>'}).join('')+'<button type="button" class="s-chip" data-v="custom">Su misura del vano</button></div>'
@@ -951,7 +951,7 @@
     $('#s-pm-add',ft).onclick=function(){var cc=JSON.parse(JSON.stringify(c));delete cc._oc;addToCart(p,cc,qty,$('svg',stage));setTimeout(closeProduct,250)};
     upd();CUR={p:p,get c(){return c},get qty(){return qty}};showPM(m,p.id);
   }
-  function inclHTML(p){var I=PR.door.incluso||[];if(!I.length)return '';var fmo=p.onlyOpen==='filo-muro';
+  function inclHTML(p){var I=p.incluso||PR.door.incluso||[];if(!I.length)return '';var fmo=p.onlyOpen==='filo-muro';
     return '<div class="s-incl"><b>Compreso nel prezzo</b><ul>'+I.map(function(x){var t=x[1];if(fmo&&x[0]==='trim')return '';if(fmo&&x[0]==='frame')t='Telaio in legno a scomparsa';return '<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>'+esc(t)+'</li>'}).join('')+'</ul></div>'}
   function ralPicker(furn){
     return '<fieldset class="s-opt" id="o-ral"'+(furn?' hidden':'')+'><legend>Colore RAL <small>qualsiasi tinta della cartella</small></legend><div class="s-ral-sw">'+RALS.map(function(r){return '<button type="button" data-r="'+r[0]+'" style="background:'+r[1]+'" title="RAL '+r[0]+' · '+r[2]+'" aria-label="RAL '+r[0]+' '+r[2]+'"></button>'}).join('')+'</div><div class="s-ral"><input class="s-ral-in" id="o-ral-in" placeholder="RAL 9010" aria-label="Codice RAL"><span class="s-note">Scrivete il codice se non è tra questi</span></div></fieldset>';
@@ -1334,7 +1334,7 @@
     else v=[['foto','Foto'],['dettaglio','Dettaglio'],['disegno','Disegno quotato']];
     var ic={disegno:'<svg viewBox="0 0 40 40"><rect x="11" y="5" width="18" height="30"/><path d="M5 5v30M3 5h4M3 35h4M11 38h18"/></svg>',scheda:'<svg viewBox="0 0 40 40"><rect x="5" y="7" width="30" height="26"/><path d="M5 14h30M14 14v19"/></svg>',config:'<svg viewBox="0 0 40 40"><rect x="6" y="6" width="12" height="12"/><rect x="22" y="6" width="12" height="12"/><rect x="6" y="22" width="12" height="12"/><rect x="22" y="22" width="12" height="12"/></svg>'};
     var XV={cerniera:'cerniera-foto',telaio:'telaio-foto'};
-    var PH={};if(p.type==='door'&&p.photos&&p.photos.length){p.photos.forEach(function(f,i){PH['ph'+i]=f});v=[v[0]].concat(p.photos.map(function(f,i){return['ph'+i,f.label||('Foto '+(i+2))]}),v.slice(1))}
+    var PH={};if(p.type==='door'&&p.photos&&p.photos.length){p.photos.forEach(function(f,i){PH['ph'+i]=f});if(p.ap)v=v.filter(function(x){return x[0]!=='cerniera'});v=[v[0]].concat(p.photos.map(function(f,i){return['ph'+i,f.label||('Foto '+(i+2))]}),v.slice(1))}
     th.innerHTML=v.map(function(x,i){var t=PH[x[0]]?'<img src="'+esc(PH[x[0]].thumb||PH[x[0]].src)+'" alt="" class="cov">':XV[x[0]]?'<img src="/shop/img/componenti/'+XV[x[0]]+'_min.webp" alt="" class="cov">':x[0]==='foto'&&p.type==='cube'?'<img src="/shop/img/prodotti/'+esc(p.id)+'.jpg" alt="">':ic[x[0]]||'<img src="'+esc(p.type==='cube'?'':src)+'" alt=""'+(x[0]==='dettaglio'?' class="zz"':'')+'>';return '<button type="button" data-v="'+x[0]+'" aria-pressed="'+(i===0)+'"><span>'+t+'</span>'+esc(x[1])+'</button>'}).join('');
     var fd=null,ph=null,xp=null;
     if(p.type==='door'){xp=document.createElement('img');xp.className='pdp-xphoto';xp.alt='';xp.hidden=true;media.appendChild(xp)}
@@ -1344,7 +1344,7 @@
     function set(k){
       $$('button',th).forEach(function(b){b.setAttribute('aria-pressed',b.dataset.v===k)});
       media.classList.toggle('zoomed',k==='dettaglio');
-      if(xp){var xf=PH[k],xs=xf?xf.src:(XV[k]?'/shop/img/componenti/'+XV[k]+'.webp':'');xp.hidden=!xs;xp.style.objectPosition=(xf&&xf.pos)||'';if(xs){xp.src=xs;xp.alt=xf?(xf.alt||p.name):k==='cerniera'?'Cerniera a scomparsa':'Telaio in legno listellare con coprifilo';if(!RM&&xp.animate)xp.animate([{opacity:0,transform:'scale(1.03)'},{opacity:1,transform:'none'}],{duration:450,easing:'cubic-bezier(.16,1,.3,1)'})}media.classList.toggle('xview',!!xs);if(xs){CUR.view&&CUR.view('foto');return}}
+      if(xp){var xf=PH[k],xs=xf?xf.src:(XV[k]?'/shop/img/componenti/'+XV[k]+'.webp':'');xp.hidden=!xs;xp.style.objectPosition=(xf&&xf.pos)||'';xp.style.objectFit=(xf&&xf.fit)||'';if(xs){xp.src=xs;xp.alt=xf?(xf.alt||p.name):k==='cerniera'?'Cerniera a scomparsa':'Telaio in legno listellare con coprifilo';if(!RM&&xp.animate)xp.animate([{opacity:0,transform:'scale(1.03)'},{opacity:1,transform:'none'}],{duration:450,easing:'cubic-bezier(.16,1,.3,1)'})}media.classList.toggle('xview',!!xs);if(xs){CUR.view&&CUR.view('foto');return}}
       if(p.type==='door'){if(k==='scheda'){openSheet(p,CUR.c);set('disegno');return}CUR.view&&CUR.view(k==='disegno'?'disegno':'foto')}
       if(fd){fd.hidden=k!=='disegno';media.classList.toggle('drawing',k==='disegno');var im=$(':scope>img',media);if(im)im.hidden=k==='disegno';if(k==='disegno')fd.innerHTML=p.type==='basin'?basinDrawSVG(CUR.c):furnDrawSVG(p,CUR.c,CUR.c.fin)}
       if(ph){ph.hidden=k!=='foto';var st=$('#s-cube',media);if(st)st.hidden=k==='foto'}
@@ -1547,8 +1547,10 @@
     if(x)x.onclick=closeDrawer;if(sc)sc.onclick=closeDrawer;
     document.addEventListener('keydown',function(e){if(e.key==='Escape'){var sh=document.getElementById('s-sheet');if(sh&&sh.classList.contains('open')){sh.classList.remove('show','open');return}if(PM&&PM.classList.contains('open'))closeProduct();else closeDrawer()}});
     var top=$('#pfTop');if(top)top.onclick=function(){scrollTo({top:0,behavior:RM?'auto':'smooth'})};
-    Promise.all([fetch('/shop/data/catalog.json',{cache:'no-cache'}).then(function(r){return r.json()}),fetch('/shop/data/products.json',{cache:'no-cache'}).then(function(r){return r.json()})]).then(function(r){
+    Promise.all([fetch('/shop/data/catalog.json',{cache:'no-cache'}).then(function(r){return r.json()}),fetch('/shop/data/products.json',{cache:'no-cache'}).then(function(r){return r.json()}),/^it/.test(document.documentElement.lang||'it')?fetch('/shop/data/porte-aperture.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).catch(function(){return null}):null]).then(function(r){
       CAT=r[0];P=r[1].products||[];PR=r[1].pricing;
+      /* 08/12/2026: porte per tipo di apertura (solo italiano), da _seo-tools/shop_aperture.py */
+      if(r[2]){var bs={};r[2].products.forEach(function(q){bs[q.base]=1});P.forEach(function(p){if(bs[p.id])p.subs=(p.subs||[]).filter(function(x){return x!=='scorrevoli'})});P=P.concat(r[2].products);PR.door.openings=PR.door.openings.concat(r[2].openings);CAT.categories.forEach(function(c){if(c.id==='porte-per-interni')c.subs=c.subs.concat(r[2].subs)})}
       initSearch();
       var pg=document.body.dataset.page;
       if(pg==='cat')initCat();else if(pg==='product')initProductPage();else if(pg==='nl-thanks')initThanks();else if(pg!=='account'&&pg!=='info')initHome();

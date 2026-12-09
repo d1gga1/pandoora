@@ -51,11 +51,32 @@
     });
   }
 
+  /* ---------------- STATO EMAIL (09/12/2026): se Aruba rifiuta, le mail restano in coda e si ritentano da sole ---------------- */
+  function dataOra(ts) { return ts ? new Date(ts * 1000).toLocaleString('it-IT', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }) : '—'; }
+  function mailStato(az) {
+    var box = $('#mail-st'); if (!box) return;
+    if (az) box.querySelectorAll('button').forEach(function (b) { b.disabled = true; });
+    api(az || 'mail_stato').then(function (r) {
+      if (!r || !r.mail) { box.innerHTML = '<small class="muted">Stato email non disponibile: aggiornate la Edge Function "pd" in Supabase.</small>'; return; }
+      var ferma = r.ferme.length > 0 || (r.ultimo_errore && r.ultimo_errore > r.ultimo_ok);
+      var h = '<div style="display:flex;gap:14px;align-items:flex-start;flex-wrap:wrap;justify-content:space-between"><div style="flex:1;min-width:260px">';
+      h += ferma ? '<b style="color:#ff7a6b">⚠ Email non inviate</b> · Aruba rifiuta gli invii di ' + esc(r.casella) + ' dal ' + dataOra(r.ultimo_errore === r.ultimo_ok ? 0 : (r.ferme.length ? r.ferme[r.ferme.length - 1].creato : r.ultimo_errore)) + '<br><small>Motivo dato da Aruba: <code>' + esc(r.errore || '—') + '</code></small><br><small class="muted">Le ' + r.ferme.length + ' email qui sotto sono salvate e ripartono da sole appena Aruba torna a funzionare' + (r.auto ? ' (nuovo tentativo ogni 5 minuti)' : ' (nuovo tentativo a ogni apertura dell\'area privata)') + '. Gli ordini restano comunque qui nell\'elenco.</small>'
+        : '<b style="color:#3ddc97">● Email attive</b> <small class="muted">· ultima inviata ' + dataOra(r.ultimo_ok) + ' · avvisi a ' + esc(r.destinatario) + '</small>';
+      if (r.messaggio) h += '<div style="margin-top:6px"><small><b>' + esc(r.messaggio) + '</b></small></div>';
+      h += '</div><div class="sel"><button class="ghost" data-m="mail_prova">Prova invio</button>' + (r.ferme.length ? '<button class="ghost" data-m="mail_riprova">Riprova ora</button>' : '') + '</div></div>';
+      if (r.ferme.length) h += '<div class="table-wrap" style="margin-top:10px"><table class="tbl"><thead><tr><th>Quando</th><th>A chi</th><th>Oggetto</th><th>Tentativi</th></tr></thead><tbody>' + r.ferme.map(function (m) { return '<tr><td>' + dataOra(m.creato) + '</td><td>' + esc(m.a) + '</td><td>' + esc(m.oggetto) + '</td><td>' + m.tentativi + '</td></tr>'; }).join('') + '</tbody></table></div>';
+      box.innerHTML = h;
+      box.style.borderColor = ferma ? '#ff7a6b' : '';
+      box.querySelectorAll('[data-m]').forEach(function (b) { b.onclick = function () { mailStato(b.dataset.m); }; });
+    }).catch(function () { box.innerHTML = '<small class="muted">Stato email non disponibile.</small>'; });
+  }
+
   /* ---------------- ORDINI ---------------- */
   var FO = { stato: '', q: '' };
   function initOrdini() {
     var s = $('#tab-ordini');
     s.innerHTML = '<div class="kpis k5" id="o-kpi"></div><div class="card filters"><div class="seg" id="o-stati"></div><div class="sel"><input type="search" id="o-q" placeholder="Cerca numero, nome, email, prodotto…"><a class="ghost" href="' + PDADM.link('a=c_csv&tipo=ordini') + '">Scarica CSV</a></div></div>'
+      + '<div class="card" id="mail-st" style="padding:14px 18px"></div>'
       + '<div class="card bz-card"><div class="bz-head"><div><h3>🧾 Ordini non completati</h3><small class="muted">Hanno aperto la richiesta d\'ordine e lasciato i contatti (con consenso), ma non l\'hanno inviata. Chiamateli o scriveteli finché sono interessati.</small></div>'
       + '<div class="sel"><input type="search" id="rif-q" placeholder="Codice Rif. da WhatsApp, es. 3FA9C1" maxlength="12"><button class="ghost" id="rif-go">Trova chi è</button></div></div>'
       + '<div id="rif-out"></div><div class="seg" id="b-st" style="margin:10px 0"></div><div class="table-wrap"><table class="tbl" id="b-tab"></table></div></div>'
@@ -125,6 +146,7 @@
   }
   function caricaOrdini() {
     caricaBozze();
+    mailStato();
     riepilogo($('#o-kpi')).then(function (r) {
       if (!r) { $('#o-tab').innerHTML = ''; return; }
       var tot = Object.keys(r.stati).reduce(function (a, k) { return a + r.stati[k].n; }, 0);
