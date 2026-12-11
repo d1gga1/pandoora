@@ -68,7 +68,48 @@
   }
   function evento(x) { if (window.pdEvento) window.pdEvento('preventivo', x); }
 
-  forms.forEach(function (f) {
+  /* 11/12/2026: BOZZA. Chi esce dalla pagina a metà (per guardare un prodotto, o la ricarica) ritrova quello che aveva scritto.
+     Resta solo in questo browser, per 7 giorni, e si cancella appena la richiesta arriva. Gli allegati non si possono conservare. */
+  var GIORNI = 7;
+  function chiave(f, n) { return 'pdbozza:' + location.pathname + ':' + (f.id || n); }
+  function campiBozza(f) {
+    return [].filter.call(f.elements, function (el) {
+      return el.name && el.name.charAt(0) !== '_' && el.name !== 'Privacy' && !/hp/.test(el.className || '') &&
+        !/^(file|hidden|password|submit|button)$/i.test(el.type || '') && /^(INPUT|SELECT|TEXTAREA)$/.test(el.tagName);
+    });
+  }
+  function salvaBozza(f, k) {
+    try {
+      var d = {}, pieno = false;
+      campiBozza(f).forEach(function (el) {
+        var v = /^(checkbox|radio)$/i.test(el.type) ? (el.checked ? el.value || '1' : '') : el.value;
+        if (v && String(v).trim()) { d[el.name + (el.type === 'radio' ? '=' + el.value : '')] = v; pieno = true; }
+      });
+      if (pieno) localStorage.setItem(k, JSON.stringify({ t: Date.now(), d: d })); else localStorage.removeItem(k);
+    } catch (e) {}
+  }
+  function riprendiBozza(f, k) {
+    try {
+      var x = JSON.parse(localStorage.getItem(k) || 'null'); if (!x || !x.d) return;
+      if (Date.now() - x.t > GIORNI * 864e5) { localStorage.removeItem(k); return; }
+      campiBozza(f).forEach(function (el) {
+        if (/^(checkbox|radio)$/i.test(el.type)) { var kk = el.name + (el.type === 'radio' ? '=' + el.value : ''); if (x.d[kk] && !el.checked) el.checked = true; return; }
+        if (x.d[el.name] && !String(el.value || '').trim()) { el.value = x.d[el.name]; el.dispatchEvent(new Event('change', { bubbles: true })); }
+      });
+    } catch (e) {}
+  }
+  /* un campo corretto torna normale subito, senza aspettare un nuovo invio */
+  function pulisciErrore(f, el) {
+    var c = el.closest && el.closest('.err'); if (c && f.contains(c) && (!el.checkValidity || el.checkValidity())) c.classList.remove('err');
+    if (!f.querySelector('.err')) { var b = document.getElementById('qErr'); if (b) b.classList.remove('show'); }
+  }
+
+  forms.forEach(function (f, n) {
+    var kb = chiave(f, n), tmb = null;
+    riprendiBozza(f, kb);
+    var segue = function (e) { pulisciErrore(f, e.target); clearTimeout(tmb); tmb = setTimeout(function () { salvaBozza(f, kb); }, 400); };
+    f.addEventListener('input', segue); f.addEventListener('change', segue);
+    addEventListener('pagehide', function () { salvaBozza(f, kb); });
     var b = f.querySelector('[type=submit]'), testo = b ? b.innerHTML : '', occupato = false;
     var ripristina = function () { occupato = false; delete f.dataset.sent; if (b) { b.disabled = false; b.style.opacity = ''; b.innerHTML = testo; } };
     /* su window: dopo i controlli della pagina sui campi. Se hanno già bloccato l'invio non facciamo niente */
@@ -89,6 +130,7 @@
         .then(function (j) {
           if (!j || !j.ok || j.modulo !== 1) throw new Error('non arrivato');
           clearTimeout(tm);   // l'arrivo lo segna il server nelle "Ultime azioni"
+          try { localStorage.removeItem(kb); } catch (e) {}
           location.href = next;
         })
         .catch(function () { clearTimeout(tm); ripristina(); evento('INVIO NON RIUSCITO: ' + location.pathname); avviso(f); });

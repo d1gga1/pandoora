@@ -309,7 +309,7 @@
     var m = statoModulo(f), k = etichettaCampo(e.target), v = e.target.type === 'checkbox' ? e.target.checked : String(e.target.value || '').trim();
     if (v) m.campi[k] = 1; else delete m.campi[k];
   }, true);
-  document.addEventListener('submit', function (e) {
+  window.addEventListener('submit', function (e) {   // 11/12/2026: su window, prima del controllo del telefono, così si vedono anche gli invii bloccati
     var f = e.target; if (!f || f.tagName !== 'FORM' || !consenso()) return;
     if (f.querySelector('input[type=search]') && !f.querySelector('input[type=email],input[type=tel]')) return;
     var m = statoModulo(f), nc = Object.keys(m.campi).length;
@@ -317,9 +317,9 @@
     dett('modulo', 'Inviato: ' + m.nome + ' · ' + nc + ' campi compilati');
     setTimeout(function () { // il sito ha segnalato errori? (campi evidenziati o messaggio d'errore)
       if (!document.contains(f)) return;
-      var err = f.querySelectorAll('.err,[aria-invalid="true"]'), nomi = [];
-      for (var i = 0; i < err.length && nomi.length < 6; i++) if (/^(INPUT|TEXTAREA|SELECT)$/.test(err[i].tagName)) nomi.push(etichettaCampo(err[i]));
-      var msg = f.querySelector('.pa-msg:not(.ok),[role=alert]:not(.ok)'), mt = msg ? pulito(msg.textContent, 100) : '';
+      var err = f.querySelectorAll('.err,.err input,.err select,.err textarea,[aria-invalid="true"]'), nomi = [];
+      for (var i = 0; i < err.length && nomi.length < 6; i++) if (/^(INPUT|TEXTAREA|SELECT)$/.test(err[i].tagName) && err[i].type !== 'hidden') { var en = etichettaCampo(err[i]); if (nomi.indexOf(en) < 0) nomi.push(en); }
+      var msg = f.querySelector('.pa-msg:not(.ok),[role=alert]:not(.ok):not([hidden])') || (f.id === 'qForm' && document.querySelector('#qErr.show')), mt = msg ? pulito(msg.textContent, 100) : '';
       if (nomi.length || mt) { m.inviato = false; dett('modulo', 'Errore in: ' + m.nome + (nomi.length ? ' · campi: ' + nomi.join(', ') : '') + (mt ? ' · «' + mt + '»' : '')); }
     }, 2500);
   }, true);
