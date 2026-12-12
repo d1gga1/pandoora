@@ -274,18 +274,16 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/unutarnja-vrata-cijene/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-prezzi/"/>
-    <xhtml:link rel="alternate" hreflang="it-IT" href="https://pandooragroup.it/porte-interne-prezzi/"/>
-    <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/unutarnja-vrata-cijene/"/>
-    <xhtml:link rel="alternate" hreflang="hr-HR" href="https://pandooragroup.it/hr/unutarnja-vrata-cijene/"/>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://pandooragroup.it/sq/dyer-te-brendshme-cmime/"/>
-    <xhtml:link rel="alternate" hreflang="sq-AL" href="https://pandooragroup.it/sq/dyer-te-brendshme-cmime/"/>
     <xhtml:link rel="alternate" hreflang="el" href="https://pandooragroup.it/el/esoterikes-portes-times/"/>
-    <xhtml:link rel="alternate" hreflang="el-GR" href="https://pandooragroup.it/el/esoterikes-portes-times/"/>
-    <xhtml:link rel="alternate" hreflang="el-CY" href="https://pandooragroup.it/el/esoterikes-portes-times/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/precio-puertas-interior/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/prix-portes-interieures/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/unutarnja-vrata-cijene/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-prezzi/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://pandooragroup.it/sl/cene-notranjih-vrat/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://pandooragroup.it/sq/dyer-te-brendshme-cmime/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-prezzi/"/>
   </url>
   <url>
@@ -344,7 +342,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/unutarnja-vrata/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/unutarnja-vrata/"/>
@@ -355,12 +353,15 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/harmonika-vrata/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-plegables/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes-pliantes/"/>
     <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/harmonika-vrata/"/>
-    <xhtml:link rel="alternate" hreflang="hr-HR" href="https://pandooragroup.it/hr/harmonika-vrata/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/hr/harmonika-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-a-libro-soffietto/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://pandooragroup.it/sl/harmonika-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-a-libro-soffietto/"/>
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/sobna-vrata-sa-stokom/</loc>
@@ -373,21 +374,23 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/vrata-za-kupaonicu/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/vrata-za-kupaonicu/"/>
-    <xhtml:link rel="alternate" hreflang="hr-HR" href="https://pandooragroup.it/hr/vrata-za-kupaonicu/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://pandooragroup.it/sl/vrata-za-kopalnico/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/hr/vrata-za-kupaonicu/"/>
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/protupozarna-vrata/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-cortafuegos/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes-coupe-feu/"/>
     <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/protupozarna-vrata/"/>
-    <xhtml:link rel="alternate" hreflang="hr-HR" href="https://pandooragroup.it/hr/protupozarna-vrata/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/hr/protupozarna-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-tagliafuoco-rei/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-tagliafuoco-rei/"/>
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/sacaste-ploce-za-standove/</loc>
@@ -670,16 +673,17 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/vrata-za-hotele-i-apartmane/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-per-hotel/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://pandooragroup.it/el/portes-xenodocheion/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://pandooragroup.it/en/hotel-doors/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-para-hoteles/"/>
-    <xhtml:link rel="alternate" hreflang="sq" href="https://pandooragroup.it/sq/dyer-per-hotele/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes-hotel/"/>
     <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/vrata-za-hotele-i-apartmane/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-per-hotel/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://pandooragroup.it/sq/dyer-per-hotele/"/>
     <xhtml:link rel="alternate" hreflang="sr" href="https://pandooragroup.it/sr/vrata-za-hotele/"/>
-    <xhtml:link rel="alternate" hreflang="el" href="https://pandooragroup.it/el/portes-xenodocheion/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-per-hotel/"/>
   </url>
   <url>
@@ -874,11 +878,15 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/skrivena-vrata/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puerta-oculta/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/porte-invisible/"/>
     <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/skrivena-vrata/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/hr/skrivena-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-filo-muro/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://pandooragroup.it/sl/skrita-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-filo-muro/"/>
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/trgovina/</loc>
@@ -1092,7 +1100,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/trgovina/unutarnja-vrata/vrata-bianco/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-bianco/"/>
@@ -1128,7 +1136,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/trgovina/unutarnja-vrata/vrata-bianco-matrix/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-bianco-matrix/"/>
@@ -1164,7 +1172,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/trgovina/unutarnja-vrata/vrata-grigio-baltimora/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-grigio-baltimora/"/>
@@ -1200,7 +1208,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/trgovina/unutarnja-vrata/vrata-palissandro-white/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-palissandro-white/"/>
@@ -1236,7 +1244,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/trgovina/unutarnja-vrata/vrata-2-kazete/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-2-bugne/"/>
@@ -1272,7 +1280,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/trgovina/unutarnja-vrata/vrata-3-kazete-freeze/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-3-bugne-freeze/"/>
@@ -1308,7 +1316,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/trgovina/unutarnja-vrata/vrata-essential-y/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-essential-y/"/>
@@ -1344,7 +1352,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/trgovina/unutarnja-vrata/vrata-horizon/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-horizon/"/>
@@ -1380,7 +1388,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/trgovina/unutarnja-vrata/glodana-vrata-1-kazeta/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-panto-1/"/>
@@ -1416,7 +1424,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/trgovina/unutarnja-vrata/glodana-vrata-2-kazete/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-panto-2/"/>
@@ -1452,7 +1460,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/trgovina/unutarnja-vrata/glodana-vrata-3-kazete/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-panto-3/"/>
@@ -1488,7 +1496,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/trgovina/unutarnja-vrata/vrata-axis/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-axis/"/>
@@ -1524,7 +1532,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/trgovina/unutarnja-vrata/vrata-trama/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-trama/"/>
@@ -1560,7 +1568,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/trgovina/unutarnja-vrata/vrata-alba/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-alba/"/>
@@ -1596,7 +1604,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/trgovina/unutarnja-vrata/vrata-arche/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-arche/"/>
@@ -1632,7 +1640,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/trgovina/unutarnja-vrata/vrata-zig-zag/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-zig-zag/"/>
@@ -1668,7 +1676,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/trgovina/unutarnja-vrata/vrata-tilt/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-tilt/"/>
@@ -1704,7 +1712,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/trgovina/unutarnja-vrata/vrata-morph/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-morph/"/>
@@ -1740,7 +1748,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/trgovina/unutarnja-vrata/vrata-aurea/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-aurea/"/>
@@ -1776,7 +1784,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/trgovina/unutarnja-vrata/vrata-s-dvostrukim-okvirom-2-kazete/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-doppia-2-bugne/"/>
@@ -1812,7 +1820,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/trgovina/unutarnja-vrata/vrata-s-dvostrukim-okvirom-3-kazete/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-doppia-3-bugne/"/>
@@ -1848,7 +1856,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/trgovina/unutarnja-vrata/vrata-s-dvostrukim-okvirom-3-kazete-zaobljena/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-doppia-3-bugne-curva/"/>
@@ -1884,7 +1892,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/trgovina/unutarnja-vrata/vrata-s-dvostrukim-okvirom-4-kazete/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-doppia-4-bugne/"/>
@@ -1920,7 +1928,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/trgovina/unutarnja-vrata/vrata-diagona/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-diagona/"/>
@@ -1956,7 +1964,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/trgovina/unutarnja-vrata/vrata-ellis/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-ellis/"/>
@@ -4088,5 +4096,81 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://pandooragroup.it/tr/ral-renkleri-ic-kapi/"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://pandooragroup.it/zh/ral-men-yanse/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/en/ral-door-colours/"/>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/hr/sobna-vrata-sa-staklom/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-interior-con-cristal/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes-interieures-vitrees/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/sobna-vrata-sa-staklom/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-vetro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-vetro/"/>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/hr/bijela-sobna-vrata/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-lacadas-blancas/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes-interieures-blanches/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/bijela-sobna-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-bianche/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://pandooragroup.it/sl/bela-notranja-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-bianche/"/>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/hr/drvena-sobna-vrata/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-de-madera-interior/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes-interieures-en-bois/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/drvena-sobna-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-in-legno-per-interni/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-in-legno-per-interni/"/>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/hr/moderna-sobna-vrata/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-interior-modernas/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes-interieures-modernes/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/moderna-sobna-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-moderne/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-moderne/"/>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/hr/dimenzije-sobnih-vrata/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/medidas-puertas-interior/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/dimensions-portes-interieures/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/dimenzije-sobnih-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/misure-porte-interne/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://pandooragroup.it/sl/mere-notranjih-vrat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/misure-porte-interne/"/>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/hr/ugradnja-sobnih-vrata/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/montaje-puertas-interior/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/pose-portes-interieures/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/ugradnja-sobnih-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/montaggio-porte-interne/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/montaggio-porte-interne/"/>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/hr/vrata-za-kamenu-kucu/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/vrata-za-kamenu-kucu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/hr/vrata-za-kamenu-kucu/"/>
   </url>
 </urlset>
