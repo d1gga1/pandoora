@@ -128,8 +128,9 @@
     $$('#o-reg .s-chip',fs).forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.reg===c.reg))});
     var ve=c.reg==='ve'||c.reg==='fvg',pr=$('#o-reg-promo',fs),rl=((PR.door.regions||[]).find(function(r){return r.id===c.reg})||{}).label;
     pr.className='s-serv-promo'+(c.reg==='altro'?' alt':'')+(!c.reg?' ask':'');
-    pr.innerHTML=!c.reg?'<b>Abitate in Veneto o in Friuli Venezia Giulia?</b> Selezionate la regione: potete avere <b>trasporto e montaggio inclusi</b>, con la laminata a '+eur.format(L.laminata+150)+' e la laccata a '+eur.format(L.laccata+150)+' + IVA.'
-      :ve?'<b>'+esc(rl)+': trasporto e montaggio inclusi a soli +150 €.</b> Laminata '+eur.format(L.laminata+150)+', laccata '+eur.format(L.laccata+150)+' + IVA, rilievo misure e posa della nostra squadra. Oppure solo la consegna, compresa.'
+    var opx=opening(c.open)||{},opl=c.open&&c.open!=='battente'?' per la '+esc(String(opx.label||'').toLowerCase()):'',pLam=apPrice('laminata',c)+150,pLac=apPrice('laccata',c)+150;
+    pr.innerHTML=!c.reg?'<b>Abitate in Veneto o in Friuli Venezia Giulia?</b> Selezionate la regione: potete avere <b>trasporto e montaggio inclusi</b>'+opl+', '+(opx.onlyLacc?'laccata a '+eur.format(pLac):'con la laminata a '+eur.format(pLam)+' e la laccata a '+eur.format(pLac))+' + IVA.'
+      :ve?'<b>'+esc(rl)+': trasporto e montaggio inclusi a soli +150 €.</b>'+(opl?' Prezzi'+opl+':':'')+(opx.onlyLacc?' Laccata '+eur.format(pLac):' Laminata '+eur.format(pLam)+', laccata '+eur.format(pLac))+' + IVA, rilievo misure e posa della nostra squadra. Oppure solo la consegna, compresa.'
       :'<b>Fuori da Veneto e FVG</b> spediamo in tutta Italia e all\'estero: il trasporto lo quotiamo nel preventivo, il montaggio è a cura vostra.';
     var box=$('#o-serv',fs);box.innerHTML=c.reg?ok.map(function(x){return '<button type="button" class="s-chip s-serv-c'+(x.badge?' hot':'')+'" data-v="'+x.id+'" aria-pressed="'+(x.id===c.serv)+'">'+(x.badge?'<span class="sv-b">'+esc(x.badge)+'</span>':'')+'<span class="sv-t">'+esc(x.label)+'</span><span class="sv-s">'+esc(x.sub)+'</span><em>'+(x.add?'+'+eur.format(x.add):esc(x.tag||'compreso'))+'</em></button>'}).join(''):'';
     var n=$('#o-serv-n',fs),sv=service(c.serv);n.textContent=sv?sv.note:'Prezzo senza trasporto e montaggio. Indicate la regione per vedere le opzioni di consegna.'}
@@ -794,6 +795,15 @@
     if(!RM&&p.type==='door'){var im=$('img',media);im.animate&&im.animate([{transform:'perspective(1200px) rotateY(-55deg)',opacity:.2,transformOrigin:'0 50%'},{transform:'none',opacity:1,transformOrigin:'0 50%'}],{duration:1100,easing:'cubic-bezier(.16,1,.3,1)'})}
     var u=new URL(location.href);u.searchParams.set('p',id);history.replaceState(null,'',u);
   }
+  /* 12/12/2026: foto e prezzo cambiano con l'apertura scelta. Le foto seguono la convenzione
+     /shop/img/porte/aperture/<apertura>/porta-<apertura>-<linea>-<modello>.webp (tutti i 25 modelli × 6 aperture) */
+  var APDIR={'battente':'battente','scorrevole-esterno':'scorrevole-esterno-muro-mantovana','scorrevole-mantovana':'scorrevole-esterno-muro-mantovana','scorrevole-magic':'scorrevole-magic','scorrevole-interno':'scorrevole-interno-muro','rototraslante':'rototraslante','libro':'a-libro'};
+  function apPhoto(p,c){
+    if(p.ap||p.id==='porta-filo-muro'||c.open==='battente')return null;
+    if(c.open==='filo-muro')return '/shop/img/porte/aperture/filo-muro/porta-filo-muro-'+(fmGrezza(c)?'grezza-pitturata':'laccata')+'.webp';
+    var d=APDIR[c.open];return d?'/shop/img/porte/aperture/'+d+'/porta-'+d+'-'+p.line+'-'+p.id.replace(/^porta-/,'')+'.webp?v=3':null;
+  }
+  function apPrice(line,c){var D=PR.door,op=opening(c.open)||D.openings[0];return Math.max(D.lines[line],op.min||0)+(op.add||0)}
   function stdVano(c){var T=PR.door.tech;c.vw=c.w*10+90;c.vh=PR.door.height*10+80;}
   function openDoor(p,m,media,sc,ft,sub){
     var D=PR.door,T=D.tech,c=defaultCfg(p,sub),qty=1,view='foto';
@@ -806,7 +816,7 @@
     var html='<span class="s-card-line"><i></i>'+esc(p.lineLabel)+'</span><h2 id="s-pm-t">'+esc(p.name)+'</h2><p class="s-pm-desc">'+esc(p.desc)+'. '+esc(p.long)+'</p>';
     html+=inclHTML(p);
     html+=servHTML();
-    html+='<fieldset class="s-opt"><legend>Apertura</legend><div class="s-chips" id="o-open">'+D.openings.filter(function(o){return p.ap?o.id===p.onlyOpen:!o.only}).map(function(o){var dis=(o.onlyLacc&&p.line==='laminata')||(p.onlyOpen&&o.id!==p.onlyOpen);return '<button type="button" class="s-chip" data-v="'+o.id+'"'+(dis?' disabled':'')+'>'+esc(o.label)+'</button>'}).join('')+'</div><p class="s-note" id="o-open-n"></p></fieldset>';
+    html+='<fieldset class="s-opt"><legend>Apertura</legend><div class="s-chips" id="o-open">'+D.openings.filter(function(o){return p.ap?o.id===p.onlyOpen:!o.only}).map(function(o){var dis=(o.onlyLacc&&p.line==='laminata')||(p.onlyOpen&&o.id!==p.onlyOpen);return '<button type="button" class="s-chip" data-v="'+o.id+'"'+(dis?' disabled':'')+'>'+esc(o.label)+(o.add&&!p.ap?'<em>+'+eur.format(o.add)+'</em>':'')+'</button>'}).join('')+'</div><p class="s-note" id="o-open-n"></p></fieldset>';
     var fmo=opening('filo-muro');if(fmo&&fmo.grezza&&p.line!=='laminata')html+='<fieldset class="s-opt" id="o-fm" hidden><legend>Finitura filo muro</legend><div class="s-chips" id="o-fmfin"><button type="button" class="s-chip" data-v="grezza">Grezza, da pitturare <em>'+eur.format(D.lines[fmo.grezza.line]+(fmo.add||0))+'</em></button><button type="button" class="s-chip" data-v="tupan">Con foglio Tupan <em>'+eur.format(D.lines[fmo.grezza.line]+(fmo.add||0))+'</em></button><button type="button" class="s-chip" data-v="laccata">Laccata RAL <em>'+eur.format(D.lines[p.line]+(fmo.add||0))+'</em></button></div><p class="s-note">Grezza: pronta da pitturare insieme alla parete. Con foglio Tupan: stesso prezzo della grezza. Laccata: in qualsiasi tinta RAL, anche su campione.</p></fieldset>';
     html+='<fieldset class="s-opt"><legend>Verso <small>visto dal lato in cui la porta si apre</small></legend><div class="s-chips" id="o-hand"><button type="button" class="s-chip" data-v="sx">Sinistra · cerniere a sinistra</button><button type="button" class="s-chip" data-v="dx">Destra · cerniere a destra</button></div></fieldset>';
     html+='<fieldset class="s-opt"><legend>Misura <small>standard: anta × 210 cm</small></legend><p class="s-fm-promo"><b>Fuori misura? È il nostro mestiere.</b> Larghezza al centimetro senza sovrapprezzo, altezza allo stesso prezzo fino a 2150 mm di anta.</p><div class="s-chips" id="o-size">'+D.widths.map(function(w){return '<button type="button" class="s-chip" data-v="'+w+'">'+w+' cm</button>'}).join('')+'<button type="button" class="s-chip" data-v="custom">Su misura del vano</button></div>'
@@ -829,13 +839,39 @@
     $$('.s-pm-views button',media).forEach(function(b){b.onclick=function(){setView(b.dataset.view)}});
     $('#s-sheet-open',media).onclick=function(){openSheet(p,c)};
     function sel(g,v){$$('#'+g+' .s-chip',sc).forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.v)===String(v))})}
+    var fotoOrig=null,fotoOra='';
+    function fotoApertura(){
+      var im=$('img',photo),tn=$('.s-pm-tint',media);if(!im)return;
+      if(!fotoOrig)fotoOrig={src:im.getAttribute('src'),set:im.getAttribute('srcset'),alt:im.alt,tint:tn&&tn.dataset.src};
+      var ps=apPhoto(p,c),k=ps||'orig';if(k===fotoOra)return;var primo=!fotoOra;fotoOra=k;
+      if(ps){im.removeAttribute('srcset');im.src=ps;im.alt=p.name+' — '+(opening(c.open)||{}).label;if(tn)tn.dataset.src=ps}
+      else{im.src=fotoOrig.src;if(fotoOrig.set)im.setAttribute('srcset',fotoOrig.set);im.alt=fotoOrig.alt;if(tn&&fotoOrig.tint)tn.dataset.src=fotoOrig.tint}
+      var hero=media.closest&&media.closest('#pdp-cfg'),th=hero&&$('#pdp-thumbs [data-v="foto"]',hero);
+      if(th){var ti=$('img',th);if(ti)ti.src=ps?ps.replace(/\.webp/,'_min.webp'):(p.img||fotoOrig.src);if(!primo&&th.getAttribute('aria-pressed')!=='true')th.click()}
+      if(!primo&&!RM&&im.animate)im.animate([{opacity:.25},{opacity:1}],{duration:350,easing:'ease-out'});
+      if(!primo&&view!=='foto')setView('foto');
+    }
+    /* prezzo grande in testa alla pagina prodotto ("da 445 € + IVA…"): segue l'apertura scelta, in ogni lingua */
+    var testa=null;
+    function prezzoTesta(){
+      var el=document.body.dataset.id===p.id&&!p.ap&&$('.sp-price');if(!el)return;
+      var nuovo=apPrice(fmGrezza(c)?'laminata':p.line,c);
+      if(!testa)testa={html:el.innerHTML,b:Math.max(D.lines[p.line],(opening('battente')||{}).min||0)};
+      var vecchio=testa.b,M=[[vecchio,nuovo],[Math.round(vecchio*122)/100,Math.round(nuovo*122)/100],[vecchio+150,nuovo+150]];
+      el.innerHTML=testa.html.replace(/\d{1,3}(?:[.\u00a0\u202f ,]\d{3})*(?:[.,]\d{2})?/g,function(t){
+        var dec=/[.,]\d{2}$/.test(t)&&!/[.,]\d{3}$/.test(t),sep=dec?t.slice(-3,-2):'',grp=(t.replace(/[.,]\d{2}$/,'').match(/[^\d]/)||[''])[0];
+        var v=parseFloat(dec?t.slice(0,-3).replace(/[^\d]/g,'')+'.'+t.slice(-2):t.replace(/[^\d]/g,''));
+        for(var i=0;i<M.length;i++)if(Math.abs(v-M[i][0])<0.006){var n=M[i][1],ip=String(Math.floor(n)).replace(/\B(?=(\d{3})+(?!\d))/g,grp||'');return dec?ip+sep+(Math.round(n*100)%100+100).toString().slice(1):ip}
+        return t});
+    }
     function upd(){
       if(p.onlyOpen)c.open=p.onlyOpen;
       if(opening(c.open).onlyLacc&&p.line==='laminata')c.open='battente';
       sel('o-open',c.open);sel('o-size',c.size);sel('o-hand',c.hand);servUpd(sc,c);
       var fmb=$('#o-fm',sc);if(fmb){fmb.hidden=c.open!=='filo-muro';if(!c.fmFin)c.fmFin='laccata';sel('o-fmfin',c.fmFin)}
       var rlp=$('#o-ral',sc);if(rlp)rlp.hidden=fmGrezza(c);
-      var op=opening(c.open);$('#o-open-n',sc).textContent=op.note+(op.min>D.lines[p.line]?' · da '+eur.format(op.min):'');
+      var op=opening(c.open);$('#o-open-n',sc).textContent=op.note+(op.min>D.lines[p.line]?' · da '+eur.format(op.min):'')+(op.add&&!p.ap?' · +'+eur.format(op.add)+' rispetto alla battente':'');
+      fotoApertura();prezzoTesta();
       var over=wallFix(c);
       $$('.s-check',sc).forEach(function(l){var x=D.extras.find(function(e){return e.id===l.dataset.x}),ok=extraOk(x,c);l.classList.toggle('off',!ok);l.setAttribute('aria-disabled',String(!ok));var i2=l.querySelector('input');var lk=over&&x.id==='stipiti';i2.disabled=!ok||lk;i2.checked=!!(c.ex[x.id]&&ok);l.classList.toggle('lock',lk);var em=l.querySelector('em');if(em)em.textContent='+'+eur.format(xadd(x,fmGrezza(c)?'laminata':p.line,c.open))});
       var cu=c.size==='custom';$('#o-cust',sc).hidden=!cu;$('#o-wall-std',sc).hidden=cu;

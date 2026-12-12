@@ -27,7 +27,7 @@
      "label": "Scorrevole esterno muro",
      "min": 0,
      "add": 200,
-     "note": "Binario a vista sopra il vano"
+     "note": "Binario coperto dalla mantovana"
     },
     {
      "id": "scorrevole-magic",
