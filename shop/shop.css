@@ -1457,3 +1457,15 @@ body:has(.pdp-bar.on:not(.off)) .s-nl-tz{bottom:96px}
 .pdp-stage .s-pm-media.door.opaque>img,.s-pm-media.door.opaque .s-pm-photo img,.s-pm-media.door.opaque .s-pm-photo .s-pm-tint{object-fit:cover!important;padding:0!important;object-position:50% 50%}
 .s-pm-media.door.opaque .s-pm-sheetbtn{top:66px;bottom:auto;right:16px}   /* sotto "Foto / Disegno quotato"; il logo resta libero in basso a destra */
 .s-card[data-type="door"][data-amb] .s-card-img{aspect-ratio:4/5}
+
+/* 12/12/2026 - mobile: categorie e lingua tutte visibili, niente scorrimento laterale */
+@media(max-width:900px){
+.s-nav ul{flex-wrap:wrap;overflow-x:visible;gap:6px;padding:10px 0}
+.s-nav li{flex:0 0 auto}
+.s-nav a{padding:7px 12px;font-size:13.5px;border:1px solid var(--line);border-radius:100px;background:#fff}
+.s-nav a::after{display:none}
+.s-nav a.cur{border-color:var(--red);color:var(--red)}
+.s-nav li.s-nav-back{margin-left:0}
+.s-nav li.s-nav-lang{padding:0}
+.s-nav-lang select{padding-top:7px;padding-bottom:7px}
+}
