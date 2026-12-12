@@ -86,7 +86,9 @@
   }
 
   function disegnaLive(d) {
-    var live = d.live;
+    // le visite dalla Cina non compaiono nel Live (si vedono solo nella tabella a parte dello storico)
+    var cnLive = d.live.filter(function (x) { return String(x.cc || '').toUpperCase() === 'CN'; }).length;
+    var live = d.live.filter(function (x) { return String(x.cc || '').toUpperCase() !== 'CN'; });
     $('#live-n').textContent = n(live.length);
     document.title = (live.length ? '(' + live.length + ') ' : '') + 'Visitatori · Pan.door.a';
     var nuovi = live.filter(function (x) { return +x.ritorno === 0; }).length;
@@ -95,7 +97,8 @@
     $('#live-split').innerHTML =
       '<span class="chip"><i style="background:' + C.s1 + '"></i>Nuovi <b>' + n(nuovi) + '</b></span>' +
       '<span class="chip"><i style="background:' + C.s2 + '"></i>Di ritorno <b>' + n(live.length - nuovi) + '</b></span>' +
-      Object.keys(disp).map(function (k) { return '<span class="chip">' + esc(k) + ' <b>' + n(disp[k]) + '</b></span>'; }).join('');
+      Object.keys(disp).map(function (k) { return '<span class="chip">' + esc(k) + ' <b>' + n(disp[k]) + '</b></span>'; }).join('') +
+      (cnLive ? '<span class="chip" title="Visitatori dalla Cina, nascosti dal Live">🇨🇳 nascosti <b>' + n(cnLive) + '</b></span>' : '');
 
     // presenze ultimi 30 minuti
     var lab = d.serie.map(function (x) { return x.t; }), val = d.serie.map(function (x) { return x.n; });
@@ -119,7 +122,7 @@
     $('#azioni-oggi').innerHTML = [['whatsapp', 'Clic WhatsApp'], ['telefono', 'Clic telefono'], ['carrello', 'Nel carrello']].map(function (k) {
       return '<div><b>' + azIc(k[0]) + n(ao[k[0]] || 0) + '</b><span>' + k[1] + ' · ieri ' + n(ai[k[0]] || 0) + '</span></div>';
     }).join('');
-    var ua = d.ultime_azioni || [];
+    var ua = (d.ultime_azioni || []).filter(function (e) { return String(e.cc || '').toUpperCase() !== 'CN'; });
     $('#azioni-live').innerHTML = ua.length ? ua.map(function (e) {
       return '<div class="rk nolink"><span class="lb">' + azIc(e.tipo) + ' ' + esc(azNome(e.tipo)) + (e.dettaglio ? ' · ' + esc(e.dettaglio) : '') +
         '<small>' + new Date(e.ts * 1000).toLocaleTimeString('it-IT', { hour: '2-digit', minute: '2-digit' }) + ' · ' + esc(nomePagina(e.percorso, e.titolo)) + (e.citta ? ' · ' + flag(e.cc) + ' ' + esc(e.citta) : '') + '</small></span></div>';
