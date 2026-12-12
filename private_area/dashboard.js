@@ -42,6 +42,9 @@
       return r.json();
     });
   }
+  // paesi tenuti separati (non nel Live, tabella a parte nello storico)
+  var PAESI_A_PARTE = { CN: 1, US: 1, CA: 1 };
+  var aParte = function (x) { return !!PAESI_A_PARTE[String((x && x.cc) || '').toUpperCase()]; };
   function nomePagina(path, titolo) {
     var t = (titolo || '').replace(/\s*[|·—–-]\s*Pan\.?door\.?a.*$/i, '').trim();
     return t || path;
@@ -104,9 +107,9 @@
   }
 
   function disegnaLive(d) {
-    // le visite dalla Cina non compaiono nel Live (si vedono solo nella tabella a parte dello storico)
-    var cnLive = d.live.filter(function (x) { return String(x.cc || '').toUpperCase() === 'CN'; }).length;
-    var live = d.live.filter(function (x) { return String(x.cc || '').toUpperCase() !== 'CN'; });
+    // le visite da Cina, Stati Uniti e Canada non compaiono nel Live (si vedono solo nella tabella a parte dello storico)
+    var cnLive = d.live.filter(aParte).length;
+    var live = d.live.filter(function (x) { return !aParte(x); });
     $('#live-n').textContent = n(live.length);
     document.title = (live.length ? '(' + live.length + ') ' : '') + 'Visitatori · Pan.door.a';
     var nuovi = live.filter(function (x) { return +x.ritorno === 0; }).length;
@@ -116,7 +119,7 @@
       '<span class="chip"><i style="background:' + C.s1 + '"></i>Nuovi <b>' + n(nuovi) + '</b></span>' +
       '<span class="chip"><i style="background:' + C.s2 + '"></i>Di ritorno <b>' + n(live.length - nuovi) + '</b></span>' +
       Object.keys(disp).map(function (k) { return '<span class="chip">' + esc(k) + ' <b>' + n(disp[k]) + '</b></span>'; }).join('') +
-      (cnLive ? '<span class="chip" title="Visitatori dalla Cina, nascosti dal Live">🇨🇳 nascosti <b>' + n(cnLive) + '</b></span>' : '');
+      (cnLive ? '<span class="chip" title="Visitatori da Cina, Stati Uniti e Canada, nascosti dal Live">🇨🇳🇺🇸🇨🇦 nascosti <b>' + n(cnLive) + '</b></span>' : '');
 
     // presenze ultimi 30 minuti
     var lab = d.serie.map(function (x) { return x.t; }), val = d.serie.map(function (x) { return x.n; });
@@ -140,7 +143,7 @@
     $('#azioni-oggi').innerHTML = [['whatsapp', 'Clic WhatsApp'], ['telefono', 'Clic telefono'], ['carrello', 'Nel carrello']].map(function (k) {
       return '<div><b>' + azIc(k[0]) + n(ao[k[0]] || 0) + '</b><span>' + k[1] + ' · ieri ' + n(ai[k[0]] || 0) + '</span></div>';
     }).join('');
-    var ua = (d.ultime_azioni || []).filter(function (e) { return String(e.cc || '').toUpperCase() !== 'CN'; });
+    var ua = (d.ultime_azioni || []).filter(function (e) { return !aParte(e); });
     $('#azioni-live').innerHTML = ua.length ? ua.map(function (e) {
       return '<div class="rk nolink"><span class="lb">' + azIc(e.tipo) + ' ' + esc(azNome(e.tipo)) + (e.dettaglio ? ' · ' + esc(e.dettaglio) : '') +
         '<small>' + new Date(e.ts * 1000).toLocaleTimeString('it-IT', { hour: '2-digit', minute: '2-digit' }) + ' · ' + esc(nomePagina(e.percorso, e.titolo)) + (e.citta ? ' · ' + flag(e.cc) + ' ' + esc(e.citta) : '') + '</small></span></div>';
@@ -446,8 +449,8 @@
     }
     $('#heat').innerHTML = hh;
 
-    // ultime visite (le visite dalla Cina vanno in una tabella a parte)
-    var isCina = function (x) { return String(x.cc || '').toUpperCase() === 'CN'; };
+    // ultime visite (Cina, Stati Uniti e Canada vanno in una tabella a parte)
+    var isCina = aParte;
     var tabellaVisite = function (t, righe, vuoto) {
       t.innerHTML = '<thead><tr><th>Quando</th><th>Chi</th><th>Luogo</th><th>Tipo</th><th>Arrivato da</th><th>Ingresso</th><th class="num">Pagine</th><th class="num">Durata</th><th>Dispositivo</th></tr></thead><tbody>' +
         (righe.length ? righe.map(function (x, i) {
@@ -463,7 +466,7 @@
     var ultimeCn = d.ultime.filter(isCina);
     tabellaVisite($('#t-ultime'), d.ultime.filter(function (x) { return !isCina(x); }), 'Nessuna visita in questo periodo');
     if ($('#t-ultime-cn')) {
-      tabellaVisite($('#t-ultime-cn'), ultimeCn, 'Nessuna visita dalla Cina in questo periodo');
+      tabellaVisite($('#t-ultime-cn'), ultimeCn, 'Nessuna visita da Cina, Stati Uniti o Canada in questo periodo');
       $('#n-ultime-cn').textContent = '(' + ultimeCn.length + ')';
     }
   }
