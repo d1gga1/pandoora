@@ -60,20 +60,17 @@
   $$('.tabs button').forEach(function (b) { b.addEventListener('click', function () { mostra(b.dataset.tab); }); });
 
   /* ---------------- mappe ---------------- */
-  // tessere già scure (CARTO, CDN veloce); se non rispondono si passa a OpenStreetMap scurito via CSS
+  // tessere OpenStreetMap, scurite via CSS (classe .osm sul riquadro)
   function nuovaMappa(id) {
     var el = document.getElementById(id);
-    var m = L.map(id, { worldCopyJump: true, minZoom: 2, zoomControl: true, attributionControl: true, fadeAnimation: true, zoomSnap: 0.5 }).setView([35, 12], 2);
-    var opz = { maxZoom: 12, keepBuffer: 6, updateWhenIdle: false, updateWhenZooming: false, crossOrigin: true };
-    var errori = 0, riserva = false;
-    var base = L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', L.extend({ subdomains: 'abcd',
-      attribution: '© OpenStreetMap · © CARTO' }, opz)).addTo(m);
+    el.classList.add('osm');
+    var m = L.map(id, { worldCopyJump: true, minZoom: 2, zoomControl: true, attributionControl: true, zoomSnap: 0.5 }).setView([35, 12], 2);
+    var base = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 12, keepBuffer: 6, updateWhenIdle: false, updateWhenZooming: false,
+      attribution: '© OpenStreetMap' }).addTo(m);
+    // una tessera che non arriva si riprova una volta invece di restare vuota
     base.on('tileerror', function (e) {
-      // un singolo errore: si riprova la tessera; tanti errori: si cambia fornitore
-      var t = e.tile; if (t && !t._rip) { t._rip = 1; setTimeout(function () { t.src = t.src.split('?')[0] + '?r=' + Date.now(); }, 800); return; }
-      if (++errori < 6 || riserva) return;
-      riserva = true; m.removeLayer(base); el.classList.add('osm');
-      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', L.extend({ attribution: '© OpenStreetMap' }, opz)).addTo(m);
+      var t = e.tile; if (!t || t._rip) return; t._rip = 1;
+      setTimeout(function () { t.src = t.src.split('?')[0] + '?r=' + Date.now(); }, 900);
     });
     // la mappa si riadatta da sola ogni volta che il riquadro cambia misura (cambio scheda, finestra, layout)
     var fermo = null, ridimensiona = function () {
