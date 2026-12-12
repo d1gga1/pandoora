@@ -421,18 +421,26 @@
     }
     $('#heat').innerHTML = hh;
 
-    // ultime visite
-    var t = $('#t-ultime');
-    t.innerHTML = '<thead><tr><th>Quando</th><th>Chi</th><th>Luogo</th><th>Tipo</th><th>Arrivato da</th><th>Ingresso</th><th class="num">Pagine</th><th class="num">Durata</th><th>Dispositivo</th></tr></thead><tbody>' +
-      (d.ultime.length ? d.ultime.map(function (x, i) {
-        return '<tr data-i="' + i + '"><td>' + new Date(x.inizio * 1000).toLocaleString('it-IT', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }) + '</td>' +
-          '<td>' + (x.nome || x.email ? '<span class="who-b">★ ' + esc(x.nome || x.email) + '</span>' : '<span class="muted">#' + esc(String(x.pid || '').slice(0, 6).toUpperCase()) + '</span>') + '</td>' +
-          '<td>' + flag(x.cc) + ' ' + esc(luogo(x)) + '</td><td>' + (+x.ritorno ? '<span class="tag r">' + (x.n_visita > 1 ? x.n_visita + 'ª visita' : 'Ritorno') + '</span>' : '<span class="tag n">Nuovo</span>') + '</td>' +
-          '<td>' + esc(x.sorgente) + '</td><td title="' + esc(x.ingresso) + '">' + esc(x.ingresso) + '</td><td class="num">' + n(x.pagine) + '</td><td class="num">' + dur(x.ultimo - x.inizio) + '</td><td>' + esc(x.dispositivo) + '</td></tr>';
-      }).join('') : '<tr><td colspan="9" class="empty">Nessuna visita in questo periodo</td></tr>') + '</tbody>';
-    $$('tbody tr[data-i]', t).forEach(function (tr) {
-      tr.addEventListener('click', function () { var x = d.ultime[+tr.dataset.i]; x.durata = x.ultimo - x.inizio; apriPercorso(x); });
-    });
+    // ultime visite (le visite dalla Cina vanno in una tabella a parte)
+    var isCina = function (x) { return String(x.cc || '').toUpperCase() === 'CN'; };
+    var tabellaVisite = function (t, righe, vuoto) {
+      t.innerHTML = '<thead><tr><th>Quando</th><th>Chi</th><th>Luogo</th><th>Tipo</th><th>Arrivato da</th><th>Ingresso</th><th class="num">Pagine</th><th class="num">Durata</th><th>Dispositivo</th></tr></thead><tbody>' +
+        (righe.length ? righe.map(function (x, i) {
+          return '<tr data-i="' + i + '"><td>' + new Date(x.inizio * 1000).toLocaleString('it-IT', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }) + '</td>' +
+            '<td>' + (x.nome || x.email ? '<span class="who-b">★ ' + esc(x.nome || x.email) + '</span>' : '<span class="muted">#' + esc(String(x.pid || '').slice(0, 6).toUpperCase()) + '</span>') + '</td>' +
+            '<td>' + flag(x.cc) + ' ' + esc(luogo(x)) + '</td><td>' + (+x.ritorno ? '<span class="tag r">' + (x.n_visita > 1 ? x.n_visita + 'ª visita' : 'Ritorno') + '</span>' : '<span class="tag n">Nuovo</span>') + '</td>' +
+            '<td>' + esc(x.sorgente) + '</td><td title="' + esc(x.ingresso) + '">' + esc(x.ingresso) + '</td><td class="num">' + n(x.pagine) + '</td><td class="num">' + dur(x.ultimo - x.inizio) + '</td><td>' + esc(x.dispositivo) + '</td></tr>';
+        }).join('') : '<tr><td colspan="9" class="empty">' + vuoto + '</td></tr>') + '</tbody>';
+      $$('tbody tr[data-i]', t).forEach(function (tr) {
+        tr.addEventListener('click', function () { var x = righe[+tr.dataset.i]; x.durata = x.ultimo - x.inizio; apriPercorso(x); });
+      });
+    };
+    var ultimeCn = d.ultime.filter(isCina);
+    tabellaVisite($('#t-ultime'), d.ultime.filter(function (x) { return !isCina(x); }), 'Nessuna visita in questo periodo');
+    if ($('#t-ultime-cn')) {
+      tabellaVisite($('#t-ultime-cn'), ultimeCn, 'Nessuna visita dalla Cina in questo periodo');
+      $('#n-ultime-cn').textContent = '(' + ultimeCn.length + ')';
+    }
   }
 
   function etichetta(k, unita) {
