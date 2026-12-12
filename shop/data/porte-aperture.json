@@ -32,7 +32,7 @@
 "id": "scorrevole-mantovana",
 "label": "Scorrevole esterno muro con mantovana",
 "min": 0,
-"add": 200,
+"add": 180,
 "only": true,
 "note": "Binario coperto dalla mantovana"
 },

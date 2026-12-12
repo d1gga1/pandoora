@@ -59,7 +59,7 @@ Laminata 395 €
 Laccata RAL — liscia, 2 o 3 bugne, ovale, stampata 595 €
 Laccata pantografata 595 €
 Filo muro 595 € grezza · 795 € laccata
-Scorrevole interno o esterno muro interno come la battente, esterno +200 € (sistema Magic +200 €)
+Scorrevole interno o esterno muro interno come la battente, esterno +180 € (sistema Magic +200 €)
 Apertura a libro +180 € sul modello scelto
 Con vetro +150 € sul modello scelto
 Allargamento (muro oltre 200 mm) +30 € laminata e filo muro grezza, +50 € laccata
@@ -109,7 +109,7 @@ dallo shop online .
 Il montaggio è incluso anche se compro una porta sola?
 Sì. In Veneto e Friuli Venezia Giulia rilievo delle misure, trasporto e montaggio sono compresi nel prezzo anche per una porta sola: non c'è un minimo d'ordine per avere la posa inclusa.
 Quanto costa una porta interna con il montaggio?
-Il prezzo a porta, con rilievo, trasporto e montaggio già compresi, parte da 395 € IVA esclusa per la linea laminata, 595 € per le laccate RAL, le pantografate e il filo muro grezza, 795 € per il filo muro laccata (le scorrevoli interno muro costano come le battenti, esterno muro +200 €). Vetro, apertura a libro e allargamento degli stipiti si aggiungono come voci separate.
+Il prezzo a porta, con rilievo, trasporto e montaggio già compresi, parte da 395 € IVA esclusa per la linea laminata, 595 € per le laccate RAL, le pantografate e il filo muro grezza, 795 € per il filo muro laccata (le scorrevoli interno muro costano come le battenti, esterno muro +180 €). Vetro, apertura a libro e allargamento degli stipiti si aggiungono come voci separate.
 Cosa non è compreso nel prezzo?
 L'IVA, le eventuali opere murarie (per esempio un controtelaio da murare per una scorrevole a scomparsa) e lo smaltimento delle vecchie porte, quando lo chiedete: se servono, sono scritte nel preventivo come voci separate, prima della conferma.
 In quali zone il montaggio è incluso?
@@ -3904,7 +3904,7 @@ Guida ai prezzi
 ## Porte interne: prezzi e cosa li determina
 Il prezzo di una porta interna cambia di più volte a seconda di cinque voci. Le spieghiamo tutte, così potete leggere un preventivo — il nostro o quello di chiunque altro — e capire cosa state confrontando.
 ## Listino porte interne 2026
-In sintesi: le porte interne su misura Pan.door.a costano, IVA esclusa, 395 € a porta la laminata, 595 € la laccata RAL, la pantografata e la filo muro grezza, 795 € la filo muro laccata , con rilievo, trasporto e montaggio compresi in Veneto e Friuli Venezia Giulia. Senza montaggio e trasporto (resto d'Italia ed estero) costano 245 € la laminata, 445 € la laccata, la pantografata e la filo muro grezza e 645 € la filo muro laccata, con prezzi più bassi da 10 porte in su; il trasporto è nel preventivo gratuito (entro 24 ore lavorative). La scorrevole interno muro costa come la battente; esterno muro e sistema Magic +200 €. Esiste anche una variante economica battente laminata bianca da 95 €, senza montaggio e trasporto. Sul fuori misura siamo competitivi perché ogni porta si costruisce sul vano: la larghezza al centimetro non costa nulla in più e l'altezza è allo stesso prezzo fino a 2150 mm di anta; solo le porte alte hanno un supplemento (+35% da 2150 a 2500 mm, +60% oltre). Rototraslante +190 €.
+In sintesi: le porte interne su misura Pan.door.a costano, IVA esclusa, 395 € a porta la laminata, 595 € la laccata RAL, la pantografata e la filo muro grezza, 795 € la filo muro laccata , con rilievo, trasporto e montaggio compresi in Veneto e Friuli Venezia Giulia. Senza montaggio e trasporto (resto d'Italia ed estero) costano 245 € la laminata, 445 € la laccata, la pantografata e la filo muro grezza e 645 € la filo muro laccata, con prezzi più bassi da 10 porte in su; il trasporto è nel preventivo gratuito (entro 24 ore lavorative). La scorrevole interno muro costa come la battente; esterno muro +180 €, sistema Magic +200 €. Esiste anche una variante economica battente laminata bianca da 95 €, senza montaggio e trasporto. Sul fuori misura siamo competitivi perché ogni porta si costruisce sul vano: la larghezza al centimetro non costa nulla in più e l'altezza è allo stesso prezzo fino a 2150 mm di anta; solo le porte alte hanno un supplemento (+35% da 2150 a 2500 mm, +60% oltre). Rototraslante +190 €.
 Listino aggiornato al 10/11/2026. Prezzi a porta, IVA esclusa, per le misure standard e fuori misura: in larghezza il prezzo non cambia con la misura; le porte alte oltre 2150 mm di anta hanno un supplemento.
 Linea Con montaggio e trasporto Veneto e FVG Senza montaggio e trasporto resto d'Italia ed estero
 Laminata 395 € 245 €
@@ -3915,7 +3915,7 @@ Filo muro laccata RAL 795 € 645 €
 Apertura e supplementi Prezzo a porta
 Battente Compreso nel prezzo
 Scorrevole interno muro Compreso nel prezzo
-Scorrevole esterno muro +200 €
+Scorrevole esterno muro +180 €
 Scorrevole con sistema Magic +200 €
 Porta a libro +180 €
 Con vetro +150 €
@@ -3935,7 +3935,7 @@ La soluzione più conveniente, per cantieri, case in affitto e locali di servizi
 ## Esempi
 Laccata a 2 bugne con vetro, posa in Veneto: 595 + 150 = 745 €
 Laminata a libro, posa in Veneto: 395 + 180 = 575 €
-Laminata scorrevole interno muro, posa in Friuli: 395 € , come la battente; esterno muro 395 + 200 = 595 €
+Laminata scorrevole interno muro, posa in Friuli: 395 € , come la battente; esterno muro 395 + 180 = 575 €
 Filo muro laccata RAL, posa a Treviso: 395 + 400 = 795 €
 Casa con 6 porte laminate, posa a Treviso: 6 × 395 = 2.370 € IVA esclusa, posa e trasporto compresi
 Sola fornitura a Milano, 12 porte laccate: 12 × 375 = 4.500 € IVA esclusa, più il trasporto in preventivo
@@ -4001,7 +4001,7 @@ per capire come chiude un'anta e quanto pesa. Meglio telefonare prima di passare
 Rispondiamo anche fuori dagli orari d'ufficio.
 ## Domande frequenti
 Quanto costa una porta interna su misura?
-Da 395 € a porta (laminata) a 595 € (laccata, pantografata e filo muro grezza) e 795 € (filo muro laccata), IVA esclusa, con montaggio in Veneto e Friuli; senza montaggio e trasporto 245 € e 445 €. La scorrevole interno muro costa come la battente, l'esterno muro e il sistema Magic 200 € in più. Il vetro aggiunge 150 €, la versione a libro 180 €. In Veneto e Friuli posa e trasporto sono compresi. Con numero di porte e misure dei vani mandiamo il preventivo scritto entro 24 ore lavorative.
+Da 395 € a porta (laminata) a 595 € (laccata, pantografata e filo muro grezza) e 795 € (filo muro laccata), IVA esclusa, con montaggio in Veneto e Friuli; senza montaggio e trasporto 245 € e 445 €. La scorrevole interno muro costa come la battente, l'esterno muro 180 € in più e il sistema Magic 200 €. Il vetro aggiunge 150 €, la versione a libro 180 €. In Veneto e Friuli posa e trasporto sono compresi. Con numero di porte e misure dei vani mandiamo il preventivo scritto entro 24 ore lavorative.
 Perché due preventivi per le stesse porte sono così diversi?
 Quasi sempre per tre motivi: uno comprende il controtelaio nuovo e l'altro presume il riuso dell'esistente; "bianco" significa laminato di serie in un caso e laccatura RAL 9010 nell'altro; le misure sono standard da catalogo in un preventivo e reali del vostro vano nell'altro. Sono tre lavori diversi, non tre prezzi dello stesso lavoro.
 Il fuori misura costa molto di più?
@@ -4173,7 +4173,7 @@ sottili per contenere il cassonetto. Anche questo si vede prima, sulla pianta.
 ## Prezzo della porta scorrevole interno muro
 Modello Prezzo a porta
 Scorrevole interno muro come la battente
-Scorrevole esterno muro +200 €
+Scorrevole esterno muro +180 €
 Scorrevole con sistema Magic +200 €
 Con vetro +150 € sul modello scelto
 Ogni porta comprende: telaio e coprifilo in legno , pannello da 44 mm , tre cerniere a scomparsa , serratura magnetica e maniglia standard. Prezzi IVA esclusa. Posa e trasporto sono inclusi in Veneto e Friuli Venezia Giulia ; fuori zona si aggiungono in preventivo, come lo smaltimento delle vecchie porte.
@@ -4226,7 +4226,7 @@ Sede, stabilimento e showroom Via I Maggio 14 31043 Fontanelle (TV)
 Rispondiamo anche fuori dagli orari d'ufficio.
 ## Domande frequenti
 Quanto costa la porta scorrevole interno muro?
-La porta scorrevole interno muro costa come la battente, da 395 € IVA esclusa per la laminata; l'esterno muro e il sistema Magic costano 200 € in più. In Veneto e Friuli posa e trasporto sono compresi.
+La porta scorrevole interno muro costa come la battente, da 395 € IVA esclusa per la laminata; l'esterno muro costa 180 € in più e il sistema Magic 200 €. In Veneto e Friuli posa e trasporto sono compresi.
 Spedite le porte interne in tutta Italia e all'estero?
 Sì. In Veneto e Friuli Venezia Giulia rilievo, trasporto e montaggio sono compresi nel prezzo. In tutto il resto d'Italia e all'estero facciamo sola fornitura con trasporto, senza montaggio : il vostro posatore prende le misure su una nostra scheda di rilievo, noi produciamo su misura a Fontanelle (TV) e spediamo ogni porta imballata singolarmente, con ferramenta e istruzioni di posa. Il costo del trasporto è indicato nel preventivo gratuito, che inviamo entro 24 ore lavorative. Come funziona la spedizione .
 Si può fare uno scorrevole interno muro se la parete è già chiusa?
@@ -6691,7 +6691,7 @@ da 1 a 9 245 € 445 € 445 €
 da 10 a 49 195 € 375 € 395 €
 da 50 a 99 175 € 335 € 375 €
 da 100 a 500 155 € 295 € 355 €
-Per muri oltre 200 mm si aggiunge l'allargamento: +30 € laminata e filo muro grezza, +50 € laccata. La scorrevole interno muro costa come la battente, esterno muro e sistema Magic +200 €; porta a libro +180 €, vetro +150 €. In Veneto e Friuli Venezia Giulia, con montaggio e trasporto, valgono i prezzi del listino porte interne .
+Per muri oltre 200 mm si aggiunge l'allargamento: +30 € laminata e filo muro grezza, +50 € laccata. La scorrevole interno muro costa come la battente, esterno muro +180 €, sistema Magic +200 €; porta a libro +180 €, vetro +150 €. In Veneto e Friuli Venezia Giulia, con montaggio e trasporto, valgono i prezzi del listino porte interne .
 ## Domande frequenti
 Serve un minimo d'ordine?
 Non un minimo rigido. Le condizioni si definiscono in base alla continuità del rapporto e ai volumi indicativi: un posatore che prende sei porte al mese e uno showroom che ne muove duecento all'anno non stanno nella stessa colonna, ed è giusto così.
@@ -6811,7 +6811,7 @@ da 1 a 9 245 € 445 € 445 €
 da 10 a 49 195 € 375 € 395 €
 da 50 a 99 175 € 335 € 375 €
 da 100 a 500 155 € 295 € 355 €
-Per muri oltre 200 mm si aggiunge l'allargamento: +30 € laminata e filo muro grezza, +50 € laccata. La scorrevole interno muro costa come la battente, esterno muro e sistema Magic +200 €; porta a libro +180 €, vetro +150 €. In Veneto e Friuli Venezia Giulia, con montaggio e trasporto, valgono i prezzi del listino porte interne .
+Per muri oltre 200 mm si aggiunge l'allargamento: +30 € laminata e filo muro grezza, +50 € laccata. La scorrevole interno muro costa come la battente, esterno muro +180 €, sistema Magic +200 €; porta a libro +180 €, vetro +150 €. In Veneto e Friuli Venezia Giulia, con montaggio e trasporto, valgono i prezzi del listino porte interne .
 ## Domande frequenti
 Producete su capitolato?
 Sì, è il modo in cui preferiamo lavorare con studi e imprese: misure, codice RAL, aperture, ferramenta e requisiti definiti a monte. Rimandiamo per iscritto i punti che confermiamo e quelli su cui proponiamo una variante costruttiva, con la ragione tecnica.
@@ -10637,7 +10637,7 @@ Filo muro grezza, da tinteggiare | 595 € | 654,50 € | 725,90 € |
 Filo muro laccata RAL | 795 € | 874,50 € | 969,90 € | 
  Rilievo delle misure, trasporto e montaggio compresi. *Il 10% pieno vale nelle ristrutturazioni edilizie con i requisiti di legge; nelle manutenzioni le porte sono "beni significativi" e una parte resta al 22%: i dettagli sono in bonus e IVA sulle porte interne. Smaltimento delle vecchie porte e opere murarie sono a parte.
  Esempio: sei porte laminate a battente, montate a Ponte di Piave, costano 6 × 395 = 2.370 € + IVA, cioè 2.891,40 € con IVA al 22%. Sei laccate costano 3.570 € + IVA, cioè 4.355,40 €.
- La scorrevole a scomparsa costa come la battente; esterno muro +200 €, a libro +180 €, vetro +150 €. Il listino completo è in prezzi delle porte interne.
+ La scorrevole a scomparsa costa come la battente; esterno muro +180 €, a libro +180 €, vetro +150 €. Il listino completo è in prezzi delle porte interne.
  Cosa possiamo fare a casa vostra
  Cambiare tutte le porte
 Dove il controtelaio è sano si riusa, senza rifare i muri. Come si procede è spiegato in sostituzione porte interne.
