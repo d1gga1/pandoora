@@ -1498,3 +1498,14 @@ body:has(.pdp-bar.on:not(.off)) .s-nl-tz{bottom:96px}
 .pf-wa svg{width:36px;height:36px}
 .pf-wa-pulse{display:none}
 }
+
+/* ── HERO MOBILE: foto statica dell'ambiente con la porta, niente animazioni (solo su PC) ── */
+@media(max-width:900px){
+  .s-dj .dj-pin{height:auto!important;min-height:0;display:flex;flex-direction:column;overflow:visible;background:var(--wall)}
+  .s-dj .dj-floor,.s-dj .dj-wall,.s-dj .dj-shadows,.s-dj .dj-spill,.s-dj .dj-anchor,.s-dj .dj-hole,
+  .s-dj .dj-dust,.s-dj .dj-spots,.s-dj .dj-light,.s-dj .dj-hint,.s-dj .dj-end{display:none!important}
+  .s-dj .dj-copy{position:relative;inset:auto;order:1;display:block;padding:24px 0 20px}
+  .s-dj .dj-room{position:relative;inset:auto;order:2;margin:0 16px 22px;aspect-ratio:4/5;max-height:72svh;
+    border-radius:20px;overflow:hidden;box-shadow:0 22px 50px -24px rgba(40,30,20,.45)}
+  .s-dj .dj-room img{transform:none!important;object-fit:cover;object-position:55% 55%;will-change:auto}
+}
