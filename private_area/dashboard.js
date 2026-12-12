@@ -82,14 +82,20 @@
       setTimeout(function () { t.src = t.src.split('?')[0] + '?r=' + Date.now(); }, 900);
     });
     // la mappa si riadatta da sola ogni volta che il riquadro cambia misura (cambio scheda, finestra, layout)
+    // niente bande vuote sopra/sotto: lo zoom minimo fa sì che il mondo riempia sempre l'altezza del riquadro
+    m.setMaxBounds([[-85, -100000], [85, 100000]]); m.options.maxBoundsViscosity = 1;
+    var adattaZoomMinimo = function () {
+      var zMin = Math.max(2, Math.ceil(Math.log2(el.offsetHeight / 256) * 2) / 2);
+      m.setMinZoom(zMin); if (m.getZoom() < zMin) m.setZoom(zMin, { animate: false });
+    };
     var fermo = null, ridimensiona = function () {
       if (!el.offsetWidth || !el.offsetHeight) return;
-      cancelAnimationFrame(fermo); fermo = requestAnimationFrame(function () { m.invalidateSize({ pan: false, debounceMoveend: true }); });
+      cancelAnimationFrame(fermo); fermo = requestAnimationFrame(function () { m.invalidateSize({ pan: false, debounceMoveend: true }); adattaZoomMinimo(); });
     };
     if (window.ResizeObserver) new ResizeObserver(ridimensiona).observe(el);
     addEventListener('resize', ridimensiona);
     document.addEventListener('visibilitychange', function () { if (!document.hidden) setTimeout(ridimensiona, 30); });
-    m._pdRidim = ridimensiona;
+    m._pdRidim = ridimensiona; setTimeout(ridimensiona, 0);
     return m;
   }
   var mapLive = nuovaMappa('map-live');
