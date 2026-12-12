@@ -633,3 +633,21 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
+
+/* 12/12/2026 mobile: categorie fuori dalla testata fissa (scorrono via con la pagina);
+   testata che si nasconde scendendo e riappare salendo, cosi' i prodotti hanno tutto lo schermo. */
+(function(){
+  if(!window.matchMedia||!matchMedia('(max-width:700px)').matches)return;
+  function go(){
+    var d=document,h=d.querySelector('.s-head');if(!h)return;
+    var n=h.querySelector('.s-nav');if(n)h.insertAdjacentElement('afterend',n);
+    if(window.Lenis)return;
+    var last=window.scrollY,tk=0;
+    addEventListener('scroll',function(){if(tk)return;tk=1;requestAnimationFrame(function(){tk=0;
+      var y=window.scrollY,a=d.activeElement,b=d.body;
+      if(b.classList.contains('s-cart-open')||(a&&/^(INPUT|SELECT|TEXTAREA)$/.test(a.tagName))){h.classList.remove('s-hide');last=y;return}
+      if(y>240&&y>last+6)h.classList.add('s-hide');else if(y<last-6||y<240)h.classList.remove('s-hide');
+      last=y})},{passive:true});
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
+})();
