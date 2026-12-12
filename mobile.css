@@ -69,8 +69,9 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 /* ── 7b · pulsante WhatsApp flottante: allineato e senza sovrapposizioni ── */
 @media(max-width:768px){
   .pf-wa{right:14px!important;bottom:calc(80px + env(safe-area-inset-bottom))!important;
-    width:54px!important;height:54px!important}
-  .pf-top-btn{right:19px!important;bottom:calc(146px + env(safe-area-inset-bottom))!important}
+    width:64px!important;height:64px!important}
+  .pf-wa svg{width:36px!important;height:36px!important}
+  .pf-top-btn{right:24px!important;bottom:calc(158px + env(safe-area-inset-bottom))!important}
   body.pdm-open .pf-wa,body.pdm-open .pf-top-btn{opacity:0;visibility:hidden}
 }
 
