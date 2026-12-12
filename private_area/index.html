@@ -3,7 +3,7 @@
 <meta name="robots" content="noindex,nofollow"><title>Area riservata · Pan.door.a</title>
 <link rel="stylesheet" href="js/leaflet.css">
 <link rel="stylesheet" href="dashboard.css?v=5">
-<link rel="stylesheet" href="dashboard-pro.css?v=3">
+<link rel="stylesheet" href="dashboard-pro.css?v=4">
 <style>
 .mini-kpi.az{grid-template-columns:repeat(3,1fr)}
 .mini-kpi.az div b{font-size:20px}
@@ -36,6 +36,7 @@
   </nav>
   <div class="top-r">
     <span id="agg" class="muted"></span>
+    <button id="btn-paesi" class="ghost" title="Scegliete quali paesi contare">🌍 Paesi</button>
     <button id="btn-impostazioni" class="ghost" title="Impostazioni e database posizioni">Impostazioni</button>
     <a class="ghost" href="#" id="pd-esci">Esci</a>
   </div>
@@ -163,8 +164,8 @@
       <div class="table-wrap"><table class="tbl" id="t-ultime"></table></div>
     </div>
 
-    <div class="card">
-      <h3>🇨🇳 🇺🇸 🇨🇦 Visite da Cina, Stati Uniti e Canada <span class="muted small" id="n-ultime-cn"></span> <span class="muted small">— tenute separate dalle altre (spesso bot e crawler)</span></h3>
+    <div class="card" id="card-esclusi">
+      <h3>Visite dai paesi esclusi: <span id="tit-esclusi"></span> <span class="muted small" id="n-ultime-cn"></span> <span class="muted small">— non contate nelle statistiche (si cambia dal pulsante 🌍 Paesi in alto)</span></h3>
       <div class="table-wrap"><table class="tbl" id="t-ultime-cn"></table></div>
     </div>
   </section>
@@ -215,7 +216,7 @@
     return;
   }
   $('pd-login').remove(); $('pd-app').style.display = '';
-  ['js/leaflet.js', 'js/chart.umd.js', 'dashboard.js?v=12', 'dashboard-clienti.js?v=5', 'dashboard-persone.js?v=3', 'dashboard-bing.js?v=6', 'dashboard-google.js?v=4', 'dashboard-motion.js?v=1'].forEach(function (s) {
+  ['js/leaflet.js', 'js/chart.umd.js', 'dashboard.js?v=13', 'dashboard-clienti.js?v=5', 'dashboard-persone.js?v=3', 'dashboard-bing.js?v=6', 'dashboard-google.js?v=4', 'dashboard-motion.js?v=1'].forEach(function (s) {
     var e = d.createElement('script'); e.src = s; e.async = false; d.body.appendChild(e);
   });
 })();

@@ -42,9 +42,15 @@
       return r.json();
     });
   }
-  // paesi tenuti separati (non nel Live, tabella a parte nello storico)
-  var PAESI_A_PARTE = { CN: 1, US: 1, CA: 1 };
-  var aParte = function (x) { return !!PAESI_A_PARTE[String((x && x.cc) || '').toUpperCase()]; };
+  // filtro "Paesi": i paesi esclusi spariscono da Live e Storico (statistiche comprese) e finiscono in una tabella a parte.
+  // Di standard sono esclusi Cina, Stati Uniti e Canada; la scelta resta salvata in questo browser.
+  var ESCL_STD = ['CN', 'US', 'CA'];
+  var ESCL = store.get('escludi', ESCL_STD);
+  if (!Array.isArray(ESCL)) ESCL = ESCL_STD.slice();
+  var aParte = function (x) { return ESCL.indexOf(String((x && x.cc) || '').toUpperCase()) >= 0; };
+  var esclQ = function () { return ESCL.length ? '&escludi=' + ESCL.join(',') : ''; };
+  var NOMI_PAESI = null; try { NOMI_PAESI = new Intl.DisplayNames(['it'], { type: 'region' }); } catch (e) {}
+  var nomePaese = function (cc, def) { try { return (NOMI_PAESI && NOMI_PAESI.of(cc)) || def || cc; } catch (e) { return def || cc; } };
   function nomePagina(path, titolo) {
     var t = (titolo || '').replace(/\s*[|·—–-]\s*Pan\.?door\.?a.*$/i, '').trim();
     return t || path;
@@ -98,7 +104,7 @@
   var modalAperto = null;
 
   function caricaLive() {
-    return api('a=live').then(function (d) {
+    return api('a=live' + esclQ()).then(function (d) {
       ultimoLive = d;
       disegnaLive(d);
       $('#agg').textContent = 'aggiornato ' + new Date().toLocaleTimeString('it-IT');
@@ -108,7 +114,6 @@
 
   function disegnaLive(d) {
     // le visite da Cina, Stati Uniti e Canada non compaiono nel Live (si vedono solo nella tabella a parte dello storico)
-    var cnLive = d.live.filter(aParte).length;
     var live = d.live.filter(function (x) { return !aParte(x); });
     $('#live-n').textContent = n(live.length);
     document.title = (live.length ? '(' + live.length + ') ' : '') + 'Visitatori · Pan.door.a';
@@ -118,8 +123,7 @@
     $('#live-split').innerHTML =
       '<span class="chip"><i style="background:' + C.s1 + '"></i>Nuovi <b>' + n(nuovi) + '</b></span>' +
       '<span class="chip"><i style="background:' + C.s2 + '"></i>Di ritorno <b>' + n(live.length - nuovi) + '</b></span>' +
-      Object.keys(disp).map(function (k) { return '<span class="chip">' + esc(k) + ' <b>' + n(disp[k]) + '</b></span>'; }).join('') +
-      (cnLive ? '<span class="chip" title="Visitatori da Cina, Stati Uniti e Canada, nascosti dal Live">🇨🇳🇺🇸🇨🇦 nascosti <b>' + n(cnLive) + '</b></span>' : '');
+      Object.keys(disp).map(function (k) { return '<span class="chip">' + esc(k) + ' <b>' + n(disp[k]) + '</b></span>'; }).join('');
 
     // presenze ultimi 30 minuti
     var lab = d.serie.map(function (x) { return x.t; }), val = d.serie.map(function (x) { return x.n; });
@@ -265,6 +269,57 @@
       }
     });
   }
+  /* ---------------- filtro paesi ---------------- */
+  var btnPaesi = $('#btn-paesi');
+  function etichettaPaesi() {
+    btnPaesi.innerHTML = '🌍 Paesi' + (ESCL.length ? ' <b class="esc-n">' + ESCL.length + ' esclusi</b>' : ' · tutti');
+    btnPaesi.title = ESCL.length ? 'Esclusi: ' + ESCL.map(function (c) { return nomePaese(c); }).join(', ') : 'Tutti i paesi inclusi';
+  }
+  etichettaPaesi();
+  var ricarica = null;
+  function salvaEscl() {
+    store.set('escludi', ESCL); etichettaPaesi();
+    clearTimeout(ricarica);
+    ricarica = setTimeout(function () { disegnaLive._firma = null; caricaLive(); if (storicoCaricato) caricaStorico(); }, 500);
+  }
+  btnPaesi.addEventListener('click', function () {
+    apriModal('<h2>Paesi</h2><p class="small muted">Togliete la spunta ai paesi da non contare: spariscono da Live, statistiche, grafici e tabelle. Le loro visite restano consultabili nella tabella a parte sotto «Ultime visite».</p>' +
+      '<div class="pf-bar"><input type="search" id="pf-q" placeholder="Cerca un paese…"><button class="ghost" id="pf-tutti">Tutti</button><button class="ghost" id="pf-nessuno">Nessuno</button><button class="ghost" id="pf-std">Standard (senza 🇨🇳 🇺🇸 🇨🇦)</button></div>' +
+      '<div id="pf-lista" class="pf-lista"><p class="muted small">Carico i paesi…</p></div>');
+    var elenco = [];
+    var disegna = function () {
+      var q = ($('#pf-q').value || '').trim().toLowerCase();
+      $('#pf-lista').innerHTML = elenco.filter(function (p) { return !q || p.nome.toLowerCase().indexOf(q) >= 0 || p.cc.toLowerCase() === q; }).map(function (p) {
+        return '<label class="pf-r"><input type="checkbox" data-cc="' + esc(p.cc) + '"' + (ESCL.indexOf(p.cc) < 0 ? ' checked' : '') + '><span>' + flag(p.cc) + ' ' + esc(p.nome) + '</span><em>' + (p.n ? n(p.n) : '') + '</em></label>';
+      }).join('') || '<p class="muted small">Nessun paese trovato.</p>';
+      $$('#pf-lista input').forEach(function (c) {
+        c.addEventListener('change', function () {
+          var cc = c.dataset.cc, i = ESCL.indexOf(cc);
+          if (c.checked && i >= 0) ESCL.splice(i, 1); else if (!c.checked && i < 0) ESCL.push(cc);
+          salvaEscl();
+        });
+      });
+    };
+    var imposta = function (lista) { ESCL = lista.slice(); salvaEscl(); disegna(); };
+    $('#pf-q').addEventListener('input', disegna);
+    $('#pf-tutti').addEventListener('click', function () { imposta([]); });
+    $('#pf-nessuno').addEventListener('click', function () { imposta(elenco.map(function (p) { return p.cc; })); });
+    $('#pf-std').addEventListener('click', function () { imposta(ESCL_STD); });
+    var componi = function (righe) {
+      var m = {};
+      righe.forEach(function (r) { var cc = String(r.cc || r.k || '').toUpperCase(); if (cc.length === 2) m[cc] = { cc: cc, nome: nomePaese(cc, r.paese), n: (m[cc] ? m[cc].n : 0) + (+r.n || 0) }; });
+      ESCL.forEach(function (cc) { if (!m[cc]) m[cc] = { cc: cc, nome: nomePaese(cc), n: 0 }; });
+      elenco = Object.keys(m).map(function (k) { return m[k]; }).sort(function (a, b) { return b.n - a.n || a.nome.localeCompare(b.nome, 'it'); });
+      disegna();
+    };
+    api('a=paesi').then(function (d) {
+      if (d && d.ok && d.paesi) componi(d.paesi); else throw new Error('vecchia funzione');
+    }).catch(function () {
+      // funzione sul server non ancora aggiornata: uso i paesi già caricati nella pagina
+      componi(((datiSto && datiSto.paesi) || []).concat(((ultimoLive && ultimoLive.live) || []).map(function (x) { return { cc: x.cc, paese: x.paese, n: 0 }; })));
+    });
+  });
+
   function apriModal(html) { $('#modal-body').innerHTML = html; $('#modal').hidden = false; modalAperto = true; }
   function chiudiModal() { $('#modal').hidden = true; modalAperto = false; }
   $('#modal-x').addEventListener('click', chiudiModal);
@@ -301,7 +356,7 @@
     var g = +S.p || 30; return [oggiStr(g - 1), oggiStr(0)];
   }
   function query() {
-    var r = intervallo(), q = 'da=' + r[0] + '&a_=' + r[1];
+    var r = intervallo(), q = 'da=' + r[0] + '&a_=' + r[1] + esclQ();
     Object.keys(S.f).forEach(function (k) { if (S.f[k] !== '' && S.f[k] != null) q += '&' + k + '=' + encodeURIComponent(S.f[k]); });
     return q;
   }
@@ -463,10 +518,12 @@
         tr.addEventListener('click', function () { var x = righe[+tr.dataset.i]; x.durata = x.ultimo - x.inizio; apriPercorso(x); });
       });
     };
-    var ultimeCn = d.ultime.filter(isCina);
+    var ultimeCn = d.ultime_esclusi || d.ultime.filter(isCina);
     tabellaVisite($('#t-ultime'), d.ultime.filter(function (x) { return !isCina(x); }), 'Nessuna visita in questo periodo');
     if ($('#t-ultime-cn')) {
-      tabellaVisite($('#t-ultime-cn'), ultimeCn, 'Nessuna visita da Cina, Stati Uniti o Canada in questo periodo');
+      $('#card-esclusi').hidden = !ESCL.length;
+      $('#tit-esclusi').textContent = ESCL.length <= 4 ? ESCL.map(function (c) { return flag(c) + ' ' + nomePaese(c); }).join(', ') : ESCL.length + ' paesi';
+      tabellaVisite($('#t-ultime-cn'), ultimeCn, 'Nessuna visita dai paesi esclusi in questo periodo');
       $('#n-ultime-cn').textContent = '(' + ultimeCn.length + ')';
     }
   }

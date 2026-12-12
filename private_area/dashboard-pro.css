@@ -207,3 +207,14 @@ h3{font-size:12px;text-transform:uppercase;letter-spacing:.09em;color:var(--mute
 .bz-card .acts{display:flex;gap:6px;flex-wrap:wrap}
 .bz-card select{background:transparent;color:inherit;border:1px solid var(--line-2);border-radius:9px;padding:5px 8px}
 .rif-hit{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:10px;padding:10px 14px;border-radius:12px;background:rgba(79,140,255,.1);border:1px solid rgba(79,140,255,.3)}
+
+/* filtro paesi (12/12/2026) */
+#btn-paesi .esc-n{font-weight:600;color:#ffb27a;margin-left:4px}
+.pf-bar{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.pf-bar input{flex:1;min-width:180px}
+.pf-lista{max-height:55vh;overflow:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:4px 12px}
+.pf-r{display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:8px;cursor:pointer}
+.pf-r:hover{background:rgba(255,255,255,.04)}
+.pf-r span{flex:1}
+.pf-r em{font-style:normal;color:var(--muted);font-size:12px}
+.pf-r input{accent-color:#4f8cff;width:16px;height:16px}
