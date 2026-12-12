@@ -53,16 +53,37 @@
     schedaAttiva = t; store.set('tab', t);
     $$('.tabs button').forEach(function (b) { b.classList.toggle('on', b.dataset.tab === t); });
     $$('.tab').forEach(function (s) { s.classList.toggle('on', s.id === 'tab-' + t); });
-    if (t === 'live') { mapLive.invalidateSize(); caricaLive(); }
-    else if (t === 'storico') { if (!storicoCaricato) caricaStorico(); setTimeout(function () { mapSto && mapSto.invalidateSize(); }, 50); }
+    if (t === 'live') { mapLive._pdRidim(); setTimeout(mapLive._pdRidim, 120); caricaLive(); }
+    else if (t === 'storico') { if (!storicoCaricato) caricaStorico(); setTimeout(function () { mapSto && mapSto._pdRidim(); }, 50); }
     document.dispatchEvent(new CustomEvent('pd-tab', { detail: t }));
   }
   $$('.tabs button').forEach(function (b) { b.addEventListener('click', function () { mostra(b.dataset.tab); }); });
 
   /* ---------------- mappe ---------------- */
+  // tessere già scure (CARTO, CDN veloce); se non rispondono si passa a OpenStreetMap scurito via CSS
   function nuovaMappa(id) {
-    var m = L.map(id, { worldCopyJump: true, minZoom: 2, zoomControl: true, attributionControl: true }).setView([35, 12], 2);
-    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 12, attribution: '© OpenStreetMap' }).addTo(m);
+    var el = document.getElementById(id);
+    var m = L.map(id, { worldCopyJump: true, minZoom: 2, zoomControl: true, attributionControl: true, fadeAnimation: true, zoomSnap: 0.5 }).setView([35, 12], 2);
+    var opz = { maxZoom: 12, keepBuffer: 6, updateWhenIdle: false, updateWhenZooming: false, crossOrigin: true };
+    var errori = 0, riserva = false;
+    var base = L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', L.extend({ subdomains: 'abcd',
+      attribution: '© OpenStreetMap · © CARTO' }, opz)).addTo(m);
+    base.on('tileerror', function (e) {
+      // un singolo errore: si riprova la tessera; tanti errori: si cambia fornitore
+      var t = e.tile; if (t && !t._rip) { t._rip = 1; setTimeout(function () { t.src = t.src.split('?')[0] + '?r=' + Date.now(); }, 800); return; }
+      if (++errori < 6 || riserva) return;
+      riserva = true; m.removeLayer(base); el.classList.add('osm');
+      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', L.extend({ attribution: '© OpenStreetMap' }, opz)).addTo(m);
+    });
+    // la mappa si riadatta da sola ogni volta che il riquadro cambia misura (cambio scheda, finestra, layout)
+    var fermo = null, ridimensiona = function () {
+      if (!el.offsetWidth || !el.offsetHeight) return;
+      cancelAnimationFrame(fermo); fermo = requestAnimationFrame(function () { m.invalidateSize({ pan: false, debounceMoveend: true }); });
+    };
+    if (window.ResizeObserver) new ResizeObserver(ridimensiona).observe(el);
+    addEventListener('resize', ridimensiona);
+    document.addEventListener('visibilitychange', function () { if (!document.hidden) setTimeout(ridimensiona, 30); });
+    m._pdRidim = ridimensiona;
     return m;
   }
   var mapLive = nuovaMappa('map-live');
@@ -146,8 +167,11 @@
       });
     });
 
-    // mappa: un segnaposto per città
-    livelloLive.clearLayers();
+    // mappa: un segnaposto per città (si ridisegna solo se qualcosa è cambiato, così non scatta e i popup restano aperti)
+    var firma = live.map(function (x) { return [x.id, x.lat, x.lon, x.pagina, x.ritorno, x.nome || x.email || '', Math.floor((x.durata || 0) / 30)].join('|'); }).sort().join(';');
+    var ridisegna = firma !== disegnaLive._firma;
+    disegnaLive._firma = firma;
+    if (ridisegna) livelloLive.clearLayers();
     var gruppi = {};
     live.forEach(function (x) {
       if (x.lat == null) return;
@@ -156,6 +180,7 @@
     });
     var punti = [];
     Object.keys(gruppi).forEach(function (k) {
+      if (!ridisegna) { punti.push([gruppi[k][0].lat, gruppi[k][0].lon]); return; }
       var g = gruppi[k], rit = g.filter(function (x) { return +x.ritorno; }).length;
       var noto = g.some(function (x) { return x.nome || x.email; });
       var col = noto ? '#ffd27a' : (rit > g.length / 2 ? C.s2 : C.s1);

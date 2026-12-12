@@ -56,6 +56,7 @@ h3{font-size:12px;text-transform:uppercase;letter-spacing:.09em;color:var(--mute
 
 /* entrata a cascata delle carte quando si apre una scheda */
 .tab.on .card,.tab.on .kpi,.tab.on .p-row{animation:rise .7s var(--ease) both;animation-delay:calc(var(--i,0) * 45ms)}
+.tab.on .map-card{animation:fadein .4s var(--ease) both}
 @keyframes rise{from{opacity:0;transform:translateY(16px) scale(.985);filter:blur(4px)}to{opacity:1;transform:none;filter:none}}
 .tab.on{animation:fadein .35s var(--ease)}
 @keyframes fadein{from{opacity:.4}to{opacity:1}}
