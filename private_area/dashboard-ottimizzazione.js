@@ -9,7 +9,7 @@
   var NF = new Intl.NumberFormat('it-IT');
   var dq = function (t) { return new Date(t * 1000).toLocaleString('it-IT', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }); };
   var dg = function (t) { return new Date(t * 1000).toLocaleDateString('it-IT', { day: '2-digit', month: '2-digit', year: '2-digit' }); };
-  var escludi = function () { try { var v = JSON.parse(localStorage.getItem('pdlive_escludi') || 'null'); return Array.isArray(v) ? v : ['CN', 'US', 'CA']; } catch (e) { return ['CN', 'US', 'CA']; } };
+  var escludi = function () { try { var v = JSON.parse(localStorage.getItem('pdlive_escludi') || 'null'); return Array.isArray(v) ? v : ['CN', 'US', 'CA', 'SA', 'SG', 'EC']; } catch (e) { return ['CN', 'US', 'CA', 'SA', 'SG', 'EC']; } };
   function api(a, corpo) {
     var opt = { cache: 'no-store', headers: PDADM.headers() };
     if (corpo) { opt.method = 'POST'; opt.headers['Content-Type'] = 'application/json'; opt.body = JSON.stringify(corpo); }

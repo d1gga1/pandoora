@@ -43,10 +43,15 @@
     });
   }
   // filtro "Paesi": i paesi esclusi spariscono da Live e Storico (statistiche comprese) e finiscono in una tabella a parte.
-  // Di standard sono esclusi Cina, Stati Uniti e Canada; la scelta resta salvata in questo browser.
-  var ESCL_STD = ['CN', 'US', 'CA'];
+  // Di standard sono esclusi Cina, Stati Uniti, Canada, Arabia Saudita, Singapore ed Ecuador; la scelta resta salvata in questo browser.
+  var ESCL_STD = ['CN', 'US', 'CA', 'SA', 'SG', 'EC'];
   var ESCL = store.get('escludi', ESCL_STD);
   if (!Array.isArray(ESCL)) ESCL = ESCL_STD.slice();
+  // 13/12/2026: Arabia Saudita, Singapore ed Ecuador aggiunti una volta anche alla scelta già salvata nel browser
+  if (!store.get('escludi_v2', false)) {
+    ['SA', 'SG', 'EC'].forEach(function (c) { if (ESCL.indexOf(c) < 0) ESCL.push(c); });
+    store.set('escludi', ESCL); store.set('escludi_v2', true);
+  }
   var aParte = function (x) { return ESCL.indexOf(String((x && x.cc) || '').toUpperCase()) >= 0; };
   var esclQ = function () { return ESCL.length ? '&escludi=' + ESCL.join(',') : ''; };
   var NOMI_PAESI = null; try { NOMI_PAESI = new Intl.DisplayNames(['it'], { type: 'region' }); } catch (e) {}
@@ -119,7 +124,7 @@
   }
 
   function disegnaLive(d) {
-    // le visite da Cina, Stati Uniti e Canada non compaiono nel Live (si vedono solo nella tabella a parte dello storico)
+    // le visite dai paesi esclusi non compaiono nel Live (si vedono solo nella tabella a parte dello storico)
     var live = d.live.filter(function (x) { return !aParte(x); });
     $('#live-n').textContent = n(live.length);
     document.title = (live.length ? '(' + live.length + ') ' : '') + 'Visitatori · Pan.door.a';
@@ -510,7 +515,7 @@
     }
     $('#heat').innerHTML = hh;
 
-    // ultime visite (Cina, Stati Uniti e Canada vanno in una tabella a parte)
+    // ultime visite (i paesi esclusi vanno in una tabella a parte)
     var isCina = aParte;
     var tabellaVisite = function (t, righe, vuoto) {
       t.innerHTML = '<thead><tr><th>Quando</th><th>Chi</th><th>Luogo</th><th>Tipo</th><th>Arrivato da</th><th>Ingresso</th><th class="num">Pagine</th><th class="num">Durata</th><th>Dispositivo</th></tr></thead><tbody>' +
@@ -528,7 +533,7 @@
     tabellaVisite($('#t-ultime'), d.ultime.filter(function (x) { return !isCina(x); }), 'Nessuna visita in questo periodo');
     if ($('#t-ultime-cn')) {
       $('#card-esclusi').hidden = !ESCL.length;
-      $('#tit-esclusi').textContent = ESCL.length <= 4 ? ESCL.map(function (c) { return flag(c) + ' ' + nomePaese(c); }).join(', ') : ESCL.length + ' paesi';
+      $('#tit-esclusi').textContent = ESCL.length <= 8 ? ESCL.map(function (c) { return flag(c) + ' ' + nomePaese(c); }).join(', ') : ESCL.length + ' paesi';
       tabellaVisite($('#t-ultime-cn'), ultimeCn, 'Nessuna visita dai paesi esclusi in questo periodo');
       $('#n-ultime-cn').textContent = '(' + ultimeCn.length + ')';
     }
