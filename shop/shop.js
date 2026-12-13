@@ -116,7 +116,7 @@
     if(c.size==='custom'){var fm=D.fuoriMisura,add=(fm.add||0)+Math.round(b*(fm.perc||0)/100);lines.push([fm.label+' '+c.vw+'×'+c.vh+' mm, muro '+c.wall+(add?'':' · nessun sovrapprezzo'),add])}
     var sv=service(c.serv);if(sv)lines.push([sv.line||sv.label,sv.add||0,sv.add?'':(sv.tag||'compreso')]);else lines.push(['Trasporto e montaggio',0,'esclusi']);
     var tot=lines.reduce(function(a,l){return a+l[1]},0);
-    return{unit:tot,lines:lines,note:!sv?D.ivaNote:sv.id==='posa'?'IVA esclusa · trasporto e montaggio inclusi':sv.id==='trasporto'?'IVA esclusa · consegna compresa, montaggio escluso':sv.id==='spedizione'?'IVA esclusa · spedizione a preventivo, montaggio escluso':'IVA esclusa · ritiro a Fontanelle (TV), montaggio escluso'};
+    return{unit:tot,lines:lines,note:!sv?D.ivaNote:sv.id==='posa'?'IVA esclusa · trasporto e montaggio inclusi':sv.id==='trasporto'?'IVA esclusa · consegna compresa, montaggio escluso':sv.id==='spedizione'?'IVA esclusa · spedizione 50 € Italia, 150 € Europa, montaggio escluso':'IVA esclusa · ritiro a Fontanelle (TV), montaggio escluso'};
   }
   function service(id){var S=PR.door.services||[];return S.find(function(x){return x.id===id})||null}
   function servFor(reg){return (PR.door.services||[]).filter(function(x){return !x.regions||(reg&&x.regions.indexOf(reg)>=0)})}

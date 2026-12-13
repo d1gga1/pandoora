@@ -150,12 +150,12 @@
      "label": "Spedizione, montaggio a cura vostra",
      "sub": "resto d'Italia ed estero",
      "line": "Spedizione",
-     "tag": "a preventivo",
+     "tag": "50 € Italia · 150 € Europa",
      "add": 0,
      "regions": [
       "altro"
      ],
-     "note": "Il costo del trasporto ve lo indichiamo nel preventivo, entro 24 ore lavorative. Ogni porta viaggia imballata con ferramenta e istruzioni di posa."
+     "note": "Spedizione 50 € in Italia, 150 € nel resto d'Europa per ordine. Ogni porta viaggia imballata con ferramenta e istruzioni di posa."
     },
     {
      "id": "ritiro",
