@@ -1397,15 +1397,6 @@ a.s-add,.shop a.s-add{text-decoration:none;color:#fff}
 .s-card .s-fmts{font-weight:600}
 .s-so{color:#9a5b00;font-weight:700}
 
-/* partite gres (23/11/2026) */
-.s-card .s-dim.s-lot{display:block;margin-top:2px;color:var(--ink);font-weight:700}.s-card .s-dim.s-lot.whole{color:#9a5b00}
-.s-lot-n{font-weight:700;color:var(--ink)}.s-lot-n.whole{color:#9a5b00}
-fieldset.s-opt[disabled] .s-chips,fieldset.s-opt[disabled] .s-dims{opacity:.45;pointer-events:none}
-#o-lot .s-chip em{font-style:normal;font-size:11.5px;font-weight:800;color:#9a5b00}
-.sp-lot{margin:8px 0 0;font-size:14px;line-height:1.45}.sp-lot.whole b{color:#9a5b00}
-.sp-lots td b{font-variant-numeric:tabular-nums;white-space:nowrap}
-/* /partite */
-
 /* ---------- 07/12/2026: avviso muro oltre 200 mm + lavori dal vero ---------- */
 .s-warn.up{background:#fdf0ee;border-left:4px solid var(--red);padding:12px 14px;font-size:14px;line-height:1.5}
 .s-warn.up b{color:var(--red)}
@@ -1509,3 +1500,12 @@ body:has(.pdp-bar.on:not(.off)) .s-nl-tz{bottom:96px}
     border-radius:20px;overflow:hidden;box-shadow:0 22px 50px -24px rgba(40,30,20,.45)}
   .s-dj .dj-room img{transform:none!important;object-fit:cover;object-position:55% 55%;will-change:auto}
 }
+
+/* partite gres (23/11/2026) */
+.s-card .s-dim.s-lot{display:block;margin-top:2px;color:var(--ink);font-weight:700}.s-card .s-dim.s-lot.whole{color:#9a5b00}
+.s-lot-n{font-weight:700;color:var(--ink)}.s-lot-n.whole{color:#9a5b00}
+fieldset.s-opt[disabled] .s-chips,fieldset.s-opt[disabled] .s-dims{opacity:.45;pointer-events:none}
+#o-lot .s-chip em{font-style:normal;font-size:11.5px;font-weight:800;color:#9a5b00}
+.sp-lot{margin:8px 0 0;font-size:14px;line-height:1.45}.sp-lot.whole b{color:#9a5b00}
+.sp-lots td b{font-variant-numeric:tabular-nums;white-space:nowrap}
+/* /partite */
