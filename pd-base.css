@@ -460,11 +460,18 @@ html[data-pd="grazie"] .thx-b{font-size:calc(14px*var(--pds))}
 /* ---- galleria "Dalla nostra produzione" per le pagine con template sb- ---- */
 .pdfoto-sec{max-width:1160px;margin:0 auto;padding:8px 20px 48px}
 .pdfoto-sec h2{font-size:clamp(22px,2.4vw,30px);margin:0 0 18px}
-.pdfoto-grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
-.pdfoto-grid figure{margin:0}
-.pdfoto-grid img{width:100%;height:280px;object-fit:cover;display:block;border-radius:12px;background:rgba(0,0,0,.04)}
+/* 15/12/2026: foto sempre INTERE (mai height fissa + object-fit:cover).
+   --r = proporzione della foto (larghezza/altezza), --h = altezza base della riga */
+.pdfoto-grid{display:flex;flex-wrap:wrap;gap:24px 20px;justify-content:center;align-items:flex-start;margin:28px 0 24px}
+.pdfoto-grid figure{margin:0;min-width:0;box-sizing:border-box;flex:var(--r,1) 1 calc(var(--r,1)*var(--h,300px));max-width:calc(var(--r,1)*430px)}
+.pdfoto-grid figure:only-child{flex:0 1 min(800px,calc(var(--r,1)*600px));max-width:100%}
+.pdfoto-grid img{width:100%;height:auto;display:block;border-radius:12px;background:rgba(0,0,0,.04)}
 .pdfoto-grid figcaption{margin-top:10px;font-size:13.5px;line-height:1.55;color:var(--ink-soft,#4a525c)}
-@media(max-width:640px){.pdfoto-grid img{height:230px}}
+@media(max-width:640px){
+  .pdfoto-grid{gap:18px 14px}
+  .pdfoto-grid figure{flex-basis:calc(var(--r,1)*200px);max-width:100%}
+  .pdfoto-grid figure:only-child{flex-basis:100%}
+}
 
 /* ── Testi centrati su PC (05/12/2026): colonna di lettura al centro della pagina ── */
 @media(min-width:900px){

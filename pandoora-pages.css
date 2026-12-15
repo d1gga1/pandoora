@@ -278,13 +278,20 @@ body:has(.pdlang.open) .pf-wa,body:has(.pdlang.open) .pf-top-btn{opacity:0;trans
 .pg-foto figcaption{margin-top:12px;font-size:14px;line-height:1.6;
   color:var(--ink-soft);max-width:74ch}
 .pg-foto--lead img{max-height:520px}
-.pg-foto-grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin:0 0 20px}
-.pg-foto-grid figure{margin:0}
-.pg-foto-grid img{width:100%;height:280px;object-fit:cover;display:block;border-radius:12px}
+/* 15/12/2026: foto sempre INTERE (mai height fissa + object-fit:cover).
+   --r = proporzione della foto (larghezza/altezza), --h = altezza base della riga */
+.pg-foto-grid{display:flex;flex-wrap:wrap;gap:24px 20px;justify-content:center;align-items:flex-start;margin:28px 0 24px}
+.pg-foto-grid figure{margin:0;min-width:0;box-sizing:border-box;flex:var(--r,1) 1 calc(var(--r,1)*var(--h,300px));max-width:calc(var(--r,1)*430px)}
+.pg-foto-grid figure:only-child{flex:0 1 min(800px,calc(var(--r,1)*600px));max-width:100%}
+.pg-foto-grid img{width:100%;height:auto;display:block;border-radius:12px;background:rgba(0,0,0,.04)}
 .pg-foto-grid figcaption{margin-top:10px;font-size:13.5px;line-height:1.55;color:var(--ink-soft)}
 @media(max-width:640px){
   .pg-foto--lead img{max-height:360px}
-  .pg-foto-grid img{height:230px}
+}
+@media(max-width:640px){
+  .pg-foto-grid{gap:18px 14px}
+  .pg-foto-grid figure{flex-basis:calc(var(--r,1)*200px);max-width:100%}
+  .pg-foto-grid figure:only-child{flex-basis:100%}
 }
 
 /* link nelle tabelle (07/10/2026) */
