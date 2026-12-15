@@ -784,6 +784,9 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-filo-muro-bianca-corridoio.webp</image:loc><image:title>Porta filo muro bianca complanare alla parete in un corridoio minimal</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-filo-muro-verniciata-colore-parete.webp</image:loc><image:title>Porta filo muro verniciata dello stesso colore della parete</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-filo-muro-profilo-alluminio-cerniera.webp</image:loc><image:title>Dettaglio del profilo in alluminio e della cerniera a scomparsa di una porta filo muro</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-filo-muro-bianca-senza-coprifili.webp</image:loc><image:title>Porta filo muro bianca senza coprifili in un corridoio minimal</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-filo-muro-grigia-socchiusa.webp</image:loc><image:title>Porta filo muro grigio chiaro socchiusa, complanare alla parete</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-filo-muro-antracite-soggiorno.webp</image:loc><image:title>Porta filo muro antracite dello stesso colore della parete in un soggiorno</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-abano-terme/</loc>
@@ -824,6 +827,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-belluno/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-belluno/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-2-bugne-stufa-maiolica.webp</image:loc><image:title>Porta pantografata a 2 bugne laccata bianca in un soggiorno di montagna con stufa</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-castelfranco-veneto/</loc>
@@ -864,6 +868,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-cortina-dampezzo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-cortina-dampezzo/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-palissandro-white-casa-montagna.webp</image:loc><image:title>Porta in laminato Palissandro White in una casa di montagna</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-feltre/</loc>
@@ -888,6 +893,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-gorizia/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-gorizia/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-arche-bianca-parquet-spina-pesce.webp</image:loc><image:title>Porta Archè laccata bianca con parquet a spina di pesce</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-grado/</loc>
@@ -904,6 +910,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-jesolo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-jesolo/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-scorrevole-magic-casa-mare.webp</image:loc><image:title>Porta scorrevole sistema Magic laccata bianca in un appartamento al mare</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-lago-di-garda/</loc>
@@ -912,6 +919,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-lago-di-garda/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-lago-di-garda/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-tilt-bianca-villa-lago.webp</image:loc><image:title>Porta Tilt laccata bianca in una villa con vista lago</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-laminate/</loc>
@@ -923,11 +931,17 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-interior-laminadas/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-laminate/"/>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-laminato-bianco-camera.webp</image:loc><image:title>Porta interna in laminato bianco liscio in camera da letto</image:title></image:image>
-    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-laminato-bianco-matrix.webp</image:loc><image:title>Porta interna in laminato Bianco Matrix con texture a righe</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-laminato-bianco-matrix.webp</image:loc><image:title>Porta interna in laminato Bianco Matrix con venatura frassino in rilievo</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-laminato-palissandro-white.webp</image:loc><image:title>Porta interna in laminato Palissandro White effetto legno chiaro</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-laminato-grigio-baltimora.webp</image:loc><image:title>Porta interna in laminato Grigio Baltimora effetto legno grigio</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-laminate-4-finiture-bianco-matrix-palissandro-baltimora.webp</image:loc><image:title>Le quattro finiture delle porte laminate: Bianco, Bianco Matrix, Palissandro White, Grigio Baltimora</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/laminato-grigio-baltimora-dettaglio-venatura.webp</image:loc><image:title>Dettaglio della venatura del laminato Grigio Baltimora</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-laminata-bianco-soggiorno.webp</image:loc><image:title>Porta interna laminata Bianco liscio a battente in un soggiorno moderno</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-laminata-bianco-matrix-camera.webp</image:loc><image:title>Porta interna laminata Bianco Matrix con venatura frassino in una camera da letto</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/laminato-bianco-matrix-venatura-maniglia.webp</image:loc><image:title>Dettaglio del laminato Bianco Matrix con venatura frassino e maniglia in acciaio satinato</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-laminata-palissandro-white-ingresso.webp</image:loc><image:title>Porta interna laminata Palissandro White con venatura orizzontale in un ingresso</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-laminata-grigio-baltimora-studio.webp</image:loc><image:title>Porta interna laminata Grigio Baltimora con venatura orizzontale in uno studio</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-laminate-4-finiture-showroom.webp</image:loc><image:title>Le quattro porte laminate affiancate: Bianco, Bianco Matrix, Palissandro White e Grigio Baltimora</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-latisana/</loc>
@@ -952,6 +966,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-mestre/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-mestre/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-bianco-matrix-appartamento-moderno.webp</image:loc><image:title>Porte in laminato Bianco Matrix in un appartamento moderno</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-mogliano-veneto/</loc>
@@ -1000,6 +1015,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-oderzo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-oderzo/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-horizon-grigia-open-space.webp</image:loc><image:title>Porta Horizon laccata grigio perla in una zona giorno open space</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-padova/</loc>
@@ -1008,6 +1024,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-padova/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-padova/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-liscia-bianca-appartamento-ristrutturato.webp</image:loc><image:title>Porta liscia laccata bianca in un appartamento ristrutturato</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-pordenone/</loc>
@@ -1047,6 +1064,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-rovigo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-rovigo/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-grigio-baltimora-casa-campagna.webp</image:loc><image:title>Porte in laminato Grigio Baltimora in una casa di campagna ristrutturata</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-sacile/</loc>
@@ -1095,6 +1113,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-treviso/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-treviso/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-2-bugne-casa-travi-a-vista.webp</image:loc><image:title>Porta 2 Bugne laccata bianca in una casa con travi in legno a vista</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-trieste/</loc>
@@ -1103,6 +1122,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-trieste/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-trieste/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-3-bugne-appartamento-epoca.webp</image:loc><image:title>Porta pantografata a 3 bugne laccata bianca in un appartamento d'epoca con stucchi</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-udine/</loc>
@@ -1111,6 +1131,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-udine/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-udine/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-3-bugne-freeze-tortora-muro-pietra.webp</image:loc><image:title>Porta 3 Bugne Freeze laccata tortora accanto a un muro in pietra</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-valdobbiadene/</loc>
@@ -1119,6 +1140,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-valdobbiadene/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-valdobbiadene/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-laccata-verde-salvia-rustico.webp</image:loc><image:title>Porta laccata verde salvia in un rustico con muri in pietra</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-montaggio-incluso/</loc>
@@ -1146,6 +1168,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-venezia/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-venezia/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-aurea-avorio-pavimento-veneziana.webp</image:loc><image:title>Porta Aurea laccata avorio in un appartamento con pavimento alla veneziana</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-verona/</loc>
@@ -1154,6 +1177,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-verona/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-verona/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-morph-avorio-soffitto-cassettoni.webp</image:loc><image:title>Porta Morph laccata avorio in un appartamento con soffitto a cassettoni</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-vicenza/</loc>
@@ -1208,6 +1232,8 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/campioni-colore-ral-porta-laccata.webp</image:loc><image:title>Mazzetta colori RAL su anta laccata per scegliere il colore della porta</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-laccate-colori-ral-diversi.webp</image:loc><image:title>Porte interne laccate in diversi colori RAL affiancate</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/laccatura-anta-porta-cabina-verniciatura.webp</image:loc><image:title>Laccatura a spruzzo di un'anta di porta in cabina di verniciatura</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-laccate-ral-cinque-colori.webp</image:loc><image:title>Cinque porte laccate in colori RAL diversi affiancate</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-laccata-ral-stesso-colore-parete.webp</image:loc><image:title>Porta laccata dello stesso colore RAL della parete</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-scorrevoli-interno-muro/</loc>
@@ -1221,6 +1247,9 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-scorrevole-scomparsa-soggiorno.webp</image:loc><image:title>Porta scorrevole a scomparsa nel muro tra soggiorno e studio</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-scorrevole-scomparsa-bagno.webp</image:loc><image:title>Porta scorrevole a scomparsa in un bagno piccolo</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/maniglia-incasso-porta-scorrevole.webp</image:loc><image:title>Maniglia a incasso di una porta scorrevole a scomparsa</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-scorrevole-scomparsa-bianca-cucina.webp</image:loc><image:title>Porta scorrevole a scomparsa laccata bianca aperta verso la cucina</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-scorrevole-scomparsa-bianco-matrix-bagno.webp</image:loc><image:title>Porta scorrevole a scomparsa in laminato Bianco Matrix verso un bagno</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-scorrevole-scomparsa-tilt-grigia.webp</image:loc><image:title>Porta scorrevole a scomparsa modello Tilt laccata grigio perla</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-tamburate/</loc>
@@ -2354,6 +2383,8 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-effetto-legno-palissandro-white-soggiorno.webp</image:loc><image:title>Porta interna effetto legno in laminato Palissandro White in soggiorno</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-effetto-legno-grigio-baltimora-corridoio.webp</image:loc><image:title>Corridoio con porte effetto legno in laminato Grigio Baltimora</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-effetto-legno-dettaglio-venatura.webp</image:loc><image:title>Dettaglio della venatura effetto legno di una porta laminata</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-effetto-legno-palissandro-white-soggiorno-chiaro.webp</image:loc><image:title>Porta effetto legno in laminato Palissandro White in un soggiorno chiaro</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-effetto-legno-grigio-baltimora-corridoio-parquet.webp</image:loc><image:title>Corridoio con porte effetto legno in laminato Grigio Baltimora</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-pantografate/</loc>
@@ -2367,6 +2398,16 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-linee-orizzontali.webp</image:loc><image:title>Porta laccata bianca pantografata con linee orizzontali</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-riquadri-classici.webp</image:loc><image:title>Porta laccata pantografata con riquadri classici</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/incisioni-pantografate-anta-dettaglio.webp</image:loc><image:title>Dettaglio delle incisioni pantografate su anta laccata</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-horizon-bianca.webp</image:loc><image:title>Porta pantografata Horizon laccata bianca con linee orizzontali, in soggiorno</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-tilt-bianca.webp</image:loc><image:title>Porta pantografata Tilt laccata bianca con linee inclinate</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-zig-zag-bianca.webp</image:loc><image:title>Porta pantografata Zig-Zag laccata bianca</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-arche-bianca.webp</image:loc><image:title>Porta pantografata Archè laccata bianca con linee diagonali incrociate</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-axis-bianca.webp</image:loc><image:title>Porta pantografata Axis laccata bianca in uno studio</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-trama-bianca.webp</image:loc><image:title>Porta pantografata Trama laccata bianca con reticolo a rombi</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-aurea-bianca.webp</image:loc><image:title>Porta pantografata Aurea laccata bianca in un corridoio classico</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-morph-bianca.webp</image:loc><image:title>Porta pantografata Morph laccata bianca in camera</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-1-bugna-bianca.webp</image:loc><image:title>Porta pantografata a 1 bugna laccata bianca</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/incisione-pantografata-laccato-bianco-dettaglio.webp</image:loc><image:title>Dettaglio di un'incisione pantografata su anta laccata bianca</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-scorrevoli-interne/</loc>
@@ -2422,6 +2463,12 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-correderas-interior/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-scorrevoli-interne/"/>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-scorrevole-esterno-muro-laccata-bianca.webp</image:loc><image:title>Porta scorrevole esterno muro laccata bianca davanti a una cabina armadio</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-scorrevole-esterno-muro-mantovana-bianca.webp</image:loc><image:title>Porta scorrevole esterno muro laccata bianca con mantovana che copre il binario</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-scorrevole-mantovana-grigio-baltimora.webp</image:loc><image:title>Porta scorrevole esterno muro in laminato Grigio Baltimora con mantovana coordinata</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-scorrevole-mantovana-2-bugne-avorio.webp</image:loc><image:title>Porta scorrevole esterno muro 2 Bugne laccata avorio con mantovana</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-scorrevole-magic-laccata-bianca.webp</image:loc><image:title>Porta scorrevole sistema Magic laccata bianca, senza binario né mantovana a vista</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-scorrevole-magic-horizon.webp</image:loc><image:title>Porta scorrevole sistema Magic modello Horizon laccata bianca</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-scorrevole-magic-palissandro-white.webp</image:loc><image:title>Porta scorrevole sistema Magic in laminato Palissandro White davanti a una cabina armadio</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-vetro/</loc>
@@ -2436,6 +2483,8 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-laccata-bianca-inserto-vetro-satinato.webp</image:loc><image:title>Porta interna laccata bianca con inserto verticale in vetro satinato</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-laccata-antracite-inserti-vetro.webp</image:loc><image:title>Porta interna laccata antracite con tre inserti orizzontali in vetro satinato</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/inserto-vetro-satinato-porta-dettaglio.webp</image:loc><image:title>Dettaglio di un inserto in vetro satinato su anta laccata bianca</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-laccata-bianca-inserto-vetro-corridoio.webp</image:loc><image:title>Porta laccata bianca con inserto verticale in vetro satinato in un corridoio</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-laccata-grigia-inserto-vetro-cucina.webp</image:loc><image:title>Porta laccata grigio perla con inserto verticale in vetro satinato verso la cucina</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/misure-porte-interne/</loc>
@@ -2450,6 +2499,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/misure-porte-interne/"/>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/misurare-vano-porta-interna.webp</image:loc><image:title>Misurazione della larghezza del vano porta con metro a nastro</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/disegno-tecnico-misure-porta.webp</image:loc><image:title>Disegno tecnico con le misure di una porta interna</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/coprifilo-porta-interna-giunto-45.webp</image:loc><image:title>Dettaglio del coprifilo piatto di una porta interna con giunto a 45 gradi</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-bianche/</loc>
@@ -2465,6 +2515,9 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-laccata-bianca-soggiorno.webp</image:loc><image:title>Porta interna a battente laccata bianco opaco con maniglia nera in un soggiorno moderno</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-laccate-bianca-corridoio.webp</image:loc><image:title>Corridoio con porte interne laccate bianco opaco allineate</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-laccata-bianca-dettaglio-cerniera-scomparsa.webp</image:loc><image:title>Dettaglio di porta laccata bianco opaco: bordo dell'anta, cerniera a scomparsa e maniglia</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-2-bugne-laccata-bianca-corridoio.webp</image:loc><image:title>Porta interna 2 Bugne laccata bianca in un corridoio</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-3-bugne-freeze-laccata-bianca-camera.webp</image:loc><image:title>Porta interna 3 Bugne Freeze laccata bianca in una camera classica</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-alba-laccata-bianca-camera.webp</image:loc><image:title>Porta pantografata Alba laccata bianca in camera da letto</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-moderne/</loc>
@@ -2477,8 +2530,10 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-moderne/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-moderne/"/>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-moderna-attico.webp</image:loc><image:title>Porta interna moderna laccata con maniglia nera in un attico</image:title></image:image>
-    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-moderna-inserto-alluminio-nero.webp</image:loc><image:title>Porta interna laccata con inserto verticale in alluminio nero</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/corridoio-moderno-porte-filo-muro.webp</image:loc><image:title>Corridoio moderno con porte filo muro e luce indiretta</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-horizon-laccata-grigia-corridoio.webp</image:loc><image:title>Porta pantografata Horizon laccata grigio perla in un corridoio</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-tilt-laccata-antracite.webp</image:loc><image:title>Porta pantografata Tilt laccata antracite</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-essential-y-laccata-bianca.webp</image:loc><image:title>Porta pantografata Essential Y laccata bianca in un ingresso minimal</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-a-libro-soffietto/</loc>
@@ -2492,6 +2547,8 @@
     <xhtml:link rel="alternate" hreflang="sl" href="https://pandooragroup.it/sl/harmonika-vrata/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-a-libro-soffietto/"/>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-a-libro-bianca-bagno.webp</image:loc><image:title>Porta a libro bianca all'ingresso di un bagno piccolo</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-a-libro-bianca-aperta-bagno.webp</image:loc><image:title>Porta a libro laccata bianca aperta con le due metà piegate</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-a-libro-grigio-baltimora.webp</image:loc><image:title>Porta a libro in laminato Grigio Baltimora chiusa</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-rototraslanti/</loc>
@@ -2503,6 +2560,8 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-rototraslantes/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-rototraslanti/"/>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-rototraslante-bianca-corridoio.webp</image:loc><image:title>Porta rototraslante bianca aperta a metà in un corridoio stretto</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-rototraslante-laccata-bianca-aperta.webp</image:loc><image:title>Porta rototraslante laccata bianca aperta al centro del vano in un disimpegno</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-rototraslante-palissandro-white.webp</image:loc><image:title>Porta rototraslante in laminato Palissandro White aperta verso un bagno</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-insonorizzate/</loc>
@@ -8835,6 +8894,10 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ceramica/gres-effetto-marmo-showroom-lavabo-su-misura.webp</image:loc></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/lavabo-gres-effetto-marmo-sospeso.webp</image:loc><image:title>Lavabo sospeso su misura in gres effetto marmo</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/lavabo-doppio-gres-effetto-pietra.webp</image:loc><image:title>Lavabo doppio in gres effetto pietra grigia</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/lavabo-gres-effetto-marmo-vasca-quadrata.webp</image:loc><image:title>Lavabo sospeso in gres effetto marmo con vasca quadrata e spigoli a 45 gradi</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/lavabo-gres-effetto-pietra-scivolo.webp</image:loc><image:title>Lavabo sospeso in gres effetto pietra con piano a scivolo e scarico nascosto</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/lavabo-gres-doppia-vasca-piano-laterale.webp</image:loc><image:title>Lavabo in gres effetto marmo a doppia vasca con piano d'appoggio laterale</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/lavabo-appoggio-gres-effetto-onice.webp</image:loc><image:title>Lavabo da appoggio in gres effetto onice</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/showroom-ceramica-milano/</loc>
@@ -8855,6 +8918,10 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/top-cucina-gres-porcellanato/"/>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/top-cucina-gres-effetto-marmo-nero.webp</image:loc><image:title>Top cucina in gres porcellanato effetto marmo nero con lavello sottotop</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/top-gres-bordo-45-gradi.webp</image:loc><image:title>Spigolo di top in gres con bordo a 45 gradi</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/isola-cucina-gres-effetto-marmo-bianco.webp</image:loc><image:title>Isola cucina in gres effetto marmo bianco con venatura continua sugli spigoli</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/top-gres-cemento-lavello-induzione.webp</image:loc><image:title>Top cucina in gres effetto cemento con lavello e piano a induzione incassati</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/top-gres-marmo-nero-spigolo-45.webp</image:loc><image:title>Spigolo a 45 gradi di un top in gres effetto marmo nero</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/isola-cucina-top-gres-effetto-pietra.webp</image:loc><image:title>Isola cucina con top in gres effetto pietra grigia</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/come-pulire-gres-porcellanato/</loc>
@@ -8864,6 +8931,8 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/come-pulire-gres-porcellanato/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/come-pulire-gres-porcellanato/"/>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/pulizia-pavimento-gres-porcellanato.webp</image:loc><image:title>Pavimento in gres lucido appena pulito con mocio e secchio</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/pulizia-gres-secchio-detergente-neutro.webp</image:loc><image:title>Secchio, panno in microfibra e detergente neutro su pavimento in gres</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/pavimento-gres-lucido-pulito.webp</image:loc><image:title>Pavimento in gres lucido appena lavato</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-economiche/</loc>
@@ -8877,6 +8946,7 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-economica-laminato-bianco.webp</image:loc><image:title>Porta interna economica in laminato bianco in un monolocale</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-bianche-cantiere-appartamenti.webp</image:loc><image:title>Porte interne bianche in laminato per un cantiere di appartamenti</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/maniglia-cromata-porta-bianca.webp</image:loc><image:title>Maniglia cromata su porta interna bianca</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-laminata-bianco-bagno.webp</image:loc><image:title>Porta interna laminata Bianco aperta verso un bagno moderno</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/verniciatura-porte-interne/</loc>
@@ -8907,6 +8977,10 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/gres-porcellanato-effetto-marmo/"/>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/gres-porcellanato-effetto-marmo-bagno.webp</image:loc><image:title>Bagno con lastre in gres porcellanato effetto marmo</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/gres-effetto-marmo-calacatta-dettaglio.webp</image:loc><image:title>Lastra in gres lucido effetto marmo Calacatta</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/soggiorno-gres-effetto-marmo-lucido-grandi-lastre.webp</image:loc><image:title>Soggiorno con pavimento in grandi lastre di gres effetto marmo lucido</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/gres-effetto-calacatta-lappato.webp</image:loc><image:title>Lastra in gres effetto marmo Calacatta lappato</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/bagno-gres-effetto-marmo-nero.webp</image:loc><image:title>Bagno con parete in gres effetto marmo nero venato</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/parete-gres-effetto-onice.webp</image:loc><image:title>Parete rivestita in gres effetto onice lucido</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/gres-porcellanato-effetto-legno/</loc>
@@ -8921,6 +8995,9 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/en/wood-effect-porcelain-tiles/"/>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/gres-porcellanato-effetto-legno-soggiorno.webp</image:loc><image:title>Pavimento in gres porcellanato effetto legno in un soggiorno</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/gres-effetto-legno-venatura-dettaglio.webp</image:loc><image:title>Dettaglio della venatura di una piastrella in gres effetto legno</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/camera-gres-effetto-legno-rovere.webp</image:loc><image:title>Camera da letto con pavimento in gres effetto legno rovere</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/cucina-gres-effetto-legno-noce.webp</image:loc><image:title>Cucina con pavimento in gres effetto legno noce</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/terrazza-gres-effetto-legno-antiscivolo.webp</image:loc><image:title>Terrazza con pavimento in gres effetto legno antiscivolo</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/gres-porcellanato-esterni/</loc>
@@ -8934,7 +9011,10 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://pandooragroup.it/nl/buitentegels/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/en/outdoor-porcelain-tiles/"/>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/gres-porcellanato-esterni-terrazza-piscina.webp</image:loc><image:title>Terrazza con piscina pavimentata in gres porcellanato da esterni</image:title></image:image>
-    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/gres-2cm-vialetto-giardino.webp</image:loc><image:title>Vialetto da giardino in gres da 2 cm posato su ghiaia</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/bordo-piscina-gres-antiscivolo-grip.webp</image:loc><image:title>Bordo piscina in gres effetto pietra con finitura grip antiscivolo</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/gres-grip-antiscivolo-acqua.webp</image:loc><image:title>Gocce d'acqua su gres con finitura grip antiscivolo</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/portico-gres-effetto-pietra.webp</image:loc><image:title>Portico con pavimento in gres effetto pietra strutturato</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/terrazzo-gres-effetto-cemento-antiscivolo.webp</image:loc><image:title>Terrazzo con pavimento in gres effetto cemento antiscivolo</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/piastrelle-bagno-gres-porcellanato/</loc>
@@ -8949,6 +9029,9 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/en/porcelain-bathroom-tiles/"/>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/bagno-gres-porcellanato-doccia-walk-in.webp</image:loc><image:title>Bagno moderno con doccia walk-in in gres porcellanato grande formato</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/bagno-piccolo-piastrelle-verde-salvia.webp</image:loc><image:title>Bagno piccolo con piastrelle verde salvia e pavimento effetto legno</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/bagno-gres-effetto-legno-e-cemento.webp</image:loc><image:title>Bagno con pavimento in gres effetto legno e pareti in gres effetto cemento</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/bagno-gres-effetto-marmo-grandi-lastre.webp</image:loc><image:title>Bagno rivestito in grandi lastre di gres effetto marmo 120x278</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/piatto-doccia-filo-pavimento-gres.webp</image:loc><image:title>Piatto doccia a filo pavimento nella stessa lastra di gres del bagno</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/piastrelle-cucina-gres-porcellanato/</loc>
@@ -8958,6 +9041,8 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/piastrelle-cucina-gres-porcellanato/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/piastrelle-cucina-gres-porcellanato/"/>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/cucina-pavimento-gres-effetto-cemento.webp</image:loc><image:title>Cucina con pavimento in gres effetto cemento e paraschizzi effetto marmo</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/cucina-alzatina-gres-effetto-marmo.webp</image:loc><image:title>Cucina con top e alzatina in gres effetto marmo nella stessa lastra</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/cucina-pavimento-gres-cemento-60x60.webp</image:loc><image:title>Cucina con pavimento in gres effetto cemento 60x60</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/gres-porcellanato-effetto-pietra-cemento/</loc>
@@ -8968,6 +9053,10 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/gres-porcellanato-effetto-pietra-cemento/"/>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/gres-porcellanato-effetto-cemento-open-space.webp</image:loc><image:title>Open space con pavimento in gres effetto cemento grande formato</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/gres-effetto-pietra-bagno.webp</image:loc><image:title>Bagno con parete in gres effetto pietra naturale</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/bagno-gres-effetto-cemento-75x150.webp</image:loc><image:title>Bagno in gres effetto cemento 75x150 a pavimento e parete</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/loft-pavimento-gres-cemento-90x90.webp</image:loc><image:title>Loft con pavimento in gres effetto cemento 90x90</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/soggiorno-gres-effetto-pietra-60x120.webp</image:loc><image:title>Soggiorno con pavimento in gres effetto pietra beige 60x120</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/gres-effetto-pietra-strutturato-dettaglio.webp</image:loc><image:title>Superficie di gres effetto pietra grigia strutturato</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/gres-porcellanato-prezzi/</loc>
@@ -8976,6 +9065,7 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/gres-porcellanato-prezzi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/gres-porcellanato-prezzi/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/campioni-gres-legno-marmo-pietra-cemento.webp</image:loc><image:title>Campioni di gres effetto legno, marmo, pietra e cemento</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/formati-gres-porcellanato/</loc>
@@ -8985,6 +9075,9 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/formati-gres-porcellanato/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/formati-gres-porcellanato/"/>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/formati-gres-porcellanato-confronto.webp</image:loc><image:title>Piastrelle in gres porcellanato di diversi formati affiancate</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/formati-gres-60x60-60x120-120x120-120x278.webp</image:loc><image:title>Lastre di gres in formato 60x60, 60x120, 120x120 e 120x278 affiancate</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/grande-lastra-gres-120x278-parete-marmo.webp</image:loc><image:title>Parete rivestita con una lastra di gres effetto marmo 120x278</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/pavimento-gres-80x80-open-space.webp</image:loc><image:title>Open space con pavimento in gres 80x80</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/gres-porcellanato-lucido-opaco/</loc>
@@ -8994,6 +9087,8 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/gres-porcellanato-lucido-opaco/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/gres-porcellanato-lucido-opaco/"/>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/gres-lucido-vs-opaco.webp</image:loc><image:title>Confronto tra piastrella in gres lucido e opaco</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/gres-lappato-semilucido-dettaglio.webp</image:loc><image:title>Superficie di gres lappato semilucido</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/gres-effetto-marmo-lucido-e-naturale.webp</image:loc><image:title>Gres effetto marmo in finitura lucida e naturale affiancate</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/gres-porcellanato-veneto-friuli/</loc>
@@ -9067,6 +9162,8 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/lavamani-gres-su-misura/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/lavamani-gres-su-misura/"/>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/lavamani-gres-bagno-servizio.webp</image:loc><image:title>Piccolo lavamani in gres effetto marmo in un bagno di servizio</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/lavamani-angolo-gres-scivolo.webp</image:loc><image:title>Lavamani ad angolo in gres effetto marmo con piano a scivolo</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/lavamani-gres-cemento-vasca-quadrata.webp</image:loc><image:title>Lavamani sospeso in gres effetto cemento con vasca quadrata</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/shop/gres-porcellanato/marvel-diva-black-tempest-satinato/</loc>
@@ -14247,6 +14344,9 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/maniglie-porte-interne-finiture.webp</image:loc><image:title>Maniglie per porte interne in nero opaco, ottone, cromo e acciaio satinato</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/cerniera-a-scomparsa-porta-interna.webp</image:loc><image:title>Cerniera a scomparsa di una porta interna</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/serratura-magnetica-porta-interna.webp</image:loc><image:title>Serratura magnetica silenziosa su porta interna</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/cerniera-a-scomparsa-agb-porta-aperta.webp</image:loc><image:title>Cerniera a scomparsa AGB su porta interna aperta</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/serratura-magnetica-agb-cromo-satinato.webp</image:loc><image:title>Serratura magnetica AGB in cromo satinato sul bordo dell'anta</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/maniglia-acciaio-satinato-rosetta.webp</image:loc><image:title>Maniglia in acciaio satinato su rosetta con bocchetta chiave</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porta-filo-muro-o-tradizionale/</loc>
@@ -14257,6 +14357,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/porte-affleurante-ou-traditionnelle/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puerta-enrasada-o-tradicional/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porta-filo-muro-o-tradizionale/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-filo-muro-vs-porta-con-coprifili.webp</image:loc><image:title>Porta filo muro e porta tradizionale con coprifili affiancate a confronto</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-laccate-o-laminate/</loc>
@@ -14443,7 +14544,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-fuori-misura/"/>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-fuori-misura-alta-soffitto.webp</image:loc><image:title>Porta interna laccata bianca alta fino al soffitto in un loft</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-fuori-misura-mansarda.webp</image:loc><image:title>Porta interna stretta su misura in una mansarda</image:title></image:image>
-    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-doppia-anta-larga.webp</image:loc><image:title>Porta interna laccata a doppia anta tra soggiorno e sala da pranzo</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-grigie/</loc>
@@ -14457,6 +14557,9 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-laccata-grigio-perla-soggiorno.webp</image:loc><image:title>Porta interna a battente laccata grigio perla con maniglia nera in un soggiorno moderno</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-laccate-grigio-perla-corridoio.webp</image:loc><image:title>Corridoio con porte interne laccate grigio perla allineate</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-laccata-grigio-perla-dettaglio-cerniera-scomparsa.webp</image:loc><image:title>Dettaglio di porta laccata grigio perla: bordo dell'anta, cerniera a scomparsa e maniglia</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-liscia-laccata-grigio-perla-camera.webp</image:loc><image:title>Porta interna liscia laccata grigio perla in camera da letto</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-axis-laccata-grigio-perla.webp</image:loc><image:title>Porta pantografata Axis laccata grigio perla</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-2-bugne-grigio-perla.webp</image:loc><image:title>Porta pantografata a 2 bugne laccata grigio perla in un ingresso</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-antracite/</loc>
@@ -14470,6 +14573,7 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-laccata-antracite-soggiorno.webp</image:loc><image:title>Porta interna a battente laccata grigio antracite con maniglia nera in un soggiorno moderno</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-laccate-antracite-corridoio.webp</image:loc><image:title>Corridoio con porte interne laccate grigio antracite allineate</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-laccata-antracite-dettaglio-cerniera-scomparsa.webp</image:loc><image:title>Dettaglio di porta laccata grigio antracite: bordo dell'anta, cerniera a scomparsa e maniglia</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-liscia-laccata-antracite-ingresso.webp</image:loc><image:title>Porta interna liscia laccata grigio antracite in un ingresso moderno</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-nere/</loc>
@@ -14483,6 +14587,7 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-laccata-nera-soggiorno.webp</image:loc><image:title>Porta interna a battente laccata nero opaco con maniglia nera in un soggiorno moderno</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-laccate-nera-corridoio.webp</image:loc><image:title>Corridoio con porte interne laccate nero opaco allineate</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-laccata-nera-dettaglio-cerniera-scomparsa.webp</image:loc><image:title>Dettaglio di porta laccata nero opaco: bordo dell'anta, cerniera a scomparsa e maniglia</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-liscia-laccata-nera-camera.webp</image:loc><image:title>Porta interna liscia laccata nero opaco in camera da letto</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-avorio-panna/</loc>
@@ -14496,6 +14601,9 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-laccata-avorio-soggiorno.webp</image:loc><image:title>Porta interna a battente laccata avorio panna con maniglia nera in un soggiorno moderno</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-laccate-avorio-corridoio.webp</image:loc><image:title>Corridoio con porte interne laccate avorio panna allineate</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-laccata-avorio-dettaglio-cerniera-scomparsa.webp</image:loc><image:title>Dettaglio di porta laccata avorio panna: bordo dell'anta, cerniera a scomparsa e maniglia</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-2-bugne-laccata-avorio-soggiorno.webp</image:loc><image:title>Porta interna 2 Bugne laccata avorio in un soggiorno classico</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-aurea-laccata-avorio-soggiorno.webp</image:loc><image:title>Porta pantografata Aurea laccata avorio in un soggiorno classico</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-3-bugne-avorio.webp</image:loc><image:title>Porta pantografata a 3 bugne laccata avorio in un corridoio classico</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-tortora/</loc>
@@ -14509,6 +14617,8 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-laccata-tortora-soggiorno.webp</image:loc><image:title>Porta interna a battente laccata tortora con maniglia nera in un soggiorno moderno</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-laccate-tortora-corridoio.webp</image:loc><image:title>Corridoio con porte interne laccate tortora allineate</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-laccata-tortora-dettaglio-cerniera-scomparsa.webp</image:loc><image:title>Dettaglio di porta laccata tortora: bordo dell'anta, cerniera a scomparsa e maniglia</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-3-bugne-freeze-laccata-tortora.webp</image:loc><image:title>Porta interna 3 Bugne Freeze laccata tortora</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-zig-zag-laccata-tortora.webp</image:loc><image:title>Porta pantografata Zig-Zag laccata tortora in un corridoio</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-verde-salvia/</loc>
@@ -14522,6 +14632,8 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-laccata-verde-salvia-soggiorno.webp</image:loc><image:title>Porta interna a battente laccata verde salvia con maniglia nera in un soggiorno moderno</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-laccate-verde-salvia-corridoio.webp</image:loc><image:title>Corridoio con porte interne laccate verde salvia allineate</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-laccata-verde-salvia-dettaglio-cerniera-scomparsa.webp</image:loc><image:title>Dettaglio di porta laccata verde salvia: bordo dell'anta, cerniera a scomparsa e maniglia</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-liscia-laccata-verde-salvia-camera.webp</image:loc><image:title>Porta interna liscia laccata verde salvia con coprifili coordinati in camera da letto</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-arche-laccata-verde-salvia.webp</image:loc><image:title>Porta pantografata Archè laccata verde salvia in camera da letto</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-blu/</loc>
@@ -14535,6 +14647,8 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-laccata-blu-soggiorno.webp</image:loc><image:title>Porta interna a battente laccata blu notte con maniglia nera in un soggiorno moderno</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-laccate-blu-corridoio.webp</image:loc><image:title>Corridoio con porte interne laccate blu notte allineate</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-laccata-blu-dettaglio-cerniera-scomparsa.webp</image:loc><image:title>Dettaglio di porta laccata blu notte: bordo dell'anta, cerniera a scomparsa e maniglia</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-liscia-laccata-blu-notte-ingresso.webp</image:loc><image:title>Porta interna liscia laccata blu notte in un ingresso</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-morph-laccata-blu-notte.webp</image:loc><image:title>Porta pantografata Morph laccata blu notte in soggiorno</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/shop/porte-per-interni/porta-bianco-scorrevole-interno-muro/</loc>
