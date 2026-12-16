@@ -162,13 +162,14 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/catalogo-porte/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/catalogo-porte/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/catalogue-portes-interieures/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/catalogo-puertas-interior/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/catalogo-porte/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-quattro-colori-ral.webp</image:loc><image:title>Quattro porte interne lisce laccate nei colori RAL 9010, 7044, 6021 e 5008 affiancate</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/catalogo-porte-interne-campioni.webp</image:loc><image:title>Catalogo di porte interne con campioni di colore</image:title></image:image>
   </url>
   <url>
@@ -308,13 +309,15 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/contract-porte-progettisti/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/contract-porte-progettisti/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes-contract-prescripteurs/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-contract-prescriptores/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/contract-porte-progettisti/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-residenza-axis-telegrigio.webp</image:loc><image:title>Tre porte interne laccate RAL 7047 Telegrigio 4, modello Axis, nel corridoio comune di una residenza nuova</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-appartamento-horizon-grigio-pietra.webp</image:loc><image:title>Porta interna laccata RAL 7030 Grigio pietra, modello Horizon, in un soggiorno con loggia vetrata</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/falegnameria-conegliano/</loc>
@@ -792,146 +795,162 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-abano-terme/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-abano-terme/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-abano-terme/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-morph-bianco-perla-verde-acqua.webp</image:loc><image:title>Porta interna laccata RAL 1013 Bianco perla, modello Morph, in una stanza con parete verde acqua</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-abano-terme-bianco.webp</image:loc><image:title>Porta interna laccata RAL 9010 Bianco puro, in un appartamento luminoso</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-adria/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-adria/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-adria/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-3-bugne-freeze-grigio-luce.webp</image:loc><image:title>Porta interna laccata RAL 7035 Grigio luce, modello 3 Bugne Freeze, in un ingresso con specchio tondo</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-adria-2-bugne.webp</image:loc><image:title>Porta interna laccata RAL 1015 Avorio chiaro, modello 2 Bugne, in una casa di campagna ristrutturata</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-azzano-decimo/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-azzano-decimo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-azzano-decimo/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-panto-3-avorio-chiaro-cucina.webp</image:loc><image:title>Porta interna laccata RAL 1015 Avorio chiaro, modello Pantografata 3 Bugne, accanto a una cucina abitabile</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-azzano-decimo-bianco-matrix.webp</image:loc><image:title>Porta interna in laminato Bianco Matrix in un soggiorno con grande palma e mobile sospeso</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-bassano-del-grappa/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-bassano-del-grappa/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-bassano-del-grappa/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-horizon-blu-colomba-camera.webp</image:loc><image:title>Porta interna laccata RAL 5014 Blu colomba, modello Horizon, in una camera con parete rosata</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-bassano-del-grappa-aurea.webp</image:loc><image:title>Porta interna laccata RAL 9010 Bianco puro, modello Aurea, in una casa di campagna ristrutturata</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-belluno/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-belluno/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-belluno/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-3-bugne-freeze-bianca-montagna.webp</image:loc><image:title>Porta interna laccata RAL 9016 Bianco traffico, modello 3 Bugne Freeze, in una casa moderna con vista sul bosco</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-2-bugne-stufa-maiolica.webp</image:loc><image:title>Porta pantografata a 2 bugne laccata bianca in un soggiorno di montagna con stufa</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-castelfranco-veneto/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-castelfranco-veneto/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-castelfranco-veneto/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-trama-tortora-soggiorno.webp</image:loc><image:title>Porta interna laccata RAL 1019 Beige grigiastro, modello Trama, in un soggiorno con poltrona blu</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-castelfranco-veneto-panto-2.webp</image:loc><image:title>Porta interna laccata RAL 9010 Bianco puro, modello Pantografata 2 Bugne, in un appartamento d’epoca con soffitti alti</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-cervignano-del-friuli/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-cervignano-del-friuli/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-cervignano-del-friuli/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-morph-verde-biancastro-bagno.webp</image:loc><image:title>Porta interna laccata RAL 6019 Verde biancastro, modello Morph, in un bagno molto ampio</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-cervignano-del-friuli-grigio-baltimora.webp</image:loc><image:title>Porta interna laminata Grigio Baltimora, in un soggiorno moderno italiano</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-codroipo/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-codroipo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-codroipo/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-bianco-matrix-cameretta-arancio.webp</image:loc><image:title>Porta interna laminata Bianco Matrix, in una stanza per bambini con parete arancio chiaro</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-codroipo-palissandro-white.webp</image:loc><image:title>Porta interna laminata Palissandro White, in una casa di campagna ristrutturata</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-conegliano/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-conegliano/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-conegliano/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-alba-grigio-seta-parete-malva.webp</image:loc><image:title>Porta interna laccata RAL 7044 Grigio seta, modello Alba, in un soggiorno con parete malva</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-conegliano-tilt.webp</image:loc><image:title>Porta interna laccata RAL 9010 Bianco puro, modello Tilt, in un attico moderno con grandi vetrate laterali</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-cortina-dampezzo/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-cortina-dampezzo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-cortina-dampezzo/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-grigio-baltimora-chalet-moderno.webp</image:loc><image:title>Porta interna laminata Grigio Baltimora, in uno chalet moderno con camino sospeso</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-palissandro-white-casa-montagna.webp</image:loc><image:title>Porta in laminato Palissandro White in una casa di montagna</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-feltre/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-feltre/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-feltre/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-grigio-baltimora-finestra-bosco.webp</image:loc><image:title>Porta interna laminata Grigio Baltimora, in una casa moderna con finestra a nastro sul bosco</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-feltre-panto-1.webp</image:loc><image:title>Porta interna laccata RAL 9010 Bianco puro, modello Pantografata 1 Bugna, in una casa di montagna</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-friuli-venezia-giulia/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-friuli-venezia-giulia/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-friuli-venezia-giulia/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-palissandro-parete-verde-bosco.webp</image:loc><image:title>Porta interna laminata Palissandro White, in un soggiorno con parete verde bosco</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-friuli-venezia-giulia-horizon.webp</image:loc><image:title>Porta interna laccata RAL 9010 Bianco puro, modello Horizon, in una casa di montagna</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-gorizia/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-gorizia/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-gorizia/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-panto-3-verde-reseda-pranzo.webp</image:loc><image:title>Porta interna laccata RAL 6011 Verde reseda, modello Pantografata 3 Bugne, in una zona pranzo con tavolo lungo</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-arche-bianca-parquet-spina-pesce.webp</image:loc><image:title>Porta Archè laccata bianca con parquet a spina di pesce</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-grado/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-grado/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-grado/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-panto-1-blu-pastello-camera.webp</image:loc><image:title>Porta interna laccata RAL 5024 Blu pastello, modello Pantografata 1 Bugna, in una camera con vista sull’acqua</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-grado-bianco-matrix.webp</image:loc><image:title>Porta interna laminata Bianco Matrix, in un appartamento luminoso</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-jesolo/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-jesolo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-jesolo/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-blu-pastello-vista-mare.webp</image:loc><image:title>Porta interna laccata RAL 5024 Blu pastello, in un soggiorno vista mare</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-scorrevole-magic-casa-mare.webp</image:loc><image:title>Porta scorrevole sistema Magic laccata bianca in un appartamento al mare</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-lago-di-garda/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-lago-di-garda/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-lago-di-garda/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-horizon-bianco-perla-villa-lago.webp</image:loc><image:title>Porta interna laccata RAL 1013 Bianco perla, modello Horizon, in una villa sul lago</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-tilt-bianca-villa-lago.webp</image:loc><image:title>Porta Tilt laccata bianca in una villa con vista lago</image:title></image:image>
   </url>
   <url>
@@ -961,83 +980,92 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-latisana/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-latisana/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-latisana/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-horizon-grigio-ombra-parete-cipria.webp</image:loc><image:title>Porta interna laccata RAL 7022 Grigio ombra, modello Horizon, in un soggiorno con parete cipria</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-latisana-axis.webp</image:loc><image:title>Porta interna laccata RAL 9010 Bianco puro, modello Axis, in un soggiorno moderno italiano</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-lignano-sabbiadoro/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-lignano-sabbiadoro/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-lignano-sabbiadoro/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-axis-bianco-parete-corallo.webp</image:loc><image:title>Porta interna laccata RAL 9016 Bianco traffico, modello Axis, in un ingresso con parete corallo</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-lignano-sabbiadoro-palissandro-white.webp</image:loc><image:title>Porta interna laminata Palissandro White, in un appartamento luminoso</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-mestre/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-mestre/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-mestre/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-zig-zag-bianco-attico.webp</image:loc><image:title>Porta interna laccata RAL 9010 Bianco puro, modello Zig-Zag, in un attico con vetrate ad angolo</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-bianco-matrix-appartamento-moderno.webp</image:loc><image:title>Porte in laminato Bianco Matrix in un appartamento moderno</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-mogliano-veneto/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-mogliano-veneto/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-mogliano-veneto/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-arche-verde-pallido-parete-lilla.webp</image:loc><image:title>Porta interna laccata RAL 6021 Verde pallido, modello Archè, in un soggiorno con parete lilla</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-mogliano-veneto-horizon.webp</image:loc><image:title>Porta interna laccata RAL 9010 Bianco puro, modello Horizon, in un soggiorno moderno italiano</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-monfalcone/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-monfalcone/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-monfalcone/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-3-bugne-freeze-avorio-pranzo.webp</image:loc><image:title>Porta interna laccata RAL 1014 Avorio, modello 3 Bugne Freeze, in una zona pranzo al tramonto</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-monfalcone-grigio-luce.webp</image:loc><image:title>Porta interna laccata RAL 7035 Grigio luce, in un appartamento luminoso</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-monselice/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-monselice/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-monselice/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-zig-zag-tortora-cucina-verde.webp</image:loc><image:title>Porta interna laccata RAL 1019 Beige grigiastro, modello Zig-Zag, accanto a una cucina verde salvia</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-monselice-panto-3.webp</image:loc><image:title>Porta interna laccata RAL 1015 Avorio chiaro, modello Pantografata 3 Bugne, in un appartamento d’epoca con soffitti alti</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-montebelluna/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-montebelluna/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-montebelluna/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-tilt-verde-canna-tavolo.webp</image:loc><image:title>Porta interna laccata RAL 6013 Verde canna, modello Tilt, in una zona pranzo con finestra sul prato</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-montebelluna-essential-y.webp</image:loc><image:title>Porta interna laccata RAL 9010 Bianco puro, modello Essential Y, in un soggiorno moderno italiano</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-motta-di-livenza/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-motta-di-livenza/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-motta-di-livenza/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-aurea-bianco-parete-menta.webp</image:loc><image:title>Porta interna laccata RAL 9016 Bianco traffico, modello Aurea, in un salotto con parete verde menta</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-motta-di-livenza-3-bugne-freeze.webp</image:loc><image:title>Porta interna laccata RAL 9010 Bianco puro, modello 3 Bugne Freeze, in una casa di campagna ristrutturata</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-oderzo/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-oderzo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-oderzo/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-2-bugne-tortora-ingresso.webp</image:loc><image:title>Porta interna laccata RAL 1019 Beige grigiastro, modello 2 Bugne, in un ingresso aperto sul soggiorno</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-horizon-grigia-open-space.webp</image:loc><image:title>Porta Horizon laccata grigio perla in una zona giorno open space</image:title></image:image>
   </url>
   <url>
@@ -1062,16 +1090,17 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-portogruaro/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-portogruaro/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-portogruaro/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-aurea-grigio-platino-parete-pesca.webp</image:loc><image:title>Porta interna laccata RAL 7036 Grigio platino, modello Aurea, in un salotto con parete pesca</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-portogruaro-2-bugne.webp</image:loc><image:title>Porta interna laccata RAL 9010 Bianco puro, modello 2 Bugne, in un appartamento d’epoca con soffitti alti</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-prezzi/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="el" href="https://pandooragroup.it/el/esoterikes-portes-times/"/>
@@ -1082,78 +1111,88 @@
     <xhtml:link rel="alternate" hreflang="sl" href="https://pandooragroup.it/sl/cene-notranjih-vrat/"/>
     <xhtml:link rel="alternate" hreflang="sq" href="https://pandooragroup.it/sq/dyer-te-brendshme-cmime/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-prezzi/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-laminato-bianco-open-space.webp</image:loc><image:title>Porta interna laminata Bianco, in un open space con tavolo rotondo</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-living-panto-1-bianco.webp</image:loc><image:title>Porta interna laccata RAL 9010 Bianco puro, modello Pantografata 1 Bugna, in un living con parquet a spina</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/prezzi-porte-interne-confronto.webp</image:loc><image:title>Confronto tra porta laminata bianca, porta laccata e porta filo muro</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-rovigo/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-rovigo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-rovigo/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-essential-y-avorio-cucina.webp</image:loc><image:title>Porta interna laccata RAL 1015 Avorio chiaro, modello Essential Y, in un open space con cucina bianca</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-grigio-baltimora-casa-campagna.webp</image:loc><image:title>Porte in laminato Grigio Baltimora in una casa di campagna ristrutturata</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-sacile/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-sacile/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-sacile/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-2-bugne-verde-abete.webp</image:loc><image:title>Porta interna laccata RAL 6009 Verde abete, modello 2 Bugne, in una sala con divano senape</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-sacile-morph.webp</image:loc><image:title>Porta interna laccata RAL 1015 Avorio chiaro, modello Morph, in un soggiorno classico ed elegante</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-san-bonifacio/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-san-bonifacio/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-san-bonifacio/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-essential-y-verde-oliva-studio.webp</image:loc><image:title>Porta interna laccata RAL 6003 Verde oliva, modello Essential Y, in uno studio con sedia arancio</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-san-bonifacio-bianco-matrix.webp</image:loc><image:title>Porta interna laminata Bianco Matrix, in un soggiorno moderno italiano</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-san-dona-di-piave/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-san-dona-di-piave/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-san-dona-di-piave/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-arche-antracite-piscina.webp</image:loc><image:title>Porta interna laccata RAL 7016 Grigio antracite, modello Archè, in una villa con vista sulla piscina</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-san-dona-di-piave-horizon.webp</image:loc><image:title>Porta interna laccata RAL 7044 Grigio seta, modello Horizon, in un soggiorno moderno italiano</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-schio/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-schio/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-schio/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-nera-spazio-lucernari.webp</image:loc><image:title>Porta interna laccata RAL 9005 Nero intenso, in un grande spazio con lucernari</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-schio-axis.webp</image:loc><image:title>Porta interna laccata RAL 7035 Grigio luce, modello Axis, in una casa di montagna</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-thiene/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-thiene/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-thiene/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-alba-verde-canna-mansarda.webp</image:loc><image:title>Porta interna laccata RAL 6013 Verde canna, modello Alba, in una mansarda moderna</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-thiene-panto-2.webp</image:loc><image:title>Porta interna laccata RAL 9010 Bianco puro, modello Pantografata 2 Bugne, in un soggiorno moderno italiano</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-treviso/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-treviso/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-treviso/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-essential-y-grigio-luce-libreria.webp</image:loc><image:title>Porta interna laccata RAL 7035 Grigio luce, modello Essential Y, in un soggiorno con libreria bassa</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-2-bugne-casa-travi-a-vista.webp</image:loc><image:title>Porta 2 Bugne laccata bianca in una casa con travi in legno a vista</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-trieste/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-trieste/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-trieste/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-arche-blu-zaffiro-living.webp</image:loc><image:title>Porta interna laccata RAL 5003 Blu zaffiro, modello Archè, in un living affacciato sull’acqua</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-3-bugne-appartamento-epoca.webp</image:loc><image:title>Porta pantografata a 3 bugne laccata bianca in un appartamento d'epoca con stucchi</image:title></image:image>
   </url>
   <url>
@@ -1168,31 +1207,34 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-valdobbiadene/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-valdobbiadene/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-valdobbiadene/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-panto-2-grigio-quarzo-collina.webp</image:loc><image:title>Porta interna laccata RAL 7039 Grigio quarzo, modello Pantografata 2 Bugne, in una villa con vista sulle colline</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-laccata-verde-salvia-rustico.webp</image:loc><image:title>Porta laccata verde salvia in un rustico con muri in pietra</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-montaggio-incluso/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-montaggio-incluso/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes-pretes-a-poser/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-listas-para-montar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-montaggio-incluso/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-casa-ristrutturata-bianco-matrix.webp</image:loc><image:title>Porta interna laminata Bianco Matrix, in una casa appena ristrutturata</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/consegna-porte-interne-con-montaggio.webp</image:loc><image:title>Consegna di porte interne imballate con montaggio incluso</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-veneto/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-veneto/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-veneto/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-horizon-rosso-beige-seminato.webp</image:loc><image:title>Porta interna laccata RAL 3012 Rosso beige, modello Horizon, in un soggiorno con pavimento in seminato</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-veneto-2-bugne.webp</image:loc><image:title>Porta interna 2 Bugne bianca RAL 9010 accanto a una cassapanca in legno, travi a vista e pavimento in cotto</image:title></image:image>
   </url>
   <url>
@@ -1207,29 +1249,32 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-verona/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-verona/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-verona/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-morph-bianco-crema-living.webp</image:loc><image:title>Porta interna laccata RAL 9001 Bianco crema, modello Morph, in un living con parete terracotta chiara</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-morph-avorio-soffitto-cassettoni.webp</image:loc><image:title>Porta Morph laccata avorio in un appartamento con soffitto a cassettoni</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-vicenza/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-vicenza/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-vicenza/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-aurea-grigio-seta-camino.webp</image:loc><image:title>Porta interna laccata RAL 7044 Grigio seta, modello Aurea, in un soggiorno con camino lineare</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-vicenza-3-bugne-freeze.webp</image:loc><image:title>Porta interna laccata RAL 9010 Bianco puro, modello 3 Bugne Freeze, in un appartamento d’epoca con soffitti alti</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-vittorio-veneto/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-vittorio-veneto/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-vittorio-veneto/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-zig-zag-grigio-pietra-scala.webp</image:loc><image:title>Porta interna laccata RAL 7030 Grigio pietra, modello Zig-Zag, in un loft con scala bianca</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-vittorio-veneto-panto-1.webp</image:loc><image:title>Porta interna laccata RAL 6021 Verde pallido, modello Pantografata 1 Bugna, in una casa di campagna ristrutturata</image:title></image:image>
   </url>
   <url>
@@ -1319,13 +1364,14 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-scorrevoli-interno-muro/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-scorrevoli-interno-muro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/porte-a-galandage/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-correderas-empotradas/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-scorrevoli-interno-muro/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-scomparsa-axis-lavanderia.webp</image:loc><image:title>Porta interna scorrevole a scomparsa laccata RAL 7035 Grigio luce, modello Axis, aperta su una lavanderia</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-scomparsa-liscia-bianco-cucina.webp</image:loc><image:title>Porta interna scorrevole a scomparsa laccata RAL 9016 Bianco traffico, in un soggiorno molto ampio</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-scomparsa-essential-y-tortora.webp</image:loc><image:title>Porta interna scorrevole a scomparsa laccata RAL 1019 Beige grigiastro, modello Essential Y, in una suite spaziosa</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-scomparsa-palissandro.webp</image:loc><image:title>Porta interna scorrevole a scomparsa laminata Palissandro White, in un open space moderno</image:title></image:image>
@@ -1342,20 +1388,22 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-tamburate/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-tamburate/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes-ame-alveolaire/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-alma-alveolar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-tamburate/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-tamburata-grigio-agata-finestre-in-fila.webp</image:loc><image:title>Porta interna laccata RAL 7038 Grigio agata, in un soggiorno con finestre in fila</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-tamburata-horizon-verde-pallido.webp</image:loc><image:title>Porta interna laccata RAL 6021 Verde pallido, modello Horizon, in un ingresso con panca sospesa</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-tamburata-bianca-appartamento.webp</image:loc><image:title>Porta interna tamburata bianca in un appartamento nuovo</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/anta-tamburata-sezione-nido-ape.webp</image:loc><image:title>Sezione di anta tamburata con nido d'ape interno</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/ante-tamburate-magazzino.webp</image:loc><image:title>Pila di ante tamburate bianche in magazzino</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte/"/>
@@ -1398,6 +1446,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://pandooragroup.it/tr/lake-ic-kapi/"/>
     <xhtml:link rel="alternate" hreflang="tr-TR" href="https://pandooragroup.it/tr/lake-ic-kapi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-soggiorno-trama-bianco-perla.webp</image:loc><image:title>Porta interna laccata RAL 1013 Bianco perla, modello Trama, in un soggiorno con lucernario</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-cameretta-blu-pastello.webp</image:loc><image:title>Porta interna laccata RAL 5024 Blu pastello, in una cameretta per ragazzi</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-soggiorno-classico-3-bugne-freeze.webp</image:loc><image:title>Porta interna laccata RAL 9001 Bianco crema, modello 3 Bugne Freeze, in un soggiorno classico ed elegante</image:title></image:image>
   </url>
@@ -2384,92 +2433,102 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-cividale-del-friuli/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-cividale-del-friuli/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-cividale-del-friuli/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-alba-marrone-pallido-biblioteca.webp</image:loc><image:title>Porta interna laccata RAL 8025 Marrone pallido, modello Alba, in una biblioteca di casa</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-cividale-del-friuli-morph.webp</image:loc><image:title>Porta interna laccata RAL 9010 Bianco puro, modello Morph, in una casa di campagna ristrutturata</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-gemona-del-friuli/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-gemona-del-friuli/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-gemona-del-friuli/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-essential-y-blu-colomba-montagne.webp</image:loc><image:title>Porta interna laccata RAL 5014 Blu colomba, modello Essential Y, in un soggiorno con vista sulle montagne</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-gemona-del-friuli-verde-biancastro.webp</image:loc><image:title>Porta interna laccata RAL 6019 Verde biancastro, in una casa di montagna</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-tolmezzo/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-tolmezzo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-tolmezzo/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-grigio-nerastro-guardaroba.webp</image:loc><image:title>Porta interna laccata RAL 7021 Grigio nerastro, in un ingresso con guardaroba in rovere</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-tolmezzo-palissandro-white.webp</image:loc><image:title>Porta interna laminata Palissandro White, in una casa di montagna</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-maniago/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-maniago/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-maniago/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-rosso-ossido-lucernario.webp</image:loc><image:title>Porta interna laccata RAL 3009 Rosso ossido, in un passaggio con apertura a soffitto</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-maniago-zig-zag.webp</image:loc><image:title>Porta interna laccata RAL 9010 Bianco puro, modello Zig-Zag, in una casa di montagna</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-caorle/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-caorle/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-caorle/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-verde-biancastro-mare.webp</image:loc><image:title>Porta interna laccata RAL 6019 Verde biancastro, in un soggiorno vista mare</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-caorle-bianco.webp</image:loc><image:title>Porta interna laccata RAL 9016 Bianco traffico, in un appartamento luminoso</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-chioggia/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-chioggia/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-chioggia/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-morph-blu-grigiastro-acqua.webp</image:loc><image:title>Porta interna laccata RAL 5008 Blu grigiastro, modello Morph, in una sala con tavolo e vista mare aperto</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-chioggia-blu-pastello.webp</image:loc><image:title>Porta interna laccata RAL 5024 Blu pastello, in un appartamento luminoso</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-legnago/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-legnago/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-legnago/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-2-bugne-bianco-crema-pranzo.webp</image:loc><image:title>Porta interna laccata RAL 9001 Bianco crema, modello 2 Bugne, in una sala con sedie colorate</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-legnago-2-bugne.webp</image:loc><image:title>Porta interna laccata RAL 9010 Bianco puro, modello 2 Bugne, in una casa di campagna ristrutturata</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-villafranca-di-verona/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-villafranca-di-verona/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-villafranca-di-verona/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-tilt-blu-acciaio-divano-cuoio.webp</image:loc><image:title>Porta interna laccata RAL 5011 Blu acciaio, modello Tilt, in un soggiorno con divano in pelle</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-villafranca-di-verona-zig-zag.webp</image:loc><image:title>Porta interna laccata RAL 7035 Grigio luce, modello Zig-Zag, in un soggiorno moderno italiano</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-piove-di-sacco/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-piove-di-sacco/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-piove-di-sacco/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-trama-avorio-nicchia.webp</image:loc><image:title>Porta interna laccata RAL 1014 Avorio, modello Trama, in un passaggio con nicchia illuminata</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-piove-di-sacco-grigio-baltimora.webp</image:loc><image:title>Porta interna laminata Grigio Baltimora, in una casa di campagna ristrutturata</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-camposampiero/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-camposampiero/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-camposampiero/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-panto-1-grigio-quarzo-camera.webp</image:loc><image:title>Porta interna laccata RAL 7039 Grigio quarzo, modello Pantografata 1 Bugna, in una stanza con cabina armadio aperta</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-camposampiero-horizon.webp</image:loc><image:title>Porta interna laccata RAL 7035 Grigio luce, modello Horizon, in un soggiorno moderno italiano</image:title></image:image>
   </url>
   <url>
@@ -2546,7 +2605,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-scorrevoli-interne/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-scorrevoli-interne/"/>
@@ -2597,6 +2656,8 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes-coulissantes-interieures/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-correderas-interior/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-scorrevoli-interne/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-magic-morph-bianco.webp</image:loc><image:title>Porta interna scorrevole esterno muro Magic laccata RAL 9016 Bianco traffico, modello Morph, in un soggiorno con parete verde oliva</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-magic-palissandro-studio-libreria.webp</image:loc><image:title>Porta interna scorrevole esterno muro Magic laminata Palissandro White, aperta su uno studio con libreria</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-cabina-armadio-magic-liscia.webp</image:loc><image:title>Porta interna scorrevole esterno muro Magic laccata RAL 9016 Bianco traffico, in una camera padronale molto ampia</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-living-magic-tilt-antracite.webp</image:loc><image:title>Porta interna scorrevole esterno muro Magic laccata RAL 7016 Grigio antracite, modello Tilt, in un open space moderno con parete bianca lunga</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-bagno-magic-baltimora.webp</image:loc><image:title>Porta interna scorrevole esterno muro Magic laminata Grigio Baltimora, in una suite contemporanea</image:title></image:image>
@@ -2698,7 +2759,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-a-libro-soffietto/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-plegables/"/>
@@ -2707,6 +2768,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-a-libro-soffietto/"/>
     <xhtml:link rel="alternate" hreflang="sl" href="https://pandooragroup.it/sl/harmonika-vrata/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-a-libro-soffietto/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-libro-axis-dispensa.webp</image:loc><image:title>Porta interna a libro laccata RAL 7038 Grigio agata, modello Axis, aperta su una dispensa</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-libro-liscia-bianco.webp</image:loc><image:title>Porta interna a libro laccata RAL 9010 Bianco puro, in una zona notte moderna e spaziosa</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-libro-horizon-grigio-luce.webp</image:loc><image:title>Porta interna a libro laccata RAL 7035 Grigio luce, modello Horizon, in un disimpegno ampio con vetrata</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-a-libro-bianca-bagno.webp</image:loc><image:title>Porta a libro bianca all'ingresso di un bagno piccolo</image:title></image:image>
@@ -2736,13 +2798,14 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-insonorizzate/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-insonorizzate/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes-isophoniques/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-insonorizadas/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-insonorizzate/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-camera-liscia-blu-colomba.webp</image:loc><image:title>Porta interna laccata RAL 5014 Blu colomba, in una camera con tende pesanti</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-studio-medico-liscia-bianco.webp</image:loc><image:title>Porta interna laccata RAL 9016 Bianco traffico, nella sala d’attesa ampia e moderna di uno studio professionale</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-insonorizzata-studio.webp</image:loc><image:title>Porta interna insonorizzata laccata grigia in uno studio professionale</image:title></image:image>
   </url>
@@ -2761,7 +2824,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-albania/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-albania/"/>
@@ -2770,6 +2833,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://pandooragroup.it/en/interior-doors-albania/"/>
     <xhtml:link rel="alternate" hreflang="en-AL" href="https://pandooragroup.it/en/interior-doors-albania/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/en/interior-doors-albania/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-villa-alba-bianco.webp</image:loc><image:title>Porta interna laccata RAL 9016 Bianco traffico, modello Alba, in una villa con terrazza e piscina</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-tamburati/porte-antipanico-stand/</loc>
@@ -2940,7 +3004,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-per-hotel/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="el" href="https://pandooragroup.it/el/portes-xenodocheion/"/>
@@ -2952,6 +3016,7 @@
     <xhtml:link rel="alternate" hreflang="sq" href="https://pandooragroup.it/sq/dyer-per-hotele/"/>
     <xhtml:link rel="alternate" hreflang="sr" href="https://pandooragroup.it/sr/vrata-za-hotele/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-per-hotel/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-hotel-blu-acciaio.webp</image:loc><image:title>Tre porte interne laccate RAL 5011 Blu acciaio, nel corridoio di un boutique hotel</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-hotel-suite-liscia-marrone.webp</image:loc><image:title>Porta interna laccata RAL 8025 Marrone pallido, in una suite d’hotel di design molto spaziosa</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-hotel-corridoio-liscia-grigio.webp</image:loc><image:title>Tre porte interne laccate RAL 7039 Grigio quarzo, nel corridoio ampio di un hotel moderno</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-camere-hotel-corridoio.webp</image:loc><image:title>Corridoio di hotel con porte delle camere laccate antracite</image:title></image:image>
@@ -7959,7 +8024,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-per-professionisti/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-per-professionisti/"/>
@@ -7968,6 +8033,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes-professionnels/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-profesionales/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-per-professionisti/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-reception-tilt-grigio-platino.webp</image:loc><image:title>Porta interna laccata RAL 7036 Grigio platino, modello Tilt, nella reception di uno studio di progettazione</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/architetto-catalogo-porte-cliente.webp</image:loc><image:title>Architetto che consulta il catalogo porte con un cliente</image:title></image:image>
   </url>
   <url>
@@ -8001,7 +8067,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-general-contractor/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-general-contractor/"/>
@@ -8010,6 +8076,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes-entreprises-generales/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-constructoras/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-general-contractor/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-palazzina-grigio-baltimora.webp</image:loc><image:title>Tre porte interne in laminato Grigio Baltimora, al piano di una palazzina appena finita</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-uffici-laminate-bianche.webp</image:loc><image:title>Tre porte interne in laminato Bianco, nel piano di uffici di un edificio nuovo</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-cantiere-condominio.webp</image:loc><image:title>Porte interne imballate in un cantiere di condominio</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/appartamento-nuovo-porte-bianche.webp</image:loc><image:title>Appartamento nuovo finito con porte interne bianche</image:title></image:image>
@@ -9113,13 +9180,15 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-economiche/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-economiche/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes-interieures-pas-cheres/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-interior-baratas/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-economiche/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-laminato-bianco-bilocale.webp</image:loc><image:title>Porta interna laminata Bianco, in un bilocale con parete gialla</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-bianco-matrix-parete-azzurra.webp</image:loc><image:title>Porta interna laminata Bianco Matrix, in una stanza con parete azzurra e armadi bianchi</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-economica-laminato-bianco.webp</image:loc><image:title>Porta interna economica in laminato bianco in un monolocale</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-bianche-cantiere-appartamenti.webp</image:loc><image:title>Porte interne bianche in laminato per un cantiere di appartamenti</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/maniglia-cromata-porta-bianca.webp</image:loc><image:title>Maniglia cromata su porta interna bianca</image:title></image:image>
@@ -14528,24 +14597,28 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porta-filo-muro-o-tradizionale/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porta-filo-muro-o-tradizionale/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/porte-affleurante-ou-traditionnelle/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puerta-enrasada-o-tradicional/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porta-filo-muro-o-tradizionale/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-confronto-filo-muro-coprifili.webp</image:loc><image:title>Porta filo muro bianca e porta bianca con coprifili a confronto sulla stessa parete</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-filo-muro-vs-porta-con-coprifili.webp</image:loc><image:title>Porta filo muro e porta tradizionale con coprifili affiancate a confronto</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-laccate-o-laminate/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-laccate-o-laminate/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/porte-laquee-ou-stratifiee/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puerta-lacada-o-laminada/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-laccate-o-laminate/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-confronto-laccata-laminata.webp</image:loc><image:title>Porta laccata blu RAL 5008 e porta laminata Grigio Baltimora a confronto sulla stessa parete</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-living-liscia-verde-oliva.webp</image:loc><image:title>Porta interna laccata RAL 6003 Verde oliva, in un living con lampada ad arco</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-camera-laminato-palissandro.webp</image:loc><image:title>Porta interna laminata Palissandro White, in una camera con parete verde salvia</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-tamburati-eicma/</loc>
@@ -14705,11 +14778,12 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-ponte-di-piave/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-ponte-di-piave/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-ponte-di-piave/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-panto-2-grigio-seta-tv.webp</image:loc><image:title>Porta interna laccata RAL 7044 Grigio seta, modello Pantografata 2 Bugne, in un soggiorno con mobile TV sospeso</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-ponte-di-piave-trama.webp</image:loc><image:title>Porta interna laccata RAL 9010 Bianco puro, modello Trama, in un soggiorno moderno italiano</image:title></image:image>
   </url>
   <url>
