@@ -141,6 +141,21 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://pandooragroup.it/de/parkett/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/parquet/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/pavimentazioni/"/>
+    <image:image><image:loc>https://pandooragroup.it/parquet-photos/amb-rovere.webp</image:loc><image:title>Parquet de roble en lamas anchas</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/parquet-photos/amb-lisca-pesce.webp</image:loc><image:title>Colocación en espiga de roble</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/parquet-photos/amb-spazzolato.webp</image:loc><image:title>Acabado cepillado sobre roble</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/parquet-photos/amb-olio-uv.webp</image:loc><image:title>Acabado con aceite UV satinado</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/parquet-photos/amb-prefinito.webp</image:loc><image:title>Lamas de parquet prebarnizado multicapa</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/parquet-photos/amb-bordo-vivo.webp</image:loc><image:title>Lamas de canto vivo con juntas milimétricas</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/parquet-photos/ess-rovere.webp</image:loc><image:title>Especie roble</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/parquet-photos/ess-noce.webp</image:loc><image:title>Especie nogal</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/parquet-photos/ess-frassino.webp</image:loc><image:title>Especie fresno</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/parquet-photos/ess-olmo.webp</image:loc><image:title>Especie olmo</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/parquet-photos/ess-larice.webp</image:loc><image:title>Especie alerce</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/parquet-photos/ess-acero.webp</image:loc><image:title>Especie arce</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/parquet-photos/ess-frassino-olivato.webp</image:loc><image:title>Especie fresno olivado</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/parquet-photos/ess-larice-evaporato.webp</image:loc><image:title>Especie alerce vaporizado</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/parquet-photos/ess-noce-americano.webp</image:loc><image:title>Especie nogal americano</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/es/lacado-madera/</loc>
@@ -319,6 +334,17 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://pandooragroup.it/pt/precos-paineis-alveolares/"/>
     <xhtml:link rel="alternate" hreflang="pt-PT" href="https://pandooragroup.it/pt/precos-paineis-alveolares/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/listino-pannelli-tamburati/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/prodotti/listino-pannelli-1.webp</image:loc><image:title>Tarifa de paneles alveolares para stands</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/prodotti/listino-pannelli-2.webp</image:loc><image:title>Tarifa de paneles reforzados, ranurados y de 6 metros</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/prodotti/listino-porte.webp</image:loc><image:title>Tarifa de puertas para montajes feriales</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/prodotti/listino-pedane.webp</image:loc><image:title>Tarifa de tarimas de nivelación</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/prodotti/anima-allineamento.webp</image:loc><image:title>Alma de alineación vertical en MDF para paneles alveolares</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/prodotti/giunzione-i.webp</image:loc><image:title>Elemento de unión en I de acero</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/prodotti/giunzione-l.webp</image:loc><image:title>Elemento de unión en L de acero</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/prodotti/giunzione-t.webp</image:loc><image:title>Elemento de unión en T de acero</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/prodotti/giunzione-x.webp</image:loc><image:title>Elemento de unión en X de acero</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/prodotti/bordo-finitura.webp</image:loc><image:title>Canto de acabado para las testas de los paneles</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/prodotti/copritesta.webp</image:loc><image:title>Tapatestas de acabado en madera</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/es/presupuesto/</loc>
@@ -396,6 +422,23 @@
     <xhtml:link rel="alternate" hreflang="sv" href="https://pandooragroup.it/sv/projekt/"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://pandooragroup.it/zh/projects/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/progetti/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/05/febal1.webp</image:loc><image:title>Colombini Group FebalCasa — montaje realizado por Pan.door.a</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2021/07/airways_final_version-1.webp</image:loc><image:title>ITA Airways “Ciak si Vola” — instalación realizada por Pan.door.a</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/05/techno2.webp</image:loc><image:title>Technogym FIBO 2026 — montaje realizado por Pan.door.a</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/05/america.webp</image:loc><image:title>Gruppo Romani Las Vegas — montaje realizado por Pan.door.a</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porta-scorrevole-laccata-2-bugne-oderzo-1-900.webp</image:loc><image:title>Puertas correderas lacadas de 2 plafones en Oderzo — Pan.door.a</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porte-bianche-laminate-udine-1-900.webp</image:loc><image:title>Puertas laminadas blancas en Udine — Pan.door.a</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porta-laccata-horizon-venezia-1-900.webp</image:loc><image:title>Puerta lacada con ranura horizontal en Venecia — Pan.door.a</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porta-laccata-horizon-casarsa-della-delizia-1-900.webp</image:loc><image:title>Puertas lacadas Horizon en Casarsa della Delizia — Pan.door.a</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porta-laccata-arche-casier-1-900.webp</image:loc><image:title>Puertas lacadas Archè en Casier — Pan.door.a</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porte-bianche-laminate-brugnera-1-900.webp</image:loc><image:title>Puertas laminadas blancas en Brugnera — Pan.door.a</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porta-laccata-2-bugne-padova-1-900.webp</image:loc><image:title>Puertas lacadas de 2 plafones en Padua — Pan.door.a</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porta-scorrevole-3-bugne-freeze-padova-1-900.webp</image:loc><image:title>Puertas correderas 3 Bugne Freeze en Padua — Pan.door.a</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porte-bianche-laminate-prata-di-pordenone-1-900.webp</image:loc><image:title>Puertas laminadas blancas en Prata di Pordenone — Pan.door.a</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/laccate-3-bugne1-900.webp</image:loc><image:title>Puertas lacadas blancas de 3 cuarterones — Pan.door.a</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/palissandro1-900.webp</image:loc><image:title>Puertas laminadas palisandro blanco — Pan.door.a</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/casier1-900.webp</image:loc><image:title>Puertas palisandro blanco en Casier — Pan.door.a</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/cordenons1-900.webp</image:loc><image:title>6 puertas blancas laminadas a medida — Pan.door.a</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/es/quienes-somos/</loc>
@@ -618,6 +661,17 @@
     <xhtml:link rel="alternate" hreflang="sq-AL" href="https://pandooragroup.it/sq/panele-per-stenda-panairi/"/>
     <xhtml:link rel="alternate" hreflang="sq-MK" href="https://pandooragroup.it/sq/panele-per-stenda-panairi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/pannelli-tamburati/"/>
+    <image:image><image:loc>https://pandooragroup.it/pannelli-tamburati-hero.webp</image:loc><image:title>Panel alveolar Pan.door.a — sección con marco de abeto finger-joint</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/03/muretti-mdf-tamburati-stand.webp</image:loc><image:title>Muretes de MDF</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/03/colonne-folding-specchio-stand.webp</image:loc><image:title>Columnas Plegables con Espejo</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/03/porte-tamburate-stand-fieristici.webp</image:loc><image:title>Puertas alveolares para stands de feria</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/03/pronta_consegna.webp</image:loc><image:title>Paneles con entrega inmediata</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/03/pannelli_curvi.webp</image:loc><image:title>Paneles curvos</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/porte-antipanico/porta-antipanico-stand-doppia-anta-bianca.webp</image:loc><image:title>Puerta alveolar antipánico de dos hojas para stands</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/05/febal1.webp</image:loc><image:title>Colombini FebalCasa — Salone del Mobile 2026</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2021/07/airways_final_version-1.webp</image:loc><image:title>ITA Airways — Ciak si Vola</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/05/techno2.webp</image:loc><image:title>Technogym — FIBO 2026 Colonia</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/05/america.webp</image:loc><image:title>Gruppo Romani — Coverings Las Vegas</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/es/paneles-alveolares/panel-estandar/</loc>
@@ -914,6 +968,26 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/catalogo-paneles-alveolares-2026/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://pandooragroup.it/pl/katalog-plyt-komorkowych-2026/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/en/honeycomb-panel-catalogue-2026/"/>
+    <image:image><image:loc>https://pandooragroup.it/catalogo-2026/copertina/sezione-pannello-tamburato-nido-ape-600.webp</image:loc><image:title>Cómo se fabrica un panel alveolar · Pan.door.a</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/catalogo-2026/copertina/pannello-tamburato-standard-600.webp</image:loc><image:title>Alveolar · Panel estándar · Pan.door.a</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/catalogo-2026/copertina/pedana-stand-fieristico-600.webp</image:loc><image:title>Suelo elevado · Tarima · Pan.door.a</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/catalogo-2026/foto/pannelli-tamburati-1-600.webp</image:loc><image:title>Paneles alveolares — La pieza base de todo el sistema — fabricada con tus medidas exactas. · Pan.door.a</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/catalogo-2026/foto/pannelli-tamburati-2-600.webp</image:loc><image:title>Paneles alveolares 2/4 · Panel base · Pan.door.a</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/catalogo-2026/foto/pannelli-tamburati-3-600.webp</image:loc><image:title>Paneles alveolares 3/4 · Panel base · Pan.door.a</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/catalogo-2026/foto/pannelli-tamburati-4-600.webp</image:loc><image:title>Paneles alveolares 4/4 · Panel base · Pan.door.a</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/catalogo-2026/disegni/pannelli-tamburati-disegno-tecnico-1-600.webp</image:loc><image:title>Plano técnico Dis.01 — Paneles alveolares · Pan.door.a</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/catalogo-2026/foto/pannelli-tamburati-laminati-1-600.webp</image:loc><image:title>Paneles laminados — Toda la ligereza del tamburato, sellada bajo una cara laminada resistente. · Pan.door.a</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/catalogo-2026/foto/pannelli-tamburati-laminati-2-600.webp</image:loc><image:title>Paneles laminados 2/6 · Panel base · Pan.door.a</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/catalogo-2026/foto/pannelli-tamburati-laminati-3-600.webp</image:loc><image:title>Paneles laminados 3/6 · Panel base · Pan.door.a</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/catalogo-2026/foto/pannelli-tamburati-laminati-4-600.webp</image:loc><image:title>Paneles laminados 4/6 · Panel base · Pan.door.a</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/catalogo-2026/foto/pannelli-tamburati-laminati-5-600.webp</image:loc><image:title>Paneles laminados 5/6 · Panel base · Pan.door.a</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/catalogo-2026/foto/pannelli-tamburati-laminati-6-600.webp</image:loc><image:title>Paneles laminados 6/6 · Panel base · Pan.door.a</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/catalogo-2026/disegni/pannelli-tamburati-laminati-disegno-tecnico-1-600.webp</image:loc><image:title>Plano técnico Dis.101 — Paneles laminados · Pan.door.a</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/catalogo-2026/foto/strutture-legno-stand-1-600.webp</image:loc><image:title>Estructuras para stand — El esqueleto del stand — cualquier estructura que pida tu proyecto, en madera. · Pan.door.a</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/catalogo-2026/foto/strutture-legno-stand-2-600.webp</image:loc><image:title>Estructuras para stand 2/4 · Estructura · Pan.door.a</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/catalogo-2026/foto/strutture-legno-stand-3-600.webp</image:loc><image:title>Estructuras para stand 3/4 · Estructura · Pan.door.a</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/catalogo-2026/foto/strutture-legno-stand-4-600.webp</image:loc><image:title>Estructuras para stand 4/4 · Estructura · Pan.door.a</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/catalogo-2026/foto/muretti-tamburati-stand-1-600.webp</image:loc><image:title>Muretes (Muretti) — Muretes rígidos, atornillados entre sí, hechos para aguantar peso de verdad. · Pan.door.a</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/es/puertas-de-interior/</loc>
@@ -953,6 +1027,9 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-bianche/"/>
     <xhtml:link rel="alternate" hreflang="sl" href="https://pandooragroup.it/sl/bela-notranja-vrata/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-bianche/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-tilt-bianco-puro-open-space.webp</image:loc><image:title>Puerta de interior, lacada RAL 9010 Blanco puro, modelo Tilt, en un espacio abierto con cocina blanca</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-zig-zag-bianco-puro-studio.webp</image:loc><image:title>Puerta de interior, lacada RAL 9010 Blanco puro, modelo Zig-Zag, en un estudio en casa</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-axis-bianco-traffico-camera.webp</image:loc><image:title>Puerta de interior, lacada RAL 9016 Blanco tráfico, modelo Axis, en un dormitorio principal moderno de techo alto</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-aurea-bianco-puro-zona-pranzo.webp</image:loc><image:title>Puerta de interior, lacada RAL 9010 Blanco puro, modelo Aurea, en un comedor contemporáneo</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-panto-2-bianco-puro-camera.webp</image:loc><image:title>Puerta de interior, lacada RAL 9010 Blanco puro, modelo Dos plafones fresados, en un dormitorio principal moderno de techo alto</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-morph-bianco-traffico-ingresso-villa.webp</image:loc><image:title>Puerta de interior, lacada RAL 9016 Blanco tráfico, modelo Morph, en el recibidor de una villa moderna</image:title></image:image>
@@ -983,6 +1060,9 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-scorrevoli-interno-muro/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/porte-a-galandage/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/es/puertas-correderas-empotradas/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-scomparsa-laminato-bianco-bagno.webp</image:loc><image:title>Puerta corredera empotrada, laminada Blanco, en el distribuidor de un piso nuevo</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-scomparsa-morph-bianco-perla.webp</image:loc><image:title>Puerta corredera empotrada, lacada RAL 1013 Blanco perla, modelo Morph, en el distribuidor de un piso nuevo</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-scomparsa-liscia-grigio-agata.webp</image:loc><image:title>Puerta corredera empotrada, lacada RAL 7038 Gris ágata, abierta a un estudio con librería</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-scomparsa-grigio-baltimora-camera.webp</image:loc><image:title>Puerta corredera empotrada, laminada Grigio Baltimora, en un pasillo luminoso</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-scomparsa-horizon-bianco-crema.webp</image:loc><image:title>Puerta corredera empotrada, lacada RAL 9001 Blanco crema, modelo Horizon, en el distribuidor de un piso nuevo</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-scomparsa-laminato-bianco-matrix-cucina.webp</image:loc><image:title>Puerta corredera empotrada, laminada Bianco Matrix, en un pasillo luminoso</image:title></image:image>
@@ -1081,6 +1161,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/reaccion-al-fuego-stands/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://pandooragroup.it/es/reaccion-al-fuego-stands/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/en/exhibition-stand-fire-regulations/"/>
+    <image:image><image:loc>https://pandooragroup.it/foto-produzione/pannelli-tamburati-laminato-bianco-copertine-mdf-760.webp</image:loc><image:title>Paneles alveolares de madera con caras de MDF para paredes de stand</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/es/alquiler-o-compra-paredes-stand/</loc>
@@ -1316,6 +1397,9 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pandooragroup.it/zh/zhanshi-fangtaomen/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://pandooragroup.it/ar/exhibition-booth-panic-doors/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/pannelli-tamburati/porte-antipanico-stand/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/porte-antipanico/porta-antipanico-stand-doppia-anta-mdf.webp</image:loc><image:title>Puerta antipánico de dos hojas en MDF en crudo, para pintar</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/porte-antipanico/porta-antipanico-stand-anta-singola-rovere.webp</image:loc><image:title>Puerta antipánico de una hoja, acabado roble, con llave</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/porte-antipanico/porta-antipanico-stand-doppia-anta-bianca.webp</image:loc><image:title>Puerta antipánico de dos hojas lacada en blanco, integrada en la pared del stand</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/es/armarios-a-medida/</loc>
@@ -1330,6 +1414,8 @@
     <xhtml:link rel="alternate" hreflang="sr" href="https://pandooragroup.it/sr/plakari-po-meri/"/>
     <xhtml:link rel="alternate" hreflang="el" href="https://pandooragroup.it/el/ntoulapes-kata-paraggelia/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/armadi-su-misura/"/>
+    <image:image><image:loc>https://pandooragroup.it/foto-produzione/struttura-scomparti-mdf-su-misura.webp</image:loc><image:title>Estructura de MDF con compartimentos fabricada a medida</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/foto-produzione/elementi-su-misura-numerati.webp</image:loc><image:title>Piezas a medida numeradas para el montaje</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/es/puertas-para-hoteles/</loc>
@@ -1937,6 +2023,19 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/realisations-portes-interieures/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/i-nostri-lavori/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/i-nostri-lavori/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/palissandro1-480.webp</image:loc><image:title>Puertas palisandro blanco — Pordenone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/casier1-480.webp</image:loc><image:title>Puertas palisandro blanco — Casier (Treviso)</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/laccate-3-bugne1-480.webp</image:loc><image:title>Puertas lacadas blancas — 3 cuarterones · Treviso</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/cordenons1-480.webp</image:loc><image:title>Puertas blancas — Cordenons (PN)</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porta-scorrevole-laccata-2-bugne-oderzo-1-480.webp</image:loc><image:title>Puertas correderas lacadas — 2 plafones · Oderzo (Treviso)</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porta-scorrevole-3-bugne-freeze-padova-1-480.webp</image:loc><image:title>Puertas correderas lacadas Freeze — 3 plafones · Padua</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porta-laccata-2-bugne-padova-1-480.webp</image:loc><image:title>Puertas lacadas de 2 plafones — Padua</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porta-laccata-arche-casier-1-480.webp</image:loc><image:title>Puertas lacadas Archè — Casier (Treviso)</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porta-laccata-horizon-casarsa-della-delizia-1-480.webp</image:loc><image:title>Puertas lacadas Horizon — Casarsa della Delizia (Pordenone)</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porta-laccata-horizon-venezia-1-480.webp</image:loc><image:title>Puerta lacada fresada — Venecia</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porte-bianche-laminate-udine-1-480.webp</image:loc><image:title>Puertas laminadas blancas — Udine</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porte-bianche-laminate-brugnera-1-480.webp</image:loc><image:title>Puertas laminadas blancas — Brugnera (Pordenone)</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porte-bianche-laminate-prata-di-pordenone-1-480.webp</image:loc><image:title>Puertas laminadas blancas — Prata di Pordenone</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/es/proyectos/puerta-lacada-fresada-venecia/</loc>
@@ -1972,6 +2071,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://pandooragroup.it/en/projects/lacquered-routed-door-venice/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://pandooragroup.it/de/projekte/lackierte-gefraeste-tuer-venedig/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/progetti/porta-laccata-horizon-venezia/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porta-laccata-horizon-venezia-1.webp</image:loc><image:title>Puerta lacada fresada — Venecia, foto 1</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/es/proyectos/puertas-blancas-cordenons-pn/</loc>
@@ -2007,6 +2107,11 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://pandooragroup.it/en/projects/white-doors-cordenons-pn/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://pandooragroup.it/de/projekte/weisse-tueren-cordenons-pn/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/progetti/porte-bianche-laminate-cordenons/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/cordenons1.webp</image:loc><image:title>Puertas blancas — Cordenons (PN), foto 1</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/cordenons2.webp</image:loc><image:title>Puertas blancas — Cordenons (PN), foto 2</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/cordenons3.webp</image:loc><image:title>Puertas blancas — Cordenons (PN), foto 3</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/cordenons4.webp</image:loc><image:title>Puertas blancas — Cordenons (PN), foto 4</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/cordenons5.webp</image:loc><image:title>Puertas blancas — Cordenons (PN), foto 5</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/es/proyectos/puertas-correderas-lacadas-2-plafones-oderzo-treviso/</loc>
@@ -2042,6 +2147,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://pandooragroup.it/en/projects/lacquered-pocket-sliding-doors-2-panels-oderzo-treviso/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://pandooragroup.it/de/projekte/lackierte-schiebetueren-2-kassetten-oderzo-treviso/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/progetti/porte-scorrevoli-laccate-2-bugne-oderzo/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porta-scorrevole-laccata-2-bugne-oderzo-1.webp</image:loc><image:title>Puertas correderas lacadas — Oderzo (Treviso), foto 1</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porta-scorrevole-laccata-2-bugne-oderzo-2.webp</image:loc><image:title>Puertas correderas lacadas — Oderzo (Treviso), foto 2</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porta-scorrevole-laccata-2-bugne-oderzo-3.webp</image:loc><image:title>Puertas correderas lacadas — Oderzo (Treviso), foto 3</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porta-scorrevole-laccata-2-bugne-oderzo-4.webp</image:loc><image:title>Puertas correderas lacadas — Oderzo (Treviso), foto 4</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porta-scorrevole-laccata-2-bugne-oderzo-5.webp</image:loc><image:title>Puertas correderas lacadas — Oderzo (Treviso), foto 5</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porta-scorrevole-laccata-2-bugne-oderzo-6.webp</image:loc><image:title>Puertas correderas lacadas — Oderzo (Treviso), foto 6</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porta-scorrevole-laccata-2-bugne-oderzo-7.webp</image:loc><image:title>Puertas correderas lacadas — Oderzo (Treviso), foto 7</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porta-scorrevole-laccata-2-bugne-oderzo-8.webp</image:loc><image:title>Puertas correderas lacadas — Oderzo (Treviso), foto 8</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porta-scorrevole-laccata-2-bugne-oderzo-9.webp</image:loc><image:title>Puertas correderas lacadas — Oderzo (Treviso), foto 9</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porta-scorrevole-laccata-2-bugne-oderzo-10.webp</image:loc><image:title>Puertas correderas lacadas — Oderzo (Treviso), foto 10</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/es/proyectos/puertas-correderas-lacadas-freeze-3-plafones-padua/</loc>
@@ -2077,6 +2192,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://pandooragroup.it/en/projects/freeze-lacquered-sliding-doors-3-panels-padua/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://pandooragroup.it/de/projekte/lackierte-schiebetueren-freeze-3-kassetten-padua/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/progetti/porte-scorrevoli-3-bugne-freeze-padova/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porta-scorrevole-3-bugne-freeze-padova-1.webp</image:loc><image:title>Puertas correderas lacadas Freeze — Padua, foto 1</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porta-scorrevole-3-bugne-freeze-padova-2.webp</image:loc><image:title>Puertas correderas lacadas Freeze — Padua, foto 2</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porta-scorrevole-3-bugne-freeze-padova-3.webp</image:loc><image:title>Puertas correderas lacadas Freeze — Padua, foto 3</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/es/proyectos/puertas-lacadas-arche-casier-treviso/</loc>
@@ -2112,6 +2230,11 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://pandooragroup.it/en/projects/arche-lacquered-doors-casier-treviso/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://pandooragroup.it/de/projekte/lackierte-tueren-arche-casier-treviso/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/progetti/porte-laccate-arche-casier/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porta-laccata-arche-casier-1.webp</image:loc><image:title>Puertas lacadas Archè — Casier (Treviso), foto 1</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porta-laccata-arche-casier-2.webp</image:loc><image:title>Puertas lacadas Archè — Casier (Treviso), foto 2</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porta-laccata-arche-casier-3.webp</image:loc><image:title>Puertas lacadas Archè — Casier (Treviso), foto 3</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porta-laccata-arche-casier-4.webp</image:loc><image:title>Puertas lacadas Archè — Casier (Treviso), foto 4</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porta-laccata-arche-casier-5.webp</image:loc><image:title>Puertas lacadas Archè — Casier (Treviso), foto 5</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/es/proyectos/puertas-lacadas-blancas-3-cuarterones-treviso/</loc>
@@ -2147,6 +2270,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://pandooragroup.it/en/projects/white-lacquered-doors-3-panels-treviso/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://pandooragroup.it/de/projekte/weiss-lackierte-tueren-3-kassetten-treviso/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/progetti/porte-laccate-3-bugne-casier/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/laccate-3-bugne1.webp</image:loc><image:title>Puertas lacadas blancas — Treviso, foto 1</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/laccate-3-bugne2.webp</image:loc><image:title>Puertas lacadas blancas — Treviso, foto 2</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/laccate-3-bugne3.webp</image:loc><image:title>Puertas lacadas blancas — Treviso, foto 3</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/laccate-3-bugne4.webp</image:loc><image:title>Puertas lacadas blancas — Treviso, foto 4</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/es/proyectos/puertas-lacadas-de-2-plafones-padua/</loc>
@@ -2182,6 +2309,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://pandooragroup.it/en/projects/lacquered-2-panel-doors-padua/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://pandooragroup.it/de/projekte/lackierte-tueren-mit-2-kassetten-padua/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/progetti/porte-laccate-2-bugne-padova/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porta-laccata-2-bugne-padova-1.webp</image:loc><image:title>Puertas lacadas de 2 plafones — Padua, foto 1</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/es/proyectos/puertas-lacadas-horizon-casarsa-della-delizia-pordenone/</loc>
@@ -2217,6 +2345,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://pandooragroup.it/en/projects/horizon-lacquered-doors-casarsa-della-delizia-pordenone/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://pandooragroup.it/de/projekte/lackierte-tueren-horizon-casarsa-della-delizia-pordenone/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/progetti/porte-laccate-horizon-casarsa-della-delizia/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porta-laccata-horizon-casarsa-della-delizia-1.webp</image:loc><image:title>Puertas lacadas Horizon — Casarsa della Delizia (Pordenone), foto 1</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porta-laccata-horizon-casarsa-della-delizia-2.webp</image:loc><image:title>Puertas lacadas Horizon — Casarsa della Delizia (Pordenone), foto 2</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porta-laccata-horizon-casarsa-della-delizia-3.webp</image:loc><image:title>Puertas lacadas Horizon — Casarsa della Delizia (Pordenone), foto 3</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porta-laccata-horizon-casarsa-della-delizia-4.webp</image:loc><image:title>Puertas lacadas Horizon — Casarsa della Delizia (Pordenone), foto 4</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porta-laccata-horizon-casarsa-della-delizia-5.webp</image:loc><image:title>Puertas lacadas Horizon — Casarsa della Delizia (Pordenone), foto 5</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porta-laccata-horizon-casarsa-della-delizia-6.webp</image:loc><image:title>Puertas lacadas Horizon — Casarsa della Delizia (Pordenone), foto 6</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/es/proyectos/puertas-laminadas-blancas-brugnera-pordenone/</loc>
@@ -2252,6 +2386,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://pandooragroup.it/en/projects/white-laminate-doors-brugnera-pordenone/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://pandooragroup.it/de/projekte/weisse-laminattueren-brugnera-pordenone/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/progetti/porte-bianche-laminate-brugnera/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porte-bianche-laminate-brugnera-1.webp</image:loc><image:title>Puertas laminadas blancas — Brugnera (Pordenone), foto 1</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porte-bianche-laminate-brugnera-2.webp</image:loc><image:title>Puertas laminadas blancas — Brugnera (Pordenone), foto 2</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porte-bianche-laminate-brugnera-3.webp</image:loc><image:title>Puertas laminadas blancas — Brugnera (Pordenone), foto 3</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porte-bianche-laminate-brugnera-4.webp</image:loc><image:title>Puertas laminadas blancas — Brugnera (Pordenone), foto 4</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porte-bianche-laminate-brugnera-5.webp</image:loc><image:title>Puertas laminadas blancas — Brugnera (Pordenone), foto 5</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porte-bianche-laminate-brugnera-6.webp</image:loc><image:title>Puertas laminadas blancas — Brugnera (Pordenone), foto 6</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porte-bianche-laminate-brugnera-7.webp</image:loc><image:title>Puertas laminadas blancas — Brugnera (Pordenone), foto 7</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/es/proyectos/puertas-laminadas-blancas-prata-di-pordenone/</loc>
@@ -2287,6 +2428,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://pandooragroup.it/en/projects/white-laminate-doors-prata-di-pordenone/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://pandooragroup.it/de/projekte/weisse-laminattueren-prata-di-pordenone/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/progetti/porte-bianche-laminate-prata-di-pordenone/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porte-bianche-laminate-prata-di-pordenone-1.webp</image:loc><image:title>Puertas laminadas blancas — Prata di Pordenone, foto 1</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porte-bianche-laminate-prata-di-pordenone-2.webp</image:loc><image:title>Puertas laminadas blancas — Prata di Pordenone, foto 2</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porte-bianche-laminate-prata-di-pordenone-3.webp</image:loc><image:title>Puertas laminadas blancas — Prata di Pordenone, foto 3</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/es/proyectos/puertas-laminadas-blancas-udine/</loc>
@@ -2322,6 +2466,8 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://pandooragroup.it/en/projects/white-laminate-doors-udine/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://pandooragroup.it/de/projekte/weisse-laminattueren-udine/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/progetti/porte-bianche-laminate-udine/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porte-bianche-laminate-udine-1.webp</image:loc><image:title>Puertas laminadas blancas — Udine, foto 1</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porte-bianche-laminate-udine-2.webp</image:loc><image:title>Puertas laminadas blancas — Udine, foto 2</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/es/proyectos/puertas-palisandro-blanco-casier-treviso/</loc>
@@ -2357,6 +2503,11 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://pandooragroup.it/en/projects/palissandro-white-doors-casier-treviso/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://pandooragroup.it/de/projekte/tueren-palisander-weiss-casier-treviso/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/progetti/porte-palissandro-white-casier/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/casier1.webp</image:loc><image:title>Puertas palisandro blanco — Casier (Treviso), foto 1</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/casier2.webp</image:loc><image:title>Puertas palisandro blanco — Casier (Treviso), foto 2</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/casier3.webp</image:loc><image:title>Puertas palisandro blanco — Casier (Treviso), foto 3</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/casier4.webp</image:loc><image:title>Puertas palisandro blanco — Casier (Treviso), foto 4</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/casier5.webp</image:loc><image:title>Puertas palisandro blanco — Casier (Treviso), foto 5</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/es/proyectos/puertas-palisandro-blanco-pordenone/</loc>
@@ -2392,6 +2543,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://pandooragroup.it/en/projects/palissandro-white-doors-pordenone/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://pandooragroup.it/de/projekte/tueren-palisander-weiss-pordenone/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/progetti/porte-palissandro-white-vetro-cordenons/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/palissandro1.webp</image:loc><image:title>Puertas palisandro blanco — Pordenone, foto 1</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/palissandro2.webp</image:loc><image:title>Puertas palisandro blanco — Pordenone, foto 2</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/palissandro3.webp</image:loc><image:title>Puertas palisandro blanco — Pordenone, foto 3</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/palissandro4.webp</image:loc><image:title>Puertas palisandro blanco — Pordenone, foto 4</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/palissandro5.webp</image:loc><image:title>Puertas palisandro blanco — Pordenone, foto 5</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/palissandro6.webp</image:loc><image:title>Puertas palisandro blanco — Pordenone, foto 6</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/palissandro7.webp</image:loc><image:title>Puertas palisandro blanco — Pordenone, foto 7</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/palissandro8.webp</image:loc><image:title>Puertas palisandro blanco — Pordenone, foto 8</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/palissandro9.webp</image:loc><image:title>Puertas palisandro blanco — Pordenone, foto 9</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/palissandro10.webp</image:loc><image:title>Puertas palisandro blanco — Pordenone, foto 10</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/palissandro11.webp</image:loc><image:title>Puertas palisandro blanco — Pordenone, foto 11</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/es/puerta-enrasada-o-tradicional/</loc>
@@ -2479,6 +2641,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes-coulissantes-interieures/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-scorrevoli-interne/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-scorrevoli-interne/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-magic-essential-y-bianco-crema.webp</image:loc><image:title>Puerta corredera Magic, lacada RAL 9001 Blanco crema, modelo Essential Y, abierta a un estudio con librería</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-mantovana-laminato-bianco-studio.webp</image:loc><image:title>Puerta corredera exterior con galería, laminada Blanco, abierta a un estudio con librería</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-magic-laminato-bianco-matrix-cabina.webp</image:loc><image:title>Puerta corredera Magic, laminada Bianco Matrix, en una zona de noche moderna y amplia</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-mantovana-palissandro-white-soggiorno.webp</image:loc><image:title>Puerta corredera exterior con galería, laminada Palissandro White, en un salón amplio y minimalista</image:title></image:image>
@@ -2587,6 +2750,10 @@
     <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/drvena-sobna-vrata/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-in-legno-per-interni/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-in-legno-per-interni/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-laminato-palissandro-white-zona-pranzo.webp</image:loc><image:title>Puerta de interior, laminada Palissandro White, en un comedor contemporáneo</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-laminato-palissandro-white-corridoio.webp</image:loc><image:title>Dos puertas de interior, laminadas Palissandro White, en un pasillo luminoso</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-laminato-grigio-baltimora-ingresso.webp</image:loc><image:title>Puerta de interior, laminada Grigio Baltimora, en el amplio recibidor de una villa contemporánea</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-laminato-grigio-baltimora-disimpegno-bagno.webp</image:loc><image:title>Puerta de interior, laminada Grigio Baltimora, en un amplio distribuidor contemporáneo</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-laminato-palissandro-white-ingresso.webp</image:loc><image:title>Puerta de interior, laminada Palissandro White, en un recibidor</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-laminato-grigio-baltimora-studio.webp</image:loc><image:title>Puerta de interior, laminada Grigio Baltimora, en un estudio en casa</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-laminato-palissandro-white-studio.webp</image:loc><image:title>Puerta de interior, laminada Palissandro White, en un estudio en casa</image:title></image:image>
@@ -2725,6 +2892,8 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes-interieures-pas-cheres/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-economiche/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-economiche/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-laminato-bianco-studio-parete-salvia.webp</image:loc><image:title>Puerta de interior, laminada Blanco, en un estudio en casa</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-laminato-bianco-matrix-corridoio.webp</image:loc><image:title>Dos puertas de interior, laminadas Bianco Matrix, en un pasillo luminoso</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-laminato-bianco-ingresso-panca.webp</image:loc><image:title>Puerta de interior, laminada Blanco, en el amplio recibidor de una villa contemporánea</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-laminato-bianco-matrix-cameretta-azzurra.webp</image:loc><image:title>Puerta de interior, laminada Bianco Matrix, en un amplio dormitorio infantil moderno</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-laminato-bianco-corridoio.webp</image:loc><image:title>Dos puertas de interior, laminadas Blanco, en un pasillo luminoso</image:title></image:image>
@@ -2745,6 +2914,8 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes-interieures-taupe/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-tortora/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-tortora/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-trama-grigio-seta-soggiorno.webp</image:loc><image:title>Puerta de interior, lacada RAL 7044 Gris seda, modelo Trama, en un salón amplio y minimalista</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-alba-beige-grigiastro-studio.webp</image:loc><image:title>Puerta de interior, lacada RAL 1019 Beige agrisado, modelo Alba, en un estudio en casa</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-essential-y-grigio-seta-camera.webp</image:loc><image:title>Puerta de interior, lacada RAL 7044 Gris seda, modelo Essential Y, en un dormitorio principal moderno de techo alto</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-zig-zag-beige-grigiastro-soggiorno.webp</image:loc><image:title>Puerta de interior, lacada RAL 1019 Beige agrisado, modelo Zig-Zag, en un salón amplio y minimalista</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-zig-zag-tortora-cucina-verde.webp</image:loc><image:title>Puerta de interior, lacada RAL 1019 Beige agrisado, modelo Zig-Zag, junto a una cocina verde salvia</image:title></image:image>
@@ -2787,6 +2958,8 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes-interieures-grises/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-grigie/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-grigie/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-panto-2-telegrigio-4-corridoio.webp</image:loc><image:title>Puerta de interior, lacada RAL 7047 Telegris 4, modelo Dos plafones fresados, en un pasillo luminoso</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-arche-grigio-luce-camera.webp</image:loc><image:title>Puerta de interior, lacada RAL 7035 Gris luminoso, modelo Archè, en un dormitorio moderno y espacioso</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-arche-telegrigio-4-soggiorno.webp</image:loc><image:title>Puerta de interior, lacada RAL 7047 Telegris 4, modelo Archè, en un salón amplio y minimalista</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-essential-y-grigio-luce-corridoio.webp</image:loc><image:title>Puerta de interior, lacada RAL 7035 Gris luminoso, modelo Essential Y, en un pasillo luminoso</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-morph-grigio-agata-camera.webp</image:loc><image:title>Puerta de interior, lacada RAL 7038 Gris ágata, modelo Morph, en un dormitorio principal moderno de techo alto</image:title></image:image>
@@ -2817,6 +2990,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes-interieures-stratifiees/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-laminate/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-laminate/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-laminato-bianco-camera-padronale.webp</image:loc><image:title>Puerta de interior, laminada Blanco, en un dormitorio principal moderno de techo alto</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-laminato-bianco-matrix-zona-pranzo.webp</image:loc><image:title>Puerta de interior, laminada Bianco Matrix, en un comedor contemporáneo</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-laminato-bianco-matrix-studio.webp</image:loc><image:title>Puerta de interior, laminada Bianco Matrix, en un estudio en casa</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-laminato-bianco-matrix-disimpegno-bagno.webp</image:loc><image:title>Puerta de interior, laminada Bianco Matrix, en un amplio distribuidor contemporáneo</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-laminato-palissandro-white-cameretta.webp</image:loc><image:title>Puerta de interior, laminada Palissandro White, en un amplio dormitorio infantil moderno</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-laminato-palissandro-white-disimpegno-bagno.webp</image:loc><image:title>Puerta de interior, laminada Palissandro White, en un amplio distribuidor contemporáneo</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-laminato-grigio-baltimora-cameretta.webp</image:loc><image:title>Puerta de interior, laminada Grigio Baltimora, en un amplio dormitorio infantil moderno</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-laminato-grigio-baltimora-corridoio.webp</image:loc><image:title>Dos puertas de interior, laminadas Grigio Baltimora, en un pasillo luminoso</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-laminato-bianco-open-space-cucina.webp</image:loc><image:title>Puerta de interior, laminada Blanco, en un espacio abierto con cocina blanca</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-laminato-bianco-matrix-camera-padronale.webp</image:loc><image:title>Puerta de interior, laminada Bianco Matrix, en un dormitorio principal moderno de techo alto</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-laminato-palissandro-white-soggiorno-vetrata.webp</image:loc><image:title>Puerta de interior, laminada Palissandro White, en un salón amplio y minimalista</image:title></image:image>
@@ -2853,6 +3034,8 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes-interieures-ivoire/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-avorio-panna/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-avorio-panna/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-2-bugne-bianco-crema-corridoio.webp</image:loc><image:title>Puerta de interior, lacada RAL 9001 Blanco crema, modelo Dos plafones, en un pasillo luminoso</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-aurea-avorio-chiaro-ingresso.webp</image:loc><image:title>Puerta de interior, lacada RAL 1015 Marfil claro, modelo Aurea, en el amplio recibidor de una villa contemporánea</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-tilt-bianco-perla-studio.webp</image:loc><image:title>Puerta de interior, lacada RAL 1013 Blanco perla, modelo Tilt, en un estudio en casa</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-zig-zag-avorio-chiaro-camera.webp</image:loc><image:title>Puerta de interior, lacada RAL 1015 Marfil claro, modelo Zig-Zag, en un dormitorio moderno y espacioso</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-2-bugne-avorio-ingresso.webp</image:loc><image:title>Puerta de interior, lacada RAL 1014 Marfil, modelo Dos plafones, en un recibidor</image:title></image:image>
@@ -2926,6 +3109,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes-interieures-vert-sauge/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-verde-salvia/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-verde-salvia/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-panto-3-verde-biancastro-camera.webp</image:loc><image:title>Puerta de interior, lacada RAL 6019 Verde blanquecino, modelo Tres plafones fresados, en un dormitorio moderno y espacioso</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-horizon-verde-biancastro-soggiorno.webp</image:loc><image:title>Puerta de interior, lacada RAL 6019 Verde blanquecino, modelo Horizon, en un salón amplio y minimalista</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-liscia-verde-biancastro-cameretta.webp</image:loc><image:title>Puerta de interior, lacada RAL 6019 Verde blanquecino, en un amplio dormitorio infantil moderno</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-panto-2-verde-reseda-soggiorno.webp</image:loc><image:title>Puerta de interior, lacada RAL 6011 Verde reseda, modelo Dos plafones fresados, en un salón amplio y minimalista</image:title></image:image>
@@ -2965,6 +3149,8 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-a-libro-soffietto/"/>
     <xhtml:link rel="alternate" hreflang="sl" href="https://pandooragroup.it/sl/harmonika-vrata/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-a-libro-soffietto/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-libro-laminato-bianco-ripostiglio.webp</image:loc><image:title>Puerta plegable, laminada Blanco, abierta a una despensa</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-libro-horizon-avorio.webp</image:loc><image:title>Puerta plegable, lacada RAL 1014 Marfil, modelo Horizon, en un amplio pasillo moderno</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-libro-laminato-bianco-matrix-bagno.webp</image:loc><image:title>Puerta plegable, laminada Bianco Matrix, en un amplio pasillo moderno</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-libro-axis-beige-grigiastro.webp</image:loc><image:title>Puerta plegable, lacada RAL 1019 Beige agrisado, modelo Axis, abierta a una despensa</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-libro-grigio-baltimora-lavanderia.webp</image:loc><image:title>Puerta plegable, laminada Grigio Baltimora, abierta a un lavadero</image:title></image:image>
@@ -3036,6 +3222,10 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://pandooragroup.it/tr/magaza/"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://pandooragroup.it/zh/shangdian/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/en/shop/"/>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/hero.webp</image:loc><image:title>Puerta de interior lacada en un recibidor</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/camera.webp</image:loc><image:title>Mesita de roble en un dormitorio</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ceramica/stock/gres-calacatta-gold-lucido.webp</image:loc><image:title>Gres porcelánico efecto Calacatta Gold pulido 60x120</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/armadio-brenta-200.webp</image:loc><image:title>Armario blanco de cuatro puertas</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/es/tienda/lista-de-precios/</loc>
@@ -3141,6 +3331,26 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://pandooragroup.it/tr/magaza/mobilyalar/"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://pandooragroup.it/zh/shangdian/jiaju/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/en/shop/furniture/"/>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/cubo-tagliamento.webp</image:loc><image:title>Cubo abierto Tagliamento</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/cassettiera-lemene-6.webp</image:loc><image:title>Cómoda Lemene 6 cajones</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/comodino-musone-2-cassetti.webp</image:loc><image:title>Mesita Musone 2 cajones</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/cassettiera-monticano-4.webp</image:loc><image:title>Cómoda Monticano 4 cajones</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/credenza-soligo-top-rovere.webp</image:loc><image:title>Aparador Soligo tapa de roble</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/madia-soligo-180-cassetti.webp</image:loc><image:title>Aparador Soligo 180 con cajones</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/credenza-soligo-120.webp</image:loc><image:title>Aparador Soligo 120</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/pensile-tv-soligo-180.webp</image:loc><image:title>Mueble TV suspendido Soligo 180</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/libreria-quadra-4x2-cassetti.webp</image:loc><image:title>Librería Quadra 4×2 con cajones</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/madia-vallata-4-ante.webp</image:loc><image:title>Aparador Vallata 4 puertas</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/pensile-soligo-1-anta.webp</image:loc><image:title>Módulo Soligo 1 puerta</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/mobile-alto-raboso-cannettato.webp</image:loc><image:title>Mueble alto acanalado Raboso</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/libreria-quadra-2x4.webp</image:loc><image:title>Librería Quadra 2×4</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/madia-3-ante.webp</image:loc><image:title>Aparador Corte 3 puertas</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/libreria-alveare-2x4.webp</image:loc><image:title>Librería de cubos Alveare 2×4</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/comodino-sospeso.webp</image:loc><image:title>Mesita suspendida Aria</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/comodino-laccato.webp</image:loc><image:title>Mesita lacada Riva</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/mobile-tv-sospeso.webp</image:loc><image:title>Mueble TV suspendido Lago</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/parete-attrezzata.webp</image:loc><image:title>Mueble de salón Livenza</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/credenza-2-ante.webp</image:loc><image:title>Aparador Borgo 2 puertas</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/es/tienda/armarios/</loc>
@@ -3176,6 +3386,17 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://pandooragroup.it/tr/magaza/gardiroplar/"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://pandooragroup.it/zh/shangdian/yigui/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/en/shop/wardrobes/"/>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/armadio-livenza-1-anta-3-cassetti.webp</image:loc><image:title>Armario Livenza 1 puerta 3 cajones</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/armadio-piave-2-ante-2-cassetti.webp</image:loc><image:title>Armario Piave 2 puertas 2 cajones</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/armadio-ingresso-lemene-160.webp</image:loc><image:title>Armario de recibidor Lemene 160</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/armadio-brenta-200.webp</image:loc><image:title>Armario Brenta 200 4 puertas</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/armadio-brenta-250-grafite.webp</image:loc><image:title>Armario Brenta 250 Grafito</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/armadio-brenta-150-alto.webp</image:loc><image:title>Armario alto Brenta 150</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/armadio-scorrevole-sile-200.webp</image:loc><image:title>Armario corredero Sile 200</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/armadio-meduna-2-ante.webp</image:loc><image:title>Armario Meduna 2 puertas</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/armadio-brenta-250-attrezzato.webp</image:loc><image:title>Armario equipado Brenta 250</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/armadio-colonna-lemene-80.webp</image:loc><image:title>Armario columna Lemene 80</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/armadio-meduna-3-ante.webp</image:loc><image:title>Armario Meduna 3 puertas</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/es/tienda/gres-porcelanico/</loc>
@@ -3188,6 +3409,26 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/tienda/gres-porcelanico/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/boutique/carrelage-gres-cerame/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/en/shop/porcelain-tiles/"/>
+    <image:image><image:loc>https://pandooragroup.it/assets/ceramica/stock/gres-ap-absolute-white-lucido.webp</image:loc><image:title>Ap. Absolute White</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ceramica/stock/gres-mh-calacatta-delicato-k-lucido.webp</image:loc><image:title>MH Calacatta Delicato K</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ceramica/stock/gres-md-bianco-lucido.webp</image:loc><image:title>Md Bianco</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ceramica/stock/gres-md-grigio-lucido.webp</image:loc><image:title>MD Grigio</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ceramica/stock/gres-me-brown-lucido.webp</image:loc><image:title>ME Brown</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ceramica/stock/gres-mh-calacatta-prestige-lucido.webp</image:loc><image:title>MH Calacatta Prestige</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ceramica/stock/gres-mm-calacatta-bernini-lucido.webp</image:loc><image:title>MM Calacatta Bernini</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ceramica/stock/gres-mm-calacatta-meraviglia-lucido.webp</image:loc><image:title>MM Calacatta Meraviglia</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ceramica/stock/gres-mm-silver-majestic-lucido.webp</image:loc><image:title>MM Silver Majestic</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ceramica/stock/gres-mo-noir-lucido.webp</image:loc><image:title>MO Noir</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ceramica/stock/gres-mo-pearl-lucido.webp</image:loc><image:title>MO Pearl</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ceramica/stock/gres-mv-calacatta-lp-lucido.webp</image:loc><image:title>MV Calacatta LP</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ceramica/stock/gres-mx-fior-di-bosco-lucido.webp</image:loc><image:title>MX Fior di Bosco</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ceramica/stock/gres-bd-w-white-lucido.webp</image:loc><image:title>BD W White</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ceramica/stock/gres-ms-bianco-dolomia-k-lucido.webp</image:loc><image:title>MS Bianco Dolomia K</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ceramica/stock/gres-brera-board-lucido.webp</image:loc><image:title>Brera Board</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ceramica/stock/gres-brera-frame-lucido.webp</image:loc><image:title>Brera Frame</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ceramica/stock/gres-bronze-lux-lucido.webp</image:loc><image:title>Bronze Lux</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ceramica/stock/gres-fior-di-bosco-glossy-lucido.webp</image:loc><image:title>Fior di Bosco Glossy</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ceramica/stock/gres-english-grey-lucido.webp</image:loc><image:title>English Grey</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/es/tienda/lavabos-gres-porcelanico/</loc>
@@ -3223,6 +3464,13 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://pandooragroup.it/tr/magaza/porselen-lavabolar/"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://pandooragroup.it/zh/shangdian/cizhuan-xishoupen/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/en/shop/porcelain-washbasins/"/>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/lavabo-gres-60.webp</image:loc><image:title>Lavabo de gres 60 cm</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/lavabo-gres-70.webp</image:loc><image:title>Lavabo de gres 70 cm</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/lavabo-gres-80.webp</image:loc><image:title>Lavabo de gres 80 cm</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/lavabo-gres-100.webp</image:loc><image:title>Lavabo de gres 100 cm</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/lavabo-gres-110.webp</image:loc><image:title>Lavabo de gres 110 cm</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/lavabo-gres-120.webp</image:loc><image:title>Lavabo de gres 120 cm</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/lavabo-gres-grandi-formati.webp</image:loc><image:title>Lavabo de gres grandes formatos y doble</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/es/tienda/puertas-de-interior/puerta-bianco/</loc>
@@ -4446,6 +4694,15 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://pandooragroup.it/tr/magaza/mobilyalar/alveare-kitaplik-2x4/"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://pandooragroup.it/zh/shangdian/jiaju/alveare-cube-bookcase-2x4/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/en/shop/furniture/alveare-cube-bookcase-2x4/"/>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/libreria-alveare-2x4.webp</image:loc><image:title>Librería de cubos Alveare 2×4 – Librerías de cubos</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/foto-produzione/pannelli-tamburati-laccati-bianco-lucido-760.webp</image:loc><image:title>Paneles lacados blanco brillo listos en fábrica</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/foto-produzione/porte-tamburate-bancale-pronta-consegna-760.webp</image:loc><image:title>Puertas alveolares embaladas, listas para la entrega</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/foto-produzione/sagome-mdf-taglio-cnc-760.webp</image:loc><image:title>Corte por control numérico en nuestra fábrica</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/libreria-alveare-1x4.webp</image:loc><image:title>Librería de cubos Alveare 1×4</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/libreria-alveare-4x4.webp</image:loc><image:title>Librería de cubos Alveare 4×4</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/libreria-alveare-2x2.webp</image:loc><image:title>Librería de cubos Alveare 2×2</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/libreria-alveare-5x5.webp</image:loc><image:title>Librería de cubos Alveare 5×5</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/credenza-2-ante.webp</image:loc><image:title>Aparador Borgo 2 puertas</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/es/tienda/muebles/libreria-de-cubos-alveare-1x4/</loc>
@@ -4481,6 +4738,15 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://pandooragroup.it/tr/magaza/mobilyalar/alveare-kitaplik-1x4/"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://pandooragroup.it/zh/shangdian/jiaju/alveare-cube-bookcase-1x4/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/en/shop/furniture/alveare-cube-bookcase-1x4/"/>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/libreria-alveare-1x4.webp</image:loc><image:title>Librería de cubos Alveare 1×4 – Librerías de cubos</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/foto-produzione/pannelli-tamburati-laccati-bianco-lucido-760.webp</image:loc><image:title>Paneles lacados blanco brillo listos en fábrica</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/foto-produzione/porte-tamburate-bancale-pronta-consegna-760.webp</image:loc><image:title>Puertas alveolares embaladas, listas para la entrega</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/foto-produzione/sagome-mdf-taglio-cnc-760.webp</image:loc><image:title>Corte por control numérico en nuestra fábrica</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/libreria-alveare-2x4.webp</image:loc><image:title>Librería de cubos Alveare 2×4</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/libreria-alveare-4x4.webp</image:loc><image:title>Librería de cubos Alveare 4×4</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/libreria-alveare-2x2.webp</image:loc><image:title>Librería de cubos Alveare 2×2</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/libreria-alveare-5x5.webp</image:loc><image:title>Librería de cubos Alveare 5×5</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/credenza-2-ante.webp</image:loc><image:title>Aparador Borgo 2 puertas</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/es/tienda/muebles/libreria-de-cubos-alveare-4x4/</loc>
@@ -4516,6 +4782,15 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://pandooragroup.it/tr/magaza/mobilyalar/alveare-kitaplik-4x4/"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://pandooragroup.it/zh/shangdian/jiaju/alveare-cube-bookcase-4x4/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/en/shop/furniture/alveare-cube-bookcase-4x4/"/>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/libreria-alveare-4x4.webp</image:loc><image:title>Librería de cubos Alveare 4×4 – Librerías de cubos</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/foto-produzione/pannelli-tamburati-laccati-bianco-lucido-760.webp</image:loc><image:title>Paneles lacados blanco brillo listos en fábrica</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/foto-produzione/porte-tamburate-bancale-pronta-consegna-760.webp</image:loc><image:title>Puertas alveolares embaladas, listas para la entrega</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/foto-produzione/sagome-mdf-taglio-cnc-760.webp</image:loc><image:title>Corte por control numérico en nuestra fábrica</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/libreria-alveare-2x4.webp</image:loc><image:title>Librería de cubos Alveare 2×4</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/libreria-alveare-1x4.webp</image:loc><image:title>Librería de cubos Alveare 1×4</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/libreria-alveare-2x2.webp</image:loc><image:title>Librería de cubos Alveare 2×2</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/libreria-alveare-5x5.webp</image:loc><image:title>Librería de cubos Alveare 5×5</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/credenza-2-ante.webp</image:loc><image:title>Aparador Borgo 2 puertas</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/es/tienda/muebles/libreria-de-cubos-alveare-2x2/</loc>
@@ -4551,6 +4826,15 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://pandooragroup.it/tr/magaza/mobilyalar/alveare-kitaplik-2x2/"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://pandooragroup.it/zh/shangdian/jiaju/alveare-cube-bookcase-2x2/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/en/shop/furniture/alveare-cube-bookcase-2x2/"/>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/libreria-alveare-2x2.webp</image:loc><image:title>Librería de cubos Alveare 2×2 – Librerías de cubos</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/foto-produzione/pannelli-tamburati-laccati-bianco-lucido-760.webp</image:loc><image:title>Paneles lacados blanco brillo listos en fábrica</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/foto-produzione/porte-tamburate-bancale-pronta-consegna-760.webp</image:loc><image:title>Puertas alveolares embaladas, listas para la entrega</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/foto-produzione/sagome-mdf-taglio-cnc-760.webp</image:loc><image:title>Corte por control numérico en nuestra fábrica</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/libreria-alveare-2x4.webp</image:loc><image:title>Librería de cubos Alveare 2×4</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/libreria-alveare-1x4.webp</image:loc><image:title>Librería de cubos Alveare 1×4</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/libreria-alveare-4x4.webp</image:loc><image:title>Librería de cubos Alveare 4×4</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/libreria-alveare-5x5.webp</image:loc><image:title>Librería de cubos Alveare 5×5</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/credenza-2-ante.webp</image:loc><image:title>Aparador Borgo 2 puertas</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/es/tienda/muebles/libreria-de-cubos-alveare-5x5/</loc>
@@ -4586,6 +4870,15 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://pandooragroup.it/tr/magaza/mobilyalar/alveare-kitaplik-5x5/"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://pandooragroup.it/zh/shangdian/jiaju/alveare-cube-bookcase-5x5/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/en/shop/furniture/alveare-cube-bookcase-5x5/"/>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/libreria-alveare-5x5.webp</image:loc><image:title>Librería de cubos Alveare 5×5 – Librerías de cubos</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/foto-produzione/pannelli-tamburati-laccati-bianco-lucido-760.webp</image:loc><image:title>Paneles lacados blanco brillo listos en fábrica</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/foto-produzione/porte-tamburate-bancale-pronta-consegna-760.webp</image:loc><image:title>Puertas alveolares embaladas, listas para la entrega</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/foto-produzione/sagome-mdf-taglio-cnc-760.webp</image:loc><image:title>Corte por control numérico en nuestra fábrica</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/libreria-alveare-2x4.webp</image:loc><image:title>Librería de cubos Alveare 2×4</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/libreria-alveare-1x4.webp</image:loc><image:title>Librería de cubos Alveare 1×4</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/libreria-alveare-4x4.webp</image:loc><image:title>Librería de cubos Alveare 4×4</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/libreria-alveare-2x2.webp</image:loc><image:title>Librería de cubos Alveare 2×2</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/credenza-2-ante.webp</image:loc><image:title>Aparador Borgo 2 puertas</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/es/tienda/muebles/mueble-bajo-alveare-4x2/</loc>
@@ -4621,6 +4914,15 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://pandooragroup.it/tr/magaza/mobilyalar/alveare-alcak-dolap-4x2/"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://pandooragroup.it/zh/shangdian/jiaju/alveare-low-cabinet-4x2/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/en/shop/furniture/alveare-low-cabinet-4x2/"/>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/libreria-alveare-4x2.webp</image:loc><image:title>Mueble bajo Alveare 4×2 – Librerías de cubos</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/foto-produzione/pannelli-tamburati-laccati-bianco-lucido-760.webp</image:loc><image:title>Paneles lacados blanco brillo listos en fábrica</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/foto-produzione/porte-tamburate-bancale-pronta-consegna-760.webp</image:loc><image:title>Puertas alveolares embaladas, listas para la entrega</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/foto-produzione/sagome-mdf-taglio-cnc-760.webp</image:loc><image:title>Corte por control numérico en nuestra fábrica</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/libreria-alveare-2x4.webp</image:loc><image:title>Librería de cubos Alveare 2×4</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/libreria-alveare-1x4.webp</image:loc><image:title>Librería de cubos Alveare 1×4</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/libreria-alveare-4x4.webp</image:loc><image:title>Librería de cubos Alveare 4×4</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/libreria-alveare-2x2.webp</image:loc><image:title>Librería de cubos Alveare 2×2</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/credenza-2-ante.webp</image:loc><image:title>Aparador Borgo 2 puertas</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/es/tienda/muebles/cubo-abierto-tagliamento/</loc>
