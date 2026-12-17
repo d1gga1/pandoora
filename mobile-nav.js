@@ -272,3 +272,50 @@
     build();
   }
 })();
+
+/* pd-pin-save: pulsante "Salva su Pinterest" sulle foto delle gallerie (nessuno script esterno) */
+(function(){
+  if(window.__pdPinSave) return; window.__pdPinSave = 1;
+  var L = (document.documentElement.lang || 'it').slice(0,2);
+  var T = {it:'Salva', en:'Save', de:'Merken', fr:'Enregistrer', es:'Guardar', nl:'Bewaren', pt:'Guardar', pl:'Zapisz'}[L] || 'Save';
+  var SVG = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="#fff" d="M12 2a10 10 0 0 0-3.64 19.31c-.09-.79-.17-2 .03-2.86l1.2-5.07s-.3-.61-.3-1.5c0-1.41.82-2.46 1.83-2.46.87 0 1.29.65 1.29 1.43 0 .87-.55 2.17-.84 3.38-.24 1.01.51 1.83 1.5 1.83 1.8 0 3.19-1.9 3.19-4.64 0-2.43-1.75-4.13-4.24-4.13-2.89 0-4.58 2.17-4.58 4.4 0 .87.34 1.81.76 2.32.08.1.09.19.07.29l-.28 1.15c-.05.19-.15.23-.34.14-1.27-.59-2.06-2.44-2.06-3.93 0-3.2 2.33-6.14 6.71-6.14 3.52 0 6.26 2.51 6.26 5.86 0 3.5-2.2 6.31-5.26 6.31-1.03 0-2-.53-2.33-1.17l-.63 2.42c-.23.88-.85 1.99-1.27 2.66A10 10 0 1 0 12 2z"/></svg>';
+  function css(){
+    var s = document.createElement('style');
+    s.textContent = '.pd-pin-wrap{position:relative}.pd-pin{position:absolute;top:10px;left:10px;z-index:3;display:inline-flex;align-items:center;gap:6px;padding:7px 12px 7px 9px;border:0;border-radius:20px;background:#e60023;color:#fff;font:600 13px/1 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;cursor:pointer;opacity:0;transition:opacity .2s;box-shadow:0 2px 8px rgba(0,0,0,.18)}'
+      + '.pd-pin-wrap:hover .pd-pin,.pd-pin:focus-visible{opacity:1}@media (hover:none){.pd-pin{opacity:.92;padding:6px 10px 6px 8px;font-size:12px}}';
+    document.head.appendChild(s);
+  }
+  function abs(u){ var a = document.createElement('a'); a.href = u; return a.href; }
+  function jpg(src){
+    var m = src.match(/\/assets\/ambienti\/(.+?)(?:-(?:480|800|960|1024|1254|1536))?\.webp(?:\?.*)?$/);
+    return m ? abs('/assets/pinterest/' + m[1] + '.jpg') : null;
+  }
+  function pagina(){
+    var c = document.querySelector('link[rel="canonical"]');
+    var u = c ? c.href : location.href.split('#')[0];
+    return u + (u.indexOf('?') < 0 ? '?' : '&') + 'utm_source=pinterest&utm_medium=social&utm_campaign=salva';
+  }
+  function init(){
+    var imgs = document.querySelectorAll('.pg-foto-grid figure img');
+    if(!imgs.length) return; css();
+    imgs.forEach(function(img){
+      var fig = img.closest('figure'); if(!fig || fig.querySelector('.pd-pin')) return;
+      fig.classList.add('pd-pin-wrap');
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'pd-pin';
+      b.setAttribute('aria-label', T + ' su Pinterest'.replace(' su', L === 'it' ? ' su' : ' on'));
+      b.innerHTML = SVG + T;
+      var j = jpg(img.currentSrc || img.src), ok = null;
+      function prova(){ if(ok !== null || !j) return; var t = new Image(); t.onload = function(){ ok = true; }; t.onerror = function(){ ok = false; }; t.src = j; }
+      fig.addEventListener('mouseenter', prova); fig.addEventListener('touchstart', prova, {passive:true});
+      b.addEventListener('click', function(e){
+        e.preventDefault(); e.stopPropagation();
+        var media = (j && ok !== false) ? j : abs(img.currentSrc || img.src);
+        var u = 'https://www.pinterest.com/pin/create/button/?url=' + encodeURIComponent(pagina())
+              + '&media=' + encodeURIComponent(media) + '&description=' + encodeURIComponent((img.alt || document.title) + ' – Pandoora');
+        window.open(u, 'pin', 'width=750,height=620,noopener');
+      });
+      fig.appendChild(b);
+    });
+  }
+  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
