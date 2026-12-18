@@ -1,7 +1,7 @@
 {
  "_nota": "Elenco prodotti del negozio. Sarà sostituito dal database Supabase.",
  "pricing": {
-  "_nota": "Regole prezzi. Porte: IVA esclusa, posa e trasporto inclusi in Veneto e FVG (fonte: /porte-interne-prezzi/). Arredi: IVA inclusa, trasporto escluso. Gres: prezzo al m² IVA esclusa, trasporto a parte. Lavabi in gres: IVA esclusa.",
+  "_nota": "Regole prezzi. Porte: IVA esclusa, posa e trasporto inclusi in Veneto, FVG e Lombardia (fonte: /porte-interne-prezzi/). Arredi: IVA inclusa, trasporto escluso. Gres: prezzo al m² IVA esclusa, trasporto a parte. Lavabi in gres: IVA esclusa.",
   "door": {
    "lines": {
     "laminata": 245,
@@ -122,12 +122,13 @@
     {
      "id": "posa",
      "label": "Trasporto e montaggio inclusi",
-     "sub": "rilievo misure, consegna e posa della nostra squadra",
-     "line": "Trasporto e montaggio (Veneto e FVG)",
+     "sub": "rilievo misure, consegna e posa (in Lombardia con i nostri posatori partner)",
+     "line": "Trasporto e montaggio (Veneto, FVG e Lombardia)",
      "add": 150,
      "regions": [
       "ve",
-      "fvg"
+      "fvg",
+      "lom"
      ],
      "badge": "Consigliato",
      "note": "Con trasporto e montaggio la laminata costa 395 € e la laccata 595 € + IVA: la porta arriva montata e pronta."
@@ -167,7 +168,7 @@
      "note": "Ritirate le porte nel nostro stabilimento di Fontanelle (TV)."
     }
    ],
-   "_servizi": "Listino 16/11/2026: prezzo base senza trasporto e montaggio (laminata 245, laccata/pantografata 445, filo muro grezzo 445, filo muro laccato 645). Solo Veneto e FVG: trasporto e montaggio +150 (395 / 595), oppure solo consegna compresa. Altre regioni ed estero: spedizione a preventivo. Ritiro in sede gratuito.",
+   "_servizi": "Listino 16/11/2026: prezzo base senza trasporto e montaggio (laminata 245, laccata/pantografata 445, filo muro grezzo 445, filo muro laccato 645). Veneto, FVG e Lombardia (province di Milano, Monza e Brianza, Lodi, Pavia, Bergamo, Brescia, Como, Lecco, Varese, Cremona, più Piacenza, Novara e Tortona): trasporto e montaggio +150 (395 / 595); solo in Veneto e FVG anche la sola consegna compresa. Altre regioni ed estero: spedizione a preventivo. Ritiro in sede gratuito.",
    "_listino": "Listino 10/11/2026: battente e scorrevole interno muro = prezzo linea; scorrevole esterno muro +180, sistema Magic +200; filo muro grezzo = laminata +200, filo muro laccato = laminata +400 (= laccata +200); a libro +180; vetro +150; allargamento muri >200 mm +30 laminata e filo muro grezza, +50 laccata (anche filo muro laccata). Senza montaggio e trasporto: -150. Variante economica battente laminata bianca 95 € senza montaggio e trasporto. Aggiornamento 16/11/2026: rototraslante +190; porte alte +35% (anta 2200–2500 mm) e +60% (oltre 2500 mm).",
    "altezze": [
     {
@@ -216,6 +217,10 @@
     {
      "id": "fvg",
      "label": "Friuli Venezia Giulia"
+    },
+    {
+     "id": "lom",
+     "label": "Lombardia (zona Milano)"
     },
     {
      "id": "altro",
