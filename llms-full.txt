@@ -3002,7 +3002,7 @@ Circa 3.000 pezzi per ciascuna misura standard, su venti formati diversi: cinque
 In quanto tempo ricevo i pannelli se la misura è standard?
 Due o tre giorni lavorativi dalla conferma d'ordine. Non c'è produzione da attendere: il tempo è quello di preparare il bancale, imballarlo con film e reggiatura e spedirlo. Se la richiesta è urgente e siete in zona, il ritiro diretto a Fontanelle accorcia ulteriormente.
 E se la misura che mi serve non è fra le venti standard?
-La produciamo in sette giorni lavorativi dalla conferma d'ordine, senza alcuna maggiorazione di prezzo rispetto al formato standard e anche per un solo pezzo. Il limite produttivo è la larghezza, che arriva a 1.200 mm; sulla lunghezza siamo molto più liberi e arriviamo oltre i sei metri.
+La produciamo in sette giorni lavorativi dalla conferma d'ordine, senza alcuna maggiorazione di prezzo rispetto al formato standard e anche per un solo pezzo. Il limite produttivo è la larghezza, che arriva a 1.350 mm (1.000 mm per i laminati); sulla lunghezza siamo molto più liberi e arriviamo oltre i sei metri.
 Consegnate direttamente al padiglione fieristico?
 Sì. Consegniamo in fiera durante i giorni di allestimento, alla sede dell'allestitore, oppure il cliente ritira in azienda a Fontanelle. Avendo mezzi propri possiamo concordare la finestra oraria di consegna, cosa che con un corriere generalista non è possibile.
 I pannelli ignifughi sono a stock o si producono su ordine?
@@ -3237,7 +3237,7 @@ Pannelli per stand fieristici
 Le pareti di uno stand in legno si fanno con pannelli tamburati : telaio perimetrale in listellare, anima a nido d'ape e facce in MDF. Sono leggeri da portare in padiglione, restano dritti anche a 5–6 metri di lunghezza, si avvitano sui bordi come il massello e si verniciano, si rivestono o si grafiche senza preparazioni particolari. Per questo li usano allestitori fieristici, agenzie e falegnamerie che montano stand in legno.
 Misure a stock Lunghezze 2500, 3000, 3500, 4000 e 5000 mm · larghezze 1000, 750, 500 e 250 mm · spessore 40 mm (50 su richiesta) · circa 3.000 pezzi per misura
 Finiture a stock Grezzo, laminatino bianco bifacciale, ignifugo certificato, laminatino nero
-Fuori misura Fino a 1200 mm di larghezza e 6 m di lunghezza, anche un solo pezzo, senza maggiorazione
+Fuori misura Fino a 1.350 mm di larghezza (1.000 mm se laminati) e oltre 6 m di lunghezza, anche un solo pezzo, senza maggiorazione
 Tempi Misure standard 2–3 giorni lavorativi · fuori misura 7 giorni · laccato RAL 10–12 giorni
 Reazione al fuoco Classe 1 ed Euroclasse B-s1,d0 (EN 13501-1), con certificato del fornitore e dichiarazione di conformità su ogni fornitura
 Consegna Direttamente in fiera al padiglione, alla sede dell'allestitore, oppure ritiro a Fontanelle (TV)
@@ -3904,8 +3904,8 @@ Guida ai prezzi
 ## Porte interne: prezzi e cosa li determina
 Il prezzo di una porta interna cambia di più volte a seconda di cinque voci. Le spieghiamo tutte, così potete leggere un preventivo — il nostro o quello di chiunque altro — e capire cosa state confrontando.
 ## Listino porte interne 2026
-In sintesi: le porte interne su misura Pan.door.a costano, IVA esclusa, 395 € a porta la laminata, 595 € la laccata RAL, la pantografata e la filo muro grezza, 795 € la filo muro laccata , con rilievo, trasporto e montaggio compresi in Veneto e Friuli Venezia Giulia. Senza montaggio e trasporto (resto d'Italia ed estero) costano 245 € la laminata, 445 € la laccata, la pantografata e la filo muro grezza e 645 € la filo muro laccata, con prezzi più bassi da 10 porte in su; il trasporto è nel preventivo gratuito (entro 24 ore lavorative). La scorrevole interno muro costa come la battente; esterno muro +180 €, sistema Magic +200 €. Esiste anche una variante economica battente laminata bianca da 95 €, senza montaggio e trasporto. Sul fuori misura siamo competitivi perché ogni porta si costruisce sul vano: la larghezza al centimetro non costa nulla in più e l'altezza è allo stesso prezzo fino a 2150 mm di anta; solo le porte alte hanno un supplemento (+35% da 2150 a 2500 mm, +60% oltre). Rototraslante +190 €.
-Listino aggiornato al 10/11/2026. Prezzi a porta, IVA esclusa, per le misure standard e fuori misura: in larghezza il prezzo non cambia con la misura; le porte alte oltre 2150 mm di anta hanno un supplemento.
+In sintesi: le porte interne su misura Pan.door.a costano, IVA esclusa, 395 € a porta la laminata, 595 € la laccata RAL, la pantografata e la filo muro grezza, 795 € la filo muro laccata , con rilievo, trasporto e montaggio compresi in Veneto e Friuli Venezia Giulia. Senza montaggio e trasporto (resto d'Italia ed estero) costano 245 € la laminata, 445 € la laccata, la pantografata e la filo muro grezza e 645 € la filo muro laccata, con prezzi più bassi da 10 porte in su; il trasporto è nel preventivo gratuito (entro 24 ore lavorative). La scorrevole interno muro costa come la battente; esterno muro +180 €, sistema Magic +200 €. Esiste anche una variante economica battente laminata bianca da 95 €, senza montaggio e trasporto. Sul fuori misura siamo competitivi perché ogni porta si costruisce sul vano: la larghezza al centimetro non costa nulla in più e l'altezza è allo stesso prezzo fino a 2200 mm di anta; solo le porte alte hanno un supplemento (+35% da 2200 a 2500 mm, +60% oltre). Rototraslante +190 €.
+Listino aggiornato al 10/11/2026. Prezzi a porta, IVA esclusa, per le misure standard e fuori misura: in larghezza il prezzo non cambia con la misura; le porte alte oltre 2200 mm di anta hanno un supplemento.
 Linea Con montaggio e trasporto Veneto e FVG Senza montaggio e trasporto resto d'Italia ed estero
 Laminata 395 € 245 €
 Laccata liscia, a 2 bugne, a 3 bugne, ovale o stampata 595 € 445 €
@@ -6978,7 +6978,7 @@ Laccata RAL 595 € 445 €
 Pantografata 595 € 445 €
 Filo muro grezza, da tinteggiare 595 € 445 €
 Filo muro laccata RAL 795 € 645 €
-Prezzi a porta IVA esclusa, listino del 10/11/2026. La variante economica da 95 € , senza montaggio e trasporto, è una battente laminata bianca con cerniere anuba, serratura meccanica e coprifili in MDF: la soluzione più conveniente per cantieri, case in affitto e locali di servizio. Le linee laminata, laccata e filo muro hanno di serie telaio in legno, coprifili in multistrato , tre cerniere a scomparsa AGB, serratura magnetica AGB e maniglia standard. Sul fuori misura siamo competitivi perché ogni porta si costruisce sul vano: la larghezza al centimetro non costa nulla in più e l'altezza è allo stesso prezzo fino a 2150 mm di anta; solo le porte alte hanno un supplemento (+35% da 2150 a 2500 mm, +60% oltre). La scorrevole interno muro costa come la battente.
+Prezzi a porta IVA esclusa, listino del 10/11/2026. La variante economica da 95 € , senza montaggio e trasporto, è una battente laminata bianca con cerniere anuba, serratura meccanica e coprifili in MDF: la soluzione più conveniente per cantieri, case in affitto e locali di servizio. Le linee laminata, laccata e filo muro hanno di serie telaio in legno, coprifili in multistrato , tre cerniere a scomparsa AGB, serratura magnetica AGB e maniglia standard. Sul fuori misura siamo competitivi perché ogni porta si costruisce sul vano: la larghezza al centimetro non costa nulla in più e l'altezza è allo stesso prezzo fino a 2200 mm di anta; solo le porte alte hanno un supplemento (+35% da 2200 a 2500 mm, +60% oltre). La scorrevole interno muro costa come la battente.
 Da 10 porte in su i prezzi senza montaggio scendono ancora: il listino completo, con prezzi per quantità e supplementi, è nella pagina prezzi delle porte interne .
 ## Porta economica a scaffale o porta su misura?
 Le porte da grande magazzino costano meno all'acquisto, ma sono in misure standard (vedi le misure standard delle porte interne ): se il vano è diverso vanno adattate, e il montaggio, i coprifili e lo smaltimento delle vecchie porte si pagano a parte. Il confronto va fatto sul totale a porta montata, non sul prezzo dell'anta.
@@ -6994,7 +6994,7 @@ Nel resto d'Italia e all'estero facciamo sola fornitura con trasporto , senza mo
 ## Domande frequenti
 Qual è la porta interna più economica? La variante economica battente laminata bianca, a 95 € IVA esclusa senza montaggio e trasporto, con cerniere anuba, serratura meccanica e coprifili in MDF. Su misura, la più economica è la laminata: 245 € senza montaggio e trasporto, 395 € con montaggio in Veneto e Friuli.
 Il montaggio è compreso nel prezzo? In Veneto e Friuli Venezia Giulia sì: rilievo, trasporto e montaggio sono inclusi. Nel resto d'Italia e all'estero facciamo sola fornitura con trasporto.
-Le porte su misura costano di più di quelle standard? Quasi mai: ogni porta si costruisce sul vano, quindi la larghezza al centimetro non costa nulla in più e l'altezza è allo stesso prezzo fino a 2150 mm di anta; solo le porte alte hanno un supplemento (+35% da 2150 a 2500 mm, +60% oltre).
+Le porte su misura costano di più di quelle standard? Quasi mai: ogni porta si costruisce sul vano, quindi la larghezza al centimetro non costa nulla in più e l'altezza è allo stesso prezzo fino a 2200 mm di anta; solo le porte alte hanno un supplemento (+35% da 2200 a 2500 mm, +60% oltre).
 Ci sono sconti per più porte? Sì, senza montaggio e trasporto: da 10 a 49 porte la laminata costa 195 € e la laccata 375 €, da 100 porte 155 € e 295 €, IVA esclusa.
 Posso comprare le porte online? Sì, nello shop online potete configurare i 26 modelli e vedere subito il prezzo.
 Quanto costa una porta interna con vetro? Il vetro aggiunge 150 € al modello scelto: per esempio una laccata a 2 bugne con vetro costa 745 € IVA esclusa con montaggio in Veneto e Friuli.
@@ -10682,7 +10682,7 @@ Muri fuori squadra, pareti in sasso, vani alti o stretti: non si adatta il muro 
  Problema | Cosa facciamo | Costo in più | 
 Vano più largo o più stretto dello standard | Anta e telaio costruiti al centimetro | Nessuno | 
 Vano basso | Anta prodotta all'altezza reale | Nessuno | 
-Vano alto | Anta a misura | Nessuno fino a 2150 mm di anta; +35% da 2150 a 2500 mm; +60% oltre | 
+Vano alto | Anta a misura | Nessuno fino a 2200 mm di anta; +35% da 2200 a 2500 mm; +60% oltre | 
 Muro più spesso di 200 mm | Allargamento del telaio | +30 € laminata e filo muro grezza, +50 € laccata | 
 Spalle fuori piombo o fuori squadra | Si valuta al rilievo: regolazione del telaio e coprifilo adattato alla parete | Nel preventivo, se serve | 
 Pavimento non in piano | Si rileva la quota finita e si decide la luce sotto l'anta | Nel preventivo, se serve | 
@@ -10722,7 +10722,7 @@ Porte pantografate con il disegno ripreso da quelle esistenti.
 D: Chi fa porte su misura per vani fuori standard vicino a Treviso?
 R: Pan.door.a le produce a Fontanelle, a circa 30 km da Treviso, e le monta con la propria squadra. Rilievo, trasporto e montaggio sono compresi in Veneto e Friuli Venezia Giulia.
 D: Una porta fuori misura costa di più?
-R: In larghezza no. In altezza il prezzo non cambia fino a 2150 mm di anta; da 2150 a 2500 mm c'è un supplemento del 35%, oltre del 60%. Per muri oltre 200 mm si aggiungono 30 € (laminata e filo muro grezza) o 50 € (laccata).
+R: In larghezza no. In altezza il prezzo non cambia fino a 2200 mm di anta; da 2200 a 2500 mm c'è un supplemento del 35%, oltre del 60%. Per muri oltre 200 mm si aggiungono 30 € (laminata e filo muro grezza) o 50 € (laccata).
 D: Bisogna rifare il muro se è fuori squadra?
 R: Spesso no: si lavora su telaio e coprifilo. Se lo scarto è troppo grande ve lo diciamo al rilievo, prima di produrre.
 D: Potete copiare il disegno delle mie porte vecchie?
