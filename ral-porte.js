@@ -42,7 +42,7 @@
     $$('.rp-w').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.w===st.w)});
     stage.style.setProperty('--wall',st.w);
     $('.rp-code').textContent='RAL '+st.r;$('.rp-name').textContent=b.dataset.n;$('.rp-chip').style.background=b.dataset.h;
-    $('.rp-price').textContent=ds.price?ds.price.replace('{p}',mb.dataset.p):'Da '+mb.dataset.p+' € + IVA, montata in Veneto e Friuli';
+    $('.rp-price').textContent=ds.price?ds.price.replace('{p}',mb.dataset.p):'Da '+mb.dataset.p+' € + IVA, montata in Veneto, Friuli e Lombardia';
     $('.rp-wa').href='https://wa.me/393884706887?text='+encodeURIComponent(txt);$('.rp-pv').href=ds.pv?ds.pv+(ds.pm?'?m='+encodeURIComponent(txt):''):'/preventivo/?m='+encodeURIComponent(txt);
     cv.setAttribute('aria-label',mb.textContent+' RAL '+st.r+' '+b.dataset.n);
     paint(st.m,b.dataset.h);
