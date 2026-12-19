@@ -37,11 +37,11 @@
     var n = parseFloat(num.replace(/\./g, '').replace(',', '.'));
     return isFinite(n) ? { n: n, dec: dec, pre: m[1], suf: m[3] } : null;
   }
-  var ultimi = new WeakMap();
+  var ultimi = new WeakMap(), inCorso = new WeakMap(); // inCorso: numero che sta ancora contando (non va riletto a metà strada)
   function conta(el) {
     // l'ultimo nodo di testo con un numero (i KPI possono avere un'icona prima)
     var tn = null; for (var c = el.lastChild; c; c = c.previousSibling) if (c.nodeType === 3 && /\d/.test(c.data)) { tn = c; break; }
-    if (!tn) return;
+    if (!tn || (inCorso.has(tn) && inCorso.get(tn) === tn.data)) return;
     var fine = leggi(tn.data.trim()); if (!fine) return;
     var da = ultimi.has(el) ? ultimi.get(el) : 0;
     ultimi.set(el, fine.n);
@@ -50,7 +50,7 @@
     (function passo(t) {
       var k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 4);
       tn.data = k < 1 ? fine.pre + f.format(da + (fine.n - da) * e) + fine.suf : testoFinale;
-      if (k < 1) requestAnimationFrame(passo);
+      if (k < 1) { inCorso.set(tn, tn.data); requestAnimationFrame(passo); } else inCorso.delete(tn);
     })(t0);
   }
   var SEL = '.kpi b, .mini-kpi b, #live-n, .pp-grid .kpi b';

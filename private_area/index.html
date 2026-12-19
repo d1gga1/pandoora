@@ -10,6 +10,10 @@
 .az-ic{display:inline-block;width:20px;text-align:center}
 .det{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:13px;margin-top:10px}
 .det span{color:var(--muted)}
+.pg-ev{cursor:pointer}.pg-ev .lb{white-space:normal}.pg-ev .lb small{display:block;margin:2px 0 0 24px}
+.pg-ev.paga_ok .lb{color:#5fe0b4;font-weight:700}.pg-ev .lb small{font-weight:400}
+#pag-oggi div:first-child{grid-column:1/-1}#pag-oggi{grid-template-columns:1fr 1fr}.pg-eur div b{font-size:19px!important}
+#o-pag .mini-kpi{grid-template-columns:repeat(auto-fit,minmax(170px,1fr));margin:10px 0 12px}
 .steps small i{font-style:normal;color:var(--s3)}
 </style>
 </head><body>
@@ -68,6 +72,11 @@
           <div class="mini-kpi az" id="azioni-oggi"></div>
           <div id="azioni-live" class="rank scroll" style="max-height:220px;margin-top:10px"></div>
         </div>
+        <div class="card" id="card-pag" hidden>
+          <h3>💳 Pagamenti online</h3>
+          <div class="mini-kpi az" id="pag-oggi"></div>
+          <div id="pag-live" class="rank scroll" style="max-height:240px;margin-top:10px"></div>
+        </div>
         <div class="card list-card">
           <h3>Chi c'è adesso</h3>
           <div id="live-list" class="live-list"></div>
@@ -98,7 +107,7 @@
         <select id="f-dispositivo"><option value="">Tutti i dispositivi</option><option>Desktop</option><option>Mobile</option><option>Tablet</option></select>
         <select id="f-tipo"><option value="">Nuovi e di ritorno</option><option value="nuovi">Solo nuovi</option><option value="ritorno">Solo di ritorno</option></select>
         <select id="f-noti"><option value="">Tutti i visitatori</option><option value="1">★ Solo contatti noti</option><option value="0">Solo anonimi</option></select>
-        <select id="f-azione"><option value="">Qualsiasi azione</option><option value="whatsapp">💬 Ha cliccato WhatsApp</option><option value="telefono">📞 Ha cliccato telefono</option><option value="email">✉️ Ha cliccato email</option><option value="carrello">🛒 Ha messo nel carrello</option><option value="preferito">♥ Ha salvato un preferito</option><option value="checkout">🧾 Ha aperto l'ordine</option><option value="ordine">✅ Ha inviato un ordine</option><option value="preventivo">📐 Ha cercato preventivo/contatti</option><option value="ricerca">🔎 Ha fatto una ricerca</option><option value="copia">📋 Ha copiato numero/email</option><option value="iscrizione">📰 Si è iscritto</option></select>
+        <select id="f-azione"><option value="">Qualsiasi azione</option><option value="whatsapp">💬 Ha cliccato WhatsApp</option><option value="telefono">📞 Ha cliccato telefono</option><option value="email">✉️ Ha cliccato email</option><option value="carrello">🛒 Ha messo nel carrello</option><option value="preferito">♥ Ha salvato un preferito</option><option value="checkout">🧾 Ha aperto l'ordine</option><option value="ordine">✅ Ha inviato un ordine</option><option value="paga_avvio">💳 È andato a pagare</option><option value="paga_ok">💶 Ha pagato</option><option value="paga_indietro">↩️ È tornato indietro senza pagare</option><option value="paga_no">✋ Ha ordinato senza pagare online</option><option value="preventivo">📐 Ha cercato preventivo/contatti</option><option value="ricerca">🔎 Ha fatto una ricerca</option><option value="copia">📋 Ha copiato numero/email</option><option value="iscrizione">📰 Si è iscritto</option></select>
         <a id="csv" class="ghost" href="#">Scarica CSV</a>
       </div>
       <div class="chips" id="chips"></div>
@@ -138,6 +147,7 @@
       <div class="card"><h3>🛋 Prodotti più guardati</h3><div id="t-prodotti" class="rank scroll"></div></div>
       <div class="card"><h3>🔎 Cosa cercano nel sito</h3><div id="t-ricerche" class="rank scroll"></div></div>
       <div class="card"><h3>📱 Modelli di telefono e computer</h3><div id="t-modelli" class="rank scroll"></div></div>
+      <div class="card"><h3>💳 Pagamenti online <span class="muted small">— porte</span></h3><div id="t-pag-eur" class="mini-kpi pg-eur"></div><div id="t-pag" class="rank" style="margin-top:10px"></div><h3 class="mt">Chi non ha pagato, e rimborsi</h3><div id="t-pag-no" class="rank"></div><p class="muted small" style="margin:10px 0 0">Gli euro contano tutti gli ordini del periodo; i passaggi seguono i filtri scelti in alto.</p></div>
       <div class="card"><h3>Azioni dei visitatori</h3><div id="t-azioni" class="rank"></div></div>
       <div class="card"><h3>Da quali pagine scrivono su WhatsApp</h3><div id="t-wa" class="rank scroll"></div></div>
       <div class="card"><h3>Regioni</h3><div id="t-regioni" class="rank scroll"></div></div>
@@ -219,7 +229,7 @@
     return;
   }
   $('pd-login').remove(); $('pd-app').style.display = '';
-  ['js/leaflet.js', 'js/chart.umd.js', 'dashboard.js?v=15', 'dashboard-clienti.js?v=5', 'dashboard-persone.js?v=3', 'dashboard-bing.js?v=6', 'dashboard-google.js?v=4', 'dashboard-ottimizzazione.js?v=3', 'dashboard-motion.js?v=1'].forEach(function (s) {
+  ['js/leaflet.js', 'js/chart.umd.js', 'dashboard.js?v=17', 'dashboard-clienti.js?v=7', 'dashboard-persone.js?v=4', 'dashboard-bing.js?v=6', 'dashboard-google.js?v=4', 'dashboard-ottimizzazione.js?v=3', 'dashboard-motion.js?v=2'].forEach(function (s) {
     var e = d.createElement('script'); e.src = s; e.async = false; d.body.appendChild(e);
   });
 })();

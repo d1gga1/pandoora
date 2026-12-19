@@ -17,7 +17,8 @@
   var AZ = { whatsapp: ['💬', 'WhatsApp'], telefono: ['📞', 'Telefono'], email: ['✉️', 'Email'], carrello: ['🛒', 'Carrello'], checkout: ['🧾', 'Apre l\'ordine'], ordine: ['✅', 'Ordine inviato'],
     registrazione: ['👤', 'Nuovo account'], iscrizione: ['📰', 'Newsletter'], preventivo: ['📐', 'Preventivo / contatti'], download: ['📄', 'Download'], esterno: ['↗', 'Link esterno'],
     ricerca: ['🔎', 'Ricerca'], copia: ['📋', 'Ha copiato'], preferito: ['♥', 'Preferito'], aiuto: ['🛟', 'Aiuto proposto'],
-    consenso: ['🍪', 'Cookie'], clic: ['👆', 'Clic'], scelta: ['🎛', 'Scelta'], sezione: ['👁', 'Ha letto'], modulo: ['📝', 'Modulo'], carrello_tolto: ['➖', 'Tolto dal carrello'], posizione: ['📍', 'Posizione GPS'] };
+    consenso: ['🍪', 'Cookie'], clic: ['👆', 'Clic'], scelta: ['🎛', 'Scelta'], sezione: ['👁', 'Ha letto'], modulo: ['📝', 'Modulo'], carrello_tolto: ['➖', 'Tolto dal carrello'], posizione: ['📍', 'Posizione GPS'],
+    paga_avvio: ['💳', 'Va a pagare'], paga_ok: ['💶', 'Ha pagato'], paga_attesa: ['⏳', 'Pagamento in elaborazione'], paga_indietro: ['↩️', 'Torna indietro senza pagare'], paga_no: ['✋', 'Ordina senza pagare online'], paga_scaduto: ['⌛', 'Pagamento non completato'], paga_fallito: ['❌', 'Pagamento non riuscito'], paga_rimborso: ['💸', 'Rimborso'] };
   var DETT = { clic: 1, scelta: 1, sezione: 1 }; // dettagli fini: nascondibili nella cronologia
   var azIc = function (t) { return (AZ[t] || ['•'])[0]; }, azNm = function (t) { return (AZ[t] || ['', t])[1]; };
   var PAL = [['#4f8cff', '#b07cff'], ['#ff7a45', '#e5483a'], ['#22c493', '#4f8cff'], ['#ffc53d', '#ff7a45'], ['#b07cff', '#ff5ab4'], ['#2dd4ff', '#4f8cff']];
@@ -49,7 +50,7 @@
       + '<div class="seg" id="p-per">' + [['oggi', 'Oggi'], ['7', '7 giorni'], ['30', '30 giorni'], ['90', '90 giorni'], ['365', '12 mesi'], ['tutto', 'Tutto']].map(function (x) { return '<button data-p="' + x[0] + '">' + x[1] + '</button>'; }).join('') + '</div>'
       + '<div class="grow"><input type="search" id="p-q" placeholder="Cerca nome, email, telefono, città, provider o codice Rif. WhatsApp…"></div>'
       + '<select id="p-noti"><option value="">Tutti i visitatori</option><option value="1">★ Solo contatti noti</option><option value="0">Solo anonimi</option></select>'
-      + '<select id="p-az"><option value="">Qualsiasi azione</option>' + ['whatsapp', 'telefono', 'email', 'carrello', 'carrello_tolto', 'preferito', 'checkout', 'modulo', 'scelta', 'aiuto', 'ordine', 'preventivo', 'ricerca', 'copia', 'iscrizione', 'registrazione', 'download'].map(function (k) { return '<option value="' + k + '">' + azIc(k) + ' Ha fatto: ' + azNm(k) + '</option>'; }).join('') + '</select>'
+      + '<select id="p-az"><option value="">Qualsiasi azione</option>' + ['whatsapp', 'telefono', 'email', 'carrello', 'carrello_tolto', 'preferito', 'checkout', 'modulo', 'scelta', 'aiuto', 'ordine', 'paga_avvio', 'paga_ok', 'paga_indietro', 'paga_no', 'paga_scaduto', 'preventivo', 'ricerca', 'copia', 'iscrizione', 'registrazione', 'download'].map(function (k) { return '<option value="' + k + '">' + azIc(k) + ' Ha fatto: ' + azNm(k) + '</option>'; }).join('') + '</select>'
       + '<select id="p-min"><option value="">Qualsiasi n. visite</option><option value="2">Tornati almeno 2 volte</option><option value="3">Almeno 3 visite</option><option value="5">Almeno 5 visite</option><option value="10">Almeno 10 visite</option></select>'
       + '<select id="p-ord"><option value="recenti">Ordina: più recenti</option><option value="visite">Ordina: più visite</option><option value="pagine">Ordina: più pagine viste</option><option value="tempo">Ordina: più tempo sul sito</option><option value="azioni">Ordina: più azioni</option></select>'
       + '<button class="ghost" id="p-csv">Scarica CSV</button>'

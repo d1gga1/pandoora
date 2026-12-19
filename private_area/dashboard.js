@@ -32,9 +32,14 @@
   var AZ = { whatsapp: ['💬', 'WhatsApp'], telefono: ['📞', 'Telefono'], email: ['✉️', 'Email'], carrello: ['🛒', 'Carrello'], checkout: ['🧾', 'Apre l\'ordine'], aiuto: ['🛟', 'Aiuto proposto'],
     ordine: ['✅', 'Ordine inviato'], registrazione: ['👤', 'Nuovo account'], iscrizione: ['📰', 'Newsletter'], preventivo: ['📐', 'Preventivo / contatti'], download: ['📄', 'Download PDF'], esterno: ['↗', 'Link esterno'],
     ricerca: ['🔎', 'Ricerca'], posizione: ['📍', 'Posizione GPS'], copia: ['📋', 'Ha copiato'], preferito: ['♥', 'Preferito'],
-    consenso: ['🍪', 'Cookie'], clic: ['👆', 'Clic'], scelta: ['🎛', 'Scelta nel configuratore'], sezione: ['👁', 'Sezione letta'], modulo: ['📝', 'Modulo'], carrello_tolto: ['➖', 'Tolto dal carrello'] };
+    consenso: ['🍪', 'Cookie'], clic: ['👆', 'Clic'], scelta: ['🎛', 'Scelta nel configuratore'], sezione: ['👁', 'Sezione letta'], modulo: ['📝', 'Modulo'], carrello_tolto: ['➖', 'Tolto dal carrello'],
+    paga_avvio: ['💳', 'Va a pagare'], paga_ok: ['💶', 'Ha pagato'], paga_attesa: ['⏳', 'Pagamento in elaborazione'], paga_indietro: ['↩️', 'Torna indietro senza pagare'], paga_no: ['✋', 'Ordina senza pagare online'], paga_scaduto: ['⌛', 'Pagamento non completato'], paga_fallito: ['❌', 'Pagamento non riuscito'], paga_rimborso: ['💸', 'Rimborso'] };
   var azNome = function (t) { return (AZ[t] || ['•', t])[1]; };
   var azIc = function (t) { return '<span class="az-ic">' + (AZ[t] || ['•'])[0] + '</span>'; };
+  var EURO = new Intl.NumberFormat('it-IT', { style: 'currency', currency: 'EUR' }), euro = function (x) { return EURO.format(+x || 0); };
+  /* movimenti di pagamento: un clic apre l'ordine (dashboard-clienti.js) */
+  var numOrd = function (e) { var m = /^paga_/.test(e.tipo) && /^(PD-\d+-\d+)/.exec(e.dettaglio || ''); return m ? m[1] : ''; };
+  var apriOrd = function (num) { if (window.PDOrdine) window.PDOrdine.apri(num); };
   var quando = function (ts) { return new Date(ts * 1000).toLocaleString('it-IT', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }); };
   function api(q) {
     return fetch(PDADM.url(q), { cache: 'no-store', headers: PDADM.headers() }).then(function (r) {
@@ -170,6 +175,17 @@
       return '<div class="rk nolink"><span class="lb">' + azIc(e.tipo) + ' ' + esc(azNome(e.tipo)) + (e.dettaglio ? ' · ' + esc(e.dettaglio) : '') +
         '<small>' + new Date(e.ts * 1000).toLocaleTimeString('it-IT', { hour: '2-digit', minute: '2-digit' }) + ' · ' + esc(nomePagina(e.percorso, e.titolo)) + (e.citta ? ' · ' + flag(e.cc) + ' ' + esc(e.citta) : '') + '</small></span></div>';
     }).join('') : '<p class="muted small">Nessuna azione nelle ultime 24 ore.</p>';
+
+    // pagamenti online
+    var pg = d.pagamenti, cp = $('#card-pag');
+    if (cp) cp.hidden = !pg || (!pg.attivo && !pg.ultimi.length);
+    if (cp && pg) {
+      $('#pag-oggi').innerHTML = [[euro(pg.oggi.incassato), 'Incassato oggi · ieri ' + euro(pg.ieri.incassato)], [n(pg.oggi.n), 'Pagati oggi · ieri ' + n(pg.ieri.n)], [n(pg.in_corso), 'In attesa · 24 ore']].map(function (k) { return '<div><b>' + k[0] + '</b><span>' + k[1] + '</span></div>'; }).join('');
+      $('#pag-live').innerHTML = pg.ultimi.length ? pg.ultimi.map(function (e) {
+        return '<div class="rk pg-ev ' + esc(e.tipo) + '" data-ord="' + esc(numOrd(e)) + '"><span class="lb">' + azIc(e.tipo) + ' ' + esc(azNome(e.tipo)) + (e.nome ? ' · ★ ' + esc(e.nome) : '') + '<small>' + esc(e.dettaglio) + ' · ' + quando(e.ts) + (e.citta ? ' · ' + flag(e.cc) + ' ' + esc(e.citta) : '') + '</small></span></div>';
+      }).join('') : '<p class="muted small">Nessun movimento negli ultimi 7 giorni.</p>';
+      $$('#pag-live [data-ord]').forEach(function (el) { el.onclick = function () { apriOrd(el.dataset.ord); }; });
+    }
 
     // elenco
     $('#live-list').innerHTML = live.length ? live.map(function (x) {
@@ -440,6 +456,8 @@
     [['whatsapp', 'Clic WhatsApp'], ['telefono', 'Clic telefono'], ['carrello', 'Aggiunte al carrello'], ['ordine', 'Ordini inviati']].forEach(function (x) {
       tiles.push([azIc(x[0]) + x[1], n(azN[x[0]] || 0), delta(azN[x[0]] || 0, azP[x[0]] || 0)]);
     });
+    var pa = d.pagamenti;
+    if (pa) { tiles.push(['💶 Incassato online', euro(pa.incassato), delta(pa.incassato, pa.prec.incassato)]); tiles.push(['💳 Pagamenti riusciti', n(pa.n), delta(pa.n, pa.prec.n)]); }
     $('#kpis').innerHTML = tiles.map(function (t) { return '<div class="kpi"><span>' + t[0] + '</span><b>' + t[1] + '</b>' + t[2] + '</div>'; }).join('');
     var f = function (s) { var x = s.split('-'); return x[2] + '/' + x[1] + '/' + x[0]; };
     $('#chart-title').textContent = 'Andamento · ' + (d.da === d.a ? f(d.da) : f(d.da) + ' – ' + f(d.a)) + ' (confronto con ' + f(d.prec_da) + ' – ' + f(d.prec_a) + ')';
@@ -454,6 +472,13 @@
       .map(function (c) { return '<option value="' + esc(c) + '">' + esc(noti[c]) + '</option>'; }).join('');
     sel.value = att;
 
+    if (pa && $('#t-pag')) {
+      var ps = pa.passi || {}, ck = 0; (d.azioni || []).forEach(function (r) { if (r.k === 'checkout') ck = +r.u; });
+      var av = ps.paga_avvio || 0, ok = ps.paga_ok || 0;
+      $('#t-pag-eur').innerHTML = [[euro(pa.incassato), 'incassato, tolti i rimborsi'], [av ? Math.round(100 * Math.min(ok, av) / av) + '%' : '—', 'di chi va a pagare completa'], [euro(pa.rimborsato), 'rimborsato']].map(function (k) { return '<div><b>' + k[0] + '</b><span>' + k[1] + '</span></div>'; }).join('');
+      classifica($('#t-pag'), [['checkout', 'Visite che aprono l\'ordine', ck], ['paga_avvio', 'Ordini arrivati alla pagina di pagamento', av], ['paga_ok', 'Ordini pagati', ok]].map(function (x) { return { k: x[0], lb: azIc(x[0]) + ' ' + esc(x[1]), n: x[2] }; }), function (r) { setFiltro('azione', r.k); }, { html: 1 });
+      classifica($('#t-pag-no'), ['paga_no', 'paga_indietro', 'paga_scaduto', 'paga_fallito', 'paga_attesa', 'paga_rimborso'].filter(function (k) { return ps[k]; }).map(function (k) { return { k: k, lb: azIc(k) + ' ' + esc(azNome(k)), n: ps[k] }; }), null, { html: 1 });
+    }
     classifica($('#t-azioni'), (d.azioni || []).map(function (r) { return { k: r.k, lb: azIc(r.k) + ' ' + esc(azNome(r.k)), sub: n(r.u) + ' visitatori', n: r.n }; }), null, { html: 1 });
     classifica($('#t-wa'), (d.whatsapp_pagine || []).map(function (r) { return { k: r.k, lb: nomePagina(r.k, r.titolo), sub: r.k, n: r.n }; }), function (r) { setFiltro('pagina', r.k); });
     classifica($('#t-regioni'), (d.regioni || []).map(function (r) { return { k: r.k, lb: (r.k ? flag(r.cc) + ' ' + r.k : 'Sconosciuta'), n: r.n }; }), function (r) { if (r.k) setFiltro('regione', r.k); });
@@ -473,10 +498,11 @@
     var ta = $('#t-azioni-ultime'), au = d.azioni_ultime || [];
     ta.innerHTML = '<thead><tr><th>Quando</th><th>Azione</th><th>Dettaglio</th><th>Pagina</th><th>Luogo</th><th>Dispositivo</th><th>Arrivato da</th></tr></thead><tbody>' +
       (au.length ? au.map(function (e) {
-        return '<tr data-sid="' + esc(e.sid) + '"><td>' + quando(e.ts) + (e.nome ? '<br><span class="who-b">★ ' + esc(e.nome) + '</span>' : '') + '</td><td>' + azIc(e.tipo) + ' ' + esc(azNome(e.tipo)) + '</td><td>' + esc(e.dettaglio) + '</td><td title="' + esc(e.percorso) + '">' + esc(nomePagina(e.percorso, e.titolo)) + '</td>' +
+        return '<tr ' + (numOrd(e) ? 'data-ord="' + esc(numOrd(e)) + '"' : 'data-sid="' + esc(e.sid) + '"') + '><td>' + quando(e.ts) + (e.nome ? '<br><span class="who-b">★ ' + esc(e.nome) + '</span>' : '') + '</td><td>' + azIc(e.tipo) + ' ' + esc(azNome(e.tipo)) + '</td><td>' + esc(e.dettaglio) + '</td><td title="' + esc(e.percorso) + '">' + esc(nomePagina(e.percorso, e.titolo)) + '</td>' +
           '<td>' + (e.citta || e.regione || e.paese ? flag(e.cc) + ' ' + esc(e.citta || (e.regione ? e.regione + ', ' + (e.paese || '') : e.paese)) : '—') + '</td><td>' + esc(e.dispositivo) + '</td><td>' + esc(e.sorgente) + '</td></tr>';
       }).join('') : '<tr><td colspan="7" class="empty">Nessuna azione in questo periodo</td></tr>') + '</tbody>';
     $$('tr[data-sid]', ta).forEach(function (tr) { tr.style.cursor = 'pointer'; tr.addEventListener('click', function () { apriPercorso({ id: tr.dataset.sid, cc: '', citta: '' }); }); });
+    $$('tr[data-ord]', ta).forEach(function (tr) { tr.style.cursor = 'pointer'; tr.addEventListener('click', function () { apriOrd(tr.dataset.ord); }); });
     classifica($('#t-paesi'), d.paesi.map(function (r) { return { k: r.k, lb: flag(r.k) + ' ' + (r.paese || 'Sconosciuto'), n: r.n, u: r.u }; }), function (r) { if (r.k) setFiltro('paese', r.k); });
     classifica($('#t-pagine'), d.pagine.map(function (r) { return { k: r.k, lb: nomePagina(r.k, r.titolo), sub: r.k, n: r.n }; }), function (r) { setFiltro('pagina', r.k); });
     classifica($('#t-ingressi'), d.ingressi.map(function (r) { return { k: r.k, lb: r.k, n: r.n }; }), function (r) { setFiltro('ingresso', r.k); });
