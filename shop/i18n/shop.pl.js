@@ -734,7 +734,7 @@ var PDI=(function(){
         var cf=$('#s-code-f',f);if(cf)cf.onsubmit=function(e){e.preventDefault();var v=$('#s-code-in',f).value.trim().toUpperCase();if(N.code&&v===N.code){if(!nlT())store('pdCodeT',Date.now());store('pdCode',v);if(codeLeft()<=0){var i0=$('#s-code-in',f);i0.value='';i0.placeholder='Kod wygasł';return}openDrawer('cart')}else{var i=$('#s-code-in',f);i.value='';i.placeholder='Nieprawidłowy kod';i.classList.add('err');setTimeout(function(){i.classList.remove('err')},900)}};
         var cr=$('#s-code-rm',f);if(cr)cr.onclick=function(){store('pdCode','');openDrawer('cart')};
         $$('[data-nl-open]',f).forEach(function(x){x.onclick=function(){closeDrawer();nlOpen('carrello')}});
-        var ck=$('#s-checkout',f);if(ck)ck.onclick=function(){window.PDA.checkout()};
+        var ck=$('#s-checkout',f);if(ck)ck.onclick=function(){window.PDA.checkout()};if(ck&&window.PDA.carrello)window.PDA.carrello(f);
       }
     }
     document.body.classList.add('s-cart-open');window.PDM&&window.PDM.stop();

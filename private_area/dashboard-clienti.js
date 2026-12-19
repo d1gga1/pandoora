@@ -158,12 +158,13 @@
         tb.innerHTML = '<thead><tr><th>Ordine</th><th>Data</th><th>Cliente</th><th>Consegna</th><th>Prodotti</th><th class="num">Totale</th><th>Stato</th></tr></thead><tbody>'
           + (d.ordini.length ? d.ordini.map(function (o, i) {
             return '<tr data-i="' + i + '"><td><b>' + esc(o.numero) + '</b></td><td>' + dt(o.creato, true) + '</td><td><b>' + esc(o.nome + ' ' + o.cognome) + '</b>' + (o.azienda ? '<br><small>' + esc(o.azienda) + '</small>' : '') + '<br><small class="muted">' + esc(o.email) + (o.cliente_id ? '' : ' · ospite') + '</small></td>'
-              + '<td>' + esc(o.luogo || '—') + '</td><td class="wrap" title="' + esc(o.prodotti) + '">' + esc(o.prodotti) + '</td><td class="num"><b>' + eur(o.totale) + '</b></td><td>' + badge(o.stato) + '</td></tr>';
+              + '<td>' + esc(o.luogo || '—') + '</td><td class="wrap" title="' + esc(o.prodotti) + '">' + esc(o.prodotti) + '</td><td class="num"><b>' + eur(o.totale) + '</b>' + (o.pag_stato ? '<br><small' + (o.pag_stato === 'pagato' ? ' style="color:#1e8e4e;font-weight:700"' : ' class="muted"') + '>' + PAG[o.pag_stato] + ' ' + eur(o.pag_importo) + '</small>' : '') + '</td><td>' + badge(o.stato) + '</td></tr>';
           }).join('') : '<tr><td colspan="7" class="empty">Nessun ordine' + (FO.stato || FO.q ? ' con questi filtri' : ' per ora: arriveranno qui le richieste inviate dal carrello dello shop') + '.</td></tr>') + '</tbody>';
         $$('tbody tr[data-i]', tb).forEach(function (tr) { tr.onclick = function () { apriOrdine(d.ordini[+tr.dataset.i].id); }; });
       });
     });
   }
+  var PAG = { in_attesa: 'In attesa di pagamento', elaborazione: 'Pagamento in elaborazione', pagato: 'Anticipo pagato', scaduto: 'Non pagato', fallito: 'Pagamento non riuscito', rimborsato: 'Rimborsato', rimborsato_parte: 'Rimborsato in parte' };
   function apriOrdine(id) {
     var b = modal('<p class="muted">Caricamento…</p>');
     api('c_ordine', 'id=' + id).then(function (r) {
@@ -176,6 +177,7 @@
         + '<div><h3>Consegna</h3><p>' + (i ? esc(i.nome || '') + (i.azienda ? '<br>' + esc(i.azienda) : '') + '<br>' + esc(i.via || '') + '<br>' + esc((i.cap || '') + ' ' + (i.citta || '')) + (i.provincia ? ' (' + esc(i.provincia) + ')' : '') + '<br>' + esc(i.paese || '') + (i.telefono ? '<br>Tel. ' + esc(i.telefono) : '') + (i.note ? '<br><i>' + esc(i.note) + '</i>' : '') : '<span class="muted">Non indicata</span>') + '</p></div></div>'
         + '<h3>Prodotti</h3><div class="lines">' + o.righe.map(function (l) { return '<div class="line">' + img(l.img && l.img.indexOf('data:') !== 0 ? l.img : l.remote || l.img) + '<div><b>' + l.qty + ' × ' + esc(l.name) + '</b><small>' + esc(l.sum) + (l.perc ? ' · −' + l.perc + '% ' + esc(l.why) : '') + (l.iva === 'escl' ? ' · IVA esclusa' : '') + ' · ' + eur(l.unit) + ' cad.</small></div><b>' + eur(l.gross - l.amount) + '</b></div>'; }).join('') + '</div>'
         + '<div class="tots"><span>Subtotale ' + eur(o.subtotale) + '</span>' + (+o.sconto ? '<span>Sconti −' + eur(o.sconto) + (o.codice ? ' (' + esc(o.codice) + ')' : '') + '</span>' : '') + '<b>Totale indicativo ' + eur(o.totale) + '</b></div>'
+        + (o.pag_stato ? '<h3>Pagamento online (solo porte)</h3><p><b' + (o.pag_stato === 'pagato' ? ' style="color:#1e8e4e"' : '') + '>' + PAG[o.pag_stato] + ': ' + eur(o.pag_importo) + '</b>' + (o.pag_data ? ' il ' + dt(o.pag_data, true) : '') + '<br>Totale porte con IVA 22%: ' + eur(o.pag_totale) + ' · saldo a merce pronta: ' + eur(o.pag_totale - o.pag_importo) + '<br>Spedizione da calcolare a parte.' + (o.pag_intent ? ' <a target="_blank" rel="noopener" href="https://dashboard.stripe.com/payments/' + encodeURIComponent(o.pag_intent) + '">Apri su Stripe</a>' : '') + '</p>' : '')
         + (o.note ? '<h3>Note del cliente</h3><p class="quote">' + esc(o.note) + '</p>' : '')
         + '<h3>Storico</h3><ul class="hist">' + r.storia.map(function (s) { return '<li><span class="muted">' + dt(s.ts, true) + '</span> ' + badge(s.stato) + (s.chi === 'interno' ? ' <span class="muted">(nota interna)</span>' : '') + (s.nota ? '<br>' + esc(s.nota) : '') + '</li>'; }).join('') + '</ul>'
         + '<form class="card m-form" id="o-form"><h3>Aggiorna</h3><label>Stato <select name="stato">' + Object.keys(STATI).map(function (k) { return '<option value="' + k + '"' + (k === o.stato ? ' selected' : '') + '>' + esc(STATI[k]) + '</option>'; }).join('') + '</select></label>'

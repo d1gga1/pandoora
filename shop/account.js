@@ -93,7 +93,7 @@
 
   function avvio() {
     return api('stato').then(function (d) {
-      S.pronto = true;
+      S.pronto = true; S.pag = d.pag || null;
       if (!d.ok) { S.offline = true; aggiornaHeader(); return; }
       if (d.utente) {
         if (ls('pdAccDirty')) { // modifiche fatte su questo dispositivo e non ancora salvate: hanno la precedenza
@@ -180,6 +180,7 @@
   function attendi(f, si, testo) {
     var b = $('button[type=submit]', f); if (!b) return;
     if (si) { b.dataset.t = b.textContent; b.textContent = testo || 'Un attimo…'; b.disabled = true; } else { b.textContent = b.dataset.t || b.textContent; b.disabled = false; }
+    var n = $('[data-nopaga]', f); if (n) n.disabled = !!si;
   }
   function controllaPrima(f) { // controllo veloce prima di inviare
     var bad = null;
@@ -276,6 +277,7 @@
       + '.pa-help{position:fixed;right:18px;bottom:18px;z-index:2147483000;width:min(360px,calc(100vw - 36px));background:#fff;color:var(--ink,#0d1524);border-radius:18px;box-shadow:0 18px 50px rgba(13,21,36,.22);padding:18px 18px 16px;font:500 14px/1.45 var(--body,system-ui);transform:translateY(20px);opacity:0;transition:transform .35s,opacity .35s}'
       + '.pa-help.show{transform:none;opacity:1}.pa-help h4{margin:0 26px 6px 0;font:800 17px var(--body,system-ui)}.pa-help p{margin:0 0 12px;color:var(--ink2,#3a4252)}.pa-help .s-btns{display:flex;gap:8px;flex-wrap:wrap}.pa-help .s-btn{flex:1 1 0;min-width:0;padding-left:12px;padding-right:12px;text-align:center;justify-content:center;white-space:nowrap}'
       + '.pa-help .pa-hx{position:absolute;top:10px;right:10px;border:0;background:none;width:30px;height:30px;cursor:pointer;color:inherit;opacity:.6}.pa-help .pa-hx svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2}'
+      + '.pa-pag{display:grid;gap:6px;margin-top:-8px}.pa-pr{display:flex;justify-content:space-between;gap:12px}.pa-pr span{color:var(--ink2)}.pa-pr.ora{border-top:1px solid var(--line);padding-top:10px;font-size:17px}.pa-pr.ora span{color:inherit;font-weight:800}.pa-pag small{font-size:13px;color:var(--ink2)}.pa-cond{margin:0;font:500 13px/1.5 var(--body);color:var(--ink2)}.pa-cond a{color:var(--ink);font-weight:700}'
       + '@media(max-width:600px){.pa-help{right:12px;left:12px;bottom:12px;width:auto}}';
     document.head.appendChild(st);
   }
@@ -298,11 +300,76 @@
     window.pdEvento && window.pdEvento('aiuto', 'proposto dopo aver chiuso l\'ordine · ' + Math.round(o.tot || 0) + ' €');
   }
 
+  /* ---------------- pagamento online dell'anticipo, solo porte (Stripe, 19/12/2026) ----------------
+     Si attiva da solo quando la funzione "pd" ha le chiavi Stripe (S.pag). La cifra la ricalcola il server:
+     qui si mostra e basta; se i due conti non coincidono il server non apre il pagamento. */
+  var PGT = {"it": {"intro": "Ordinando <b>pagate adesso solo l'anticipo del {p}% sulle porte</b>, IVA compresa. Poi vi contattiamo per il rilievo delle misure e il costo della spedizione; il saldo si paga quando la merce è pronta.", "rp": "Porte, IVA esclusa", "iva": "IVA {i}%", "tot": "Totale porte, IVA inclusa", "ora": "Da pagare adesso ({p}%)", "sped": "Spedizione calcolata a parte.", "altri": "Gli altri prodotti non si pagano online: li confermiamo insieme a voi.", "paga": "Ordina e paga {x}", "no": "Invia la richiesta senza pagare ora", "cond": "Ordinando accettate le <a href=\"/condizioni-di-vendita/\" target=\"_blank\">condizioni di vendita</a>. Le porte sono fatte su misura: il diritto di recesso è escluso.", "cart": "Ordina e paga l'anticipo<small>{x} · {p}% delle porte, IVA inclusa</small>", "nota": "Porte: online si paga solo l'anticipo del {p}%, IVA {i}% compresa; il saldo quando la merce è pronta. La spedizione la calcoliamo a parte.", "sc": "Gli sconti non sono cumulabili: su ogni prodotto vale il più alto.", "vado": "Vi portiamo al pagamento…", "att": "Controlliamo il pagamento…", "ok": "Anticipo ricevuto, grazie", "okP": "Abbiamo ricevuto <b>{x}</b> per l'ordine. Vi abbiamo mandato la conferma via email.", "ok1": "Entro 24 ore lavorative", "ok1s": "vi contatta un nostro gestore per il rilievo delle misure, i tempi e la spedizione", "ok2": "Saldo porte di {y}", "ok2s": "quando la merce è pronta", "el": "Pagamento in elaborazione", "elP": "La banca lo sta ancora confermando. Vi scriviamo appena arriva: non serve pagare di nuovo.", "ko": "L'anticipo non è stato pagato", "koP": "Il vostro ordine è salvato. Potete riprovare adesso oppure scriverci per pagare in un altro modo.", "rip": "Paga {x}", "rim": "Pagamento rimborsato", "rimP": "L'anticipo di questo ordine è stato rimborsato. Per qualsiasi domanda scriveteci.", "err": "Non riusciamo a verificare il pagamento", "errP": "Scriveteci su WhatsApp con il numero d'ordine: controlliamo subito noi.", "npaese": "Per questa destinazione l'IVA può essere diversa: non avete pagato nulla, vi indichiamo noi come fare.", "nerr": "Il pagamento online non si è aperto e non avete pagato nulla. L'ordine è arrivato lo stesso: vi contattiamo noi."}, "en": {"intro": "By ordering you <b>pay now only the {p}% deposit on the doors</b>, VAT included. We then contact you about measurements and the shipping cost; the balance is due when the goods are ready.", "rp": "Doors, excl. VAT", "iva": "VAT {i}%", "tot": "Doors total, incl. VAT", "ora": "To pay now ({p}%)", "sped": "Shipping is quoted separately.", "altri": "The other products are not paid online: we confirm them with you.", "paga": "Order and pay {x}", "no": "Send the request without paying now", "cond": "By ordering you accept the <a href=\"/condizioni-di-vendita/\" target=\"_blank\">terms of sale</a>. Doors are made to measure: the right of withdrawal does not apply.", "cart": "Order and pay the deposit<small>{x} · {p}% of the doors, VAT included</small>", "nota": "Doors: you pay online only the {p}% deposit, {i}% VAT included; the balance when the goods are ready. Shipping is quoted separately.", "sc": "Discounts cannot be combined: the highest one applies to each product.", "vado": "Taking you to payment…", "att": "Checking the payment…", "ok": "Deposit received, thank you", "okP": "We have received <b>{x}</b> for your order. We have emailed you the confirmation.", "ok1": "Within 24 working hours", "ok1s": "one of our managers contacts you about measurements, lead time and shipping", "ok2": "Doors balance of {y}", "ok2s": "when the goods are ready", "el": "Payment being processed", "elP": "The bank is still confirming it. We will email you as soon as it arrives: no need to pay again.", "ko": "The deposit has not been paid", "koP": "Your order is saved. You can try again now, or write to us to pay another way.", "rip": "Pay {x}", "rim": "Payment refunded", "rimP": "The deposit for this order has been refunded. Write to us with any questions.", "err": "We cannot verify the payment", "errP": "Message us on WhatsApp with your order number and we will check it right away.", "npaese": "VAT may differ for this destination: you have not paid anything, we will tell you how to proceed.", "nerr": "The online payment did not open and you have not paid anything. We have received your order and will contact you."}, "de": {"intro": "Mit der Bestellung <b>zahlen Sie jetzt nur die Anzahlung von {p} % auf die Türen</b>, inkl. MwSt. Danach melden wir uns zu Aufmaß und Versandkosten; der Rest ist fällig, wenn die Ware fertig ist.", "rp": "Türen, zzgl. MwSt.", "iva": "MwSt. {i} %", "tot": "Türen gesamt, inkl. MwSt.", "ora": "Jetzt zu zahlen ({p} %)", "sped": "Der Versand wird separat berechnet.", "altri": "Die übrigen Produkte werden nicht online bezahlt: Wir bestätigen sie mit Ihnen.", "paga": "Zahlungspflichtig bestellen · {x}", "no": "Anfrage senden, ohne jetzt zu zahlen", "cond": "Mit der Bestellung akzeptieren Sie die <a href=\"/condizioni-di-vendita/\" target=\"_blank\">Verkaufsbedingungen</a>. Türen werden nach Maß gefertigt: Das Widerrufsrecht ist ausgeschlossen.", "cart": "Bestellen und anzahlen<small>{x} · {p} % der Türen, inkl. MwSt.</small>", "nota": "Türen: Online zahlen Sie nur die Anzahlung von {p} %, inkl. {i} % MwSt.; den Rest, wenn die Ware fertig ist. Der Versand wird separat berechnet.", "sc": "Rabatte sind nicht kombinierbar: Pro Produkt gilt der höchste.", "vado": "Weiter zur Zahlung…", "att": "Zahlung wird geprüft…", "ok": "Anzahlung erhalten, vielen Dank", "okP": "Wir haben <b>{x}</b> für Ihre Bestellung erhalten. Die Bestätigung kommt per E-Mail.", "ok1": "Innerhalb von 24 Arbeitsstunden", "ok1s": "melden wir uns zu Aufmaß, Lieferzeit und Versand", "ok2": "Restzahlung Türen: {y}", "ok2s": "wenn die Ware fertig ist", "el": "Zahlung in Bearbeitung", "elP": "Die Bank bestätigt sie noch. Wir schreiben Ihnen, sobald sie eingeht: Bitte nicht erneut zahlen.", "ko": "Die Anzahlung wurde nicht bezahlt", "koP": "Ihre Bestellung ist gespeichert. Versuchen Sie es jetzt erneut oder schreiben Sie uns für eine andere Zahlungsart.", "rip": "{x} zahlen", "rim": "Zahlung erstattet", "rimP": "Die Anzahlung für diese Bestellung wurde erstattet. Bei Fragen schreiben Sie uns.", "err": "Wir können die Zahlung nicht prüfen", "errP": "Schreiben Sie uns per WhatsApp mit Ihrer Bestellnummer: Wir prüfen es sofort.", "npaese": "Für dieses Ziel kann die MwSt. abweichen: Sie haben nichts bezahlt, wir sagen Ihnen, wie es weitergeht.", "nerr": "Die Online-Zahlung wurde nicht geöffnet, Sie haben nichts bezahlt. Ihre Bestellung ist eingegangen, wir melden uns."}, "fr": {"intro": "En commandant, <b>vous payez maintenant uniquement l'acompte de {p} % sur les portes</b>, TVA comprise. Nous vous contactons ensuite pour les mesures et le coût de la livraison ; le solde est dû quand la marchandise est prête.", "rp": "Portes, hors TVA", "iva": "TVA {i} %", "tot": "Total portes, TVA comprise", "ora": "À payer maintenant ({p} %)", "sped": "Livraison calculée à part.", "altri": "Les autres produits ne se paient pas en ligne : nous les confirmons avec vous.", "paga": "Commander et payer {x}", "no": "Envoyer la demande sans payer maintenant", "cond": "En commandant, vous acceptez les <a href=\"/condizioni-di-vendita/\" target=\"_blank\">conditions de vente</a>. Les portes sont fabriquées sur mesure : le droit de rétractation est exclu.", "cart": "Commander et payer l'acompte<small>{x} · {p} % des portes, TVA comprise</small>", "nota": "Portes : en ligne, vous payez uniquement l'acompte de {p} %, TVA {i} % comprise ; le solde quand la marchandise est prête. Livraison calculée à part.", "sc": "Les remises ne sont pas cumulables : la plus élevée s'applique à chaque produit.", "vado": "Nous vous dirigeons vers le paiement…", "att": "Vérification du paiement…", "ok": "Acompte reçu, merci", "okP": "Nous avons reçu <b>{x}</b> pour votre commande. La confirmation vous a été envoyée par e-mail.", "ok1": "Sous 24 heures ouvrées", "ok1s": "nous vous contactons pour les mesures, les délais et la livraison", "ok2": "Solde portes de {y}", "ok2s": "quand la marchandise est prête", "el": "Paiement en cours de traitement", "elP": "La banque le confirme encore. Nous vous écrivons dès réception : inutile de payer à nouveau.", "ko": "L'acompte n'a pas été payé", "koP": "Votre commande est enregistrée. Vous pouvez réessayer maintenant ou nous écrire pour payer autrement.", "rip": "Payer {x}", "rim": "Paiement remboursé", "rimP": "L'acompte de cette commande a été remboursé. Écrivez-nous pour toute question.", "err": "Impossible de vérifier le paiement", "errP": "Écrivez-nous sur WhatsApp avec votre numéro de commande : nous vérifions tout de suite.", "npaese": "La TVA peut être différente pour cette destination : vous n'avez rien payé, nous vous indiquerons comment faire.", "nerr": "Le paiement en ligne ne s'est pas ouvert et vous n'avez rien payé. Votre commande est bien arrivée : nous vous contactons."}, "es": {"intro": "Al pedir <b>paga ahora solo el anticipo del {p} % de las puertas</b>, IVA incluido. Después le contactamos para las medidas y el coste del envío; el saldo se paga cuando la mercancía está lista.", "rp": "Puertas, sin IVA", "iva": "IVA {i} %", "tot": "Total puertas, IVA incluido", "ora": "A pagar ahora ({p} %)", "sped": "El envío se calcula aparte.", "altri": "Los demás productos no se pagan en línea: los confirmamos con usted.", "paga": "Pedir y pagar {x}", "no": "Enviar la solicitud sin pagar ahora", "cond": "Al pedir acepta las <a href=\"/condizioni-di-vendita/\" target=\"_blank\">condiciones de venta</a>. Las puertas se fabrican a medida: no se aplica el derecho de desistimiento.", "cart": "Pedir y pagar el anticipo<small>{x} · {p} % de las puertas, IVA incluido</small>", "nota": "Puertas: en línea se paga solo el anticipo del {p} %, IVA {i} % incluido; el saldo cuando la mercancía está lista. El envío se calcula aparte.", "sc": "Los descuentos no son acumulables: en cada producto se aplica el más alto.", "vado": "Le llevamos al pago…", "att": "Comprobando el pago…", "ok": "Anticipo recibido, gracias", "okP": "Hemos recibido <b>{x}</b> para su pedido. Le hemos enviado la confirmación por correo.", "ok1": "En 24 horas laborables", "ok1s": "le contactamos para las medidas, los plazos y el envío", "ok2": "Saldo puertas de {y}", "ok2s": "cuando la mercancía está lista", "el": "Pago en proceso", "elP": "El banco aún lo está confirmando. Le escribimos en cuanto llegue: no hace falta pagar de nuevo.", "ko": "El anticipo no se ha pagado", "koP": "Su pedido está guardado. Puede intentarlo de nuevo ahora o escribirnos para pagar de otra forma.", "rip": "Pagar {x}", "rim": "Pago reembolsado", "rimP": "El anticipo de este pedido ha sido reembolsado. Si tiene preguntas, escríbanos.", "err": "No podemos verificar el pago", "errP": "Escríbanos por WhatsApp con su número de pedido: lo comprobamos enseguida.", "npaese": "Para este destino el IVA puede ser diferente: no ha pagado nada, le indicaremos cómo hacerlo.", "nerr": "El pago en línea no se ha abierto y no ha pagado nada. Su pedido ha llegado: le contactamos nosotros."}}, PG = PGT[LG] || PGT.en;
+  var EURC = new Intl.NumberFormat(({ it: 'it-IT', de: 'de-DE', fr: 'fr-FR', es: 'es-ES' })[LG] || 'en-IE', { style: 'currency', currency: 'EUR' });
+  function pgt(k, c) { var g = S.pag || {}; return PG[k].replace('{p}', g.anticipo || 50).replace('{i}', g.iva || 22).replace('{x}', c ? EURC.format(c.ant / 100) : '').replace('{y}', c ? EURC.format((c.tot - c.ant) / 100) : ''); }
+  function pagDi(o) { // importi in centesimi, oppure null se non c'è niente da pagare online
+    if (!S.pag || !o) return null;
+    var porte = o.righe.filter(function (l) { return l.type === 'door'; });
+    if (!porte.length) return null;
+    var net = porte.reduce(function (a, l) { return a + l.gross - l.amount; }, 0), tot = Math.round(net * (100 + S.pag.iva));
+    return { net: net * 100, tot: tot, ant: Math.round(tot * S.pag.anticipo / 100), altri: porte.length < o.righe.length };
+  }
+  function pagRiepilogo(o) {
+    var c = pagDi(o); if (!c) return '';
+    var r = function (t, v, x) { return '<div class="pa-pr' + (x || '') + '"><span>' + t + '</span><b>' + EURC.format(v / 100) + '</b></div>'; };
+    return '<div class="pa-sum pa-pag">' + r(pgt('rp'), c.net) + r(pgt('iva'), c.tot - c.net) + r(pgt('tot'), c.tot) + r(pgt('ora'), c.ant, ' ora') + '<small>' + pgt('sped') + (c.altri ? ' ' + pgt('altri') : '') + '</small></div>';
+  }
+  function bottoniInvio(o) {
+    var c = pagDi(o); if (!c) return '<button type="submit" class="s-btn s-btn-p">' + T.invia + '</button>';
+    return '<p class="pa-cond">' + pgt('cond') + '</p><button type="submit" class="s-btn s-btn-p">' + pgt('paga', c) + '</button><button type="button" class="s-btn s-btn-o" data-nopaga>' + pgt('no') + '</button>';
+  }
+  function legaNoPaga(f) { var b = $('[data-nopaga]', f); if (b) b.onclick = function () { f.dataset.nopaga = '1'; f.onsubmit({ preventDefault: function () {} }); delete f.dataset.nopaga; }; }
+  /* chiamata da shop.js ogni volta che si apre il carrello */
+  function carrelloPaga(f) {
+    quandoPronto(function () {
+      var b = $('#s-checkout', f), o = window.PDShop && window.PDShop.ordine(), c = pagDi(o); if (!b || !c) return;
+      b.innerHTML = pgt('cart', c);
+      var n = $('p.s-note', f); if (n) n.textContent = pgt('nota') + (c.altri ? ' ' + pgt('altri') : '') + ' ' + pgt('sc');
+    });
+  }
+  /* ritorno da Stripe, o link "Paga l'anticipo" ricevuto via email */
+  function ritornoPagamento() {
+    var q = new URLSearchParams(location.search), come = q.get('pagamento'), d = { numero: q.get('o') || '', k: q.get('k') || '' };
+    if (!come || !d.numero || !d.k) return;
+    ['pagamento', 'o', 'k'].forEach(function (x) { q.delete(x); });
+    history.replaceState(null, '', location.pathname + (String(q) ? '?' + q : '') + location.hash);
+    stileExtra();
+    var box = apriFinestra('<p class="pa-sub" role="status">' + PG.att + '</p>'), giro = 0;
+    var wa = '<a class="s-btn s-btn-o" target="_blank" rel="noopener" href="https://wa.me/' + WA_NUM + '?text=' + encodeURIComponent(d.numero) + '">WhatsApp</a>', chiudi = '<button type="button" class="s-btn s-btn-o" data-chiudi>' + T.cont + '</button>';
+    function mostra(tit, testo, bot, ok) {
+      box.innerHTML = '<div class="pa-done">' + (ok ? '<div class="ic">' + IC.check + '</div>' : '') + '<h2>' + tit + '</h2><div class="num">' + T.ordN + ' ' + esc(d.numero) + '</div><p class="pa-sub">' + testo + '</p><p class="pa-msg" role="alert"></p><div class="s-btns">' + bot + '</div></div>';
+      var x = $('[data-chiudi]', box); if (x) x.onclick = function () { chiudiFinestra(); };
+    }
+    function svuota() { // solo se il carrello è ancora quello dell'ordine pagato
+      var p = ls('pdPag'); if (!p || p.n !== d.numero) return;
+      if (p.c === JSON.stringify(carrelloLocale()) && window.PDShop) window.PDShop.svuotaCarrello();
+      try { localStorage.removeItem('pdPag'); localStorage.removeItem('pdCoContatto'); } catch (e) {}
+    }
+    function leggi() {
+      api('pagamento', d).then(function (r) {
+        if (!r.ok) return mostra(PG.err, PG.errP, wa + chiudi);
+        var c = { ant: Math.round(r.importo * 100), tot: Math.round(r.totale * 100) };
+        if (r.pag_stato === 'pagato') { svuota(); return mostra(PG.ok, pgt('okP', c) + '</p><p class="pa-sub"><b>' + PG.ok1 + '</b> ' + PG.ok1s + '.<br><b>' + pgt('ok2', c) + '</b> ' + PG.ok2s + '.', (S.utente ? '<a class="s-btn s-btn-p" href="' + ACC + '#ordini">' + T.segui + '</a>' : '') + chiudi, 1); }
+        if (r.pag_stato === 'elaborazione') { svuota(); return mostra(PG.el, PG.elP, wa + chiudi); }
+        if (/^rimborsato/.test(r.pag_stato)) return mostra(PG.rim, PG.rimP, wa + chiudi);
+        if (come === 'ok' && giro++ < 2) return setTimeout(leggi, 2500);
+        mostra(PG.ko, PG.koP, '<button type="button" class="s-btn s-btn-p" data-paga>' + pgt('rip', c) + '</button>' + wa);
+        var b = $('[data-paga]', box);
+        b.onclick = function () { b.disabled = true; api('paga_ora', d).then(function (x) { if (x.ok && x.url) { location.href = x.url; return; } b.disabled = false; if (x.ok) return leggi(); $('.pa-msg', box).textContent = x.errore; }); };
+      });
+    }
+    quandoPronto(leggi);
+  }
+
   /* ---------------- richiesta d'ordine dal carrello ---------------- */
   function riepilogoHTML(o) {
     return '<div class="pa-sum"><ul>' + o.righe.map(function (l) { return '<li><span>' + l.qty + ' × ' + esc(l.name) + '</span><b>' + eur(l.gross) + '</b></li>'; }).join('') + '</ul>'
       + (o.disc ? '<div class="pa-row" style="color:var(--ok);font-weight:700;margin-bottom:6px"><span>' + T.sconti + '</span><span>−' + eur(o.disc) + '</span></div>' : '')
-      + '<div class="t"><span>' + TC.tot + '</span><span>' + eur(o.tot) + '</span></div></div>';
+      + '<div class="t"><span>' + TC.tot + '</span><span>' + eur(o.tot) + '</span></div></div>' + pagRiepilogo(o);
   }
   function indirizzoBreve(i) { return esc([i.via, [i.cap, i.citta].filter(Boolean).join(' ') + (i.provincia ? ' (' + i.provincia + ')' : '')].filter(Boolean).join(', ')); }
   function campiIndirizzo(pref) {
@@ -315,10 +382,12 @@
     if (!o || !o.righe.length) return;
     window.pdEvento && window.pdEvento('checkout', o.righe.length + ' prodotti · ' + Math.round(o.tot || 0) + ' €');
     window.PDShop.chiudiCarrello && window.PDShop.chiudiCarrello();
-    var box = apriFinestra('<h2>' + T.coT + '</h2><p class="pa-sub" style="margin:0">' + T.coI + '</p>' + riepilogoHTML(o) + '<div data-co></div>');
+    stileExtra();
+    var testa = function () { return '<h2>' + T.coT + '</h2><p class="pa-sub" style="margin:0">' + (pagDi(o) ? pgt('intro') : T.coI) + '</p>' + riepilogoHTML(o); };
+    var box = apriFinestra('<div data-testa>' + testa() + '</div><div data-co></div>');
     var c = $('[data-co]', box);
     CO = o; if (M) M.dataset.co = '1';
-    quandoPronto(function () { if (S.utente) { checkoutCliente(c, o); api('bozza', datiBozza(o)); } else checkoutOspite(c, o); });
+    quandoPronto(function () { if (pagDi(o)) $('[data-testa]', box).innerHTML = testa(); if (S.utente) { checkoutCliente(c, o); api('bozza', datiBozza(o)); } else checkoutOspite(c, o); });
   }
   function checkoutCliente(c, o) {
     var u = S.utente, ind = S.indirizzi;
@@ -329,8 +398,8 @@
       + '<label><input type="radio" name="dove" value="ritiro"><span><b>' + T.ritiro + '</b><br>Fontanelle (TV)</span></label></div>'
       + '<div data-nuovo' + (ind.length ? ' hidden' : '') + '>' + campiIndirizzo('i_') + '<label class="pa-chk" style="margin-top:12px"><input type="checkbox" name="salva_indirizzo" checked> ' + T.salva + '</label></div>'
       + campo('note', T.note, { type: 'textarea', max: 2000, ph: T.noteP })
-      + '<p class="pa-msg" role="alert"></p><button type="submit" class="s-btn s-btn-p">' + T.invia + '</button></form>';
-    var f = $('form', c); legaModulo(f);
+      + '<p class="pa-msg" role="alert"></p>' + bottoniInvio(o) + '</form>';
+    var f = $('form', c); legaModulo(f); legaNoPaga(f);
     var nuovo = $('[data-nuovo]', f);
     $$('[name=dove]', f).forEach(function (r) { r.onchange = function () { nuovo.hidden = valori(f).dove !== 'nuovo'; }; });
     f.onsubmit = function (e) {
@@ -380,8 +449,8 @@
       + '<label class="pa-chk"><input type="checkbox" name="newsletter"> ' + T.nl + '</label>'
       + '<label class="pa-chk"><input type="checkbox" name="privacy" required checked> ' + T.priv2 + '</label>'
       + '<input name="sito_web" class="pa-trap" tabindex="-1" autocomplete="off" aria-hidden="true">'
-      + '<p class="pa-msg" role="alert"></p><button type="submit" class="s-btn s-btn-p">' + T.invia + '</button></form>';
-    var f = $('form', c); legaModulo(f);
+      + '<p class="pa-msg" role="alert"></p>' + bottoniInvio(o) + '</form>';
+    var f = $('form', c); legaModulo(f); legaNoPaga(f);
     var lb = $('[data-login-box]', c);
     $('[data-login]', c).onclick = function () { lb.hidden = !lb.hidden; f.hidden = !lb.hidden; if (!lb.hidden) moduloAccesso(lb, function () { checkoutCliente(c, o); }); };
     var pw = $('[data-pw-box]', f), ca = $('[name=crea_account]', f);
@@ -395,8 +464,19 @@
     };
   }
   function invioOrdine(f, c, d) {
+    var pg = f.dataset.nopaga ? null : pagDi(CO); // CO = ordine aperto nella finestra
+    if (pg) { d.paga = true; d.atteso = pg.ant; }
     attendi(f, true, T.invio);
     api('ordine', d).then(function (r) {
+      if (r.ok && r.pag_url) { // ordine salvato: si va a pagare. Il carrello si svuota al ritorno, a pagamento riuscito
+        if (r.utente) applica(r, false);
+        var mp = c.closest('.pa-m'); if (mp) mp.dataset.fatto = '1';
+        ls('pdPag', { n: r.numero, c: JSON.stringify(carrelloLocale()) });
+        window.pdEvento && window.pdEvento('ordine', r.numero + ' · ' + Math.round((d.totali && d.totali.tot) || 0) + ' €');
+        $('button[type=submit]', f).textContent = PG.vado;
+        addEventListener('pageshow', function (e) { if (e.persisted) location.reload(); }); // tasto "indietro" da Stripe
+        location.href = r.pag_url; return;
+      }
       attendi(f, false);
       if (r.ok && !r.numero) r = { ok: false, errore: 'L\'ordine non è stato registrato. Riprovate, oppure inviatelo su WhatsApp dal carrello.' };
       if (!r.ok && ['email', 'nome', 'cognome', 'telefono', 'privacy'].indexOf(r.campo) >= 0 && !$('[name="' + r.campo + '"]', f) && CO) { // accesso scaduto: il server non riconosce più il cliente
@@ -415,7 +495,7 @@
       var box = c.closest('.pa-m-c') || c;
       var nm = (d.nome || '').split(' ')[0];
       box.innerHTML = '<div class="pa-done"><div class="ic">' + IC.check + '</div><h2>' + T.ok1 + (nm ? ', ' + esc(nm) : '') + '!</h2><div class="num">' + T.ordN + ' ' + esc(r.numero) + '</div>'
-        + '<p class="pa-sub">' + T.okP + (r.account_creato ? '<br><b>Il vostro account è pronto:</b> confermate l\'email dal messaggio che vi abbiamo inviato.' : '') + (r.account_esistente ? '<br>Con questa email esiste già un account: accedete per ritrovare ordini, carrello e preferiti.' : '') + '</p>'
+        + '<p class="pa-sub">' + T.okP + (r.account_creato ? '<br><b>Il vostro account è pronto:</b> confermate l\'email dal messaggio che vi abbiamo inviato.' : '') + (r.account_esistente ? '<br>Con questa email esiste già un account: accedete per ritrovare ordini, carrello e preferiti.' : '') + (r.pag_no ? '<br><b>' + (r.pag_no === 'paese' ? PG.npaese : PG.nerr) + '</b>' : '') + '</p>'
         + '<ol class="pa-steps"><li><b>' + T.st1 + '</b><span>' + T.st1s + '</span></li>' + T.steps + '</ol>'
         + '<p class="pa-g">' + T.dom + ' <a href="https://wa.me/393884706887" target="_blank" rel="noopener">WhatsApp</a> ' + T.o + ' <a href="tel:+393884706887">+39 388 470 6887</a>.</p>'
         + '<p class="pa-g">' + T.gar + '</p>'
@@ -518,6 +598,7 @@
       + '<div class="pa-ord-b">' + (o.stato !== 'annullato' ? '<div class="pa-steps">' + seq.map(function (s, i) { return '<span class="' + (i <= pos ? 'on' : '') + '">' + esc(stati[s]) + '</span>'; }).join('') + '</div>' : '')
       + o.righe.map(function (l) { return '<div class="pa-line"><img src="' + esc(l.img || l.remote || '/pandoora_logo.webp') + '" alt="" loading="lazy" onerror="this.style.visibility=\'hidden\'"><div><b>' + l.qty + ' × ' + esc(l.name) + '</b><small>' + esc(l.sum) + (l.perc ? ' · −' + l.perc + '% ' + esc(l.why) : '') + (l.iva === 'escl' ? ' · IVA esclusa' : '') + '</small></div><b class="p">' + eur(l.gross - l.amount) + '</b></div>'; }).join('')
       + '<div class="pa-sums"><span>Subtotale ' + eur(o.subtotale) + '</span>' + (+o.sconto ? '<span style="color:var(--ok)">Sconti −' + eur(o.sconto) + (o.codice ? ' (codice ' + esc(o.codice) + ')' : '') + '</span>' : '') + '<b>Totale indicativo ' + eur(o.totale) + '</b></div>'
+      + (o.pag_stato ? '<p style="font-size:14px;margin:14px 0 0"><b>' + ({ pagato: 'Anticipo pagato online', elaborazione: 'Anticipo in elaborazione', rimborsato: 'Anticipo rimborsato', rimborsato_parte: 'Anticipo rimborsato in parte' }[o.pag_stato] || 'Anticipo non ancora pagato') + ':</b> ' + eur(o.pag_importo) + ' su ' + eur(o.pag_totale) + ' (porte, IVA inclusa). Spedizione a parte.</p>' : '')
       + (ind ? '<p style="font-size:14px;margin:14px 0 0"><b>Consegna:</b> ' + esc(ind.nome || '') + ', ' + indirizzoBreve(ind) + '</p>' : '')
       + (o.note ? '<p style="font-size:14px;margin:6px 0 0;color:var(--ink2)"><b>Note:</b> ' + esc(o.note) + '</p>' : '')
       + (o.storia && o.storia.length ? '<ul class="pa-hist">' + o.storia.map(function (s) { return '<li><time>' + dataIt(s.ts, true) + '</time><b>' + esc(stati[s.stato] || s.stato) + '</b>' + (s.nota ? ' — ' + esc(s.nota) : '') + '</li>'; }).join('') + '</ul>' : '')
@@ -623,6 +704,7 @@
   window.PDA = {
     cambiato: cambiato,
     checkout: checkout,
+    carrello: carrelloPaga,
     utente: function () { return S.utente; },
     pronto: quandoPronto
   };
@@ -630,6 +712,7 @@
     aggiornaHeader();
     avvio();
     if (document.body && document.body.dataset.page === 'account') paginaAccount();
+    ritornoPagamento();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
