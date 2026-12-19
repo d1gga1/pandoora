@@ -20,7 +20,7 @@ var PDI=(function(){
   return {lang:'sl',root:'/sl/trgovina/',u:U,prod:prod,cat:cat,geo:geo,t:function(s){return D[s]||V[s]||s}};
 })();
 /* Natale: tema festivo dal 1 dicembre al 7 gennaio (anteprima: ?natale=1, spento: ?natale=0) */
-(function(){try{var q=location.search,n=new Date(),m=n.getMonth(),g=n.getDate();var on=/[?&]natale=1/.test(q)||(!/[?&]natale=0/.test(q)&&(m===11||(m===0&&g<=7)));if(!on)return;var go=function(){var e=document.createElement('script');e.src='/shop/natale.js?v=6';e.async=true;document.head.appendChild(e)};if(document.body)go();else document.addEventListener('DOMContentLoaded',go)}catch(e){}})();
+(function(){try{var q=location.search,n=new Date(),m=n.getMonth(),g=n.getDate();var on=/[?&]natale=1/.test(q)||(!/[?&]natale=0/.test(q)&&(m===11||(m===0&&g<=7)));if(!on)return;var go=function(){var e=document.createElement('script');e.src='/shop/natale.js?v=7';e.async=true;document.head.appendChild(e)};if(document.body)go();else document.addEventListener('DOMContentLoaded',go)}catch(e){}})();
 /* Pandoora Shop — catalogo, configuratore, carrello e motion design.
    Dati: /shop/data/catalog.json (categorie) + /shop/data/products.json (prodotti e regole prezzi).
    Con Supabase cambierà solo loadData(). */
@@ -683,6 +683,16 @@ var PDI=(function(){
     });
     return{sub:sub,disc:disc,tot:sub-disc,rows:rows,next:next};
   }
+  /* preventivo su WhatsApp con la configurazione gia' scritta (19/12/2026) */
+  function waQuote(){
+    var a=$('#s-pm-add');if(!a||!CUR||a.parentNode.querySelector('.s-waq'))return;
+    var w=document.createElement('a'),ic='<svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20" style="fill:currentColor;stroke:none;flex:none"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.5 14.1c-.2.7-1.4 1.3-1.9 1.4-.5 0-1 .2-3.2-.7-2.7-1.1-4.4-3.8-4.6-4-.1-.2-1.1-1.4-1.1-2.7s.7-2 1-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.8 1c-.1.2-.3.3-.1.6.1.3.7 1.1 1.5 1.8 1 .9 1.9 1.2 2.1 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>';
+    w.className='s-btn s-btn-o s-waq';w.target='_blank';w.rel='noopener';w.innerHTML=ic+"Prejmi ponudbo na WhatsApp";
+    function su(){try{var p=CUR.p,q=quote(p,CUR.c),v=$('#s-pm-iva'),n=p.type==='tile'?1:CUR.qty;
+      w.href='https://wa.me/'+WA+'?text='+encodeURIComponent("Dober dan, želim ponudbo za:"+'\n'+n+' × '+p.name+'\n'+cfgSummary(p,CUR.c)+'\n'+"Cena na spletni strani"+': '+eur.format(q.unit*n)+(v&&v.textContent?' ('+v.textContent+')':'')+'\n'+"Kraj dostave"+': \n'+location.origin+location.pathname)}catch(e){w.href='https://wa.me/'+WA}}
+    su();['pointerdown','focus','mouseenter','click'].forEach(function(e){w.addEventListener(e,su)});
+    a.insertAdjacentElement('afterend',w);
+  }
   function orderText(){
     var K=cartCalc(),s='Naročilo iz Pandoora Shop:\n\n';
     cart.forEach(function(l,i){var r=K.rows[i];s+='• '+l.qty+' × '+l.name+' — '+l.sum+' — '+eur.format(r.gross-r.amount)+(r.perc?' (−'+r.perc+'% '+r.why+')':'')+(l.iva==='escl'?' (brez DDV)':'')+'\n'});
@@ -948,6 +958,7 @@ var PDI=(function(){
     };
   }
   function showPM(m,id){
+    waQuote();
     if(m.classList.contains('pdp-cfg'))return;
     window.PDM&&window.PDM.stop();
     m.classList.add('open');document.documentElement.style.overflow='hidden';
@@ -1105,7 +1116,7 @@ var PDI=(function(){
   }
   function initRail(){
     var r=$('#s-rail');if(!r)return;
-    var bd=P.filter(function(p){return p.badge&&p.type==='door'}),bf=P.filter(function(p){return p.badge&&p.type!=='door'}),best=[];for(var i=0;best.length<14&&(i<bd.length||i<bf.length);i++){if(bf[i])best.push(bf[i]);if(bd[i]&&i<4)best.push(bd[i])}
+    var bd=P.filter(function(p){return p.badge&&p.type==='door'}),bf=P.filter(function(p){return p.type==='tile'}).slice(0,4),best=[];for(var i=0;best.length<14&&i<bd.length;i++){best.push(bd[i]);if(i%2===1&&bf[(i-1)/2])best.push(bf[(i-1)/2])}
     r.innerHTML=best.map(function(p){return card(p)}).join('');bindCards(r);
     if(window.PDM){window.PDM.cards($$('.s-card',r));setTimeout(function(){window.PDM.rail(r)},60)}
     var bar=$('.s-rail-bar i');

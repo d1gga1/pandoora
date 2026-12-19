@@ -84,7 +84,7 @@
 
   /* ---------- dictionary (base) ---------- */
   /* ---------- slug tradotti disponibili ---------- */
-  const PAGES = new Set(["azienda", "certificazioni", "componenti-per-mobili", "contatti", "faq", "grazie", "listino-pannelli-tamburati", "pannelli-tamburati", "pavimentazioni", "porte", "preventivo", "progetti", "progetto", "verniciatura"]);
+  const PAGES = new Set(["azienda", "certificazioni", "contatti", "faq", "grazie", "listino-pannelli-tamburati", "pannelli-tamburati", "pavimentazioni", "porte", "preventivo", "progetti", "progetto", "verniciatura"]);
   /* slug tradotti: chiave = slug italiano canonico */
   const SLUG = {
     "porte": {
@@ -104,12 +104,6 @@
       "fr": "laquage-bois",
       "de": "lackierung",
       "es": "lacado-madera"
-    },
-    "componenti-per-mobili": {
-      "en": "furniture-components",
-      "fr": "composants-meubles",
-      "de": "moebelkomponenten",
-      "es": "componentes-para-muebles"
     },
     "listino-pannelli-tamburati": {
       "en": "honeycomb-panel-price-list",

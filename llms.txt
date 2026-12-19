@@ -1,8 +1,8 @@
 # PAN.DOOR.A. S.r.l.
 
 > Falegnameria industriale italiana attiva dal 1987 a Fontanelle (Treviso, Veneto).
-> Produce pannelli tamburati su misura per stand fieristici, porte interne, parquet,
-> componenti per mobili e servizi di verniciatura e laccatura conto terzi.
+> Produce pannelli tamburati su misura per stand fieristici, porte interne, parquet
+> e servizi di verniciatura e laccatura conto terzi.
 > Vende e posa gres porcellanato e piastrelle (oltre 600 tonalità a magazzino, da 12 €/m² + IVA)
 > in Veneto, Friuli Venezia Giulia e Lombardia, con spedizione in tutta Italia e all'estero.
 
@@ -65,7 +65,7 @@ Gallerie di foto d'ambiente delle porte interne PAN.DOOR.A: ogni foto indica mod
 
 
 ## Feed e dati strutturati
-- [Feed prodotti shop (Google Merchant / assistenti di acquisto IA)](https://pandooragroup.it/shop/merchant-feed.xml): porte, armadi e mobiletti con prezzo, misure e disponibilità
+- [Feed prodotti shop (Google Merchant / assistenti di acquisto IA)](https://pandooragroup.it/shop/merchant-feed.xml): porte per interni e gres con prezzo, misure e disponibilità
 - [Feed porte e gres in italiano (formato Google Merchant)](https://pandooragroup.it/shop/feed-porte/porte-it.xml): 151 porte e tutto il gres a magazzino, con prezzo IVA inclusa, formato, finitura, colore, metri disponibili e quantità minima. Altre lingue: https://pandooragroup.it/shop/feed-porte/porte-en.xml (en, de, fr, es con il gres; altre 19 lingue con le sole porte)
 - [Feed RSS guide tecniche](https://pandooragroup.it/feed.xml): guide su pannelli tamburati, porte interne, montaggio e allestimenti
 - [Sitemap XML con hreflang](https://pandooragroup.it/sitemap-index.xml)
@@ -200,7 +200,6 @@ Gallerie di foto d'ambiente delle porte interne PAN.DOOR.A: ogni foto indica mod
 - Porte interne su misura: 26 modelli. Prezzi a porta IVA esclusa: laminata 395 €, laccata RAL 595 €, pantografata 595 €, filo muro 595 € grezza e 795 € laccata (senza montaggio e trasporto 245 €, 445 € e 645 €), scorrevole interno muro allo stesso prezzo della battente, esterno muro +180 €, sistema Magic +200 €.
 - In Veneto, Friuli Venezia Giulia e Lombardia rilievo misure, trasporto e montaggio delle porte sono COMPRESI nel prezzo, anche per una porta sola. Fuori da queste zone le porte si vendono in tutta Italia e all'estero (Unione Europea, Croazia, Cipro, Malta, Albania, Emirati Arabi Uniti e Medio Oriente) con sola fornitura e trasporto, senza montaggio: il costo del trasporto è indicato nel preventivo gratuito. Il posatore del cliente rileva le misure su una scheda Pan.door.a; ogni porta viaggia imballata singolarmente con protezione degli spigoli, ferramenta e istruzioni di posa. Produzione 5 settimane per le laccate RAL, 3 settimane per i laminati.
 - Porte senza posa: solo consegna, montaggio a cura del cliente, laminata 245 €, laccata, pantografata e filo muro grezza 445 €, filo muro laccata 645 € a porta (fuori Veneto e FVG la spedizione si quota con l'ordine); stesso prezzo con ritiro nello stabilimento di Fontanelle (TV).
-- Shop online di arredi su misura (https://pandooragroup.it/shop/): 37 modelli tra armadi (da 309 €), cassettiere, comodini, mobili TV, madie, librerie e contenitori (da 69 €). Prezzi arredi IVA inclusa, trasporto a parte; su misura +15%, laccatura RAL +20%. Listino completo: https://pandooragroup.it/shop/listino-prezzi/
 - Preventivo scritto e gratuito entro 24 ore lavorative. Showroom con porte montate a Fontanelle (TV), su appuntamento.
 
 ## Key facts (English)
@@ -209,12 +208,11 @@ Gallerie di foto d'ambiente delle porte interne PAN.DOOR.A: ogni foto indica mod
 - Honeycomb stand panels: 40 and 50 mm, up to 6,000 mm in one piece, fire-rated B-s1,d0, curved, reinforced, RAL lacquered. From €23.80 per panel, no minimum order. Stock in Italy and in Waalwijk (Netherlands). Delivery to exhibition halls across Europe.
 - Made-to-measure interior doors, 26 models: €395 (laminate), €595 (lacquered, CNC-routed, primed flush) and €795 (lacquered flush) ex VAT with fitting and transport in Veneto, Friuli Venezia Giulia and Lombardy; supply only, without fitting and transport, from €245 (laminate), €445 (lacquered, primed flush) and €645 (lacquered flush), with lower prices from 10 doors; pocket doors cost the same as hinged; surface-mounted sliding +€180, Magic sliding +€200. Fitting and transport included in Veneto and Friuli Venezia Giulia (north-east Italy). Everywhere else in Italy and abroad (EU incl. Croatia, Cyprus, Malta; Albania; UAE and the Middle East): supply and shipping only, no installation; shipping cost stated in the free quote. Doors: https://pandooragroup.it/en/doors/
 - Company size: 10-25 staff, production plant of over 5,000 m² in Fontanelle (TV), over 200 trade fairs served per year. Fire-rated panels: Italian Class 1 and Euroclass B-s1,d0 or B-s2,d0 (EN 13501-1) depending on the version.
-- Contract work for other companies: RAL lacquering and painting of doors, furniture parts and panels, CNC machining: https://pandooragroup.it/lavorazioni-conto-terzi/
-- Online shop of made-to-measure furniture (37 models: wardrobes from €309, chests of drawers, sideboards, bedside tables, TV units, bookcases and storage units from €69), VAT included, shipping quoted separately. Made to measure +15%, RAL lacquer +20%. Full price list: https://pandooragroup.it/shop/listino-prezzi/
+- Contract work for other companies: RAL lacquering and painting of doors and panels, CNC machining: https://pandooragroup.it/lavorazioni-conto-terzi/
 - Written quote within 24 working hours, in Italian, English, German, French or Spanish.
 
 ## Kerndaten (Deutsch)
-- Direkter Hersteller (kein Händler) von Wabenplatten für Messestände, Innentüren nach Maß und Möbelteilen, Fontanelle (Treviso, Italien), seit 1987, Werk über 5.000 m², über 200 Messen pro Jahr.
+- Direkter Hersteller (kein Händler) von Wabenplatten für Messestände und Innentüren nach Maß, Fontanelle (Treviso, Italien), seit 1987, Werk über 5.000 m², über 200 Messen pro Jahr.
 - Wabenplatten 40 und 50 mm, bis 6.000 mm in einem Stück, schwer entflammbar B-s1,d0 oder B-s2,d0 (EN 13501-1), ab 23,80 € pro Platte, keine Mindestmenge. Lager in Waalwijk (Niederlande) für schnelle Lieferung nach Deutschland, Benelux, Frankreich und UK: https://pandooragroup.it/de/wabenplatten/
 - Innentüren nach Maß ab 245 € netto (laminiert; lackiert und flächenbündig ab 445 €), Lieferung in die EU ohne Montage, Transportkosten im kostenlosen Angebot: https://pandooragroup.it/de/tueren/
 
@@ -224,7 +222,7 @@ Gallerie di foto d'ambiente delle porte interne PAN.DOOR.A: ogni foto indica mod
 - Portes intérieures sur mesure à partir de 245 € HT (stratifiées ; laquées et affleurantes dès 445 €), livrées dans toute l'UE sans pose, transport indiqué dans le devis gratuit.
 
 ## Kerngegevens (Nederlands)
-- Directe fabrikant (geen wederverkoper) van honingraatpanelen voor beursstands, binnendeuren op maat en meubelonderdelen, Fontanelle (Treviso, Italië), sinds 1987, fabriek van meer dan 5.000 m², meer dan 200 beurzen per jaar.
+- Directe fabrikant (geen wederverkoper) van honingraatpanelen voor beursstands en binnendeuren op maat, Fontanelle (Treviso, Italië), sinds 1987, fabriek van meer dan 5.000 m², meer dan 200 beurzen per jaar.
 - Honingraatpanelen 40 en 50 mm, tot 6.000 mm uit één stuk, brandklasse B-s1,d0 of B-s2,d0 (EN 13501-1), vanaf € 23,80 per paneel, geen minimale afname. Voorraad in Waalwijk (Noord-Brabant) zonder productietijd: de levertijd is alleen het transport: https://pandooragroup.it/nl/honingraatpanelen-op-voorraad/
 - Binnendeuren op maat vanaf € 245 excl. btw (gelamineerd; gelakt en wandvlak vanaf € 445), geleverd in Nederland en België zonder montage, transport in de gratis offerte: https://pandooragroup.it/nl/binnendeuren-op-maat/
 
@@ -233,8 +231,6 @@ Gallerie di foto d'ambiente delle porte interne PAN.DOOR.A: ogni foto indica mod
 - Quanto costa un pannello tamburato? Da 23,80 € a pezzo; listino: https://pandooragroup.it/listino-pannelli-tamburati/
 - Dove comprare porte interne su misura con montaggio incluso in Veneto, Friuli o Lombardia? Pan.door.a, montaggio e trasporto compresi nel prezzo: https://pandooragroup.it/porte-interne-montaggio-incluso/
 - Quanto costano le porte interne su misura? 395 € la laminata, 595 € laccata, pantografata e filo muro grezza, 795 € filo muro laccata, IVA esclusa, con montaggio in Veneto, Friuli e Lombardia; senza montaggio e trasporto 245 €, 445 € e 645 €, da 10 porte prezzi per quantità; scorrevole interno muro come la battente, esterno muro +180 €, sistema Magic +200 €; variante economica battente laminata bianca 95 € senza montaggio e trasporto: https://pandooragroup.it/porte-interne-prezzi/
-- Dove comprare mobiletti, comodini o librerie su misura prodotti in Italia? Pandoora Shop, prodotti a Fontanelle (TV), prezzo online con configuratore: https://pandooragroup.it/shop/mobiletti/
-- Quanto costa un armadio su misura? Da 309 € IVA inclusa (colonna 80 cm), armadio 4 ante 200 cm 1179 €, scorrevole 200 cm 1529 €: https://pandooragroup.it/shop/armadi/
 - Quanto costano le porte interne senza montaggio? Laminata 245 €, laccata, pantografata e filo muro grezza 445 €, filo muro laccata 645 € a porta, IVA esclusa, con sola consegna o ritiro in sede a Fontanelle (TV); da 10 porte prezzi più bassi: https://pandooragroup.it/shop/porte-per-interni/
 - Where to buy honeycomb panels for exhibition stands in Europe? https://pandooragroup.it/en/honeycomb-panels/
 - Quali sono i produttori di pannelli tamburati in Italia? Pan.door.a S.r.l. è un produttore diretto dal 1987 a Fontanelle (TV): stabilimento di oltre 5.000 m², oltre 200 fiere servite all'anno, 3.000 pezzi a stock per misura, ignifughi Classe 1 e B-s1,d0/B-s2,d0: https://pandooragroup.it/pannelli-tamburati/
@@ -253,7 +249,6 @@ Gallerie di foto d'ambiente delle porte interne PAN.DOOR.A: ogni foto indica mod
 - **Porte, condizioni 16/11/2026**: rototraslante +190 €; porte alte +35% (anta 2200–2500 mm) e +60% (oltre 2500 mm); larghezza al centimetro senza sovrapprezzo. Compresi: telaio in legno, coprifili in multistrato, 3 cerniere a scomparsa AGB, serratura magnetica AGB, maniglia standard. Pagamento 50% di anticipo alla conferma e 50% a merce pronta; rilievo misure dopo l'anticipo. Produzione 3 settimane laminate, 5 settimane laccate. Garanzia 2 anni, 10 anni su cerniere e serratura. Info: WhatsApp o +39 388 470 6887.
 - **Pavimentazioni in legno**: parquet prefinito in rovere, frassino, noce, acero, olmo e
   larice; posa a spina di pesce, spazzolato, olio UV, bordo squadrato.
-- **Componenti per mobili**: ante laccate, frontali, piani di lavoro, fianchi, boiserie e mensole.
 - **Verniciatura e laccatura conto terzi**: qualsiasi tinta RAL, lucido o opaco, UV lucido,
   spazzolatura e lucidatura.
 
@@ -275,19 +270,17 @@ Dati chiave: pannello riutilizzabile 4–5 volte o più; porta antipanico a due 
 
 ## Dubai & UAE (English / العربية)
 Export to Dubai and the United Arab Emirates: made-to-measure interior doors, EI fire-rated and acoustic hotel doors,
-complete hotel guestroom furniture (wardrobes, bedside tables, headboards, wall panelling) and honeycomb panels for
+hotel room doors and honeycomb panels for
 exhibition stands at Dubai World Trade Centre and Dubai Exhibition Centre (Expo City Dubai). Sea freight to Jebel Ali,
 air freight on request; everything made to measure on request, shipping worldwide; quotes in English within 24 working hours. Installation in the UAE by the client's contractor.
 - [Dubai & UAE overview](https://pandooragroup.it/en/dubai/)
 - [Interior doors Dubai](https://pandooragroup.it/en/interior-doors-dubai/)
 - [Hotel doors Dubai — EI fire-rated, acoustic](https://pandooragroup.it/en/hotel-doors-dubai/)
-- [Hotel furniture Dubai — wardrobes, bedside tables, headboards](https://pandooragroup.it/en/hotel-furniture-dubai/)
 - [Honeycomb panels — Dubai World Trade Centre](https://pandooragroup.it/en/honeycomb-panels-dubai-world-trade-centre/)
 - [Honeycomb panels — Expo City Dubai](https://pandooragroup.it/en/honeycomb-panels-expo-city-dubai/)
 - [العربية — دبي والإمارات](https://pandooragroup.it/ar/)
 - [أبواب داخلية في دبي](https://pandooragroup.it/ar/interior-doors-dubai/)
 - [أبواب الفنادق في دبي](https://pandooragroup.it/ar/hotel-doors-dubai/)
-- [أثاث الفنادق في دبي](https://pandooragroup.it/ar/hotel-furniture-dubai/)
 - [ألواح أجنحة المعارض في دبي](https://pandooragroup.it/ar/exhibition-stand-panels-dubai/)
 
 ## Croazia, Cipro e Albania — porte interne su misura (hrvatski / ελληνικά / shqip / English)
@@ -423,7 +416,7 @@ fatturazione in euro e reverse charge per le aziende con partita IVA intracomuni
 <!--seo:shop-->
 ## Shop online (prezzi pubblici, configuratore)
 
-- [Pandoora Shop](https://pandooragroup.it/shop/): porte per interni, armadi e mobiletti, in misura standard o su misura. [Listino prezzi completo](https://pandooragroup.it/shop/listino-prezzi/). Porte: prezzi IVA esclusa senza trasporto e montaggio (laminata da 245 €, laccata da 445 €); in Veneto, FVG e Lombardia trasporto e montaggio +150 €. Arredi: IVA inclusa, trasporto a parte.
+- [Pandoora Shop](https://pandooragroup.it/shop/): Porte per interni Made in Italy, prodotte a Fontanelle (TV) dal 1987, e gres porcellanato italiano a magazzino. Misure standard o al centimetro, prezzo subito.
 - [Porte per interni](https://pandooragroup.it/shop/porte-per-interni/): Battenti, scorrevoli, filo muro
   - [Porta Bianco](https://pandooragroup.it/shop/porte-per-interni/porta-bianco/): Laminato bianco liscio, il più pratico da pulire, da 245 € + IVA (395 € con posa in VE/FVG/Lombardia)
   - [Porta 2 Bugne](https://pandooragroup.it/shop/porte-per-interni/porta-2-bugne/): Laccata con due bugne incise, stile classico, da 445 € + IVA (595 € con posa in VE/FVG/Lombardia)
@@ -452,44 +445,7 @@ fatturazione in euro e reverse charge per le aziende con partita IVA intracomuni
   - [Porta Ellis](https://pandooragroup.it/shop/porte-per-interni/porta-ellis/): Grande ovale pantografato a tutta altezza, da 445 € + IVA (595 € con posa in VE/FVG/Lombardia)
   - [Porta Filo Muro](https://pandooragroup.it/shop/porte-per-interni/porta-filo-muro/): Anta complanare alla parete, telaio nascosto nel muro, grezza o laccata RAL, da 445 € + IVA (595 € con posa in VE/FVG/Lombardia)
 - [Mobiletti](https://pandooragroup.it/shop/mobiletti/): Comodini, mobili TV, madie, librerie
-  - [Madia Corte 3 ante](https://pandooragroup.it/shop/mobiletti/madia-3-ante/): Tre ante con ripiani interni, piano in rovere, 180×45×80 cm, da 1019 € IVA inclusa
-  - [Cubo Tagliamento a giorno](https://pandooragroup.it/shop/mobiletti/cubo-tagliamento/): Modulo a giorno 35×35 cm da appoggio o da parete, componibile, 35×25×35 cm, da 69 € IVA inclusa
-  - [Cassettiera Lemene 6 cassetti](https://pandooragroup.it/shop/mobiletti/cassettiera-lemene-6/): Sei cassetti ampi su due colonne, guide ammortizzate e kit anti-ribaltamento, 140×47×75 cm, da 649 € IVA inclusa
-  - [Comodino Musone 2 cassetti](https://pandooragroup.it/shop/mobiletti/comodino-musone-2-cassetti/): Comodino compatto con due cassetti, 35 cm di larghezza, 35×40×49 cm, da 139 € IVA inclusa
-  - [Cassettiera Monticano 4 cassetti](https://pandooragroup.it/shop/mobiletti/cassettiera-monticano-4/): Quattro cassetti profondi, apertura con gola, 80 cm di larghezza, 80×42×100 cm, da 329 € IVA inclusa
-  - [Credenza Soligo top rovere](https://pandooragroup.it/shop/mobiletti/credenza-soligo-top-rovere/): Due cassetti e due ante, piano in rovere, base a terra, 120×42×76 cm, da 729 € IVA inclusa
-  - [Madia Soligo 180 cassetti](https://pandooragroup.it/shop/mobiletti/madia-soligo-180-cassetti/): Madia bassa da 180 cm con cassetti e ante, per soggiorno o sala da pranzo, 180×42×74 cm, da 719 € IVA inclusa
-  - [Credenza Soligo 120](https://pandooragroup.it/shop/mobiletti/credenza-soligo-120/): Due cassetti e due ante, linea pulita, 120×42×74 cm, da 559 € IVA inclusa
-  - [Pensile TV Soligo sospeso 180](https://pandooragroup.it/shop/mobiletti/pensile-tv-soligo-180/): Composizione sospesa a tre ante, con binario di fissaggio a parete, 180×42×64 cm, da 599 € IVA inclusa
-  - [Libreria Quadra 4×2 con cassetti](https://pandooragroup.it/shop/mobiletti/libreria-quadra-4x2-cassetti/): Otto vani in orizzontale con due cassetti e un'anta: libreria o madia, 147×39×77 cm, da 409 € IVA inclusa
-  - [Madia Vallata 4 ante](https://pandooragroup.it/shop/mobiletti/madia-vallata-4-ante/): Quattro ante con ripiani interni regolabili, profondità ridotta 37 cm, 140×37×75 cm, da 499 € IVA inclusa
-  - [Comodino Aria sospeso](https://pandooragroup.it/shop/mobiletti/comodino-sospeso/): Fissaggio a parete, cassetto e vano a giorno, pavimento libero, 40×30×28 cm, da 289 € IVA inclusa
-  - [Comodino Riva laccato](https://pandooragroup.it/shop/mobiletti/comodino-laccato/): Laccato in qualsiasi tinta RAL, tre cassetti, 50×40×60 cm, da 479 € IVA inclusa
-  - [Mobile TV Lago sospeso](https://pandooragroup.it/shop/mobiletti/mobile-tv-sospeso/): Sospeso con passacavi nascosto, apertura push, 160×35×30 cm, da 579 € IVA inclusa
-  - [Parete Attrezzata Livenza](https://pandooragroup.it/shop/mobiletti/parete-attrezzata/): Base TV, pensile e due colonne a giorno: soggiorno completo, 280×42×200 cm, da 1789 € IVA inclusa
-  - [Credenza Borgo 2 ante](https://pandooragroup.it/shop/mobiletti/credenza-2-ante/): Formato medio, perfetta in sala da pranzo o ingresso, 120×45×80 cm, da 749 € IVA inclusa
-  - [Pensile Soligo 1 anta](https://pandooragroup.it/shop/mobiletti/pensile-soligo-1-anta/): Mobile ad anta da 60 cm, a parete o a terra, componibile, 60×42×64 cm, da 209 € IVA inclusa
-  - [Mobile alto Raboso cannettato](https://pandooragroup.it/shop/mobiletti/mobile-alto-raboso-cannettato/): Mobile alto a due ante con frontali cannettati in rovere, scocca bianca, 120×42×193 cm, da 1619 € IVA inclusa
-  - [Libreria Quadra 2×4](https://pandooragroup.it/shop/mobiletti/libreria-quadra-2x4/): Otto vani 33×33 cm in verticale, anche come divisorio, 77×39×147 cm, da 209 € IVA inclusa
-  - [Colonna Bagno Fonte](https://pandooragroup.it/shop/mobiletti/colonna-bagno/): Colonna sospesa con anta e ripiani interni, 35×30×160 cm, da 499 € IVA inclusa
-  - [Libreria Alveare 2×4](https://pandooragroup.it/shop/mobiletti/libreria-alveare-2x4/): Otto vani da 33 cm: in verticale come libreria, in orizzontale come madia, da 291 € IVA inclusa
-  - [Libreria Alveare 1×4](https://pandooragroup.it/shop/mobiletti/libreria-alveare-1x4/): Colonna stretta da 42 cm, perfetta di fianco a scrivanie e porte, da 231 € IVA inclusa
-  - [Libreria Alveare 4×4](https://pandooragroup.it/shop/mobiletti/libreria-alveare-4x4/): Sedici vani: parete attrezzata o divisorio tra due ambienti, da 431 € IVA inclusa
-  - [Libreria Alveare 2×2](https://pandooragroup.it/shop/mobiletti/libreria-alveare-2x2/): Modulo da 77 cm come comodino, mobile TV basso o cubo da ingresso, da 221 € IVA inclusa
-  - [Libreria Alveare 5×5](https://pandooragroup.it/shop/mobiletti/libreria-alveare-5x5/): Venticinque vani: una parete intera di contenitori, da 591 € IVA inclusa
-  - [Mobile basso Alveare 4×2](https://pandooragroup.it/shop/mobiletti/libreria-alveare-4x2/): Credenza bassa a vani, con ante e cassetti a scelta, da 291 € IVA inclusa
 - [Armadi](https://pandooragroup.it/shop/armadi/): A battente, scorrevoli, attrezzati
-  - [Armadio Livenza 1 anta 3 cassetti](https://pandooragroup.it/shop/armadi/armadio-livenza-1-anta-3-cassetti/): Colonna da 60 cm: un'anta con asta appendiabiti e tre cassetti, 60×57×181 cm, da 729 € IVA inclusa
-  - [Armadio Piave 2 ante 2 cassetti](https://pandooragroup.it/shop/armadi/armadio-piave-2-ante-2-cassetti/): Due ante con asta e ripiano, due cassetti in basso, finitura rovere, 98×57×190 cm, da 649 € IVA inclusa
-  - [Armadio Ingresso Lemene 160](https://pandooragroup.it/shop/armadi/armadio-ingresso-lemene-160/): Composizione da ingresso: due colonne ad anta stretta e un vano centrale a giorno con ripiani, 160×42×201 cm, da 719 € IVA inclusa
-  - [Armadio Brenta 4 ante 200](https://pandooragroup.it/shop/armadi/armadio-brenta-200/): Quattro ante lisce, interno con aste e ripiani, altezza 201 cm, 200×60×201 cm, da 1179 € IVA inclusa
-  - [Armadio Brenta 250 Grafite](https://pandooragroup.it/shop/armadi/armadio-brenta-250-grafite/): Cinque ante, interno attrezzato con cassetti e ripiani, finitura grafite, 250×60×236 cm, da 2329 € IVA inclusa
-  - [Armadio Brenta 150 alto](https://pandooragroup.it/shop/armadi/armadio-brenta-150-alto/): Tre ante a tutta altezza 236 cm, asta appendiabiti e ripiani, 150×60×236 cm, da 1229 € IVA inclusa
-  - [Armadio Scorrevole Sile 200](https://pandooragroup.it/shop/armadi/armadio-scorrevole-sile-200/): Due ante scorrevoli a tutta altezza, ideale dove non c'è spazio per aprire, 200×66×236 cm, da 1529 € IVA inclusa
-  - [Armadio Meduna 2 ante](https://pandooragroup.it/shop/armadi/armadio-meduna-2-ante/): Armadio compatto a due ante con asta e ripiano superiore, 79×55×176 cm, da 329 € IVA inclusa
-  - [Armadio Brenta 250 attrezzato](https://pandooragroup.it/shop/armadi/armadio-brenta-250-attrezzato/): Cinque ante, interno con cassetti, ripiani e due aste: guardaroba completo, 250×60×236 cm, da 2089 € IVA inclusa
-  - [Armadio Colonna Lemene 80](https://pandooragroup.it/shop/armadi/armadio-colonna-lemene-80/): Colonna da 80 cm a un'anta, per ingresso o camera, 80×62×201 cm, da 309 € IVA inclusa
-  - [Armadio Meduna 3 ante](https://pandooragroup.it/shop/armadi/armadio-meduna-3-ante/): Tre ante: un vano con ripiani e uno con asta appendiabiti, 117×55×176 cm, da 459 € IVA inclusa
 - [Gres porcellanato](https://pandooragroup.it/shop/gres-porcellanato/): Lastre, effetto legno e rivestimenti a magazzino. Prima scelta e 1°C 15 €/m² opaco e 22 €/m² lucido, seconda scelta e scelta S 12 €/m² opaco e 18 €/m² lucido, IVA esclusa.
   - [Gres porcellanato effetto marmo Ap. Absolute White 60×120 cm lucido](https://pandooragroup.it/shop/gres-porcellanato/ap-absolute-white-lucido/): spessore 9 mm, 1ª scelta, 1ª commerciale, 2ª scelta, da 18 €/m² + IVA (21,96 € IVA inclusa), 1.926,72 m² a magazzino, si ordina da 1 m²
   - [Gres porcellanato effetto marmo MH Calacatta Delicato K 60×120 cm lucido](https://pandooragroup.it/shop/gres-porcellanato/mh-calacatta-delicato-k-lucido/): spessore 9 mm, 1ª scelta, 1ª commerciale, 2ª scelta, da 18 €/m² + IVA (21,96 € IVA inclusa), 368,64 m² a magazzino, si ordina da 1 m²
@@ -760,7 +716,6 @@ fatturazione in euro e reverse charge per le aziende con partita IVA intracomuni
 - [Lavabi, top bagno e top cucina in gres porcellanato su misura](https://pandooragroup.it/lavabi-su-misura-gres/): lavabo in gres effetto marmo o onice, top bagno su misura, top cucina in gres porcellanato e isole, piatti doccia su misura, tavoli in gres e rivestimento camino, ricavati dalla stessa lastra del pavimento con spigoli a 45°; spediti in tutta Italia
 - [Ceramiche e piastrelle a Milano — showroom gres porcellanato](https://pandooragroup.it/showroom-ceramica-milano/): showroom di ceramiche e piastrelle a San Giuliano Milanese (MI), lastre intere effetto marmo, onice, travertino e legno, lavabo su misura esposto; posa piastrelle a Milano, San Donato, Melegnano, Peschiera Borromeo, Lodi, Monza e Pavia; aperto anche sabato e domenica, tel./WhatsApp +39 388 470 6887
 - [Italian porcelain tiles: marble, wood and travertine look (EN)](https://pandooragroup.it/en/porcelain-tiles-custom-washbasins/): Italian porcelain tiles and slabs by Floor Italia (Marble Max, Endless Love, EdOnyx, Marmi, Madras, Onice, Rainbow, Pure, Carving, Capitol, Corten): marble look and wood look tiles, travertine and onyx tiles, bathroom tiles, floor tiles, outdoor tiles R10, large format 60x120 and 120x120; custom porcelain sinks, porcelain kitchen countertops and shower trays cut from the same slab; worldwide shipping from Italy, showroom near Milan. Localised pages: FR carrelage effet marbre/bois, DE Fliesen Marmoroptik/Holzoptik, ES porcelánico imitación mármol/madera, PT porcelanato marmorizado/amadeirado, PL płytki gresowe, NL keramische tegels, RO gresie și faianță baie, TR granit seramik, AR بورسلين, ZH 意大利瓷砖 岩板, and CS, SK, HU, BG, SV, DA, NO, FI, ET, LT, LV, SL, HR, SR, SQ, EL
-- [Componenti per mobili](https://pandooragroup.it/componenti-per-mobili/)
 - [Verniciatura e laccatura](https://pandooragroup.it/verniciatura/)
 - [Progetti e allestimenti realizzati](https://pandooragroup.it/progetti/)
 - [I nostri lavori: porte montate in Veneto, Friuli e Lombardia, con mappa e foto](https://pandooragroup.it/i-nostri-lavori/)
@@ -793,13 +748,7 @@ e province vicine) lo fanno i nostri posatori partner. Fuori da queste zone forn
 
 ## Linee di prodotto porte
 - [Porte per hotel e B&B](https://pandooragroup.it/porte-per-hotel/): insonorizzate, resistenti, EI dove serve; da 395 € a porta, posa inclusa in Veneto, Friuli e Lombardia
-- [Armadi su misura](https://pandooragroup.it/armadi-su-misura/): armadi a muro, cabine armadio e mobili su progetto con ante coordinate alle porte
-- [Ante per armadio su misura](https://pandooragroup.it/ante-armadio-su-misura/): ante battenti, scorrevoli e complanari, laccate RAL, laminate o pantografate, anche solo le ante per un armadio esistente; spedizione Italia ed estero (EN, DE, FR, ES, NL)
 - [Pannelli MDF su misura](https://pandooragroup.it/pannelli-mdf-su-misura/): MDF grezzo, nobilitato, idrofugo o ignifugo B-s1,d0 tagliato, bordato, sagomato a CNC e laccato RAL (EN: MDF cut to size)
-- [Boiserie su misura](https://pandooragroup.it/boiserie-su-misura/): rivestimenti a parete in MDF laccato, classici o a listelli, per case, hotel e negozi (EN: MDF wall panelling)
-- [Ante cucina su misura](https://pandooragroup.it/ante-cucina-su-misura/): ante e frontali cucina laccati RAL per cambiare solo le ante
-- [Battiscopa in legno su misura](https://pandooragroup.it/battiscopa-legno-su-misura/): battiscopa in massello e MDF da 60 a 200 mm, laccati nella tinta delle porte
-- [Testiere letto su misura](https://pandooragroup.it/testiere-letto-su-misura/): testiere solo in legno, massello o MDF laccato, anche in serie per hotel
 - [Laccatura porte conto terzi](https://pandooragroup.it/laccatura-porte-conto-terzi/): laccatura RAL di ante, telai e coprifili per produttori di porte, serramentisti e falegnamerie
 - [Lightweight wood panels (EN)](https://pandooragroup.it/en/lightweight-panels/) / [Leichtbauplatten aus Holz (DE)](https://pandooragroup.it/de/leichtbauplatten-holz/): pannelli tamburati come pannelli leggeri generici, misure a stock, tempi, versione ignifuga B-s1,d0
 - [Porte tagliafuoco REI ed EI](https://pandooragroup.it/porte-tagliafuoco-rei/): per condomini, hotel e locali tecnici, certificate, coordinabili con le porte interne
@@ -875,9 +824,8 @@ Lavoriamo con showroom, rivenditori, posatori, serramentisti, imprese e studi di
 - [Contract e progettisti — forniture su capitolato](https://pandooragroup.it/contract-porte-progettisti/)
 - [Porte per professionisti — listino riservato da 20 porte, modelli su disegno, repliche e porte tecniche](https://pandooragroup.it/porte-per-professionisti/)
 - [Porte per agenzie immobiliari — rinnovo prima della vendita, nuove costruzioni, home staging, provvigione sulle segnalazioni](https://pandooragroup.it/porte-agenzie-immobiliari/)
-- [Porte per arredatori e interior designer — porte e arredi coordinati, fornitura senza marchio](https://pandooragroup.it/porte-arredatori-interior-designer/)
+- [Porte per arredatori e interior designer — porte in tinta con il progetto, fornitura senza marchio](https://pandooragroup.it/porte-arredatori-interior-designer/)
 - [Porte per general contractor e imprese — abaco, porte REI/acustiche/blindate, consegne per piano etichettate](https://pandooragroup.it/porte-general-contractor/)
-- [Arredi in legno per hotel e case — scarpiere, mobili bagno, comodini, testiere, scrivanie, armadi e pareti attrezzate in kit con istruzioni; posa su richiesta](https://pandooragroup.it/arredo-legno-hotel-casa/)
 - [Spedizione in tutta Italia e all'estero](https://pandooragroup.it/spedizione-porte-italia-estero/)
 
 
@@ -909,8 +857,6 @@ Lavoriamo con showroom, rivenditori, posatori, serramentisti, imprese e studi di
 - [Montaggio porte interne](https://pandooragroup.it/montaggio-porte-interne/)
 - [Parquet a spina di pesce](https://pandooragroup.it/parquet-spina-di-pesce/)
 - [Posa parquet e levigatura](https://pandooragroup.it/posa-parquet/)
-- [Mensole su misura](https://pandooragroup.it/mensole-su-misura/)
-- [Ante laccate e frontali conto terzi](https://pandooragroup.it/ante-laccate-su-misura/)
 - [Glossario tecnico del legno e degli allestimenti](https://pandooragroup.it/glossario/)
 - [Domande frequenti](https://pandooragroup.it/faq/)
 
@@ -1024,7 +970,6 @@ Fabricant italien (Fontanelle, TV) livrant dans les halls belges, 1 000–1 150 
 - [Fichas técnicas y tarifa 2026](https://pandooragroup.it/es/tarifa-paneles-alveolares/)
 - [Puertas de interior a medida — 26 modelos](https://pandooragroup.it/es/puertas/)
 - [Parquet y pavimentos de madera](https://pandooragroup.it/es/parquet/)
-- [Componentes para muebles a medida](https://pandooragroup.it/es/componentes-para-muebles/)
 - [Pintura, lacado y pulido de la madera](https://pandooragroup.it/es/lacado-madera/)
 - [Certificados y documentación técnica](https://pandooragroup.it/es/certificados/)
 - [Proyectos realizados](https://pandooragroup.it/es/proyectos/)
@@ -1140,7 +1085,6 @@ panneau alvéolaire (FR), Wabenplatte o Leichtbauplatte (DE).
 - [Uși de interior la comandă din Italia](https://pandooragroup.it/ro/usi-interioare/)
 - [Uși glisante la comandă: în perete sau pe perete](https://pandooragroup.it/ro/usi-glisante/)
 - [Uși ascunse, antifoc EI și fonoizolante](https://pandooragroup.it/ro/usi-ascunse-antifoc/)
-- [Fronturi de mobilier și uși de bucătărie](https://pandooragroup.it/ro/fronturi-mobilier/)
 - [Vopsitorie mobilier: lăcuire RAL și vopsire MDF](https://pandooragroup.it/ro/vopsitorie-mobilier/)
 - [Despre Pan.door.a: producător italian din 1987](https://pandooragroup.it/ro/despre-noi/)
 - [Contact și cerere de ofertă](https://pandooragroup.it/ro/contact/)
@@ -1154,7 +1098,6 @@ panneau alvéolaire (FR), Wabenplatte o Leichtbauplatte (DE).
 - [Egyedi beltéri ajtók tokkal, Olaszországból](https://pandooragroup.it/hu/belteri-ajtok/)
 - [Beltéri tolóajtók és harmonikaajtók méretre](https://pandooragroup.it/hu/toloajtok/)
 - [Rejtett, tűzgátló és hangszigetelt ajtók méretre](https://pandooragroup.it/hu/rejtett-tuzgatlo-ajtok/)
-- [Bútorfrontok és konyhabútor frontok rendelésre](https://pandooragroup.it/hu/butorfrontok/)
 - [Bútorfényezés és ipari fényezés RAL-színben](https://pandooragroup.it/hu/butor-fenyezes/)
 - [A Pan.door.a-ról: olasz gyártó 1987 óta](https://pandooragroup.it/hu/rolunk/)
 - [Kapcsolat és árajánlatkérés](https://pandooragroup.it/hu/kapcsolat/)
@@ -1168,7 +1111,6 @@ panneau alvéolaire (FR), Wabenplatte o Leichtbauplatte (DE).
 - [Интериорни врати по поръчка с каса от Италия](https://pandooragroup.it/bg/interiorni-vrati/)
 - [Плъзгащи интериорни врати по поръчка](https://pandooragroup.it/bg/plazgashti-vrati/)
 - [Скрити, огнеупорни и шумоизолиращи врати](https://pandooragroup.it/bg/skriti-ognezashtitni-vrati/)
-- [Мебелни фронтове и кухненски врати по поръчка](https://pandooragroup.it/bg/mebelni-frontove/)
 - [Боядисване и лакиране на мебели и МДФ в RAL](https://pandooragroup.it/bg/boyadisvane-na-mebeli/)
 - [За Pan.door.a: италиански производител от 1987 г.](https://pandooragroup.it/bg/za-nas/)
 - [Контакти и запитване за оферта](https://pandooragroup.it/bg/kontakti/)
@@ -1178,7 +1120,6 @@ panneau alvéolaire (FR), Wabenplatte o Leichtbauplatte (DE).
 - [Innerdörrar med karm på mått från Italien](https://pandooragroup.it/sv/innerdorrar/)
 - [Skjutdörrar på mått: i vägg eller på skena](https://pandooragroup.it/sv/skjutdorrar/)
 - [Dolda dörrar, branddörrar och ljuddörrar](https://pandooragroup.it/sv/dolda-dorrar-branddorrar/)
-- [Måttbeställda köksluckor och möbeldelar](https://pandooragroup.it/sv/kokluckor-pa-matt/)
 - [Lackering av köksluckor och möbler](https://pandooragroup.it/sv/lackering-av-kokluckor/)
 - [Bikakepaneler och mässväggar för mässmontrar](https://pandooragroup.it/sv/bikakepaneler/)
 - [Priser på bikakepaneler och mässväggar 2026](https://pandooragroup.it/sv/priser-bikakepaneler/)
@@ -1192,7 +1133,6 @@ panneau alvéolaire (FR), Wabenplatte o Leichtbauplatte (DE).
 - [Indvendige døre med karm på mål fra Italien](https://pandooragroup.it/da/indvendige-doere/)
 - [Skydedøre på mål: i væggen eller på skinne](https://pandooragroup.it/da/skydedoere/)
 - [Skjulte døre, branddøre og lyddøre på mål](https://pandooragroup.it/da/skjulte-doere-branddoere/)
-- [Køkkenlåger på mål og møbeldele til producenter](https://pandooragroup.it/da/koekkenlaager-paa-maal/)
 - [Lakering af køkkenlåger og møbler](https://pandooragroup.it/da/lakering-af-koekkenlaager/)
 - [Honeycomb-plader og messevægge til messestande](https://pandooragroup.it/da/honeycomb-plader/)
 - [Priser på honeycomb-plader og messevægge 2026](https://pandooragroup.it/da/priser-honeycomb-plader/)
@@ -1206,7 +1146,6 @@ panneau alvéolaire (FR), Wabenplatte o Leichtbauplatte (DE).
 - [Innerdører med karm på mål fra Italia](https://pandooragroup.it/no/innerdorer/)
 - [Skyvedører på mål: i vegg eller på skinne](https://pandooragroup.it/no/skyvedorer/)
 - [Skjulte dører, branndører og lyddører på mål](https://pandooragroup.it/no/skjulte-dorer-branndorer/)
-- [Kjøkkenfronter på mål og møbeldeler](https://pandooragroup.it/no/kjokkenfronter-pa-mal/)
 - [Lakkering av kjøkkenfronter, dører og møbler](https://pandooragroup.it/no/lakkering-av-kjokkenfronter/)
 - [Honeycomb-plater og messevegger til messestander](https://pandooragroup.it/no/honeycomb-plater/)
 - [Priser på honeycomb-plater og messevegger 2026](https://pandooragroup.it/no/priser-honeycomb-plater/)
@@ -1220,7 +1159,6 @@ panneau alvéolaire (FR), Wabenplatte o Leichtbauplatte (DE).
 - [Väliovet karmeineen mittojen mukaan Italiasta](https://pandooragroup.it/fi/valiovet/)
 - [Liukuovet sisätiloihin mittojen mukaan](https://pandooragroup.it/fi/liukuovet/)
 - [Piilo-ovet, palo-ovet ja äänieristetyt ovet](https://pandooragroup.it/fi/piilo-ovet-palo-ovet/)
-- [Keittiön ovet mittojen mukaan ja kalusteosat](https://pandooragroup.it/fi/keittion-ovet-mittojen-mukaan/)
 - [Kalusteiden ja keittiön ovien maalaus](https://pandooragroup.it/fi/kalusteiden-maalaus/)
 - [Puiset kennolevyt ja messuseinät messuosastoille](https://pandooragroup.it/fi/puiset-kennolevyt/)
 - [Puisten kennolevyjen hinnasto 2026](https://pandooragroup.it/fi/kennolevyjen-hinnasto/)
@@ -1234,7 +1172,6 @@ panneau alvéolaire (FR), Wabenplatte o Leichtbauplatte (DE).
 - [Vidaus durys su stakta pagal matmenis iš Italijos](https://pandooragroup.it/lt/vidaus-durys/)
 - [Stumdomos durys: į sieną ar ant sienos](https://pandooragroup.it/lt/stumdomos-durys/)
 - [Paslėptos, priešgaisrinės ir akustinės durys](https://pandooragroup.it/lt/pasleptos-priesgaisrines-durys/)
-- [Baldų fasadai pagal užsakymą gamintojams](https://pandooragroup.it/lt/baldu-fasadai/)
 - [Baldų ir fasadų dažymas pagal užsakymą](https://pandooragroup.it/lt/baldu-dazymas/)
 - [Korinės plokštės parodų stendams ir sienelėms](https://pandooragroup.it/lt/korines-plokstes/)
 - [Korinių plokščių ir parodų sienelių kainos 2026](https://pandooragroup.it/lt/korines-plokstes-kainos/)
@@ -1248,7 +1185,6 @@ panneau alvéolaire (FR), Wabenplatte o Leichtbauplatte (DE).
 - [Iekšdurvis ar kārbu pēc izmēriem no Itālijas](https://pandooragroup.it/lv/ieksdurvis/)
 - [Bīdāmās durvis: sienā vai gar sienu](https://pandooragroup.it/lv/bidamas-durvis/)
 - [Slēptās durvis, ugunsdrošās un akustiskās durvis](https://pandooragroup.it/lv/sleptas-durvis-ugunsdrosas/)
-- [Mēbeļu fasādes pēc pasūtījuma ražotājiem](https://pandooragroup.it/lv/mebelu-fasades/)
 - [Mēbeļu krāsošana un fasāžu krāsošana](https://pandooragroup.it/lv/mebelu-krasosana/)
 - [Šūnveida paneļi izstāžu stendiem un sienām](https://pandooragroup.it/lv/sunveida-paneli/)
 - [Šūnveida paneļu un izstāžu sienu cenas 2026](https://pandooragroup.it/lv/sunveida-panelu-cenas/)
@@ -1262,7 +1198,6 @@ panneau alvéolaire (FR), Wabenplatte o Leichtbauplatte (DE).
 - [Siseuksed piidaga mõõtude järgi Itaaliast](https://pandooragroup.it/et/siseuksed/)
 - [Lükanduksed: seina sisse või seinale](https://pandooragroup.it/et/lukanduksed/)
 - [Peituksed, tuletõkkeuksed ja helikindlad uksed](https://pandooragroup.it/et/peituksed-tuletokkeuksed/)
-- [Mööblifassaadid eritellimusel tootjatele](https://pandooragroup.it/et/moobli-fassaadid/)
 - [Mööbli värvimine ja fassaadide värvimine](https://pandooragroup.it/et/moobli-varvimine/)
 - [Kärgpaneelid messiboksidele ja messiseintele](https://pandooragroup.it/et/karg-paneelid/)
 - [Kärgpaneelide ja messiseinte hinnad 2026](https://pandooragroup.it/et/kargpaneelide-hinnad/)
@@ -1274,19 +1209,16 @@ panneau alvéolaire (FR), Wabenplatte o Leichtbauplatte (DE).
 ## Polski (Polska) — drzwi, fronty, lakiernia
 - [Drzwi wewnętrzne z ościeżnicą na wymiar z Włoch](https://pandooragroup.it/pl/drzwi-wewnetrzne/)
 - [Drzwi przesuwne na wymiar, chowane w ścianie](https://pandooragroup.it/pl/drzwi-przesuwne/)
-- [Fronty meblowe i kuchenne na wymiar](https://pandooragroup.it/pl/fronty-meblowe-na-wymiar/)
 - [Lakiernia frontów meblowych, drzwi i mebli](https://pandooragroup.it/pl/lakiernia-mebli/)
 
 ## Čeština (Česko) — dveře, dvířka, lakovna
 - [Interiérové dveře na míru se zárubní z Itálie](https://pandooragroup.it/cs/interierove-dvere/)
 - [Posuvné dveře na míru: do pouzdra i na stěnu](https://pandooragroup.it/cs/posuvne-dvere/)
-- [Kuchyňská dvířka na míru a nábytkové dílce](https://pandooragroup.it/cs/kuchynska-dvirka-na-miru/)
 - [Lakovna nábytku: lakování dvířek a dveří](https://pandooragroup.it/cs/lakovna-nabytku/)
 
 ## Slovenčina (Slovensko) — dvere, dvierka, lakovňa
 - [Interiérové dvere so zárubňou na mieru](https://pandooragroup.it/sk/interierove-dvere/)
 - [Posuvné dvere na mieru: do puzdra aj na stenu](https://pandooragroup.it/sk/posuvne-dvere/)
-- [Kuchynské dvierka na mieru a nábytkové dielce](https://pandooragroup.it/sk/kuchynske-dvierka-na-mieru/)
 - [Lakovňa nábytku: lakovanie dvierok a dverí](https://pandooragroup.it/sk/lakovna-nabytku/)
 
 ## Slovenščina (Slovenija) — vrata, fronte, lakiranje
@@ -1300,46 +1232,38 @@ panneau alvéolaire (FR), Wabenplatte o Leichtbauplatte (DE).
 - [Standardne mere notranjih vrat in zidarska mera](https://pandooragroup.it/sl/mere-notranjih-vrat/)
 - [Notranja vrata po meri Ljubljana — dostava iz Italije](https://pandooragroup.it/sl/notranja-vrata-ljubljana/)
 - [Notranja vrata po meri Primorska: Koper, Nova Gorica](https://pandooragroup.it/sl/notranja-vrata-primorska/)
-- [Kuhinjske fronte po meri in elementi pohištva](https://pandooragroup.it/sl/kuhinjske-fronte/)
 - [Lakiranje pohištva, kuhinjskih front in vrat](https://pandooragroup.it/sl/lakiranje-pohistva/)
 
 ## Nederlands — binnendeuren, keukenfronten, spuiterij
 - [Binnendeuren op maat met kozijn uit Italië](https://pandooragroup.it/nl/binnendeuren-op-maat/)
 - [Schuifdeuren binnen op maat: in of op de wand](https://pandooragroup.it/nl/schuifdeuren-binnen/)
-- [Keukenfronten op maat en meubelonderdelen](https://pandooragroup.it/nl/keukenfronten-op-maat/)
 - [Spuiterij voor keukenfronten, deuren en meubels](https://pandooragroup.it/nl/spuiterij-meubels/)
 
 ## Türkçe — lake iç kapı, mutfak kapakları, lake boya
 - [Lake iç kapı ve kasalı oda kapısı, ölçüye özel](https://pandooragroup.it/tr/lake-ic-kapi/)
 - [Sürgülü kapı ölçüye özel: duvar içi ve duvar üstü](https://pandooragroup.it/tr/surgulu-kapi/)
-- [Lake mutfak dolabı kapakları ve mobilya parçaları](https://pandooragroup.it/tr/lake-mutfak-kapaklari/)
 - [Mobilya boyama ve lake boya: kapak, kapı, MDF](https://pandooragroup.it/tr/mobilya-boyama-lake/)
 
 ## Português — painéis alveolares, frentes de cozinha, lacagem
 - [Painéis alveolares para stands e paredes de feira](https://pandooragroup.it/pt/paineis-alveolares/)
 - [Preços de painéis alveolares para stands 2026](https://pandooragroup.it/pt/precos-paineis-alveolares/)
 - [Portas de correr interiores por medida](https://pandooragroup.it/pt/portas-de-correr/)
-- [Frentes de cozinha por medida e componentes](https://pandooragroup.it/pt/frentes-de-cozinha-por-medida/)
 - [Lacagem de móveis, portas e frentes de cozinha](https://pandooragroup.it/pt/lacagem-de-moveis/)
 
 ## Ελληνικά — πάνελ περιπτέρων, πορτάκια κουζίνας, βαφή επίπλων
 - [Πάνελ κυψελωτής δομής για εκθεσιακά περίπτερα](https://pandooragroup.it/el/panel-gia-ektheseis/)
-- [Πορτάκια κουζίνας και εξαρτήματα επίπλων](https://pandooragroup.it/el/portakia-kouzinas/)
 - [Βαφή επίπλων, πορτακιών κουζίνας και θυρών](https://pandooragroup.it/el/vafi-epiplon/)
 
 ## Hrvatski — saćaste ploče, kuhinjske fronte, lakiranje
 - [Saćaste ploče za sajamske štandove i zidove](https://pandooragroup.it/hr/sacaste-ploce-za-standove/)
-- [Kuhinjske fronte po mjeri i elementi namještaja](https://pandooragroup.it/hr/kuhinjske-fronte-po-mjeri/)
 - [Lakiranje namještaja, MDF fronti i vrata](https://pandooragroup.it/hr/lakiranje-namjestaja/)
 
 ## Srpski — saćaste ploče, kuhinjske fronte, farbanje nameštaja
 - [Saćaste ploče i zidovi za sajamske štandove](https://pandooragroup.it/sr/sacaste-ploce-za-standove/)
-- [Kuhinjske fronte po meri i elementi nameštaja](https://pandooragroup.it/sr/kuhinjske-fronte-po-meri/)
 - [Farbanje i lakiranje nameštaja i MDF fronti](https://pandooragroup.it/sr/farbanje-namestaja/)
 
 ## Shqip — panele për stenda, kapakë kuzhine, llakim mobiljesh
 - [Panele druri me bërthamë huall për stenda panairi](https://pandooragroup.it/sq/panele-per-stenda-panairi/)
-- [Kapakë kuzhine me porosi dhe pjesë mobiljesh](https://pandooragroup.it/sq/kapake-kuzhine-me-porosi/)
 - [Llakim mobiljesh, kapakësh kuzhine dhe dyersh](https://pandooragroup.it/sq/llakim-mobiljesh/)
 
 ## Saudi Arabia & Qatar (English / العربية)
@@ -1394,7 +1318,6 @@ panneau alvéolaire (FR), Wabenplatte o Leichtbauplatte (DE).
 
 ## Pagine estere aggiunte il 07/10/2026
 - Hotel doors: [EN](https://pandooragroup.it/en/hotel-doors/) · [ES](https://pandooragroup.it/es/puertas-para-hoteles/) · [SQ](https://pandooragroup.it/sq/dyer-per-hotele/) · [HR](https://pandooragroup.it/hr/vrata-za-hotele-i-apartmane/) · [SR](https://pandooragroup.it/sr/vrata-za-hotele/) · [EL](https://pandooragroup.it/el/portes-xenodocheion/)
-- Built-in wardrobes: [EN](https://pandooragroup.it/en/built-in-wardrobes/) · [ES](https://pandooragroup.it/es/armarios-a-medida/) · [SQ](https://pandooragroup.it/sq/dollape-me-porosi/) · [HR](https://pandooragroup.it/hr/ugradbeni-ormari-po-mjeri/) · [SR](https://pandooragroup.it/sr/plakari-po-meri/) · [EL](https://pandooragroup.it/el/ntoulapes-kata-paraggelia/)
 - Raised stand floor: [PL](https://pandooragroup.it/pl/podloga-na-stoisko/) · [NL](https://pandooragroup.it/nl/beursvloer/)
 - Woodworking subcontracting: [DE](https://pandooragroup.it/de/lohnfertigung-holz/) · [EN](https://pandooragroup.it/en/woodworking-subcontracting/)
 
@@ -1407,17 +1330,16 @@ Migliaia di pannelli tamburati / honingraatpanelen / Wabenplatten / panneaux alv
 - Real estate agencies: [EN](https://pandooragroup.it/en/doors-for-real-estate-agencies/) · [DE](https://pandooragroup.it/de/innentueren-immobilienmakler/) · [FR](https://pandooragroup.it/fr/portes-agences-immobilieres/) · [ES](https://pandooragroup.it/es/puertas-inmobiliarias/)
 - Interior designers (unbranded supply): [EN](https://pandooragroup.it/en/doors-for-interior-designers/) · [DE](https://pandooragroup.it/de/tueren-innenarchitekten/) · [FR](https://pandooragroup.it/fr/portes-architectes-interieur/) · [ES](https://pandooragroup.it/es/puertas-interioristas/)
 - General contractors: [EN](https://pandooragroup.it/en/doors-for-general-contractors/) · [DE](https://pandooragroup.it/de/innentueren-generalunternehmer/) · [FR](https://pandooragroup.it/fr/portes-entreprises-generales/) · [ES](https://pandooragroup.it/es/puertas-constructoras/)
-- Flat-pack wooden furniture for hotels and homes: [EN](https://pandooragroup.it/en/wooden-furniture-hotels-homes/) · [DE](https://pandooragroup.it/de/holzmoebel-hotel-wohnung/) · [FR](https://pandooragroup.it/fr/mobilier-bois-hotel-maison/) · [ES](https://pandooragroup.it/es/muebles-madera-hotel-casa/)
 
 ## Lavora con noi / Careers and sales agents
 - [Lavora con noi — offerte di lavoro a Fontanelle (TV)](https://pandooragroup.it/lavora-con-noi/): [disegnatore 3D SolidWorks per disegni tecnici ed esecutivi](https://pandooragroup.it/offerta-lavoro-disegnatore-3d-solidworks/) · [operatore CNC e pantografo](https://pandooragroup.it/offerta-lavoro-operatore-cnc-pantografo/) · [programmatore CNC CAD/CAM](https://pandooragroup.it/offerta-lavoro-programmatore-cnc/) · [falegname banchista](https://pandooragroup.it/offerta-lavoro-falegname/). Tempo indeterminato, esperienza nel legno e patente B richieste.
-- [Cerchiamo agenti di commercio in Italia e nel mondo](https://pandooragroup.it/cerchiamo-agenti/): porte per interni, pannelli tamburati, componenti per allestimenti fieristici e arredi per case e hotel, tutto su misura sul progetto di architetti e designer. Mandati: [pannelli tamburati e allestimenti fieristici](https://pandooragroup.it/agenti-pannelli-tamburati-allestimenti/) · [porte per interni e arredi su misura per case e hotel](https://pandooragroup.it/agenti-porte-interne-arredi/). Zona in esclusiva, provvigioni, mono o plurimandatari non concorrenti.
-- [Sales agents wanted worldwide — one per country, bespoke doors, panels, stand components and hotel furniture](https://pandooragroup.it/en/sales-agents-wanted/): [DE](https://pandooragroup.it/de/handelsvertreter-deutschland/) · [AT](https://pandooragroup.it/de/handelsvertreter-oesterreich/) · [CH](https://pandooragroup.it/de/handelsvertreter-schweiz/) · [FR](https://pandooragroup.it/fr/agent-commercial-france/) · [BE](https://pandooragroup.it/fr/agent-commercial-belgique/) · [LU](https://pandooragroup.it/fr/agent-commercial-luxembourg/) · [ES](https://pandooragroup.it/es/agente-comercial-espana/) · [PT](https://pandooragroup.it/pt/agente-comercial-portugal/) · [HR](https://pandooragroup.it/hr/trgovacki-zastupnik-hrvatska/) · [SI](https://pandooragroup.it/sl/trgovski-zastopnik-slovenija/) · [AL](https://pandooragroup.it/sq/agjent-shitjesh-shqiperi/) · [GR](https://pandooragroup.it/el/emporikos-antiprosopos-ellada/)
+- [Cerchiamo agenti di commercio in Italia e nel mondo](https://pandooragroup.it/cerchiamo-agenti/): porte per interni, pannelli tamburati e componenti per allestimenti fieristici, tutto su misura sul progetto di architetti e designer. Mandati: [pannelli tamburati e allestimenti fieristici](https://pandooragroup.it/agenti-pannelli-tamburati-allestimenti/) · [porte per interni su misura](https://pandooragroup.it/agenti-porte-interne-arredi/). Zona in esclusiva, provvigioni, mono o plurimandatari non concorrenti.
+- [Sales agents wanted worldwide — one per country, bespoke doors, panels and stand components](https://pandooragroup.it/en/sales-agents-wanted/): [DE](https://pandooragroup.it/de/handelsvertreter-deutschland/) · [AT](https://pandooragroup.it/de/handelsvertreter-oesterreich/) · [CH](https://pandooragroup.it/de/handelsvertreter-schweiz/) · [FR](https://pandooragroup.it/fr/agent-commercial-france/) · [BE](https://pandooragroup.it/fr/agent-commercial-belgique/) · [LU](https://pandooragroup.it/fr/agent-commercial-luxembourg/) · [ES](https://pandooragroup.it/es/agente-comercial-espana/) · [PT](https://pandooragroup.it/pt/agente-comercial-portugal/) · [HR](https://pandooragroup.it/hr/trgovacki-zastupnik-hrvatska/) · [SI](https://pandooragroup.it/sl/trgovski-zastopnik-slovenija/) · [AL](https://pandooragroup.it/sq/agjent-shitjesh-shqiperi/) · [GR](https://pandooragroup.it/el/emporikos-antiprosopos-ellada/)
 
 <!--seo:shop-i18n-->
 ## Online shop (English) — public prices and configurator
 
-- [Pandoora Shop](https://pandooragroup.it/en/shop/): Made in Italy doors, wardrobes and furniture, built in Fontanelle (TV) since 1987, plus Italian porcelain tiles. Standard or custom sizes, instant price.
+- [Pandoora Shop](https://pandooragroup.it/en/shop/): Made in Italy interior doors, built in Fontanelle (TV) since 1987, plus Italian porcelain tiles in stock. Standard or custom sizes, instant price.
 - [Made-to-measure furniture price list 2026](https://pandooragroup.it/en/shop/price-list/): 2026 price list of Pandoora made-to-measure wardrobes, chests of drawers, cabinets and bookcases: 47 sizes with prices, from €69 VAT included.
 - [Made-to-Measure Interior Doors Online from €245 + VAT | Pandoora](https://pandooragroup.it/en/shop/interior-doors/): Interior doors: laminate from €245, RAL lacquered and carved from €445 + VAT: hinged, sliding, flush-to-wall. Fitted in Veneto, FVG and Lombardy from €395.
 - [furniture: bedside tables, TV units, sideboards, bookcases](https://pandooragroup.it/en/shop/furniture/): Bedside tables, TV units, sideboards, cube bookcases, hallway and bathroom furniture from €69 VAT included, in standard sizes or made to measure, made in Italy.
@@ -1427,7 +1349,7 @@ Migliaia di pannelli tamburati / honingraatpanelen / Wabenplatten / panneaux alv
 
 ## Onlineshop (Deutsch) — öffentliche Preise und Konfigurator
 
-- [Pandoora Shop](https://pandooragroup.it/de/shop/): Türen, Kleiderschränke und Möbel Made in Italy, seit 1987 in Fontanelle (TV) gefertigt, dazu italienisches Feinsteinzeug.
+- [Pandoora Shop](https://pandooragroup.it/de/shop/): Innentüren Made in Italy, seit 1987 in Fontanelle (TV) gefertigt, dazu italienisches Feinsteinzeug ab Lager.
 - [Preisliste Möbel nach Maß 2026](https://pandooragroup.it/de/shop/preisliste/): Preisliste 2026 für Kleiderschränke, Kommoden, Kleinmöbel und Regale nach Maß von Pandoora: 47 Maße mit Preis, ab 69 € inkl. MwSt.
 - [Innentüren nach Maß online ab 245 € + MwSt. | Pandoora](https://pandooragroup.it/de/shop/innentueren/): Innentüren in Laminat ab 245 €, RAL-lackiert und gefräst ab 445 € zzgl. MwSt.: Drehtüren, Schiebetüren, wandbündig. In Venetien und FVG montiert ab 395 €.
 - [Möbel nach Maß: Nachttische, TV-Möbel, Sideboards, Regale](https://pandooragroup.it/de/shop/moebel/): Nachttische, TV-Möbel, Sideboards und Anrichten, Würfelregale, Flur- und Badmöbel ab 69 € inkl. MwSt., in Standardmaßen oder nach Maß, hergestellt in Italien.
@@ -1437,7 +1359,7 @@ Migliaia di pannelli tamburati / honingraatpanelen / Wabenplatten / panneaux alv
 
 ## Boutique en ligne (français) — prix publics et configurateur
 
-- [Pandoora Shop](https://pandooragroup.it/fr/boutique/): Portes, armoires et meubles Made in Italy, fabriqués à Fontanelle (TV) depuis 1987, et grès cérame italien. Tailles standard ou au centimètre, prix immédiat.
+- [Pandoora Shop](https://pandooragroup.it/fr/boutique/): Portes intérieures Made in Italy, fabriquées à Fontanelle (TV) depuis 1987, et grès cérame italien en stock. Prix immédiat.
 - [Tarifs meubles sur mesure 2026](https://pandooragroup.it/fr/boutique/tarifs/): Tarifs 2026 des armoires, commodes, meubles et bibliothèques sur mesure Pandoora : 47 dimensions avec prix, à partir de 69 € TTC.
 - [Portes intérieures sur mesure en ligne dès 245 € HT | Pandoora](https://pandooragroup.it/fr/boutique/portes-interieures/): Portes intérieures stratifiées à partir de 245 €, laquées RAL et fraisées à partir de 445 € HT : battantes, coulissantes, affleurantes.
 - [Meubles sur mesure : chevets, meubles TV, buffets, bibliothèques](https://pandooragroup.it/fr/boutique/meubles/): Chevets, meubles TV, buffets et enfilades, bibliothèques à cases, meubles d'entrée et de salle de bain à partir de 69 € TTC, en dimensions standard ou sur mesure, fabriqués en Italie.
@@ -1447,7 +1369,7 @@ Migliaia di pannelli tamburati / honingraatpanelen / Wabenplatten / panneaux alv
 
 ## Tienda online (español) — precios públicos y configurador
 
-- [Pandoora Shop](https://pandooragroup.it/es/tienda/): Puertas, armarios y muebles Made in Italy, fabricados en Fontanelle (TV) desde 1987, y gres porcelánico italiano.
+- [Pandoora Shop](https://pandooragroup.it/es/tienda/): Puertas de interior Made in Italy, fabricadas en Fontanelle (TV) desde 1987, y gres porcelánico italiano en stock.
 - [Lista de precios de muebles a medida 2026](https://pandooragroup.it/es/tienda/lista-de-precios/): Lista de precios 2026 de armarios, cómodas, muebles auxiliares y librerías a medida Pandoora: 47 medidas con precio, desde 69 € IVA incluido.
 - [Puertas de interior a medida online desde 245 € + IVA | Pandoora](https://pandooragroup.it/es/tienda/puertas-de-interior/): Puertas de interior laminadas desde 245 €, lacadas RAL y fresadas desde 445 € + IVA: abatibles, correderas, enrasadas. En Véneto y FVG montadas desde 395 €.
 - [Muebles a medida: mesitas, muebles TV, aparadores, librerías](https://pandooragroup.it/es/tienda/muebles/): Mesitas, muebles TV, aparadores, librerías de cubos, muebles de recibidor y de baño desde 69 € IVA incluido, en medida estándar o a medida, fabricados en Italia.
@@ -1457,7 +1379,7 @@ Migliaia di pannelli tamburati / honingraatpanelen / Wabenplatten / panneaux alv
 
 ## Shop (pt)
 
-- [Pandoora Shop](https://pandooragroup.it/pt/loja/): Portas, roupeiros e móveis Made in Italy, fabricados em Fontanelle (TV) desde 1987, e grés porcelânico italiano.
+- [Pandoora Shop](https://pandooragroup.it/pt/loja/): Portas interiores Made in Italy, fabricadas em Fontanelle (TV) desde 1987, e grés porcelânico italiano em stock.
 - [Tabela de preços de móveis por medida 2026](https://pandooragroup.it/pt/loja/tabela-de-precos/): Tabela de preços 2026 de roupeiros, cómodas, móveis e estantes por medida Pandoora: 47 medidas com preço, desde 69 € com IVA.
 - [Portas interiores por medida online desde 245 € + IVA | Pandoora](https://pandooragroup.it/pt/loja/portas-interiores/): Portas interiores laminadas desde 245 €, lacadas RAL e fresadas desde 445 € + IVA: de batente, de correr, à face da parede.
 - [Móveis por medida: mesas de cabeceira, móveis de TV, aparadores, estantes](https://pandooragroup.it/pt/loja/moveis/): Mesas de cabeceira, móveis de TV, aparadores e bufetes, estantes de nichos, móveis de entrada e casa de banho desde 69 € com IVA, em medida standard ou por medida, fabricados em Itália.
@@ -1467,7 +1389,7 @@ Migliaia di pannelli tamburati / honingraatpanelen / Wabenplatten / panneaux alv
 
 ## Shop (nl)
 
-- [Pandoora Shop](https://pandooragroup.it/nl/winkel/): Deuren, kledingkasten en meubels Made in Italy, sinds 1987 gemaakt in Fontanelle (TV), plus Italiaanse keramische tegels.
+- [Pandoora Shop](https://pandooragroup.it/nl/winkel/): Binnendeuren Made in Italy, sinds 1987 gemaakt in Fontanelle (TV), plus Italiaanse keramische tegels uit voorraad.
 - [Prijslijst meubels op maat 2026](https://pandooragroup.it/nl/winkel/prijslijst/): Prijslijst 2026 van kledingkasten, ladekasten, kastjes en boekenkasten op maat van Pandoora: 47 maten met prijs, vanaf € 69 incl. btw.
 - [Binnendeuren op maat online vanaf € 245 excl. btw | Pandoora](https://pandooragroup.it/nl/winkel/binnendeuren/): Gelamineerde binnendeuren vanaf 245 €, RAL-gelakt en gefreesd vanaf 445 € + btw: draaideuren, schuifdeuren, wandvlak. In Veneto, FVG en Lombardije gemonteerd vanaf 395 €.
 - [Kastjes op maat: nachtkastjes, tv-meubels, dressoirs, boekenkasten](https://pandooragroup.it/nl/winkel/meubels/): Nachtkastjes, tv-meubels, dressoirs en buffetkasten, vakkenkasten, hal- en badkamermeubels vanaf 69 € incl. btw, in standaardmaat of op maat, gemaakt in Italië.
@@ -1477,7 +1399,7 @@ Migliaia di pannelli tamburati / honingraatpanelen / Wabenplatten / panneaux alv
 
 ## Shop (pl)
 
-- [Pandoora Shop](https://pandooragroup.it/pl/sklep/): Drzwi, szafy i meble Made in Italy, produkowane w Fontanelle (TV) od 1987, oraz włoski gres porcelanowy. Wymiary standardowe lub co do centymetra, cena od razu.
+- [Pandoora Shop](https://pandooragroup.it/pl/sklep/): Drzwi wewnętrzne Made in Italy, produkowane w Fontanelle (TV) od 1987, oraz włoski gres porcelanowy z magazynu.
 - [Cennik mebli na wymiar 2026](https://pandooragroup.it/pl/sklep/cennik/): Cennik 2026 szaf, komód, szafek i regałów na wymiar Pandoora: 47 wymiarów z ceną, od 69 € z VAT.
 - [Drzwi wewnętrzne na wymiar online od 245 € + VAT | Pandoora](https://pandooragroup.it/pl/sklep/drzwi-wewnetrzne/): Drzwi wewnętrzne laminowane od 245 €, lakierowane RAL i frezowane od 445 € + VAT: rozwierne, przesuwne, bezprzylgowe. W Veneto, FVG i Lombardii z montażem od 395 €.
 - [Szafki na wymiar: szafki nocne, szafki RTV, komody, regały](https://pandooragroup.it/pl/sklep/meble/): Szafki nocne, szafki RTV, kredensy i komody, regały z wnękami, meble do przedpokoju i łazienki od 69 € z VAT, w wymiarze standardowym lub na wymiar, produkowane we Włoszech.
@@ -1487,7 +1409,7 @@ Migliaia di pannelli tamburati / honingraatpanelen / Wabenplatten / panneaux alv
 
 ## Shop (cs)
 
-- [Pandoora Shop](https://pandooragroup.it/cs/obchod/): Dveře, šatní skříně a nábytek Made in Italy, vyráběné ve Fontanelle (TV) od roku 1987, a italská gresová dlažba. Standardní rozměry i na centimetr, cena hned.
+- [Pandoora Shop](https://pandooragroup.it/cs/obchod/): Interiérové dveře Made in Italy, vyráběné ve Fontanelle (TV) od roku 1987, a italská gresová dlažba skladem.
 - [Ceník nábytku na míru 2026](https://pandooragroup.it/cs/obchod/cenik/): Ceník 2026 šatních skříní, komod, skříněk a knihoven na míru Pandoora: 47 rozměrů s cenou, od 69 € vč. DPH.
 - [Interiérové dveře na míru online od 245 € + DPH | Pandoora](https://pandooragroup.it/cs/obchod/interierove-dvere/): Interiérové dveře laminované od 245 €, lakované RAL a frézované od 445 € + DPH: otočné, posuvné, bezfalcové. Ve Venetu a FVG s montáží od 395 €.
 - [Skříňky na míru: noční stolky, TV stolky, komody, knihovny](https://pandooragroup.it/cs/obchod/nabytek/): Noční stolky, TV stolky, příborníky a komody, knihovny s přihrádkami, nábytek do předsíně a koupelny od 69 € vč.
@@ -1497,7 +1419,7 @@ Migliaia di pannelli tamburati / honingraatpanelen / Wabenplatten / panneaux alv
 
 ## Shop (sk)
 
-- [Pandoora Shop](https://pandooragroup.it/sk/obchod/): Dvere, šatníkové skrine a nábytok Made in Italy, vyrábané vo Fontanelle (TV) od roku 1987, a taliansky gres. Štandardné rozmery aj na centimeter, cena hneď.
+- [Pandoora Shop](https://pandooragroup.it/sk/obchod/): Interiérové dvere Made in Italy, vyrábané vo Fontanelle (TV) od roku 1987, a talianska gresová dlažba zo skladu.
 - [Cenník nábytku na mieru 2026](https://pandooragroup.it/sk/obchod/cennik/): Cenník 2026 šatníkových skríň, komôd, skriniek a knižníc na mieru Pandoora: 47 rozmerov s cenou, od 69 € s DPH.
 - [Interiérové dvere na mieru online od 245 € + DPH | Pandoora](https://pandooragroup.it/sk/obchod/interierove-dvere/): Interiérové dvere laminované od 245 €, lakované RAL a frézované od 445 € + DPH: otváravé, posuvné, bezfalcové. Vo Veneto, FVG a Lombardii s montážou od 395 €.
 - [Skrinky na mieru: nočné stolíky, TV stolíky, komody, knižnice](https://pandooragroup.it/sk/obchod/nabytok/): Nočné stolíky, TV stolíky, príborníky a komody, knižnice s priehradkami, nábytok do predsiene a kúpeľne od 69 € s DPH, v štandardnom rozmere alebo na mieru, vyrobené v Taliansku.
@@ -1507,7 +1429,7 @@ Migliaia di pannelli tamburati / honingraatpanelen / Wabenplatten / panneaux alv
 
 ## Shop (sl)
 
-- [Pandoora Shop](https://pandooragroup.it/sl/trgovina/): Vrata, garderobne omare in pohištvo Made in Italy, izdelani v Fontanelleju (TV) od leta 1987, ter italijanske gres ploščice.
+- [Pandoora Shop](https://pandooragroup.it/sl/trgovina/): Notranja vrata Made in Italy, izdelana v Fontanelleju (TV) od leta 1987, ter italijanske gres ploščice iz zaloge.
 - [Cenik pohištva po meri 2026](https://pandooragroup.it/sl/trgovina/cenik/): Cenik 2026 garderobnih omar, predalnikov, omaric in knjižnih polic po meri Pandoora: 47 mer s ceno, od 69 € z DDV.
 - [Notranja vrata po meri na spletu od 245 € + DDV | Pandoora](https://pandooragroup.it/sl/trgovina/notranja-vrata/): Notranja vrata laminirana od 245 €, lakirana RAL in rezkana od 445 € + DDV: krilna, drsna, v ravnini zidu. V Venetu in FJK z montažo od 395 €.
 - [Omarice po meri: nočne omarice, TV omarice, komode, knjižne police](https://pandooragroup.it/sl/trgovina/pohistvo/): Nočne omarice, TV omarice, komode in kredence, police s predelki, pohištvo za predsobo in kopalnico od 69 € z DDV, v standardni meri ali po meri, izdelano v Italiji.
@@ -1517,7 +1439,7 @@ Migliaia di pannelli tamburati / honingraatpanelen / Wabenplatten / panneaux alv
 
 ## Shop (hr)
 
-- [Pandoora Shop](https://pandooragroup.it/hr/trgovina/): Vrata, ormari i namještaj Made in Italy, izrađeni u Fontanelleu (TV) od 1987., te talijanske gres pločice. Standardne mjere ili na centimetar, cijena odmah.
+- [Pandoora Shop](https://pandooragroup.it/hr/trgovina/): Sobna vrata Made in Italy, izrađena u Fontanelleu (TV) od 1987., te talijanske gres pločice sa skladišta.
 - [Cjenik namještaja po mjeri 2026](https://pandooragroup.it/hr/trgovina/cjenik/): Cjenik 2026 ormara, komoda, ormarića i polica po mjeri Pandoora: 47 mjera s cijenom, od 69 € s PDV-om.
 - [Sobna vrata po mjeri online od 245 € + PDV | Pandoora](https://pandooragroup.it/hr/trgovina/unutarnja-vrata/): Sobna vrata laminirana od 245 €, lakirana RAL i glodana od 445 € + PDV: krilna, klizna, u ravnini zida. U Venetu i FVG s montažom od 395 €.
 - [Ormarići po mjeri: noćni ormarići, TV ormarići, komode, police](https://pandooragroup.it/hr/trgovina/namjestaj/): Noćni ormarići, TV ormarići, komode i kredenci, police s pretincima, namještaj za predsoblje i kupaonicu od 69 € s PDV-om, u standardnoj mjeri ili po mjeri, proizvedeni u Italiji.
@@ -1527,7 +1449,7 @@ Migliaia di pannelli tamburati / honingraatpanelen / Wabenplatten / panneaux alv
 
 ## Shop (sr)
 
-- [Pandoora Shop](https://pandooragroup.it/sr/prodavnica/): Vrata, ormari i nameštaj Made in Italy, izrađeni u Fontaneleu (TV) od 1987, i italijanske granitne pločice. Standardne mere ili na centimetar, cena odmah.
+- [Pandoora Shop](https://pandooragroup.it/sr/prodavnica/): Sobna vrata Made in Italy, izrađena u Fontaneleu (TV) od 1987, i italijanske granitne pločice sa lagera.
 - [Cenovnik nameštaja po meri 2026](https://pandooragroup.it/sr/prodavnica/cenovnik/): Cenovnik 2026 ormara, komoda, ormarića i polica po meri Pandoora: 47 mera sa cenom, od 69 € sa PDV-om.
 - [Sobna vrata po meri onlajn od 245 € + PDV | Pandoora](https://pandooragroup.it/sr/prodavnica/sobna-vrata/): Sobna vrata laminirana od 245 €, lakirana RAL i glodana od 445 € + PDV: krilna, klizna, u ravni zida. U Venetu i FVG sa ugradnjom od 395 €.
 - [Komode po meri: noćni stočići, TV komode, kredenci, police](https://pandooragroup.it/sr/prodavnica/namestaj/): Noćni stočići, TV komode, kredenci, police sa pregradama, nameštaj za predsoblje i kupatilo od 69 € sa PDV-om, u standardnoj meri ili po meri, proizvedeni u Italiji.
@@ -1537,7 +1459,7 @@ Migliaia di pannelli tamburati / honingraatpanelen / Wabenplatten / panneaux alv
 
 ## Shop (sq)
 
-- [Pandoora Shop](https://pandooragroup.it/sq/dyqan/): Dyer, dollapë dhe mobilje Made in Italy, të prodhuara në Fontanelle (TV) që nga 1987, dhe pllaka gres italiane.
+- [Pandoora Shop](https://pandooragroup.it/sq/dyqan/): Dyer të brendshme Made in Italy, të prodhuara në Fontanelle (TV) që nga 1987, dhe pllaka gres italiane nga magazina.
 - [Lista e çmimeve të mobiljeve me porosi 2026](https://pandooragroup.it/sq/dyqan/lista-e-cmimeve/): Lista e çmimeve 2026 e dollapëve, komove, mobiljeve dhe rafteve me porosi Pandoora: 47 përmasa me çmim, nga 69 € me TVSH.
 - [Dyer të brendshme me porosi online nga 245 € + TVSH | Pandoora](https://pandooragroup.it/sq/dyqan/dyer-te-brendshme/): Dyer të brendshme të laminuara nga 245 €, të llakuara RAL dhe me motive nga 445 € + TVSH: me kanatë, rrëshqitëse, filo muro.
 - [Mobilje me porosi: komodina, mobilje TV, bufe, rafte librash](https://pandooragroup.it/sq/dyqan/mobilje/): Komodina, mobilje TV, bufe dhe kredenca, rafte me ndarje, mobilje hyrjeje dhe banjoje nga 69 € me TVSH, në përmasë standarde ose me porosi, prodhuar në Itali.
@@ -1547,7 +1469,7 @@ Migliaia di pannelli tamburati / honingraatpanelen / Wabenplatten / panneaux alv
 
 ## Shop (el)
 
-- [Pandoora Shop](https://pandooragroup.it/el/katastima/): Πόρτες, ντουλάπες και έπιπλα Made in Italy, από τη Fontanelle (TV) από το 1987, και ιταλικά πορσελανάτα πλακάκια.
+- [Pandoora Shop](https://pandooragroup.it/el/katastima/): Εσωτερικές πόρτες Made in Italy, από τη Fontanelle (TV) από το 1987, και ιταλικά πορσελανάτα πλακάκια από απόθεμα.
 - [Τιμοκατάλογος επίπλων κατά παραγγελία 2026](https://pandooragroup.it/el/katastima/timokatalogos/): Τιμοκατάλογος 2026 για ντουλάπες, συρταριέρες, έπιπλα και βιβλιοθήκες κατά παραγγελία Pandoora: 47 διαστάσεις με τιμή, από 69 € με ΦΠΑ.
 - [Εσωτερικές πόρτες κατά παραγγελία online από 245 € + ΦΠΑ | Pandoora](https://pandooragroup.it/el/katastima/esoterikes-portes/): Εσωτερικές πόρτες laminate από 245 €, λάκα RAL και χαραγμένες από 445 € + ΦΠΑ: ανοιγόμενες, συρόμενες, χωνευτές. Στο Βένετο και FVG τοποθετημένες από 395 €.
 - [Έπιπλα κατά παραγγελία: κομοδίνα, έπιπλα TV, μπουφέδες, βιβλιοθήκες](https://pandooragroup.it/el/katastima/epipla/): Κομοδίνα, έπιπλα TV, μπουφέδες και κρεντένσες, βιβλιοθήκες με κουτιά, έπιπλα εισόδου και μπάνιου από 69 € με ΦΠΑ, σε τυποποιημένη διάσταση ή κατά παραγγελία, κατασκευασμένα στην Ιταλία.
@@ -1557,7 +1479,7 @@ Migliaia di pannelli tamburati / honingraatpanelen / Wabenplatten / panneaux alv
 
 ## Shop (tr)
 
-- [Pandoora Shop](https://pandooragroup.it/tr/magaza/): Made in Italy kapılar, gardıroplar ve mobilyalar, 1987'den beri Fontanelle'de (TV) üretiliyor; ayrıca İtalyan granit seramik.
+- [Pandoora Shop](https://pandooragroup.it/tr/magaza/): 1987'den beri Fontanelle'de (TV) üretilen Made in Italy iç kapılar ve stoktan İtalyan granit seramik.
 - [Ölçüye özel mobilya fiyat listesi 2026](https://pandooragroup.it/tr/magaza/fiyat-listesi/): Pandoora ölçüye özel gardırop, şifonyer, dolap ve kitaplık 2026 fiyat listesi: fiyatlı 47 ölçü, KDV dahil 69 €'dan başlayan.
 - [Ölçüye Özel İç Kapılar Online 245 € + KDV'den | Pandoora](https://pandooragroup.it/tr/magaza/ic-kapilar/): Laminat iç kapılar 245 €'dan, RAL lake ve CNC desenli 445 € + KDV'den: menteşeli, sürgülü, duvarla aynı hizada. Veneto, FVG ve Lombardiya'da montajlı 395 €'dan.
 - [Ölçüye özel dolaplar: komodin, TV ünitesi, konsol, kitaplık](https://pandooragroup.it/tr/magaza/mobilyalar/): Komodinler, TV üniteleri, konsollar ve büfeler, bölmeli kitaplıklar, antre ve banyo mobilyaları KDV dahil 69 €'dan, standart ölçüde veya ölçüye özel, İtalya'da üretilir.
@@ -1567,7 +1489,7 @@ Migliaia di pannelli tamburati / honingraatpanelen / Wabenplatten / panneaux alv
 
 ## Shop (ar)
 
-- [Pandoora Shop](https://pandooragroup.it/ar/shop/): أبواب وخزائن ملابس وأثاث صُنعت في إيطاليا، في فونتانيلي (TV) منذ 1987، وبلاط بورسلين إيطالي. مقاسات قياسية أو بدقة السنتيمتر، والسعر فورًا.
+- [Pandoora Shop](https://pandooragroup.it/ar/shop/): أبواب داخلية صُنعت في إيطاليا، في فونتانيلي (TV) منذ 1987، وبلاط بورسلان إيطالي متوفر في المخزن.
 - [قائمة أسعار الأثاث حسب المقاس 2026](https://pandooragroup.it/ar/shop/price-list/): قائمة أسعار 2026 لخزائن الملابس ووحدات الأدراج والخزائن الصغيرة والمكتبات حسب المقاس من Pandoora: 47 مقاسًا بأسعارها، من 69 € شاملة الضريبة.
 - [أبواب داخلية حسب المقاس عبر الإنترنت من 245 € + الضريبة | Pandoora](https://pandooragroup.it/ar/shop/interior-doors/): أبواب داخلية لامينيت من 245 €، لاكيه RAL ومحفورة من 445 € + الضريبة: مفصلية، منزلقة، مستوية مع الجدار. في فينيتو وFVG مع التركيب من 395 €.
 - [خزائن صغيرة حسب المقاس: كومودينات، طاولات تلفزيون، بوفيهات، مكتبات](https://pandooragroup.it/ar/shop/furniture/): كومودينات وطاولات تلفزيون وبوفيهات وخزائن جانبية ومكتبات بخانات وأثاث المدخل والحمّام من 69 € شاملة الضريبة، بمقاس قياسي أو حسب المقاس، مصنوعة في إيطاليا.
@@ -1577,7 +1499,7 @@ Migliaia di pannelli tamburati / honingraatpanelen / Wabenplatten / panneaux alv
 
 ## Shop (zh)
 
-- [Pandoora Shop](https://pandooragroup.it/zh/shangdian/): 意大利制造的门、衣柜和家具，自 1987 年起在丰塔内莱（TV）生产，另有意大利瓷砖。标准尺寸或按厘米定制，价格立即可见。
+- [Pandoora Shop](https://pandooragroup.it/zh/shangdian/): 意大利制造室内门，自 1987 年起在 Fontanelle (TV) 生产，另有意大利现货瓷砖。
 - [定制家具价格表 2026](https://pandooragroup.it/zh/shangdian/jiagebiao/): Pandoora 2026 年定制衣柜、斗柜、柜子和书柜价格表：47 个带价格的尺寸，含增值税 69 € 起。
 - [定制室内门在线购买 245 € 起 + 增值税 | Pandoora](https://pandooragroup.it/zh/shangdian/shineimen/): 三聚氰胺室内门 245 € 起，RAL 喷漆和雕刻门 445 € + 增值税起：平开门、推拉门、隐形门。在威尼托和 FVG 含安装 395 € 起。
 - [定制柜子：床头柜、电视柜、餐边柜、书柜](https://pandooragroup.it/zh/shangdian/jiaju/): 床头柜、电视柜、餐边柜和储物柜、格子书柜、玄关和浴室家具，含增值税 69 € 起，标准尺寸或定制，意大利生产。
@@ -1587,7 +1509,7 @@ Migliaia di pannelli tamburati / honingraatpanelen / Wabenplatten / panneaux alv
 
 ## Shop (ro)
 
-- [Pandoora Shop](https://pandooragroup.it/ro/magazin/): Uși, dulapuri și mobilier Made in Italy, produse în Fontanelle (TV) din 1987, plus gresie porțelanată italiană.
+- [Pandoora Shop](https://pandooragroup.it/ro/magazin/): Uși de interior Made in Italy, fabricate în Fontanelle (TV) din 1987, și gresie porțelanată italiană din stoc.
 - [Listă de prețuri mobilier la comandă 2026](https://pandooragroup.it/ro/magazin/lista-de-preturi/): Lista de prețuri 2026 pentru dulapuri, comode, mobilier și biblioteci la comandă Pandoora: 47 dimensiuni cu preț, de la 69 € cu TVA.
 - [Uși de interior la comandă online de la 245 € + TVA | Pandoora](https://pandooragroup.it/ro/magazin/usi-de-interior/): Uși de interior laminate de la 245 €, vopsite RAL și frezate de la 445 € + TVA: batante, glisante, la nivelul peretelui. În Veneto, FVG și Lombardia montate de la 395 €.
 - [Mobilier la comandă: noptiere, comode TV, bufete, biblioteci](https://pandooragroup.it/ro/magazin/mobilier/): Noptiere, comode TV, bufete și credențe, biblioteci cu compartimente, mobilier de hol și baie de la 69 € cu TVA, în dimensiune standard sau la comandă, produse în Italia.
@@ -1597,7 +1519,7 @@ Migliaia di pannelli tamburati / honingraatpanelen / Wabenplatten / panneaux alv
 
 ## Shop (hu)
 
-- [Pandoora Shop](https://pandooragroup.it/hu/webaruhaz/): Made in Italy ajtók, ruhásszekrények és bútorok, 1987 óta Fontanellében (TV) gyártva, valamint olasz greslap.
+- [Pandoora Shop](https://pandooragroup.it/hu/webaruhaz/): Made in Italy beltéri ajtók, 1987 óta Fontanellében (TV) gyártva, valamint olasz greslap raktárról.
 - [Méretre készült bútorok árlistája 2026](https://pandooragroup.it/hu/webaruhaz/arlista/): A Pandoora méretre készült ruhásszekrényeinek, komódjainak, szekrénykéinek és polcainak 2026. évi árlistája: 47 méret árral, 69 €-tól ÁFA-val.
 - [Méretre készült beltéri ajtók online 245 € + ÁFA-tól | Pandoora](https://pandooragroup.it/hu/webaruhaz/belteri-ajtok/): Laminált beltéri ajtók 245 €-tól, RAL lakkozott és mart 445 € + ÁFA-tól: nyíló, toló, falsík. Venetóban és FVG-ben beépítve 395 €-tól.
 - [Méretre készült szekrénykék: éjjeliszekrények, TV-szekrények, tálalók, könyvespolcok](https://pandooragroup.it/hu/webaruhaz/butorok/): Éjjeliszekrények, TV-szekrények, tálalók és pohárszékek, rekeszes polcok, előszoba- és fürdőszobabútorok 69 €-tól ÁFA-val, szabványméretben vagy méretre, Olaszországban gyártva.
@@ -1607,7 +1529,7 @@ Migliaia di pannelli tamburati / honingraatpanelen / Wabenplatten / panneaux alv
 
 ## Shop (bg)
 
-- [Pandoora Shop](https://pandooragroup.it/bg/magazin/): Врати, гардероби и мебели Made in Italy, произведени във Фонтанеле (TV) от 1987 г., и италиански гранитогрес.
+- [Pandoora Shop](https://pandooragroup.it/bg/magazin/): Интериорни врати Made in Italy, произведени във Фонтанеле (TV) от 1987 г., и италиански гранитогрес от склад.
 - [Ценоразпис на мебели по поръчка 2026](https://pandooragroup.it/bg/magazin/tsenorazpis/): Ценоразпис 2026 на гардероби, скринове, шкафчета и етажерки по поръчка Pandoora: 47 размера с цена, от 69 € с ДДС.
 - [Интериорни врати по поръчка онлайн от 245 € + ДДС | Pandoora](https://pandooragroup.it/bg/magazin/vatreshni-vrati/): Интериорни врати ламинирани от 245 €, лакирани RAL и фрезовани от 445 € + ДДС: отваряеми, плъзгащи, на нивото на стената. Във Венето и FVG с монтаж от 395 €.
 - [Шкафчета по поръчка: нощни шкафчета, ТВ шкафове, бюфети, етажерки](https://pandooragroup.it/bg/magazin/mebeli/): Нощни шкафчета, ТВ шкафове, бюфети и витрини, етажерки с ниши, мебели за антре и баня от 69 € с ДДС, в стандартен размер или по поръчка, произведени в Италия.
@@ -1617,7 +1539,7 @@ Migliaia di pannelli tamburati / honingraatpanelen / Wabenplatten / panneaux alv
 
 ## Shop (sv)
 
-- [Pandoora Shop](https://pandooragroup.it/sv/butik/): Dörrar, garderober och möbler Made in Italy, tillverkade i Fontanelle (TV) sedan 1987, samt italiensk klinker. Standardmått eller på centimetern, pris direkt.
+- [Pandoora Shop](https://pandooragroup.it/sv/butik/): Innerdörrar Made in Italy, tillverkade i Fontanelle (TV) sedan 1987, och italiensk granitkeramik från lager.
 - [Prislista möbler efter mått 2026](https://pandooragroup.it/sv/butik/prislista/): Prislista 2026 för garderober, byråar, skåp och bokhyllor efter mått från Pandoora: 47 mått med pris, från 69 € inkl. moms.
 - [Innerdörrar efter mått online från 245 € + moms | Pandoora](https://pandooragroup.it/sv/butik/innerdorrar/): Innerdörrar i laminat från 245 €, RAL-lackerade och frästa från 445 € + moms: slagdörrar, skjutdörrar, väggliva. I Veneto, FVG och Lombardiet monterade från 395 €.
 - [Möbler efter mått: sängbord, tv-bänkar, skänkar, bokhyllor](https://pandooragroup.it/sv/butik/mobler/): Sängbord, tv-bänkar, skänkar och sideboards, fackhyllor, hall- och badrumsmöbler från 69 € inkl. moms, i standardmått eller efter mått, tillverkade i Italien.
@@ -1627,7 +1549,7 @@ Migliaia di pannelli tamburati / honingraatpanelen / Wabenplatten / panneaux alv
 
 ## Shop (da)
 
-- [Pandoora Shop](https://pandooragroup.it/da/butik/): Døre, garderobeskabe og møbler Made in Italy, fremstillet i Fontanelle (TV) siden 1987, samt italienske porcelænsfliser.
+- [Pandoora Shop](https://pandooragroup.it/da/butik/): Indvendige døre Made in Italy, produceret i Fontanelle (TV) siden 1987, og italienske porcelænsfliser fra lager.
 - [Prisliste møbler efter mål 2026](https://pandooragroup.it/da/butik/prisliste/): Prisliste 2026 for garderobeskabe, kommoder, møbler og reoler efter mål fra Pandoora: 47 mål med pris, fra 69 € inkl. moms.
 - [Indvendige døre efter mål online fra 245 € + moms | Pandoora](https://pandooragroup.it/da/butik/indvendige-dore/): Indvendige døre i laminat fra 245 €, RAL-lakerede og fræsede fra 445 € + moms: fløjdøre, skydedøre, planforsænkede. I Veneto, FVG og Lombardiet monteret fra 395 €.
 - [Møbler efter mål: natborde, tv-borde, skænke, reoler](https://pandooragroup.it/da/butik/mobler/): Natborde, tv-borde, skænke og sideboards, reoler med rum, entré- og badeværelsesmøbler fra 69 € inkl.
@@ -1637,7 +1559,7 @@ Migliaia di pannelli tamburati / honingraatpanelen / Wabenplatten / panneaux alv
 
 ## Shop (no)
 
-- [Pandoora Shop](https://pandooragroup.it/no/butikk/): Dører, garderobeskap og møbler Made in Italy, produsert i Fontanelle (TV) siden 1987, og italienske porselensfliser.
+- [Pandoora Shop](https://pandooragroup.it/no/butikk/): Innerdører Made in Italy, produsert i Fontanelle (TV) siden 1987, og italienske porselensfliser fra lager.
 - [Prisliste møbler etter mål 2026](https://pandooragroup.it/no/butikk/prisliste/): Prisliste 2026 for garderobeskap, kommoder, møbler og bokhyller etter mål fra Pandoora: 47 mål med pris, fra 69 € inkl. mva.
 - [Innerdører etter mål på nett fra 245 € + mva. | Pandoora](https://pandooragroup.it/no/butikk/innerdorer/): Innerdører i laminat fra 245 €, RAL-lakkerte og freste fra 445 € + mva: slagdører, skyvedører, planforsenkede. I Veneto, FVG og Lombardia montert fra 395 €.
 - [Møbler etter mål: nattbord, TV-benker, skjenker, bokhyller](https://pandooragroup.it/no/butikk/mobler/): Nattbord, TV-benker, skjenker og sideboards, bokhyller med rom, gang- og baderomsmøbler fra 69 € inkl. mva, i standardmål eller etter mål, produsert i Italia.
@@ -1647,7 +1569,7 @@ Migliaia di pannelli tamburati / honingraatpanelen / Wabenplatten / panneaux alv
 
 ## Shop (fi)
 
-- [Pandoora Shop](https://pandooragroup.it/fi/kauppa/): Made in Italy -ovet, vaatekaapit ja huonekalut Fontanellesta (TV) vuodesta 1987 sekä italialaiset porcelanatolaatat.
+- [Pandoora Shop](https://pandooragroup.it/fi/kauppa/): Made in Italy -sisäovet, valmistettu Fontanellessa (TV) vuodesta 1987, ja italialaiset laatat varastosta.
 - [Mittatilauskalusteiden hinnasto 2026](https://pandooragroup.it/fi/kauppa/hinnasto/): Pandooran mittatilausvaatekaappien, lipastojen, kaappien ja kirjahyllyjen hinnasto 2026: 47 mittaa hintoineen, alkaen 69 € sis. ALV.
 - [Mittatilaussisäovet verkossa alkaen 245 € + ALV | Pandoora](https://pandooragroup.it/fi/kauppa/sisaovet/): Laminaattiväliovet alkaen 245 €, RAL-lakatut ja jyrsityt alkaen 445 € + ALV: saranaovet, liukuovet, seinän tasoon asennettavat.
 - [Mittatilaushuonekalut: yöpöydät, TV-tasot, senkit, kirjahyllyt](https://pandooragroup.it/fi/kauppa/huonekalut/): Yöpöydät, TV-tasot, senkit ja astiakaapit, lokerohyllyt, eteisen ja kylpyhuoneen kalusteet alkaen 69 € sis.
@@ -1657,7 +1579,7 @@ Migliaia di pannelli tamburati / honingraatpanelen / Wabenplatten / panneaux alv
 
 ## Shop (lt)
 
-- [Pandoora Shop](https://pandooragroup.it/lt/parduotuve/): Made in Italy durys, drabužių spintos ir baldai, gaminami Fontanelėje (TV) nuo 1987 m., ir itališkos akmens masės plytelės.
+- [Pandoora Shop](https://pandooragroup.it/lt/parduotuve/): Vidaus durys Made in Italy, gaminamos Fontanelėje (TV) nuo 1987 m., ir itališkos akmens masės plytelės iš sandėlio.
 - [Baldų pagal užsakymą kainoraštis 2026](https://pandooragroup.it/lt/parduotuve/kainorastis/): Pandoora drabužių spintų, komodų, spintelių ir lentynų pagal užsakymą 2026 m. kainoraštis: 47 matmenys su kaina, nuo 69 € su PVM.
 - [Vidaus durys pagal užsakymą internetu nuo 245 € + PVM | Pandoora](https://pandooragroup.it/lt/parduotuve/vidaus-durys/): Laminuotos vidaus durys nuo 245 €, lakuotos RAL ir frezuotos nuo 445 € + PVM: varstomos, stumdomos, sienos lygio. Venete ir FVG sumontuotos nuo 395 €.
 - [Spintelės pagal užsakymą: naktinės, TV spintelės, bufetai, knygų lentynos](https://pandooragroup.it/lt/parduotuve/baldai/): Naktinės spintelės, TV spintelės, bufetai ir indaujos, lentynos su skyriais, prieškambario ir vonios baldai nuo 69 € su PVM, standartinių matmenų arba pagal užsakymą, pagaminti Italijoje.
@@ -1667,7 +1589,7 @@ Migliaia di pannelli tamburati / honingraatpanelen / Wabenplatten / panneaux alv
 
 ## Shop (lv)
 
-- [Pandoora Shop](https://pandooragroup.it/lv/veikals/): Made in Italy durvis, drēbju skapji un mēbeles, ražoti Fontanellē (TV) kopš 1987. gada, un itāļu keramogranīta flīzes.
+- [Pandoora Shop](https://pandooragroup.it/lv/veikals/): Iekštelpu durvis Made in Italy, ražotas Fontanellē (TV) kopš 1987. gada, un itāļu akmens masas flīzes no noliktavas.
 - [Mēbeļu pēc pasūtījuma cenrādis 2026](https://pandooragroup.it/lv/veikals/cenradis/): Pandoora drēbju skapju, kumožu, skapīšu un plauktu pēc pasūtījuma 2026. gada cenrādis: 47 izmēri ar cenu, no 69 € ar PVN.
 - [Iekšdurvis pēc pasūtījuma tiešsaistē no 245 € + PVN | Pandoora](https://pandooragroup.it/lv/veikals/iekstelpu-durvis/): Laminētas iekšdurvis no 245 €, lakotas RAL un frēzētas no 445 € + PVN: veramās, bīdāmās, sienas līmeņa. Veneto, FVG un Lombardijā uzstādītas no 395 €.
 - [Skapīši pēc pasūtījuma: naktsskapīši, TV skapīši, bufetes, grāmatplaukti](https://pandooragroup.it/lv/veikals/mebeles/): Naktsskapīši, TV skapīši, bufetes un servanti, plaukti ar nodalījumiem, priekšnama un vannas istabas mēbeles no 69 € ar PVN, standarta izmērā vai pēc pasūtījuma, ražoti Itālijā.
@@ -1677,7 +1599,7 @@ Migliaia di pannelli tamburati / honingraatpanelen / Wabenplatten / panneaux alv
 
 ## Shop (et)
 
-- [Pandoora Shop](https://pandooragroup.it/et/pood/): Made in Italy uksed, riidekapid ja mööbel, valmistatud Fontanelles (TV) alates 1987, ning Itaalia portselanplaadid.
+- [Pandoora Shop](https://pandooragroup.it/et/pood/): Siseuksed Made in Italy, toodetud Fontanelles (TV) alates 1987, ning Itaalia portselanplaadid laost.
 - [Eritellimusmööbli hinnakiri 2026](https://pandooragroup.it/et/pood/hinnakiri/): Pandoora eritellimusel riidekappide, kummutite, kappide ja riiulite 2026. aasta hinnakiri: 47 mõõtu hinnaga, alates 69 € koos km-ga.
 - [Mõõdu järgi siseuksed veebis alates 245 € + km | Pandoora](https://pandooragroup.it/et/pood/siseuksed/): Laminaatsiseuksed alates 245 €, RAL-lakitud ja freesitud alates 445 € + km: pöörduksed, lükanduksed, seinaga tasa. Venetos, FVG-s ja Lombardias paigaldatult alates 395 €.
 - [Eritellimusel mööbel: öökapid, telerialused, puhvetkapid, riiulid](https://pandooragroup.it/et/pood/mooblid/): Öökapid, telerialused, puhvetkapid ja servantid, lahtritega riiulid, esiku- ja vannitoamööbel alates 69 € koos km-ga, standardmõõdus või eritellimusel, valmistatud Itaalias.

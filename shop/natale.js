@@ -20,11 +20,11 @@
   /* ---------------- stile ---------------- */
   var css = [
     /* luci */
-    '.xm-lights{position:absolute;left:0;right:0;top:100%;height:30px;pointer-events:none;z-index:2;overflow-x:clip;overflow-y:visible}',
-    '.xm-lights svg{position:absolute;left:0;top:0;width:100%;height:30px;overflow:visible}',
+    '.xm-lights{position:absolute;left:0;right:0;top:100%;height:14px;transition:opacity .3s;pointer-events:none;z-index:2;overflow-x:clip;overflow-y:visible}',
+    '.xm-lights svg{position:absolute;left:0;top:0;width:100%;height:14px;overflow:visible}',
     '.xm-lights path{fill:none;stroke:#3b4250;stroke-width:1.3;opacity:.75}',
-    '.xm-b{position:absolute;width:7px;height:11px;margin-left:-3.5px;border-radius:50% 50% 50% 50%/62% 62% 38% 38%;background:var(--c);box-shadow:0 0 7px 2px var(--g);animation:xmTw var(--t,2.6s) ease-in-out infinite;animation-delay:var(--dl);transform-origin:50% -3px}',
-    '.xm-b::before{content:"";position:absolute;left:1.5px;top:-3px;width:4px;height:4px;border-radius:1px;background:#4a505b}',
+    'html.xm-scrolled .xm-lights{opacity:0;visibility:hidden}','.xm-b{position:absolute;width:4px;height:6px;margin-left:-2px;border-radius:50% 50% 50% 50%/62% 62% 38% 38%;background:var(--c);box-shadow:0 0 7px 2px var(--g);animation:xmTw var(--t,2.6s) ease-in-out infinite;animation-delay:var(--dl);transform-origin:50% -3px}',
+    '.xm-b::before{content:"";position:absolute;left:.5px;top:-2px;width:3px;height:2px;border-radius:1px;background:#4a505b}',
     '@keyframes xmTw{0%,100%{opacity:1;box-shadow:0 0 8px 2px var(--g)}50%{opacity:.5;box-shadow:0 0 1px 0 var(--g)}}',
     /* cappellino sul logo */
     '.s-logo{position:relative}',
@@ -57,7 +57,7 @@
     '.pf>*:not(.xm-stars){position:relative;z-index:1}',
     /* neve */
     '.xm-snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:58;transition:opacity .8s}',
-    'html.xm-nosnow .xm-snow{opacity:0}',
+    'html.xm-nosnow .xm-snow,html.xm-scrolled .xm-snow{opacity:0}',
     '.xm-tog{position:fixed;left:18px;bottom:80px;z-index:80;width:42px;height:42px;border-radius:50%;border:1px solid var(--line,#e3e1dc);background:rgba(255,255,255,.92);backdrop-filter:blur(8px);color:var(--ink,#0d1524);display:grid;place-items:center;cursor:pointer;box-shadow:0 10px 24px -12px rgba(13,21,36,.35);transition:transform .3s cubic-bezier(.34,1.56,.64,1),background .3s,color .3s}',
     '.xm-tog:hover{transform:scale(1.08) rotate(30deg)}',
     '.xm-tog svg{width:20px;height:20px}',
@@ -81,11 +81,11 @@
   var head = d.querySelector('.s-head');
 
   /* ---------------- luci sotto l'header ---------------- */
-  if (head) {
+  if (head && DESK) {
     var lights = d.createElement('div'); lights.className = 'xm-lights'; lights.setAttribute('aria-hidden', 'true');
     head.appendChild(lights);
     var drawLights = function () {
-      var w = head.clientWidth, seg = w < 700 ? 84 : 118, n = Math.ceil(w / seg), y0 = 1, yc = 21, p = 'M0 ' + y0, h = '';
+      var w = head.clientWidth, seg = w < 700 ? 84 : 118, n = Math.ceil(w / seg), y0 = 0, yc = 9, p = 'M0 ' + y0, h = '';
       var k = 0;
       for (var i = 0; i < n; i++) {
         var x = i * seg;
@@ -101,6 +101,9 @@
     drawLights();
     var rt; addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(function () { drawLights(); placeHat(); }, 200); });
   }
+
+  var onSc = function () { html.classList.toggle('xm-scrolled', (scrollY || 0) > 60); };
+  addEventListener('scroll', onSc, { passive: true }); onSc();
 
   /* ---------------- cappellino sul logo ---------------- */
   var logo = d.querySelector('.s-logo'), badge = logo && logo.querySelector('b'), hat;
@@ -142,8 +145,6 @@
       orn.appendChild(b);
     });
     head.appendChild(orn);
-    var onSc = function () { html.classList.toggle('xm-scrolled', (scrollY || 0) > 120); };
-    addEventListener('scroll', onSc, { passive: true }); onSc();
   }
 
   /* ---------------- saluto nell'hero ---------------- */
@@ -201,7 +202,7 @@
 
   /* ---------------- slitta di Babbo Natale con le porte ---------------- */
   (function () {
-    if (RM || !Element.prototype.animate) return;
+    return; /* 19/12/2026: slitta spenta, copriva prodotti e testi */
     var key = 'pd-xm-sleigh', seen = false;
     try { seen = sessionStorage.getItem(key) === '1'; } catch (e) {}
     var EVERY = 10000;                     /* passa di nuovo 10 secondi dopo l'uscita dallo schermo */
@@ -416,7 +417,7 @@
   })();
 
   /* ---------------- neve ---------------- */
-  if (RM) return;
+  if (RM || !isHome || !DESK) return; /* 19/12/2026: solo home da computer, e solo in cima alla pagina */
   var off = false; try { off = localStorage.getItem('pd-xm-snow') === '0'; } catch (e) {}
   if (off) html.classList.add('xm-nosnow');
 
@@ -460,7 +461,7 @@
   }, { passive: true });
   function frame(t) {
     raf = 0;
-    if (off || d.hidden) { ctx.clearRect(0, 0, W, H); return; }
+    if (off || d.hidden || html.classList.contains('xm-scrolled')) { ctx.clearRect(0, 0, W, H); return; }
     var dt = prev ? Math.min((t - prev) / 1000, .05) : .016; prev = t; t0 += dt;
     ctx.clearRect(0, 0, W, H);
     var wind = Math.sin(t0 * .15) * 8;
@@ -478,5 +479,6 @@
   }
   function loop() { if (!raf) { prev = 0; raf = requestAnimationFrame(frame); } }
   d.addEventListener('visibilitychange', function () { if (!d.hidden) loop(); });
+  addEventListener('scroll', function () { if (!html.classList.contains('xm-scrolled')) loop(); }, { passive: true });
   loop();
 })();

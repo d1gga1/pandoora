@@ -1509,3 +1509,7 @@ fieldset.s-opt[disabled] .s-chips,fieldset.s-opt[disabled] .s-dims{opacity:.45;p
 .sp-lot{margin:8px 0 0;font-size:14px;line-height:1.45}.sp-lot.whole b{color:#9a5b00}
 .sp-lots td b{font-variant-numeric:tabular-nums;white-space:nowrap}
 /* /partite */
+
+/* 19/12/2026: due categorie (porte e gres) + preventivo WhatsApp */
+.s-tiles.due{grid-template-columns:1fr 1fr;grid-template-rows:460px}.s-tiles.due .s-tile:first-child{grid-row:auto;grid-column:auto}@media(max-width:700px){.s-tiles.due{grid-template-columns:1fr;grid-template-rows:none;grid-auto-rows:280px}}
+.s-pm-foot .s-waq{grid-column:1/-1;display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;border-color:#128c4b;color:#0e6f3b}.s-pm-foot .s-waq:hover{background:#128c4b;color:#fff;border-color:#128c4b}

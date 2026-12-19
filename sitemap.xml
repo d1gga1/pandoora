@@ -13,12 +13,6 @@
     <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/laccate-3-bugne1-480.webp</image:loc><image:title>Porta laccata bianca a tre bugne montata in provincia di Treviso</image:title></image:image>
   </url>
   <url>
-    <loc>https://pandooragroup.it/ante-laccate-su-misura/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://pandooragroup.it/azienda/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>yearly</changefreq>
@@ -54,16 +48,6 @@
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://pandooragroup.it/componenti-per-mobili/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image><image:loc>https://pandooragroup.it/assets/componenti/g1.webp</image:loc><image:title>Cucina su misura con ante laccate in MDF e colonne in rovere</image:title></image:image>
-    <image:image><image:loc>https://pandooragroup.it/assets/componenti/g2.webp</image:loc><image:title>Ante laccate in MDF verde salvia per armadio a tutta altezza</image:title></image:image>
-    <image:image><image:loc>https://pandooragroup.it/assets/componenti/g3.webp</image:loc><image:title>Boiserie in MDF laccato con cornici classiche in soggiorno</image:title></image:image>
-    <image:image><image:loc>https://pandooragroup.it/assets/componenti/g4.webp</image:loc><image:title>Testiera letto con cornice in noce massello</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/contatti/</loc>
@@ -225,12 +209,6 @@
     <image:image><image:loc>https://pandooragroup.it/assets/prodotti/giunzione-x.webp</image:loc><image:title>Elemento di giunzione a X in acciaio</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/prodotti/bordo-finitura.webp</image:loc><image:title>Bordo di finitura per le teste dei pannelli</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/prodotti/copritesta.webp</image:loc><image:title>Copritesta di finitura in legno</image:title></image:image>
-  </url>
-  <url>
-    <loc>https://pandooragroup.it/mensole-su-misura/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://pandooragroup.it/montaggio-porte-interne/</loc>
@@ -1725,14 +1703,6 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-blindata-serratura-dettaglio.webp</image:loc><image:title>Dettaglio della serratura e dei rostri di una porta blindata</image:title></image:image>
   </url>
   <url>
-    <loc>https://pandooragroup.it/armadi-su-misura/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <image:image><image:loc>https://pandooragroup.it/foto-produzione/struttura-scomparti-mdf-su-misura.webp</image:loc><image:title>Struttura a scomparti in MDF costruita su misura</image:title></image:image>
-    <image:image><image:loc>https://pandooragroup.it/foto-produzione/elementi-su-misura-numerati.webp</image:loc><image:title>Elementi su misura numerati per il montaggio</image:title></image:image>
-  </url>
-  <url>
     <loc>https://pandooragroup.it/lavorazioni-conto-terzi/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
@@ -1779,13 +1749,6 @@
     <image:image><image:loc>https://pandooragroup.it/foto-produzione/sezione-pannello-tamburato-nido-ape.webp</image:loc><image:title>Sezione: telaio e nido d'ape</image:title></image:image>
   </url>
   <url>
-    <loc>https://pandooragroup.it/ante-armadio-su-misura/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <image:image><image:loc>https://pandooragroup.it/assets/componenti/g2.webp</image:loc><image:title>Ante laccate in MDF verde salvia per armadio a tutta altezza</image:title></image:image>
-  </url>
-  <url>
     <loc>https://pandooragroup.it/pannelli-ignifughi/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
@@ -1801,37 +1764,11 @@
     <image:image><image:loc>https://pandooragroup.it/foto-produzione/struttura-scomparti-mdf-su-misura.webp</image:loc><image:title>Struttura a scomparti in MDF costruita su misura</image:title></image:image>
   </url>
   <url>
-    <loc>https://pandooragroup.it/boiserie-su-misura/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <image:image><image:loc>https://pandooragroup.it/assets/componenti/g3.webp</image:loc><image:title>Boiserie in MDF laccato con cornici classiche in soggiorno</image:title></image:image>
-  </url>
-  <url>
     <loc>https://pandooragroup.it/laccatura-porte-conto-terzi/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/ante-laccate-conto-terzi-consegna.webp</image:loc><image:title>Ante laccate per conto terzi imballate e pronte per la consegna</image:title></image:image>
-  </url>
-  <url>
-    <loc>https://pandooragroup.it/battiscopa-legno-su-misura/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://pandooragroup.it/testiere-letto-su-misura/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://pandooragroup.it/ante-cucina-su-misura/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <image:image><image:loc>https://pandooragroup.it/assets/componenti/g1.webp</image:loc><image:title>Cucina su misura con ante laccate in MDF e colonne in rovere</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/montaggio-pannelli-tamburati/</loc>
@@ -3875,12 +3812,6 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-uffici-laminate-bianche.webp</image:loc><image:title>Tre porte interne in laminato Bianco, nel piano di uffici di un edificio nuovo</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-cantiere-condominio.webp</image:loc><image:title>Porte interne imballate in un cantiere di condominio</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/appartamento-nuovo-porte-bianche.webp</image:loc><image:title>Appartamento nuovo finito con porte interne bianche</image:title></image:image>
-  </url>
-  <url>
-    <loc>https://pandooragroup.it/arredo-legno-hotel-casa/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pandooragroup.it/lavora-con-noi/</loc>
@@ -8710,12 +8641,6 @@
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://pandooragroup.it/en/furniture-components/</loc>
-    <lastmod>2026-10-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://pandooragroup.it/en/contact/</loc>
     <lastmod>2026-10-02</lastmod>
     <changefreq>yearly</changefreq>
@@ -9078,12 +9003,6 @@
     <image:image><image:loc>https://pandooragroup.it/assets/porte/seo/porta-interna-laminata-bianco.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pandooragroup.it/en/hotel-furniture-dubai/</loc>
-    <lastmod>2026-10-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
     <loc>https://pandooragroup.it/en/honeycomb-panels-dubai-world-trade-centre/</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
@@ -9330,14 +9249,6 @@
     <image:image><image:loc>https://pandooragroup.it/assets/porte-antipanico/porta-antipanico-stand-doppia-anta-bianca.webp</image:loc><image:title>Double-leaf anti-panic door lacquered white, set into the stand wall</image:title></image:image>
   </url>
   <url>
-    <loc>https://pandooragroup.it/en/built-in-wardrobes/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <image:image><image:loc>https://pandooragroup.it/foto-produzione/struttura-scomparti-mdf-su-misura.webp</image:loc><image:title>Made-to-measure MDF carcass with compartments</image:title></image:image>
-    <image:image><image:loc>https://pandooragroup.it/foto-produzione/elementi-su-misura-numerati.webp</image:loc><image:title>Bespoke parts numbered for assembly</image:title></image:image>
-  </url>
-  <url>
     <loc>https://pandooragroup.it/en/hotel-doors/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
@@ -9366,26 +9277,12 @@
     <image:image><image:loc>https://pandooragroup.it/foto-produzione/sezione-pannello-tamburato-nido-ape.webp</image:loc><image:title>Cross-section: frame and honeycomb core</image:title></image:image>
   </url>
   <url>
-    <loc>https://pandooragroup.it/en/made-to-measure-wardrobe-doors/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <image:image><image:loc>https://pandooragroup.it/assets/componenti/g2.webp</image:loc><image:title>Sage green lacquered MDF doors on a floor to ceiling wardrobe</image:title></image:image>
-  </url>
-  <url>
     <loc>https://pandooragroup.it/en/mdf-cut-to-size/</loc>
     <lastmod>2026-10-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://pandooragroup.it/foto-produzione/pannelli-mdf-grezzi-battuta.webp</image:loc><image:title>Raw MDF panels cut to size</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/foto-produzione/sagome-mdf-taglio-cnc.webp</image:loc><image:title>MDF shapes CNC cut from a drawing</image:title></image:image>
-  </url>
-  <url>
-    <loc>https://pandooragroup.it/en/mdf-wall-panelling/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <image:image><image:loc>https://pandooragroup.it/assets/componenti/g3.webp</image:loc><image:title>Lacquered MDF wall panelling with classic mouldings in a living room</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/en/lightweight-panels/</loc>
@@ -9441,12 +9338,6 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-uffici-laminate-bianche.webp</image:loc><image:title>Three interior doors, laminate White, on the office floor of a new building</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-cantiere-condominio.webp</image:loc><image:title>Packed interior doors on an apartment building site</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/appartamento-nuovo-porte-bianche.webp</image:loc><image:title>Finished new flat with white interior doors</image:title></image:image>
-  </url>
-  <url>
-    <loc>https://pandooragroup.it/en/wooden-furniture-hotels-homes/</loc>
-    <lastmod>2026-10-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pandooragroup.it/en/sales-agents-wanted/</loc>
@@ -14808,12 +14699,6 @@
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://pandooragroup.it/de/moebelkomponenten/</loc>
-    <lastmod>2026-10-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://pandooragroup.it/de/kontakt/</loc>
     <lastmod>2026-10-02</lastmod>
     <changefreq>yearly</changefreq>
@@ -15222,12 +15107,6 @@
     <image:image><image:loc>https://pandooragroup.it/foto-produzione/sezione-pannello-tamburato-nido-ape.webp</image:loc><image:title>Schnitt: Rahmen und Wabenkern</image:title></image:image>
   </url>
   <url>
-    <loc>https://pandooragroup.it/de/schranktueren-nach-mass/</loc>
-    <lastmod>2026-10-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://pandooragroup.it/de/leichtbauplatten-holz/</loc>
     <lastmod>2026-11-13</lastmod>
     <changefreq>monthly</changefreq>
@@ -15281,12 +15160,6 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-uffici-laminate-bianche.webp</image:loc><image:title>Drei Innentüren, Laminat Weiß, auf der Büroetage eines Neubaus</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-cantiere-condominio.webp</image:loc><image:title>Verpackte Innentüren auf der Baustelle eines Wohnhauses</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/appartamento-nuovo-porte-bianche.webp</image:loc><image:title>Fertige Neubauwohnung mit weißen Innentüren</image:title></image:image>
-  </url>
-  <url>
-    <loc>https://pandooragroup.it/de/holzmoebel-hotel-wohnung/</loc>
-    <lastmod>2026-10-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pandooragroup.it/de/handelsvertreter-deutschland/</loc>
@@ -20705,12 +20578,6 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://pandooragroup.it/es/componentes-para-muebles/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
     <loc>https://pandooragroup.it/es/tarifa-paneles-alveolares/</loc>
     <lastmod>2026-10-10</lastmod>
     <changefreq>monthly</changefreq>
@@ -21160,14 +21027,6 @@
     <image:image><image:loc>https://pandooragroup.it/assets/porte-antipanico/porta-antipanico-stand-doppia-anta-bianca.webp</image:loc><image:title>Puerta antipánico de dos hojas lacada en blanco, integrada en la pared del stand</image:title></image:image>
   </url>
   <url>
-    <loc>https://pandooragroup.it/es/armarios-a-medida/</loc>
-    <lastmod>2026-10-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <image:image><image:loc>https://pandooragroup.it/foto-produzione/struttura-scomparti-mdf-su-misura.webp</image:loc><image:title>Estructura de MDF con compartimentos fabricada a medida</image:title></image:image>
-    <image:image><image:loc>https://pandooragroup.it/foto-produzione/elementi-su-misura-numerati.webp</image:loc><image:title>Piezas a medida numeradas para el montaje</image:title></image:image>
-  </url>
-  <url>
     <loc>https://pandooragroup.it/es/puertas-para-hoteles/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
@@ -21177,12 +21036,6 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-hotel-corridoio-liscia-grigio.webp</image:loc><image:title>Tres puertas de interior, lacadas RAL 7039 Gris cuarzo, en el pasillo de un hotel moderno</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-camere-hotel-corridoio.webp</image:loc><image:title>Pasillo de hotel con puertas de habitación lacadas antracita</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-camera-hotel-laccata.webp</image:loc><image:title>Puerta lacada de una habitación de hotel</image:title></image:image>
-  </url>
-  <url>
-    <loc>https://pandooragroup.it/es/puertas-de-armario-a-medida/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://pandooragroup.it/es/paneles-alveolares/montaje-paneles/</loc>
@@ -21230,12 +21083,6 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-uffici-laminate-bianche.webp</image:loc><image:title>Tres puertas de interior, laminadas Blanco, en la planta de oficinas de un edificio nuevo</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-cantiere-condominio.webp</image:loc><image:title>Puertas de interior embaladas en la obra de un edificio de viviendas</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/appartamento-nuovo-porte-bianche.webp</image:loc><image:title>Piso nuevo terminado con puertas de interior blancas</image:title></image:image>
-  </url>
-  <url>
-    <loc>https://pandooragroup.it/es/muebles-madera-hotel-casa/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pandooragroup.it/es/agente-comercial-espana/</loc>
@@ -27127,12 +26974,6 @@
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://pandooragroup.it/fr/composants-meubles/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://pandooragroup.it/fr/contact/</loc>
     <lastmod>2026-10-02</lastmod>
     <changefreq>yearly</changefreq>
@@ -27647,12 +27488,6 @@
     <image:image><image:loc>https://pandooragroup.it/foto-produzione/sezione-pannello-tamburato-nido-ape.webp</image:loc><image:title>Coupe : cadre et âme nid d'abeille</image:title></image:image>
   </url>
   <url>
-    <loc>https://pandooragroup.it/fr/portes-de-placard-sur-mesure/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://pandooragroup.it/fr/panneaux-alveolaires/montage-panneaux/</loc>
     <lastmod>2026-11-13</lastmod>
     <changefreq>monthly</changefreq>
@@ -27698,12 +27533,6 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-uffici-laminate-bianche.webp</image:loc><image:title>Trois portes intérieures, stratifiées Blanc, à l’étage de bureaux d’un immeuble neuf</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-cantiere-condominio.webp</image:loc><image:title>Portes intérieures emballées sur le chantier d’un immeuble</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/appartamento-nuovo-porte-bianche.webp</image:loc><image:title>Appartement neuf terminé avec portes intérieures blanches</image:title></image:image>
-  </url>
-  <url>
-    <loc>https://pandooragroup.it/fr/mobilier-bois-hotel-maison/</loc>
-    <lastmod>2026-10-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pandooragroup.it/fr/agent-commercial-france/</loc>
@@ -33833,12 +33662,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://pandooragroup.it/nl/keukenfronten-op-maat/</loc>
-    <lastmod>2026-10-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://pandooragroup.it/nl/spuiterij-meubels/</loc>
     <lastmod>2026-10-10</lastmod>
     <changefreq>monthly</changefreq>
@@ -33870,12 +33693,6 @@
     <priority>0.8</priority>
     <image:image><image:loc>https://pandooragroup.it/foto-produzione/pannelli-tamburati-grezzi-bancale.webp</image:loc><image:title>Ruwe honingraatpanelen op pallet</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/foto-produzione/sezione-pannello-tamburato-nido-ape.webp</image:loc><image:title>Doorsnede: raam en honingraatkern</image:title></image:image>
-  </url>
-  <url>
-    <loc>https://pandooragroup.it/nl/kastdeuren-op-maat/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://pandooragroup.it/nl/honingraatpanelen/montage-panelen/</loc>
@@ -34848,12 +34665,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://pandooragroup.it/pl/fronty-meblowe-na-wymiar/</loc>
-    <lastmod>2026-10-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://pandooragroup.it/pl/lakiernia-mebli/</loc>
     <lastmod>2026-10-07</lastmod>
     <changefreq>monthly</changefreq>
@@ -35765,12 +35576,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://pandooragroup.it/cs/kuchynska-dvirka-na-miru/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://pandooragroup.it/cs/lakovna-nabytku/</loc>
     <lastmod>2026-10-07</lastmod>
     <changefreq>monthly</changefreq>
@@ -36666,12 +36471,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://pandooragroup.it/sk/kuchynske-dvierka-na-mieru/</loc>
-    <lastmod>2026-10-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://pandooragroup.it/sk/lakovna-nabytku/</loc>
     <lastmod>2026-10-07</lastmod>
     <changefreq>monthly</changefreq>
@@ -37565,12 +37364,6 @@
     <lastmod>2026-10-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://pandooragroup.it/sl/kuhinjske-fronte/</loc>
-    <lastmod>2026-10-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pandooragroup.it/sl/lakiranje-pohistva/</loc>
@@ -38528,12 +38321,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://pandooragroup.it/tr/lake-mutfak-kapaklari/</loc>
-    <lastmod>2026-10-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://pandooragroup.it/tr/mobilya-boyama-lake/</loc>
     <lastmod>2026-10-02</lastmod>
     <changefreq>monthly</changefreq>
@@ -39471,12 +39258,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://pandooragroup.it/hr/kuhinjske-fronte-po-mjeri/</loc>
-    <lastmod>2026-10-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://pandooragroup.it/hr/lakiranje-namjestaja/</loc>
     <lastmod>2026-10-07</lastmod>
     <changefreq>monthly</changefreq>
@@ -39490,14 +39271,6 @@
     <image:image><image:loc>https://pandooragroup.it/assets/porte-antipanico/porta-antipanico-stand-doppia-anta-mdf.webp</image:loc><image:title>Dvokrilna protupanična vrata od sirovog MDF-a za bojanje</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/porte-antipanico/porta-antipanico-stand-anta-singola-rovere.webp</image:loc><image:title>Jednokrilna protupanična vrata u dekoru hrasta, s ključem</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/porte-antipanico/porta-antipanico-stand-doppia-anta-bianca.webp</image:loc><image:title>Dvokrilna protupanična vrata u bijelom laku, ugrađena u zid štanda</image:title></image:image>
-  </url>
-  <url>
-    <loc>https://pandooragroup.it/hr/ugradbeni-ormari-po-mjeri/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <image:image><image:loc>https://pandooragroup.it/foto-produzione/struttura-scomparti-mdf-su-misura.webp</image:loc><image:title>Korpus od MDF-a s pregradama izrađen po mjeri</image:title></image:image>
-    <image:image><image:loc>https://pandooragroup.it/foto-produzione/elementi-su-misura-numerati.webp</image:loc><image:title>Dijelovi po mjeri označeni za montažu</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/vrata-za-hotele-i-apartmane/</loc>
@@ -40514,12 +40287,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://pandooragroup.it/sq/kapake-kuzhine-me-porosi/</loc>
-    <lastmod>2026-10-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://pandooragroup.it/sq/llakim-mobiljesh/</loc>
     <lastmod>2026-10-07</lastmod>
     <changefreq>monthly</changefreq>
@@ -40533,14 +40300,6 @@
     <image:image><image:loc>https://pandooragroup.it/assets/porte-antipanico/porta-antipanico-stand-doppia-anta-mdf.webp</image:loc><image:title>Derë antipanik me dy kanate prej MDF të papërpunuar, për lyerje</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/porte-antipanico/porta-antipanico-stand-anta-singola-rovere.webp</image:loc><image:title>Derë antipanik me një kanat, efekt lisi, me çelës</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/porte-antipanico/porta-antipanico-stand-doppia-anta-bianca.webp</image:loc><image:title>Derë antipanik me dy kanate e llakuar e bardhë, në murin e stendës</image:title></image:image>
-  </url>
-  <url>
-    <loc>https://pandooragroup.it/sq/dollape-me-porosi/</loc>
-    <lastmod>2026-10-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <image:image><image:loc>https://pandooragroup.it/foto-produzione/struttura-scomparti-mdf-su-misura.webp</image:loc><image:title>Strukturë MDF me ndarje e prodhuar me porosi</image:title></image:image>
-    <image:image><image:loc>https://pandooragroup.it/foto-produzione/elementi-su-misura-numerati.webp</image:loc><image:title>Pjesë me porosi të numëruara për montim</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/sq/dyer-per-hotele/</loc>
@@ -41434,12 +41193,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://pandooragroup.it/sr/kuhinjske-fronte-po-meri/</loc>
-    <lastmod>2026-10-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://pandooragroup.it/sr/farbanje-namestaja/</loc>
     <lastmod>2026-10-07</lastmod>
     <changefreq>monthly</changefreq>
@@ -41453,14 +41206,6 @@
     <image:image><image:loc>https://pandooragroup.it/assets/porte-antipanico/porta-antipanico-stand-doppia-anta-mdf.webp</image:loc><image:title>Dvokrilna antipanik vrata od sirovog MDF-a za farbanje</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/porte-antipanico/porta-antipanico-stand-anta-singola-rovere.webp</image:loc><image:title>Jednokrilna antipanik vrata u dekoru hrasta, sa ključem</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/porte-antipanico/porta-antipanico-stand-doppia-anta-bianca.webp</image:loc><image:title>Dvokrilna antipanik vrata u belom laku, ugrađena u zid štanda</image:title></image:image>
-  </url>
-  <url>
-    <loc>https://pandooragroup.it/sr/plakari-po-meri/</loc>
-    <lastmod>2026-10-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <image:image><image:loc>https://pandooragroup.it/foto-produzione/struttura-scomparti-mdf-su-misura.webp</image:loc><image:title>Korpus od MDF-a sa pregradama izrađen po meri</image:title></image:image>
-    <image:image><image:loc>https://pandooragroup.it/foto-produzione/elementi-su-misura-numerati.webp</image:loc><image:title>Delovi po meri obeleženi za montažu</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/sr/vrata-za-hotele/</loc>
@@ -42295,12 +42040,6 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://pandooragroup.it/assets/porte/seo/porta-interna-laminata-bianco.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://pandooragroup.it/ar/hotel-furniture-dubai/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pandooragroup.it/ar/exhibition-stand-panels-dubai/</loc>
@@ -43193,12 +42932,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://pandooragroup.it/bg/mebelni-frontove/</loc>
-    <lastmod>2026-10-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://pandooragroup.it/bg/boyadisvane-na-mebeli/</loc>
     <lastmod>2026-10-02</lastmod>
     <changefreq>monthly</changefreq>
@@ -44056,12 +43789,6 @@
     <lastmod>2026-10-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://pandooragroup.it/da/koekkenlaager-paa-maal/</loc>
-    <lastmod>2026-10-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pandooragroup.it/da/lakering-af-koekkenlaager/</loc>
@@ -44993,12 +44720,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://pandooragroup.it/el/portakia-kouzinas/</loc>
-    <lastmod>2026-10-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://pandooragroup.it/el/vafi-epiplon/</loc>
     <lastmod>2026-10-02</lastmod>
     <changefreq>monthly</changefreq>
@@ -45012,14 +44733,6 @@
     <image:image><image:loc>https://pandooragroup.it/assets/porte-antipanico/porta-antipanico-stand-doppia-anta-mdf.webp</image:loc><image:title>Δίφυλλη πόρτα πανικού από ακατέργαστο MDF, για βαφή</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/porte-antipanico/porta-antipanico-stand-anta-singola-rovere.webp</image:loc><image:title>Μονόφυλλη πόρτα πανικού σε όψη δρυός, με κλειδί</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/porte-antipanico/porta-antipanico-stand-doppia-anta-bianca.webp</image:loc><image:title>Δίφυλλη πόρτα πανικού λακαρισμένη λευκή, στον τοίχο του περιπτέρου</image:title></image:image>
-  </url>
-  <url>
-    <loc>https://pandooragroup.it/el/ntoulapes-kata-paraggelia/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <image:image><image:loc>https://pandooragroup.it/foto-produzione/struttura-scomparti-mdf-su-misura.webp</image:loc><image:title>Σκελετός MDF με χωρίσματα κατά παραγγελία</image:title></image:image>
-    <image:image><image:loc>https://pandooragroup.it/foto-produzione/elementi-su-misura-numerati.webp</image:loc><image:title>Κομμάτια κατά παραγγελία αριθμημένα για τη συναρμολόγηση</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/el/portes-xenodocheion/</loc>
@@ -45864,12 +45577,6 @@
     <lastmod>2026-11-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://pandooragroup.it/et/moobli-fassaadid/</loc>
-    <lastmod>2026-10-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pandooragroup.it/et/moobli-varvimine/</loc>
@@ -46753,12 +46460,6 @@
     <lastmod>2026-11-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://pandooragroup.it/fi/keittion-ovet-mittojen-mukaan/</loc>
-    <lastmod>2026-10-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pandooragroup.it/fi/kalusteiden-maalaus/</loc>
@@ -47668,12 +47369,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://pandooragroup.it/hu/butorfrontok/</loc>
-    <lastmod>2026-10-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
     <loc>https://pandooragroup.it/hu/butor-fenyezes/</loc>
     <lastmod>2026-10-02</lastmod>
     <changefreq>monthly</changefreq>
@@ -48531,12 +48226,6 @@
     <lastmod>2026-10-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://pandooragroup.it/lt/baldu-fasadai/</loc>
-    <lastmod>2026-10-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pandooragroup.it/lt/baldu-dazymas/</loc>
@@ -49422,12 +49111,6 @@
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://pandooragroup.it/lv/mebelu-fasades/</loc>
-    <lastmod>2026-10-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://pandooragroup.it/lv/mebelu-krasosana/</loc>
     <lastmod>2026-10-07</lastmod>
     <changefreq>monthly</changefreq>
@@ -50309,12 +49992,6 @@
     <lastmod>2026-10-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://pandooragroup.it/no/kjokkenfronter-pa-mal/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pandooragroup.it/no/lakkering-av-kjokkenfronter/</loc>
@@ -51224,12 +50901,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://pandooragroup.it/pt/frentes-de-cozinha-por-medida/</loc>
-    <lastmod>2026-10-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://pandooragroup.it/pt/lacagem-de-moveis/</loc>
     <lastmod>2026-10-02</lastmod>
     <changefreq>monthly</changefreq>
@@ -52107,12 +51778,6 @@
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://pandooragroup.it/ro/fronturi-mobilier/</loc>
-    <lastmod>2026-10-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://pandooragroup.it/ro/vopsitorie-mobilier/</loc>
     <lastmod>2026-10-07</lastmod>
     <changefreq>monthly</changefreq>
@@ -52970,12 +52635,6 @@
     <lastmod>2026-10-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://pandooragroup.it/sv/kokluckor-pa-matt/</loc>
-    <lastmod>2026-10-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pandooragroup.it/sv/lackering-av-kokluckor/</loc>
