@@ -82,7 +82,7 @@
   var LOGO = function (h) { return '<img class="kl-logo" src="/assets/klarna/klarna.svg" onerror="this.onerror=null;this.src=\'https://x.klarnacdn.net/payment-method/assets/badges/generic/klarna.svg\'" alt="Klarna" height="' + h + '" style="height:' + h + 'px;width:auto">'; };
   function stile() { // di norma è già nell'HTML (_seo-tools/klarna_pagine.py)
     if ($('link[href^="/pd-klarna.css"]')) return;
-    var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = '/pd-klarna.css?v=2'; document.head.appendChild(l);
+    var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = '/pd-klarna.css?v=4'; document.head.appendChild(l);
   }
   function pagina() {
     stile();
@@ -112,7 +112,7 @@
   }
   var MELA = function (h) { // marchi ufficiali; se ne manca uno si leggono i nomi
     var N = ['Apple Pay', 'Google Pay', 'Revolut Pay'];
-    return '<span class="kl-m">' + N.map(function (n) { return '<img class="kl-logo" src="/assets/pagamenti/' + n.toLowerCase().replace(' ', '-') + '.svg" onerror="this.outerHTML=\'<b>' + n + '</b>\'" alt="' + n + '" height="' + h + '" style="height:' + h + 'px;width:auto">'; }).join('') + '</span>';
+    return '<span class="kl-m">' + N.map(function (n) { var g = n === 'Google Pay', y = g ? Math.round(h * 1.855) : h; return '<img class="kl-logo" src="/assets/pagamenti/' + n.toLowerCase().replace(' ', '-') + '.svg" onerror="this.outerHTML=\'<b>' + n + '</b>\'" alt="' + n + '" height="' + y + '" style="height:' + y + 'px;width:auto' + (g ? ';margin:-' + Math.round(h * .4275) + 'px -' + Math.round(h * .425) + 'px' : '') + '">'; }).join('') + '</span>';
   };
   window.PDKlarna = { logo: LOGO, apple: MELA, riquadro: function (el, c, s) { conf ? riquadro(el, c, s) : attesa.push([el, c, s]); } };
   leggi(function (k, p) {
