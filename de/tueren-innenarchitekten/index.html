@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="de" data-pd="de-tueren-innenarchitekten">
+<html data-rc="p" lang="de" data-pd="de-tueren-innenarchitekten">
 <head>
 <meta charset="UTF-8">
 <script src="/gads.js" async></script>
@@ -65,6 +65,7 @@
 <script src="/pd-live.js" defer></script>
 <style id="pd-a11y">:where(img[width][height]){height:auto}.pd-skip{position:absolute;left:-9999px;top:0;z-index:100000;background:#111;color:#fff;padding:12px 18px;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none;border-radius:0 0 8px 0}.pd-skip:focus{left:0}</style>
 <script type="application/ld+json" id="pd-img-ld">{"@context":"https://schema.org","@type":"ImageGallery","@id":"https://pandooragroup.it/de/tueren-innenarchitekten/#galleria","url":"https://pandooragroup.it/de/tueren-innenarchitekten/","inLanguage":"de","publisher":{"@id":"https://pandooragroup.it/#organization"},"image":[{"@type":"ImageObject","contentUrl":"https://pandooragroup.it/assets/ambienti/porta-interna-interior-morph-rosso-beige.webp","name":"Innentür, lackiert RAL 3012 Beigerot, Modell Morph, in einem Design-Wohnzimmer","caption":"Morph, RAL 3012 Beigerot","width":1536,"height":1024,"creditText":"PAN.DOOR.A. S.r.l.","creator":{"@type":"Organization","name":"PAN.DOOR.A. S.r.l.","url":"https://pandooragroup.it/"}},{"@type":"ImageObject","contentUrl":"https://pandooragroup.it/assets/ambienti/moodboard-interior-designer-colori-ral.webp","name":"Tisch eines Innenarchitekten mit Moodboard und RAL-Farben","caption":"Tisch eines Innenarchitekten mit Moodboard und RAL-Farben","width":1536,"height":1024,"creditText":"PAN.DOOR.A. S.r.l.","creator":{"@type":"Organization","name":"PAN.DOOR.A. S.r.l.","url":"https://pandooragroup.it/"}},{"@type":"ImageObject","contentUrl":"https://pandooragroup.it/assets/ambienti/porta-filo-muro-tutta-altezza-design.webp","name":"Raumhohe flächenbündige Tür in Wandfarbe","caption":"Raumhohe flächenbündige Tür in Wandfarbe","width":1536,"height":1024,"creditText":"PAN.DOOR.A. S.r.l.","creator":{"@type":"Organization","name":"PAN.DOOR.A. S.r.l.","url":"https://pandooragroup.it/"}}]}</script>
+<link rel="stylesheet" href="/pd-richiamo.css?v=1">
 </head>
 <body>
 <a class="pd-skip" href="#main">Zum Inhalt springen</a>
@@ -183,7 +184,7 @@
 
     <div class="qcard" style="margin-top:26px">
       <h3 style="margin:0 0 6px">Anfrage für Innenarchitekten</h3>
-      <p class="qsub">Nur für Unternehmen und Gewerbekunden. Felder mit <b style="color:#c0392b">*</b> sind Pflichtfelder.</p>
+      <p class="qsub">Nur für Unternehmen und Gewerbekunden.</p>
       <form id="bForm" action="https://nvfbnwioyqifmftrpnbx.supabase.co/functions/v1/pd/modulo" method="POST" enctype="multipart/form-data">
         <input type="hidden" name="_subject" value="Neue Anfrage Innenarchitekt über die Website (DE)">
         <input type="hidden" name="_template" value="table">
@@ -192,24 +193,25 @@
         <input type="hidden" name="Pagina" value="https://pandooragroup.it/de/tueren-innenarchitekten/">
         <input type="hidden" name="Lingua" value="DE">
         <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p class="rc-solo">Nur die Telefonnummer ist Pflicht, alles andere ist freiwillig.</p>
         <div class="qrow">
           <div class="qfield">
-            <label for="bnome">Vor- und Nachname <b>*</b></label>
-            <input type="text" id="bnome" name="Nome" placeholder="Max Mustermann" autocomplete="name" required>
+            <label for="btel">Telefon</label>
+            <input type="tel" id="btel" name="Telefono" placeholder="+49 30 1234567" autocomplete="tel" required>
           </div>
           <div class="qfield">
-            <label for="bazienda">Firmenname <b>*</b></label>
-            <input type="text" id="bazienda" name="Ragione sociale" placeholder="Name des Studios oder Geschäfts" autocomplete="organization" required>
+            <label for="bazienda">Firmenname</label>
+            <input type="text" id="bazienda" name="Ragione sociale" placeholder="Name des Studios oder Geschäfts" autocomplete="organization">
           </div>
         </div>
         <div class="qrow">
           <div class="qfield">
-            <label for="bpiva">USt-IdNr. <b>*</b></label>
-            <input type="text" id="bpiva" name="Partita IVA" placeholder="DE123456789" required>
+            <label for="bpiva">USt-IdNr.</label>
+            <input type="text" id="bpiva" name="Partita IVA" placeholder="DE123456789">
           </div>
           <div class="qfield">
-            <label for="btipo">Art des Unternehmens <b>*</b></label>
-            <select id="btipo" name="Tipo di attivita" required>
+            <label for="btipo">Art des Unternehmens</label>
+            <select id="btipo" name="Tipo di attivita">
               <option value="" disabled>Bitte wählen…</option>
               <option>Immobilienmakler</option>
               <option>Architekturbüro</option>
@@ -225,25 +227,25 @@
         </div>
         <div class="qrow">
           <div class="qfield">
-            <label for="bemail">Email <b>*</b></label>
-            <input type="email" id="bemail" name="email" placeholder="info@firma.de" autocomplete="email" required>
+            <label for="bemail">Email</label>
+            <input type="email" id="bemail" name="email" placeholder="info@firma.de" autocomplete="email">
           </div>
           <div class="qfield">
-            <label for="btel">Telefon <b>*</b></label>
-            <input type="tel" id="btel" name="Telefono" placeholder="+49 30 1234567" autocomplete="tel" required>
+            <label for="bnome">Vor- und Nachname</label>
+            <input type="text" id="bnome" name="Nome" placeholder="Max Mustermann" autocomplete="name">
           </div>
         </div>
         <div class="qrow">
           <div class="qfield">
-            <label for="bneed">Ihr Bedarf <b>*</b></label>
-            <select id="bneed" name="Richiesta" required>
+            <label for="bneed">Ihr Bedarf</label>
+            <select id="bneed" name="Richiesta">
               <option selected>Innentüren</option>
               <option>Kundenempfehlung</option>
             </select>
           </div>
           <div class="qfield">
-            <label for="bluogo">Lieferort <b>*</b></label>
-            <input type="text" id="bluogo" name="Luogo di consegna" placeholder="Stadt und Land" required>
+            <label for="bluogo">Lieferort</label>
+            <input type="text" id="bluogo" name="Luogo di consegna" placeholder="Stadt und Land">
           </div>
         </div>
         <div class="qrow">
@@ -263,13 +265,11 @@
           </div>
         </div>
           <div class="qfield">
-            <label for="bmsg">Projektbeschreibung <b>*</b></label>
-            <textarea id="bmsg" name="Messaggio" placeholder="Räume, Türmodelle oder Entwürfe, RAL-Farbtöne oder Muster, Interesse an Lieferung ohne Marke…" required></textarea>
+            <label for="bmsg">Projektbeschreibung</label>
+            <textarea id="bmsg" name="Messaggio" placeholder="Räume, Türmodelle oder Entwürfe, RAL-Farbtöne oder Muster, Interesse an Lieferung ohne Marke…"></textarea>
           </div>
 
-        <label class="qcheck">
-          <input type="checkbox" required>
-          <span>Ich habe die Verarbeitung meiner personenbezogenen Daten gemäß <a href="/privacy/" target="_blank" rel="noopener">DSGVO</a> gelesen und stimme ihr ausschließlich zur Bearbeitung dieser Anfrage zu. <b style="color:#c0392b">*</b></span>
+        <label class="qcheck"><input type="hidden" name="Privacy" value="Informativa letta: inviando la richiesta"> <span>Ich habe die Verarbeitung meiner personenbezogenen Daten gemäß <a href="/privacy/" target="_blank" rel="noopener">DSGVO</a> gelesen und stimme ihr ausschließlich zur Bearbeitung dieser Anfrage zu.</span>
         </label>
         <button class="qsubmit" type="submit">Anfrage senden
           <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
@@ -451,5 +451,6 @@
 <script src="/mobile-nav.js" defer></script>
 <script src="/pd-moduli.js" defer></script>
 <script src="/pd-tel.js" defer></script>
+<!--rc:js--><script src="/pd-richiamo.js?v=1" defer></script><!--/rc:js-->
 </body>
 </html>

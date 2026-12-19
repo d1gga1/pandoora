@@ -692,6 +692,7 @@ var PDI=(function(){
       w.href='https://wa.me/'+WA+'?text='+encodeURIComponent("Tere, soovin pakkumist tootele:"+'\n'+n+' × '+p.name+'\n'+cfgSummary(p,CUR.c)+'\n'+"Hind veebilehel"+': '+eur.format(q.unit*n)+(v&&v.textContent?' ('+v.textContent+')':'')+'\n'+"Tarnekoht"+': \n'+location.origin+location.pathname)}catch(e){w.href='https://wa.me/'+WA}}
     su();['pointerdown','focus','mouseenter','click'].forEach(function(e){w.addEventListener(e,su)});
     a.insertAdjacentElement('afterend',w);
+    if(window.pdRcTxt){var r=document.createElement('button');r.type='button';r.className='s-btn s-btn-o s-waq';r.setAttribute('data-rc','');r.textContent=window.pdRcTxt;w.insertAdjacentElement('afterend',r)}
   }
   function orderText(){
     var K=cartCalc(),s='Tellimus Pandoora Shopist:\n\n';
@@ -725,6 +726,7 @@ var PDI=(function(){
                :(codeExpired()?'<div class="s-code exp"><span>Kood '+esc(N.code)+' on aegunud: see kehtis '+N.validDays+' päeva pärast liitumist.</span></div>':'')+'<form class="s-code" id="s-code-f"><input id="s-code-in" placeholder="Sooduskood" aria-label="Sooduskood" autocomplete="off"><button type="submit">Rakenda</button></form>'+(N.perc&&!nlDone()?'<button type="button" class="s-nl-mini" data-nl-open>Pole koodi? <b>Liituge ja säästke '+eur.format(Math.round(K.sub*N.perc/100))+'</b></button>':''))
           +payHTML()+assureHTML(ex)+(window.PDA?'<button type="button" class="s-btn s-btn-p s-btn-cta" id="s-checkout">Saada tellimus<small>makse osas võtab teiega ühendust meie haldur</small></button>':'')
           +'<a class="s-btn '+(window.PDA?'s-btn-o':'s-btn-p')+'" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(orderText())+'">Saada tellimus WhatsAppis</a>'
+          +(window.pdRcTxt?'<button type="button" class="s-btn s-btn-o" data-rc>'+window.pdRcTxt+'</button>':'')
           +'<a class="s-btn s-btn-o" href="mailto:'+MAIL+'?subject='+encodeURIComponent('Pandoora Shopi tellimus')+'&body='+encodeURIComponent(orderText())+'">Saada e-postiga</a>'
           +'<p class="s-note">Veebis ei maksta: pärast tellimust võtab meie haldur teiega ühendust, et see kinnitada ja makse kokku leppida. Kinnitamisel tasute 50% ettemaksu, seejärel teeme mõõtmised; ülejäänu, kui kaup on valmis'+(ex?'. Uksed: km-ta; transport ja paigaldus on hinnas ainult siis, kui need on valitud (Veneto, FVG ja Lombardia)':'')+(tx?'. Plaadid: km-ta, transport eraldi, hind ja m² kinnitatakse teiega':'')+(bx?'. Valamud: km-ta, joonis kinnitatakse teiega enne tootmist':'')+'. Allahindlused ei liitu: igale tootele kehtib suurim.</p>';
         $$('[data-rm]',b).forEach(function(x){x.onclick=function(){cart.splice(+x.dataset.rm,1);store('pdShopCart2',cart);counts();openDrawer('cart')}});

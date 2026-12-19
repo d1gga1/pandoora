@@ -692,6 +692,7 @@ var PDI=(function(){
       w.href='https://wa.me/'+WA+'?text='+encodeURIComponent("Hei, jeg ønsker et tilbud på:"+'\n'+n+' × '+p.name+'\n'+cfgSummary(p,CUR.c)+'\n'+"Pris på nettsiden"+': '+eur.format(q.unit*n)+(v&&v.textContent?' ('+v.textContent+')':'')+'\n'+"Leveringssted"+': \n'+location.origin+location.pathname)}catch(e){w.href='https://wa.me/'+WA}}
     su();['pointerdown','focus','mouseenter','click'].forEach(function(e){w.addEventListener(e,su)});
     a.insertAdjacentElement('afterend',w);
+    if(window.pdRcTxt){var r=document.createElement('button');r.type='button';r.className='s-btn s-btn-o s-waq';r.setAttribute('data-rc','');r.textContent=window.pdRcTxt;w.insertAdjacentElement('afterend',r)}
   }
   function orderText(){
     var K=cartCalc(),s='Bestilling fra Pandoora Shop:\n\n';
@@ -725,6 +726,7 @@ var PDI=(function(){
                :(codeExpired()?'<div class="s-code exp"><span>Koden '+esc(N.code)+' har utløpt: den gjaldt i '+N.validDays+' dager etter påmeldingen.</span></div>':'')+'<form class="s-code" id="s-code-f"><input id="s-code-in" placeholder="Rabattkode" aria-label="Rabattkode" autocomplete="off"><button type="submit">Bruk</button></form>'+(N.perc&&!nlDone()?'<button type="button" class="s-nl-mini" data-nl-open>Har du ingen kode? <b>Meld deg på og spar '+eur.format(Math.round(K.sub*N.perc/100))+'</b></button>':''))
           +payHTML()+assureHTML(ex)+(window.PDA?'<button type="button" class="s-btn s-btn-p s-btn-cta" id="s-checkout">Send bestillingen<small>en av våre medarbeidere kontakter deg om betalingen</small></button>':'')
           +'<a class="s-btn '+(window.PDA?'s-btn-o':'s-btn-p')+'" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(orderText())+'">Send bestillingen via WhatsApp</a>'
+          +(window.pdRcTxt?'<button type="button" class="s-btn s-btn-o" data-rc>'+window.pdRcTxt+'</button>':'')
           +'<a class="s-btn s-btn-o" href="mailto:'+MAIL+'?subject='+encodeURIComponent('Bestilling Pandoora Shop')+'&body='+encodeURIComponent(orderText())+'">Send på e-post</a>'
           +'<p class="s-note">Ingen nettbetaling: etter bestillingen kontakter en medarbeider deg for å bekrefte den og avtale betaling. Ved bekreftelse betaler du 50% i forskudd, deretter tar vi mål; resten når varene er klare'+(ex?'. Dører: eks. mva; frakt og montering inkludert bare hvis valgt (Veneto, FVG og Lombardia)':'')+(tx?'. Fliser: eks. mva, frakt kommer i tillegg, pris og m² bekreftes med deg':'')+(bx?'. Servanter: eks. mva, tegning bekreftet med deg før produksjon':'')+'. Rabatter kan ikke kombineres: for hvert produkt gjelder den høyeste.</p>';
         $$('[data-rm]',b).forEach(function(x){x.onclick=function(){cart.splice(+x.dataset.rm,1);store('pdShopCart2',cart);counts();openDrawer('cart')}});

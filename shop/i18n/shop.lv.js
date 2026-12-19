@@ -692,6 +692,7 @@ var PDI=(function(){
       w.href='https://wa.me/'+WA+'?text='+encodeURIComponent("Labdien, vēlos piedāvājumu par:"+'\n'+n+' × '+p.name+'\n'+cfgSummary(p,CUR.c)+'\n'+"Cena mājaslapā"+': '+eur.format(q.unit*n)+(v&&v.textContent?' ('+v.textContent+')':'')+'\n'+"Piegādes pilsēta"+': \n'+location.origin+location.pathname)}catch(e){w.href='https://wa.me/'+WA}}
     su();['pointerdown','focus','mouseenter','click'].forEach(function(e){w.addEventListener(e,su)});
     a.insertAdjacentElement('afterend',w);
+    if(window.pdRcTxt){var r=document.createElement('button');r.type='button';r.className='s-btn s-btn-o s-waq';r.setAttribute('data-rc','');r.textContent=window.pdRcTxt;w.insertAdjacentElement('afterend',r)}
   }
   function orderText(){
     var K=cartCalc(),s='Pasūtījums no Pandoora Shop:\n\n';
@@ -725,6 +726,7 @@ var PDI=(function(){
                :(codeExpired()?'<div class="s-code exp"><span>Kods '+esc(N.code)+' ir beidzies: tas bija derīgs '+N.validDays+' dienas pēc pierakstīšanās.</span></div>':'')+'<form class="s-code" id="s-code-f"><input id="s-code-in" placeholder="Atlaides kods" aria-label="Atlaides kods" autocomplete="off"><button type="submit">Piemērot</button></form>'+(N.perc&&!nlDone()?'<button type="button" class="s-nl-mini" data-nl-open>Nav koda? <b>Pierakstieties un ietaupiet '+eur.format(Math.round(K.sub*N.perc/100))+'</b></button>':''))
           +payHTML()+assureHTML(ex)+(window.PDA?'<button type="button" class="s-btn s-btn-p s-btn-cta" id="s-checkout">Nosūtīt pasūtījumu<small>par apmaksu ar jums sazināsies mūsu konsultants</small></button>':'')
           +'<a class="s-btn '+(window.PDA?'s-btn-o':'s-btn-p')+'" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(orderText())+'">Nosūtīt pasūtījumu WhatsApp</a>'
+          +(window.pdRcTxt?'<button type="button" class="s-btn s-btn-o" data-rc>'+window.pdRcTxt+'</button>':'')
           +'<a class="s-btn s-btn-o" href="mailto:'+MAIL+'?subject='+encodeURIComponent('Pandoora Shop pasūtījums')+'&body='+encodeURIComponent(orderText())+'">Nosūtīt pa e-pastu</a>'
           +'<p class="s-note">Tiešsaistē nemaksā: pēc pasūtījuma ar jums sazinās mūsu konsultants, lai to apstiprinātu un vienotos par apmaksu. Apstiprinot maksā 50% avansu, tad veicam uzmērīšanu; atlikumu, kad prece ir gatava'+(ex?'. Durvis: bez PVN; transports un montāža iekļauti tikai tad, ja izvēlēti (Veneto, FVG un Lombardijā)':'')+(tx?'. Flīzes: bez PVN, transports atsevišķi, cena un m² saskaņoti ar jums':'')+(bx?'. Izlietnes: bez PVN, rasējums saskaņots ar jums pirms ražošanas':'')+'. Atlaides nesummējas: katrai precei piemēro lielāko.</p>';
         $$('[data-rm]',b).forEach(function(x){x.onclick=function(){cart.splice(+x.dataset.rm,1);store('pdShopCart2',cart);counts();openDrawer('cart')}});

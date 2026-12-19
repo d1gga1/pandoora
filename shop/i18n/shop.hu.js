@@ -692,6 +692,7 @@ var PDI=(function(){
       w.href='https://wa.me/'+WA+'?text='+encodeURIComponent("Jó napot, ajánlatot szeretnék kérni erre:"+'\n'+n+' × '+p.name+'\n'+cfgSummary(p,CUR.c)+'\n'+"Ár a weboldalon"+': '+eur.format(q.unit*n)+(v&&v.textContent?' ('+v.textContent+')':'')+'\n'+"Szállítási település"+': \n'+location.origin+location.pathname)}catch(e){w.href='https://wa.me/'+WA}}
     su();['pointerdown','focus','mouseenter','click'].forEach(function(e){w.addEventListener(e,su)});
     a.insertAdjacentElement('afterend',w);
+    if(window.pdRcTxt){var r=document.createElement('button');r.type='button';r.className='s-btn s-btn-o s-waq';r.setAttribute('data-rc','');r.textContent=window.pdRcTxt;w.insertAdjacentElement('afterend',r)}
   }
   function orderText(){
     var K=cartCalc(),s='Rendelés a Pandoora Shopból:\n\n';
@@ -725,6 +726,7 @@ var PDI=(function(){
                :(codeExpired()?'<div class="s-code exp"><span>A(z) '+esc(N.code)+' kód lejárt: a feliratkozástól számítva '+N.validDays+' napig volt érvényes.</span></div>':'')+'<form class="s-code" id="s-code-f"><input id="s-code-in" placeholder="Kedvezménykód" aria-label="Kedvezménykód" autocomplete="off"><button type="submit">Alkalmaz</button></form>'+(N.perc&&!nlDone()?'<button type="button" class="s-nl-mini" data-nl-open>Nincs kódja? <b>Iratkozzon fel, és spóroljon '+eur.format(Math.round(K.sub*N.perc/100))+'</b></button>':''))
           +payHTML()+assureHTML(ex)+(window.PDA?'<button type="button" class="s-btn s-btn-p s-btn-cta" id="s-checkout">Rendelés elküldése<small>a fizetés ügyében munkatársunk felveszi Önnel a kapcsolatot</small></button>':'')
           +'<a class="s-btn '+(window.PDA?'s-btn-o':'s-btn-p')+'" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(orderText())+'">Rendelés elküldése WhatsAppon</a>'
+          +(window.pdRcTxt?'<button type="button" class="s-btn s-btn-o" data-rc>'+window.pdRcTxt+'</button>':'')
           +'<a class="s-btn s-btn-o" href="mailto:'+MAIL+'?subject='+encodeURIComponent('Pandoora Shop rendelés')+'&body='+encodeURIComponent(orderText())+'">Küldés e-mailben</a>'
           +'<p class="s-note">Nincs online fizetés: a rendelés után munkatársunk felveszi Önnel a kapcsolatot a megerősítés és a fizetés miatt. Megerősítéskor 50% előleget fizet, utána felmérjük a méreteket; a maradékot, amikor az áru elkészült'+(ex?'. Ajtók: ÁFA nélkül; a szállítás és beépítés csak akkor szerepel, ha kiválasztja (Veneto, FVG és Lombardia)':'')+(tx?'. Gres: ÁFA nélkül, szállítás külön, ár és m² Önnel egyeztetve':'')+(bx?'. Mosdók: ÁFA nélkül, a rajzot gyártás előtt Önnel egyeztetjük':'')+'. A kedvezmények nem összevonhatók: minden terméknél a legmagasabb érvényes.</p>';
         $$('[data-rm]',b).forEach(function(x){x.onclick=function(){cart.splice(+x.dataset.rm,1);store('pdShopCart2',cart);counts();openDrawer('cart')}});

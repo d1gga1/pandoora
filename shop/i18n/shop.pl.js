@@ -692,6 +692,7 @@ var PDI=(function(){
       w.href='https://wa.me/'+WA+'?text='+encodeURIComponent("Dzień dobry, proszę o wycenę:"+'\n'+n+' × '+p.name+'\n'+cfgSummary(p,CUR.c)+'\n'+"Cena na stronie"+': '+eur.format(q.unit*n)+(v&&v.textContent?' ('+v.textContent+')':'')+'\n'+"Miejscowość dostawy"+': \n'+location.origin+location.pathname)}catch(e){w.href='https://wa.me/'+WA}}
     su();['pointerdown','focus','mouseenter','click'].forEach(function(e){w.addEventListener(e,su)});
     a.insertAdjacentElement('afterend',w);
+    if(window.pdRcTxt){var r=document.createElement('button');r.type='button';r.className='s-btn s-btn-o s-waq';r.setAttribute('data-rc','');r.textContent=window.pdRcTxt;w.insertAdjacentElement('afterend',r)}
   }
   function orderText(){
     var K=cartCalc(),s='Zamówienie ze sklepu Pandoora:\n\n';
@@ -725,6 +726,7 @@ var PDI=(function(){
                :(codeExpired()?'<div class="s-code exp"><span>Kod '+esc(N.code)+' wygasł: był ważny '+N.validDays+' dni od zapisu.</span></div>':'')+'<form class="s-code" id="s-code-f"><input id="s-code-in" placeholder="Kod rabatowy" aria-label="Kod rabatowy" autocomplete="off"><button type="submit">Zastosuj</button></form>'+(N.perc&&!nlDone()?'<button type="button" class="s-nl-mini" data-nl-open>Nie macie kodu? <b>Zapiszcie się i oszczędzajcie '+eur.format(Math.round(K.sub*N.perc/100))+'</b></button>':''))
           +payHTML()+assureHTML(ex)+(window.PDA?'<button type="button" class="s-btn s-btn-p s-btn-cta" id="s-checkout">Wyślij zamówienie<small>w sprawie płatności skontaktuje się nasz opiekun</small></button>':'')
           +'<a class="s-btn '+(window.PDA?'s-btn-o':'s-btn-p')+'" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(orderText())+'">Wyślij zamówienie przez WhatsApp</a>'
+          +(window.pdRcTxt?'<button type="button" class="s-btn s-btn-o" data-rc>'+window.pdRcTxt+'</button>':'')
           +'<a class="s-btn s-btn-o" href="mailto:'+MAIL+'?subject='+encodeURIComponent('Zamówienie Pandoora Shop')+'&body='+encodeURIComponent(orderText())+'">Wyślij e-mailem</a>'
           +'<p class="s-note">Nie płacisz online: po zamówieniu skontaktuje się nasz opiekun, aby je potwierdzić i ustalić płatność. Przy potwierdzeniu wpłacasz 50% zaliczki, potem wykonujemy pomiar; resztę, gdy towar jest gotowy'+(ex?'. Drzwi: bez VAT; transport i montaż wliczone tylko, jeśli wybrane (Veneto, FVG i Lombardia)':'')+(tx?'. Gres: bez VAT, transport osobno, cena i metraż potwierdzane z Wami':'')+(bx?'. Umywalki: bez VAT, rysunek potwierdzany z Wami przed produkcją':'')+'. Rabaty nie sumują się: na każdy produkt obowiązuje wyższy.</p>';
         $$('[data-rm]',b).forEach(function(x){x.onclick=function(){cart.splice(+x.dataset.rm,1);store('pdShopCart2',cart);counts();openDrawer('cart')}});

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="it" data-pd="index">
+<html data-rc="p" lang="it" data-pd="index">
 <head>
 <meta name="p:domain_verify" content="0461bcc71b5071b1b4b1d63cf4d13dca"/>
 <script>if(/[?&](page_id|post_type|p)=/.test(location.search))location.replace("/");</script>
@@ -554,7 +554,8 @@ body.introing #curRing{border-color:rgba(10,18,32,.16)}
 <noscript><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet"></noscript>
 <script src="/pd-live.js" defer></script>
 <link rel="alternate" type="application/rss+xml" title="Pan.door.a — guide e approfondimenti" href="https://pandooragroup.it/feed.xml">
-<style id="pd-cur-fix">/* 20/11/2026: cursore visibile su sfondi chiari e scuri */#cur,#curRing{mix-blend-mode:difference}#cur{background:#fff}#cur.big{border-color:#fff;border-width:2px}#curRing{border-color:rgba(255,255,255,.6)}body.introing #cur,body.introing #curRing{mix-blend-mode:normal}body.introing #cur{background:#0a1220}html.pdsc-on #cur,html.pdsc-on #curRing{opacity:0!important}</style></head>
+<style id="pd-cur-fix">/* 20/11/2026: cursore visibile su sfondi chiari e scuri */#cur,#curRing{mix-blend-mode:difference}#cur{background:#fff}#cur.big{border-color:#fff;border-width:2px}#curRing{border-color:rgba(255,255,255,.6)}body.introing #cur,body.introing #curRing{mix-blend-mode:normal}body.introing #cur{background:#0a1220}html.pdsc-on #cur,html.pdsc-on #curRing{opacity:0!important}</style><link rel="stylesheet" href="/pd-richiamo.css?v=1">
+</head>
 <body>
 
 <!-- Cursor -->
@@ -619,6 +620,7 @@ body.introing #curRing{border-color:rgba(10,18,32,.16)}
     </div>
   </div>
 </section>
+<!--rc:card--><aside class="rc-card" aria-label="Ti chiamiamo noi"><div><p class="rc-h">Lascia il numero, ti chiamiamo noi</p><p class="rc-s">Basta il telefono. Ti richiamiamo di norma entro 24 ore lavorative: misure e dettagli li vediamo insieme a voce. <a href="/privacy/">Privacy</a></p></div><form class="rc-f" action="https://nvfbnwioyqifmftrpnbx.supabase.co/functions/v1/pd/modulo" method="POST"><input type="hidden" name="_subject" value="DA RICHIAMARE (IT)"><input type="hidden" name="Interesse" value="Porte"><input type="text" name="_honey" class="rc-hp" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="rc-cm"><label for="rc-c">Il tuo telefono</label><input type="tel" id="rc-c" name="Telefono" autocomplete="tel" inputmode="tel" maxlength="40" placeholder="Il tuo telefono" required></div><button type="submit" class="rc-b">Richiamatemi</button></form></aside><!--/rc:card-->
 <!--HOME-TOP:END-->
 
 <!-- Grid cross -->
@@ -1237,5 +1239,6 @@ document.addEventListener('mousemove', e => {
   } else { pdCheck(); }
 })();
 </script>
+<!--rc:js--><script src="/pd-richiamo.js?v=1" defer></script><!--/rc:js-->
 </body>
 </html>

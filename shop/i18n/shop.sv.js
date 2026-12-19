@@ -692,6 +692,7 @@ var PDI=(function(){
       w.href='https://wa.me/'+WA+'?text='+encodeURIComponent("Hej, jag vill gärna ha en offert på:"+'\n'+n+' × '+p.name+'\n'+cfgSummary(p,CUR.c)+'\n'+"Pris på webbplatsen"+': '+eur.format(q.unit*n)+(v&&v.textContent?' ('+v.textContent+')':'')+'\n'+"Leveransort"+': \n'+location.origin+location.pathname)}catch(e){w.href='https://wa.me/'+WA}}
     su();['pointerdown','focus','mouseenter','click'].forEach(function(e){w.addEventListener(e,su)});
     a.insertAdjacentElement('afterend',w);
+    if(window.pdRcTxt){var r=document.createElement('button');r.type='button';r.className='s-btn s-btn-o s-waq';r.setAttribute('data-rc','');r.textContent=window.pdRcTxt;w.insertAdjacentElement('afterend',r)}
   }
   function orderText(){
     var K=cartCalc(),s='Beställning från Pandoora Shop:\n\n';
@@ -725,6 +726,7 @@ var PDI=(function(){
                :(codeExpired()?'<div class="s-code exp"><span>Koden '+esc(N.code)+' har gått ut: den gällde '+N.validDays+' dagar efter anmälan.</span></div>':'')+'<form class="s-code" id="s-code-f"><input id="s-code-in" placeholder="Rabattkod" aria-label="Rabattkod" autocomplete="off"><button type="submit">Använd</button></form>'+(N.perc&&!nlDone()?'<button type="button" class="s-nl-mini" data-nl-open>Har du ingen kod? <b>Prenumerera och spara '+eur.format(Math.round(K.sub*N.perc/100))+'</b></button>':''))
           +payHTML()+assureHTML(ex)+(window.PDA?'<button type="button" class="s-btn s-btn-p s-btn-cta" id="s-checkout">Skicka beställningen<small>en av våra handläggare kontaktar dig om betalningen</small></button>':'')
           +'<a class="s-btn '+(window.PDA?'s-btn-o':'s-btn-p')+'" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(orderText())+'">Skicka beställningen via WhatsApp</a>'
+          +(window.pdRcTxt?'<button type="button" class="s-btn s-btn-o" data-rc>'+window.pdRcTxt+'</button>':'')
           +'<a class="s-btn s-btn-o" href="mailto:'+MAIL+'?subject='+encodeURIComponent('Beställning Pandoora Shop')+'&body='+encodeURIComponent(orderText())+'">Skicka via e-post</a>'
           +'<p class="s-note">Ingen onlinebetalning: efter beställningen kontaktar en handläggare dig för att bekräfta den och ordna betalningen. Vid bekräftelse betalar du 50% i handpenning, sedan mäter vi upp; resten när varorna är klara'+(ex?'. Dörrar: exkl. moms; frakt och montering ingår endast om de har valts (Veneto, FVG och Lombardiet)':'')+(tx?'. Klinker: exkl. moms, frakt tillkommer, pris och m² bekräftas med dig':'')+(bx?'. Tvättställ: exkl. moms, ritningen bekräftas med dig före tillverkning':'')+'. Rabatter kan inte kombineras: för varje produkt gäller den högsta.</p>';
         $$('[data-rm]',b).forEach(function(x){x.onclick=function(){cart.splice(+x.dataset.rm,1);store('pdShopCart2',cart);counts();openDrawer('cart')}});

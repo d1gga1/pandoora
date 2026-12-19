@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-pd="azienda">
+<html data-rc="p" lang="en" data-pd="azienda">
 <head>
 <meta charset="UTF-8">
 <script src="/gads.js" async></script>
@@ -125,6 +125,7 @@
 <noscript><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&amp;display=swap" rel="stylesheet"></noscript>
 <script src="/pd-live.js" defer></script>
 <style id="pd-a11y">:where(img[width][height]){height:auto}.pd-skip{position:absolute;left:-9999px;top:0;z-index:100000;background:#111;color:#fff;padding:12px 18px;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none;border-radius:0 0 8px 0}.pd-skip:focus{left:0}</style>
+<link rel="stylesheet" href="/pd-richiamo.css?v=1">
 </head>
 <body>
 <a class="pd-skip" href="#main">Skip to content</a>
@@ -159,6 +160,7 @@
     <p class="pg-lead">Pan.door.a S.r.l. is a Treviso-based manufacturer specialising in interior doors and hollow-core panels. We combine the craft of the joinery with the consistency of industrial production.</p>
   </div>
 </section>
+<!--rc:card--><aside class="rc-card" aria-label="Call me back"><div><p class="rc-h">Leave your number, we will call you</p><p class="rc-s">Just your phone number. We normally get back to you within 24 working hours, by phone or WhatsApp: sizes and details can wait. <a href="/privacy/">Privacy</a></p></div><form class="rc-f" action="https://nvfbnwioyqifmftrpnbx.supabase.co/functions/v1/pd/modulo" method="POST"><input type="hidden" name="_subject" value="DA RICHIAMARE (EN)"><input type="hidden" name="Interesse" value="Porte"><input type="text" name="_honey" class="rc-hp" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="rc-cm"><label for="rc-c">Your phone number</label><input type="tel" id="rc-c" name="Telefono" autocomplete="tel" inputmode="tel" maxlength="40" placeholder="Your phone number" required></div><button type="submit" class="rc-b">Call me back</button></form></aside><!--/rc:card-->
 
 <div class="pg-wrap">
 
@@ -362,5 +364,6 @@
 })();
 </script>
 
+<!--rc:js--><script src="/pd-richiamo.js?v=1" defer></script><!--/rc:js-->
 </body>
 </html>

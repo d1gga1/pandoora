@@ -692,6 +692,7 @@ var PDI=(function(){
       w.href='https://wa.me/'+WA+'?text='+encodeURIComponent("Merhaba, şunun için teklif istiyorum:"+'\n'+n+' × '+p.name+'\n'+cfgSummary(p,CUR.c)+'\n'+"Sitedeki fiyat"+': '+eur.format(q.unit*n)+(v&&v.textContent?' ('+v.textContent+')':'')+'\n'+"Teslimat şehri"+': \n'+location.origin+location.pathname)}catch(e){w.href='https://wa.me/'+WA}}
     su();['pointerdown','focus','mouseenter','click'].forEach(function(e){w.addEventListener(e,su)});
     a.insertAdjacentElement('afterend',w);
+    if(window.pdRcTxt){var r=document.createElement('button');r.type='button';r.className='s-btn s-btn-o s-waq';r.setAttribute('data-rc','');r.textContent=window.pdRcTxt;w.insertAdjacentElement('afterend',r)}
   }
   function orderText(){
     var K=cartCalc(),s='Pandoora Shop siparişi:\n\n';
@@ -725,6 +726,7 @@ var PDI=(function(){
                :(codeExpired()?'<div class="s-code exp"><span>Kod '+esc(N.code)+' süresi doldu: kayıttan sonra '+N.validDays+' gün geçerliydi.</span></div>':'')+'<form class="s-code" id="s-code-f"><input id="s-code-in" placeholder="İndirim kodu" aria-label="İndirim kodu" autocomplete="off"><button type="submit">Uygula</button></form>'+(N.perc&&!nlDone()?'<button type="button" class="s-nl-mini" data-nl-open>Kodunuz yok mu? <b>Kaydolun, kazancınız: '+eur.format(Math.round(K.sub*N.perc/100))+'</b></button>':''))
           +payHTML()+assureHTML(ex)+(window.PDA?'<button type="button" class="s-btn s-btn-p s-btn-cta" id="s-checkout">Siparişi gönder<small>ödeme için bir yetkilimiz sizinle iletişime geçer</small></button>':'')
           +'<a class="s-btn '+(window.PDA?'s-btn-o':'s-btn-p')+'" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(orderText())+'">Siparişi WhatsApp\'tan gönder</a>'
+          +(window.pdRcTxt?'<button type="button" class="s-btn s-btn-o" data-rc>'+window.pdRcTxt+'</button>':'')
           +'<a class="s-btn s-btn-o" href="mailto:'+MAIL+'?subject='+encodeURIComponent('Pandoora Shop siparişi')+'&body='+encodeURIComponent(orderText())+'">E-postayla gönder</a>'
           +'<p class="s-note">Online ödeme yok: siparişten sonra bir yetkilimiz onaylamak ve ödeme için sizinle iletişime geçer. Onayda 50% kapora ödenir, ardından ölçü alırız; kalan tutar ürün hazır olduğunda ödenir'+(ex?'. Kapılar: KDV hariç; nakliye ve montaj yalnızca seçildiyse dahil (Veneto, FVG ve Lombardiya)':'')+(tx?'. Seramik: KDV hariç, nakliye ayrı, fiyat ve m² sizinle onaylanır':'')+(bx?'. Lavabolar: KDV hariç, çizim üretimden önce sizinle onaylanır':'')+'. İndirimler birleştirilmez: her üründe en yüksek olan geçerlidir.</p>';
         $$('[data-rm]',b).forEach(function(x){x.onclick=function(){cart.splice(+x.dataset.rm,1);store('pdShopCart2',cart);counts();openDrawer('cart')}});

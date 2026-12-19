@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="hr-HR" data-pd="hr-kontakt">
+<html data-rc="p" lang="hr-HR" data-pd="hr-kontakt">
 <head>
 <meta charset="UTF-8">
 <script src="/gads.js" async></script>
@@ -111,6 +111,7 @@
 <link rel="stylesheet" href="/pd-base.css">
 <script src="/pd-live.js" defer></script>
 <style id="pd-a11y">:where(img[width][height]){height:auto}.pd-skip{position:absolute;left:-9999px;top:0;z-index:100000;background:#111;color:#fff;padding:12px 18px;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none;border-radius:0 0 8px 0}.pd-skip:focus{left:0}</style>
+<link rel="stylesheet" href="/pd-richiamo.css?v=1">
 </head>
 <body>
 <a class="pd-skip" href="#main">Prijeđi na sadržaj</a>
@@ -180,17 +181,18 @@
   <input type="hidden" name="_template" value="table">
   <input type="hidden" name="_captcha" value="false">
   <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+<p class="rc-solo">Obavezan je samo telefon, ostalo nije obavezno.</p>
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px">
-    <label style="display:grid;gap:6px;font:600 13px/1.4 Manrope,sans-serif">Ime i prezime *
-      <input type="text" name="Ime" required style="padding:12px 14px;border-radius:10px;border:1px solid rgba(128,128,128,.4);background:transparent;color:inherit;font:400 15px Manrope,sans-serif"></label>
+    <label style="display:grid;gap:6px;font:600 13px/1.4 Manrope,sans-serif">Telefon / WhatsApp
+      <input type="tel" name="Telefon" required style="padding:12px 14px;border-radius:10px;border:1px solid rgba(128,128,128,.4);background:transparent;color:inherit;font:400 15px Manrope,sans-serif"></label>
     <label style="display:grid;gap:6px;font:600 13px/1.4 Manrope,sans-serif">Tvrtka / obrt
       <input type="text" name="Tvrtka" style="padding:12px 14px;border-radius:10px;border:1px solid rgba(128,128,128,.4);background:transparent;color:inherit;font:400 15px Manrope,sans-serif"></label>
   </div>
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px">
-    <label style="display:grid;gap:6px;font:600 13px/1.4 Manrope,sans-serif">E-mail *
-      <input type="email" name="Email" required style="padding:12px 14px;border-radius:10px;border:1px solid rgba(128,128,128,.4);background:transparent;color:inherit;font:400 15px Manrope,sans-serif"></label>
-    <label style="display:grid;gap:6px;font:600 13px/1.4 Manrope,sans-serif">Telefon / WhatsApp *
-      <input type="tel" name="Telefon" required style="padding:12px 14px;border-radius:10px;border:1px solid rgba(128,128,128,.4);background:transparent;color:inherit;font:400 15px Manrope,sans-serif"></label>
+    <label style="display:grid;gap:6px;font:600 13px/1.4 Manrope,sans-serif">E-mail
+      <input type="email" name="Email" style="padding:12px 14px;border-radius:10px;border:1px solid rgba(128,128,128,.4);background:transparent;color:inherit;font:400 15px Manrope,sans-serif"></label>
+    <label style="display:grid;gap:6px;font:600 13px/1.4 Manrope,sans-serif">Ime i prezime
+      <input type="text" name="Ime" style="padding:12px 14px;border-radius:10px;border:1px solid rgba(128,128,128,.4);background:transparent;color:inherit;font:400 15px Manrope,sans-serif"></label>
   </div>
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px">
     <label style="display:grid;gap:6px;font:600 13px/1.4 Manrope,sans-serif">Grad / lokacija gradilišta
@@ -198,8 +200,8 @@
     <label style="display:grid;gap:6px;font:600 13px/1.4 Manrope,sans-serif">Broj vrata
       <input type="text" name="Broj vrata" placeholder="npr. 8" style="padding:12px 14px;border-radius:10px;border:1px solid rgba(128,128,128,.4);background:transparent;color:inherit;font:400 15px Manrope,sans-serif"></label>
   </div>
-  <label style="display:grid;gap:6px;font:600 13px/1.4 Manrope,sans-serif">Opišite projekt *
-    <textarea name="Poruka" rows="5" required placeholder="Mjere otvora, željena obrada (laminat / RAL lak / pantografirano), način otvaranja, rok…" style="padding:12px 14px;border-radius:10px;border:1px solid rgba(128,128,128,.4);background:transparent;color:inherit;font:400 15px Manrope,sans-serif"></textarea></label>
+  <label style="display:grid;gap:6px;font:600 13px/1.4 Manrope,sans-serif">Opišite projekt
+    <textarea name="Poruka" rows="5" placeholder="Mjere otvora, željena obrada (laminat / RAL lak / pantografirano), način otvaranja, rok…" style="padding:12px 14px;border-radius:10px;border:1px solid rgba(128,128,128,.4);background:transparent;color:inherit;font:400 15px Manrope,sans-serif"></textarea></label>
   <label style="display:grid;gap:6px;font:600 13px/1.4 Manrope,sans-serif">Nacrti, tlocrti ili fotografije
     <input type="file" name="Prilog" multiple style="font:400 14px Manrope,sans-serif"></label>
   <button type="submit" class="pg-btn pg-btn-p" style="justify-self:start;border:0;cursor:pointer">Pošaljite upit</button>
@@ -313,5 +315,6 @@
 <script>/* ripristina il pulsante se si torna indietro dopo l'invio */(function(){var s=[];document.querySelectorAll('form button').forEach(function(b){s.push([b,b.innerHTML]);});addEventListener('pageshow',function(e){if(e.persisted)s.forEach(function(x){x[0].disabled=false;x[0].innerHTML=x[1];});});})();</script>
 <script src="/pd-moduli.js" defer></script>
 <script src="/pd-tel.js" defer></script>
+<!--rc:js--><script src="/pd-richiamo.js?v=1" defer></script><!--/rc:js-->
 </body>
 </html>

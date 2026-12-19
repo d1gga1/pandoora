@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es-ES" data-pd="es-puertas-inmobiliarias">
+<html data-rc="p" lang="es-ES" data-pd="es-puertas-inmobiliarias">
 <head>
 <meta charset="UTF-8">
 <script src="/gads.js" async></script>
@@ -65,6 +65,7 @@
 <script src="/pd-live.js" defer></script>
 <style id="pd-a11y">:where(img[width][height]){height:auto}.pd-skip{position:absolute;left:-9999px;top:0;z-index:100000;background:#111;color:#fff;padding:12px 18px;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none;border-radius:0 0 8px 0}.pd-skip:focus{left:0}</style>
 <script type="application/ld+json" id="pd-img-ld">{"@context":"https://schema.org","@type":"ImageGallery","@id":"https://pandooragroup.it/es/puertas-inmobiliarias/#galleria","url":"https://pandooragroup.it/es/puertas-inmobiliarias/","inLanguage":"es","publisher":{"@id":"https://pandooragroup.it/#organization"},"image":[{"@type":"ImageObject","contentUrl":"https://pandooragroup.it/assets/ambienti/porte-interne-laminate-bianche-appartamento-nuovo.webp","name":"Dos puertas de interior, laminadas Blanco, en un amplio piso nuevo vacío","caption":"Laminadas Blanco","width":1536,"height":1024,"creditText":"PAN.DOOR.A. S.r.l.","creator":{"@type":"Organization","name":"PAN.DOOR.A. S.r.l.","url":"https://pandooragroup.it/"}},{"@type":"ImageObject","contentUrl":"https://pandooragroup.it/assets/ambienti/appartamento-in-vendita-porte-nuove.webp","name":"Piso listo para la venta con puertas de interior nuevas","caption":"Piso listo para la venta con puertas de interior nuevas","width":1536,"height":1024,"creditText":"PAN.DOOR.A. S.r.l.","creator":{"@type":"Organization","name":"PAN.DOOR.A. S.r.l.","url":"https://pandooragroup.it/"}}]}</script>
+<link rel="stylesheet" href="/pd-richiamo.css?v=1">
 </head>
 <body>
 <a class="pd-skip" href="#main">Ir al contenido</a>
@@ -201,7 +202,7 @@
 
     <div class="qcard" style="margin-top:26px">
       <h3 style="margin:0 0 6px">Solicitud para agencias inmobiliarias</h3>
-      <p class="qsub">Reservado a empresas y profesionales. Los campos marcados con <b style="color:#c0392b">*</b> son obligatorios.</p>
+      <p class="qsub">Reservado a empresas y profesionales.</p>
       <form id="bForm" action="https://nvfbnwioyqifmftrpnbx.supabase.co/functions/v1/pd/modulo" method="POST" enctype="multipart/form-data">
         <input type="hidden" name="_subject" value="Nueva solicitud de agencia inmobiliaria desde la web (ES)">
         <input type="hidden" name="_template" value="table">
@@ -210,24 +211,25 @@
         <input type="hidden" name="Pagina" value="https://pandooragroup.it/es/puertas-inmobiliarias/">
         <input type="hidden" name="Lingua" value="ES">
         <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p class="rc-solo">Solo el teléfono es obligatorio: lo demás es opcional.</p>
         <div class="qrow">
           <div class="qfield">
-            <label for="bnome">Nombre y apellidos <b>*</b></label>
-            <input type="text" id="bnome" name="Nome" placeholder="Juan García" autocomplete="name" required>
+            <label for="btel">Teléfono</label>
+            <input type="tel" id="btel" name="Telefono" placeholder="+34 600 123 456" autocomplete="tel" required>
           </div>
           <div class="qfield">
-            <label for="bazienda">Razón social <b>*</b></label>
-            <input type="text" id="bazienda" name="Ragione sociale" placeholder="Nombre de la agencia" autocomplete="organization" required>
+            <label for="bazienda">Razón social</label>
+            <input type="text" id="bazienda" name="Ragione sociale" placeholder="Nombre de la agencia" autocomplete="organization">
           </div>
         </div>
         <div class="qrow">
           <div class="qfield">
-            <label for="bpiva">NIF / CIF / VAT <b>*</b></label>
-            <input type="text" id="bpiva" name="Partita IVA" placeholder="ESB12345678" required>
+            <label for="bpiva">NIF / CIF / VAT</label>
+            <input type="text" id="bpiva" name="Partita IVA" placeholder="ESB12345678">
           </div>
           <div class="qfield">
-            <label for="btipo">Tipo de actividad <b>*</b></label>
-            <select id="btipo" name="Tipo di attivita" required>
+            <label for="btipo">Tipo de actividad</label>
+            <select id="btipo" name="Tipo di attivita">
               <option value="" disabled>Selecciona…</option>
               <option selected>Agencia inmobiliaria</option>
               <option>Estudio de arquitectura</option>
@@ -243,25 +245,25 @@
         </div>
         <div class="qrow">
           <div class="qfield">
-            <label for="bemail">Email <b>*</b></label>
-            <input type="email" id="bemail" name="email" placeholder="info@empresa.es" autocomplete="email" required>
+            <label for="bemail">Email</label>
+            <input type="email" id="bemail" name="email" placeholder="info@empresa.es" autocomplete="email">
           </div>
           <div class="qfield">
-            <label for="btel">Teléfono <b>*</b></label>
-            <input type="tel" id="btel" name="Telefono" placeholder="+34 600 123 456" autocomplete="tel" required>
+            <label for="bnome">Nombre y apellidos</label>
+            <input type="text" id="bnome" name="Nome" placeholder="Juan García" autocomplete="name">
           </div>
         </div>
         <div class="qrow">
           <div class="qfield">
-            <label for="bneed">Qué necesitas <b>*</b></label>
-            <select id="bneed" name="Richiesta" required>
+            <label for="bneed">Qué necesitas</label>
+            <select id="bneed" name="Richiesta">
               <option selected>Puertas de interior</option>
               <option>Recomendar un cliente</option>
             </select>
           </div>
           <div class="qfield">
-            <label for="bluogo">Lugar de entrega <b>*</b></label>
-            <input type="text" id="bluogo" name="Luogo di consegna" placeholder="Ciudad y país" required>
+            <label for="bluogo">Lugar de entrega</label>
+            <input type="text" id="bluogo" name="Luogo di consegna" placeholder="Ciudad y país">
           </div>
         </div>
         <div class="qrow">
@@ -281,13 +283,11 @@
           </div>
         </div>
           <div class="qfield">
-            <label for="bmsg">Descripción del proyecto <b>*</b></label>
-            <textarea id="bmsg" name="Messaggio" placeholder="Tipo de inmueble, número de estancias o puertas, venta o alquiler, plazos, interés en la colaboración por recomendaciones…" required></textarea>
+            <label for="bmsg">Descripción del proyecto</label>
+            <textarea id="bmsg" name="Messaggio" placeholder="Tipo de inmueble, número de estancias o puertas, venta o alquiler, plazos, interés en la colaboración por recomendaciones…"></textarea>
           </div>
 
-        <label class="qcheck">
-          <input type="checkbox" required>
-          <span>He leído y acepto el tratamiento de mis datos personales conforme al <a href="/privacy/" target="_blank" rel="noopener">RGPD</a>, solo para gestionar esta solicitud. <b style="color:#c0392b">*</b></span>
+        <label class="qcheck"><input type="hidden" name="Privacy" value="Informativa letta: inviando la richiesta"> <span>He leído y acepto el tratamiento de mis datos personales conforme al <a href="/privacy/" target="_blank" rel="noopener">RGPD</a>, solo para gestionar esta solicitud.</span>
         </label>
         <button class="qsubmit" type="submit">Enviar solicitud
           <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
@@ -472,5 +472,6 @@
 <script src="/mobile-nav.js" defer></script>
 <script src="/pd-moduli.js" defer></script>
 <script src="/pd-tel.js" defer></script>
+<!--rc:js--><script src="/pd-richiamo.js?v=1" defer></script><!--/rc:js-->
 </body>
 </html>

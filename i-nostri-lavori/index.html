@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="it" data-pd="i-nostri-lavori">
+<html data-rc="p" lang="it" data-pd="i-nostri-lavori">
 <head>
 <meta charset="UTF-8">
 <script src="/gads.js" async></script>
@@ -120,6 +120,7 @@
 .lv-pin text.n{fill:#fff;stroke:none;font-size:17px}
 .lv-pop img:not(:first-child){border-top:1px solid var(--line)}
 </style>
+<link rel="stylesheet" href="/pd-richiamo.css?v=1">
 </head>
 <body>
 <a class="pd-skip" href="#main">Vai al contenuto</a>
@@ -150,6 +151,7 @@
     <p class="pg-lead">Porte interne che abbiamo prodotto a Fontanelle e montato nelle case dei clienti, in Veneto, Friuli Venezia Giulia e Lombardia. Sono foto di cantiere: guardate come esce una porta finita prima di scegliere la vostra.</p>
   </div>
 </section>
+<!--rc:card--><aside class="rc-card" aria-label="Ti chiamiamo noi"><div><p class="rc-h">Lascia il numero, ti chiamiamo noi</p><p class="rc-s">Basta il telefono. Ti richiamiamo di norma entro 24 ore lavorative: misure e dettagli li vediamo insieme a voce. <a href="/privacy/">Privacy</a></p></div><form class="rc-f" action="https://nvfbnwioyqifmftrpnbx.supabase.co/functions/v1/pd/modulo" method="POST"><input type="hidden" name="_subject" value="DA RICHIAMARE (IT)"><input type="hidden" name="Interesse" value="Porte"><input type="text" name="_honey" class="rc-hp" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="rc-cm"><label for="rc-c">Il tuo telefono</label><input type="tel" id="rc-c" name="Telefono" autocomplete="tel" inputmode="tel" maxlength="40" placeholder="Il tuo telefono" required></div><button type="submit" class="rc-b">Richiamatemi</button></form></aside><!--/rc:card-->
 
 <div class="pg-wrap">
   <section class="pg-sec" id="mappa">
@@ -348,5 +350,6 @@ set(vb);show(document.querySelector('.lv-pin').dataset.id);
 </script>
 <script src="/lang.js" defer></script>
 <script src="/mobile-nav.js" defer></script>
+<!--rc:js--><script src="/pd-richiamo.js?v=1" defer></script><!--/rc:js-->
 </body>
 </html>

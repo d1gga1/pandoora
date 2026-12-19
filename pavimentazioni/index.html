@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="it" data-pd="pavimentazioni">
+<html data-rc="n" lang="it" data-pd="pavimentazioni">
 <head>
 <meta charset="UTF-8">
 <script src="/gads.js" async></script>
@@ -196,6 +196,7 @@ html,body{width:100%;min-height:100%;font-family:'Helvetica Neue',Helvetica,Aria
 <noscript><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet"></noscript>
 <script src="/pd-live.js" defer></script>
 <link rel="alternate" type="application/rss+xml" title="Pan.door.a — guide e approfondimenti" href="https://pandooragroup.it/feed.xml">
+<link rel="stylesheet" href="/pd-richiamo.css?v=1">
 </head>
 <body>
 <div class="grain"></div>
@@ -228,6 +229,7 @@ html,body{width:100%;min-height:100%;font-family:'Helvetica Neue',Helvetica,Aria
     </div>
   </div>
 </section>
+<!--rc:card--><aside class="rc-card" aria-label="Ti chiamiamo noi"><div><p class="rc-h">Lascia il numero, ti chiamiamo noi</p><p class="rc-s">Basta il telefono. Ti richiamiamo di norma entro 24 ore lavorative: misure e dettagli li vediamo insieme a voce. <a href="/privacy/">Privacy</a></p></div><form class="rc-f" action="https://nvfbnwioyqifmftrpnbx.supabase.co/functions/v1/pd/modulo" method="POST"><input type="hidden" name="_subject" value="DA RICHIAMARE (IT)"><input type="hidden" name="Interesse" value="Pannelli tamburati"><input type="text" name="_honey" class="rc-hp" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="rc-cm"><label for="rc-c">Il tuo telefono</label><input type="tel" id="rc-c" name="Telefono" autocomplete="tel" inputmode="tel" maxlength="40" placeholder="Il tuo telefono" required></div><button type="submit" class="rc-b">Richiamatemi</button></form></aside><!--/rc:card-->
 
 <section class="pdx" aria-label="Come lavoriamo con il cliente privato">
   <div class="pdx-in">
@@ -658,7 +660,9 @@ window.addEventListener('load',()=>{ document.getElementById('heroBg').classList
       </details><!--vp:faq--><details><summary>Dove si trova Pan.door.a?</summary><div class="sb-a"><p>A Fontanelle (TV), in Via I Maggio 14: sede, stabilimento e spazio espositivo sono nello stesso edificio, a circa 8 km da Oderzo e 22 da Conegliano. Si può venire anche sabato e domenica, avvisando prima.</p></div></details><!--/vp:faq-->
     </div>
     <p style="margin-top:26px"><a class="sb-cta" href="/preventivo/">Richiedi un preventivo per il tuo parquet →</a></p>
-  </section>
+  
+<!--rc:vedi--><p class="rc-vedi"><b>Vedi anche:</b> <a href="/pannelli-tamburati/quadrotte/">pavimenti per fiere e stand</a></p><!--/rc:vedi-->
+</section>
 <!--SEO-EXTRA:END-->
 
 
@@ -820,5 +824,6 @@ window.addEventListener('load',()=>{ document.getElementById('heroBg').classList
 })();
 </script>
 
+<!--rc:js--><script src="/pd-richiamo.js?v=1" defer></script><!--/rc:js-->
 </body>
 </html>

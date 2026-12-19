@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="sr-RS">
+<html data-rc="n" lang="sr-RS">
 <head>
 <meta charset="UTF-8">
 <script src="/gads.js" async></script>
@@ -110,6 +110,7 @@
 <link rel="stylesheet" href="/assets/3d/pd3d.css">
 <script src="/pd-live.js" defer></script>
 <style id="pd-a11y">:where(img[width][height]){height:auto}.pd-skip{position:absolute;left:-9999px;top:0;z-index:100000;background:#111;color:#fff;padding:12px 18px;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none;border-radius:0 0 8px 0}.pd-skip:focus{left:0}</style>
+<link rel="stylesheet" href="/pd-richiamo.css?v=1">
 </head>
 <body>
 <a class="pd-skip" href="#main">Pređi na sadržaj</a>
@@ -141,6 +142,7 @@
     <div class="pg-stats"><div class="pg-stat"><b>50 – 100 mm</b><span>hod nožice</span></div><div class="pg-stat"><b>90 – 140 mm</b><span>nivo podijuma od poda</span></div><div class="pg-stat"><b>3 formata</b><span>998 × 998 · 998 × 498 · 498 × 498</span></div><div class="pg-stat"><b>Na suvo</b><span>bez lepka</span></div></div>
   </div>
 </section>
+<!--rc:card--><aside class="rc-card" aria-label="Pozovite me"><div><p class="rc-h">Ostavite broj, mi vam se javljamo</p><p class="rc-s">Dovoljan je telefon. Obično se javljamo u roku od 24 radna sata, telefonom ili WhatsAppom: mere i detalje dogovaramo zajedno. <a href="/privacy/">Privacy</a></p></div><form class="rc-f" action="https://nvfbnwioyqifmftrpnbx.supabase.co/functions/v1/pd/modulo" method="POST"><input type="hidden" name="_subject" value="DA RICHIAMARE (SR)"><input type="hidden" name="Interesse" value="Pannelli tamburati"><input type="text" name="_honey" class="rc-hp" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="rc-cm"><label for="rc-c">Vaš telefon</label><input type="tel" id="rc-c" name="Telefono" autocomplete="tel" inputmode="tel" maxlength="40" placeholder="Vaš telefon" required></div><button type="submit" class="rc-b">Pozovite me</button></form></aside><!--/rc:card-->
 
 <div class="pg-wrap">
   <section class="pg-sec" id="model-3d">
@@ -274,6 +276,7 @@
 <script src="/assets/3d/pd3d.js" defer></script>
 <script src="/lang.js" defer></script>
 <script src="/mobile-nav.js" defer></script>
+<!--rc:js--><script src="/pd-richiamo.js?v=1" defer></script><!--/rc:js-->
 </body>
 </html>
 

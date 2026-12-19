@@ -692,6 +692,7 @@ var PDI=(function(){
       w.href='https://wa.me/'+WA+'?text='+encodeURIComponent("Bonjour, je souhaite un devis pour :"+'\n'+n+' × '+p.name+'\n'+cfgSummary(p,CUR.c)+'\n'+"Prix sur le site"+': '+eur.format(q.unit*n)+(v&&v.textContent?' ('+v.textContent+')':'')+'\n'+"Ville et pays de livraison"+': \n'+location.origin+location.pathname)}catch(e){w.href='https://wa.me/'+WA}}
     su();['pointerdown','focus','mouseenter','click'].forEach(function(e){w.addEventListener(e,su)});
     a.insertAdjacentElement('afterend',w);
+    if(window.pdRcTxt){var r=document.createElement('button');r.type='button';r.className='s-btn s-btn-o s-waq';r.setAttribute('data-rc','');r.textContent=window.pdRcTxt;w.insertAdjacentElement('afterend',r)}
   }
   function orderText(){
     var K=cartCalc(),s='Commande depuis Pandoora Shop :\n\n';
@@ -725,6 +726,7 @@ var PDI=(function(){
                :(codeExpired()?'<div class="s-code exp"><span>Le code '+esc(N.code)+' a expiré : il était valable '+N.validDays+' jours après l\'inscription.</span></div>':'')+'<form class="s-code" id="s-code-f"><input id="s-code-in" placeholder="Code promo" aria-label="Code promo" autocomplete="off"><button type="submit">Appliquer</button></form>'+(N.perc&&!nlDone()?'<button type="button" class="s-nl-mini" data-nl-open>Pas encore de code ? <b>Inscrivez-vous et économisez '+eur.format(Math.round(K.sub*N.perc/100))+'</b></button>':''))
           +payHTML()+assureHTML(ex)+(window.PDA?'<button type="button" class="s-btn s-btn-p s-btn-cta" id="s-checkout">Envoyer la commande<small>un de nos conseillers vous contacte pour le paiement</small></button>':'')
           +'<a class="s-btn '+(window.PDA?'s-btn-o':'s-btn-p')+'" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(orderText())+'">Envoyer la commande sur WhatsApp</a>'
+          +(window.pdRcTxt?'<button type="button" class="s-btn s-btn-o" data-rc>'+window.pdRcTxt+'</button>':'')
           +'<a class="s-btn s-btn-o" href="mailto:'+MAIL+'?subject='+encodeURIComponent('Commande Pandoora Shop')+'&body='+encodeURIComponent(orderText())+'">Envoyer par e-mail</a>'
           +'<p class="s-note">Pas de paiement en ligne : après la commande, un de nos conseillers vous contacte pour la confirmer et pour le paiement. À la confirmation, vous versez un acompte de 50%, puis nous prenons les mesures ; le solde quand la marchandise est prête'+(ex?'. Portes : HT ; livraison et pose comprises uniquement si choisies (Vénétie, FVG et Lombardie)':'')+(tx?'. Grès : HT, transport en sus, prix et m² confirmés avec vous':'')+(bx?'. Vasques : HT, dessin validé avec vous avant la production':'')+'. Les remises ne sont pas cumulables : sur chaque produit, la plus élevée s\'applique.</p>';
         $$('[data-rm]',b).forEach(function(x){x.onclick=function(){cart.splice(+x.dataset.rm,1);store('pdShopCart2',cart);counts();openDrawer('cart')}});

@@ -33,7 +33,7 @@
     tr: 'Gönderilemedi. Bilgileriniz hâlâ burada: tekrar deneyin veya doldurulmuş talebinizi şuradan gönderin:'
   };
   var LG = (document.documentElement.lang || 'it').slice(0, 2).toLowerCase(); if (LG === 'nb') LG = 'no';
-  var forms = [].filter.call(document.querySelectorAll('form[action]'), function (f) { return /\/pd\/modulo$/.test(f.getAttribute('action')); });
+  var forms = [].filter.call(document.querySelectorAll('form[action]'), function (f) { return /\/pd\/modulo$/.test(f.getAttribute('action')) && !f.classList.contains('rc-f'); });
 
   /* telefoni piccoli: i campi non escono mai dal bordo dello schermo */
   if (forms.length) { var css = document.createElement('style'); css.textContent = 'form[action$="/pd/modulo"] :is(div,label,input:not(.hp):not([name=_honey]),select,textarea){min-width:0;max-width:100%;box-sizing:border-box}'; document.head.appendChild(css); }

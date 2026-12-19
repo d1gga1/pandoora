@@ -692,6 +692,7 @@ var PDI=(function(){
       w.href='https://wa.me/'+WA+'?text='+encodeURIComponent("Здравейте, желая оферта за:"+'\n'+n+' × '+p.name+'\n'+cfgSummary(p,CUR.c)+'\n'+"Цена на сайта"+': '+eur.format(q.unit*n)+(v&&v.textContent?' ('+v.textContent+')':'')+'\n'+"Град за доставка"+': \n'+location.origin+location.pathname)}catch(e){w.href='https://wa.me/'+WA}}
     su();['pointerdown','focus','mouseenter','click'].forEach(function(e){w.addEventListener(e,su)});
     a.insertAdjacentElement('afterend',w);
+    if(window.pdRcTxt){var r=document.createElement('button');r.type='button';r.className='s-btn s-btn-o s-waq';r.setAttribute('data-rc','');r.textContent=window.pdRcTxt;w.insertAdjacentElement('afterend',r)}
   }
   function orderText(){
     var K=cartCalc(),s='Поръчка от Pandoora Shop:\n\n';
@@ -725,6 +726,7 @@ var PDI=(function(){
                :(codeExpired()?'<div class="s-code exp"><span>Кодът '+esc(N.code)+' е изтекъл: важеше '+N.validDays+' дни от абонирането.</span></div>':'')+'<form class="s-code" id="s-code-f"><input id="s-code-in" placeholder="Код за отстъпка" aria-label="Код за отстъпка" autocomplete="off"><button type="submit">Приложи</button></form>'+(N.perc&&!nlDone()?'<button type="button" class="s-nl-mini" data-nl-open>Нямате код? <b>Абонирайте се и спестете '+eur.format(Math.round(K.sub*N.perc/100))+'</b></button>':''))
           +payHTML()+assureHTML(ex)+(window.PDA?'<button type="button" class="s-btn s-btn-p s-btn-cta" id="s-checkout">Изпрати поръчката<small>за плащането ще се свърже с вас наш консултант</small></button>':'')
           +'<a class="s-btn '+(window.PDA?'s-btn-o':'s-btn-p')+'" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(orderText())+'">Изпрати поръчката в WhatsApp</a>'
+          +(window.pdRcTxt?'<button type="button" class="s-btn s-btn-o" data-rc>'+window.pdRcTxt+'</button>':'')
           +'<a class="s-btn s-btn-o" href="mailto:'+MAIL+'?subject='+encodeURIComponent('Поръчка Pandoora Shop')+'&body='+encodeURIComponent(orderText())+'">Изпрати по имейл</a>'
           +'<p class="s-note">Не се плаща онлайн: след поръчката с вас се свързва наш консултант, за да я потвърди и уреди плащането. При потвърждение се плаща аванс 50%, после правим замерване; остатъкът — когато стоката е готова'+(ex?'. Врати: без ДДС; транспорт и монтаж включени само ако са избрани (Венето, FVG и Ломбардия)':'')+(tx?'. Грес: без ДДС, транспорт отделно, цена и m² потвърдени с вас':'')+(bx?'. Мивки: без ДДС, чертеж, потвърден с вас преди производството':'')+'. Отстъпките не се натрупват: за всеки продукт важи най-високата.</p>';
         $$('[data-rm]',b).forEach(function(x){x.onclick=function(){cart.splice(+x.dataset.rm,1);store('pdShopCart2',cart);counts();openDrawer('cart')}});

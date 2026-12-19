@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="nb" data-pd="no-panikkdorer-for-messestander">
+<html data-rc="n" lang="nb" data-pd="no-panikkdorer-for-messestander">
 <head>
 <meta charset="UTF-8">
 <script src="/gads.js" async></script>
@@ -105,6 +105,7 @@
 <noscript><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&amp;display=swap" rel="stylesheet"></noscript>
 <script src="/pd-live.js" defer></script>
 <style id="pd-a11y">:where(img[width][height]){height:auto}.pd-skip{position:absolute;left:-9999px;top:0;z-index:100000;background:#111;color:#fff;padding:12px 18px;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none;border-radius:0 0 8px 0}.pd-skip:focus{left:0}</style>
+<link rel="stylesheet" href="/pd-richiamo.css?v=1">
 </head>
 <body>
 <a class="pd-skip" href="#main">Hopp til innhold</a>
@@ -134,6 +135,7 @@
     <div class="pg-stats"><div class="pg-stat"><b>EN 1125</b><span>panikkbøyle</span></div><div class="pg-stat"><b>1 · 2</b><span>en- eller tofløyet</span></div><div class="pg-stat"><b>B-s1,d0</b><span>brannhemmende</span></div><div class="pg-stat"><b>RAL</b><span>alle farger</span></div></div>
   </div>
 </section>
+<!--rc:card--><aside class="rc-card" aria-label="Ring meg"><div><p class="rc-h">Legg igjen nummeret, så kontakter vi deg</p><p class="rc-s">Telefonnummeret er nok. Vi tar vanligvis kontakt innen 24 arbeidstimer på telefon eller WhatsApp: mål og detaljer tar vi sammen. <a href="/privacy/">Privacy</a></p></div><form class="rc-f" action="https://nvfbnwioyqifmftrpnbx.supabase.co/functions/v1/pd/modulo" method="POST"><input type="hidden" name="_subject" value="DA RICHIAMARE (NO)"><input type="hidden" name="Interesse" value="Pannelli tamburati"><input type="text" name="_honey" class="rc-hp" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="rc-cm"><label for="rc-c">Telefonnummeret ditt</label><input type="tel" id="rc-c" name="Telefono" autocomplete="tel" inputmode="tel" maxlength="40" placeholder="Telefonnummeret ditt" required></div><button type="submit" class="rc-b">Kontakt meg</button></form></aside><!--/rc:card-->
 
 <div class="pg-wrap">
 
@@ -265,5 +267,6 @@
 </script>
 <script src="/lang.js" defer></script>
 <script src="/mobile-nav.js" defer></script>
+<!--rc:js--><script src="/pd-richiamo.js?v=1" defer></script><!--/rc:js-->
 </body>
 </html>

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="it" data-pd="falegnameria-veneto-friuli">
+<html data-rc="p" lang="it" data-pd="falegnameria-veneto-friuli">
 <head>
 <meta charset="UTF-8">
 <script src="/gads.js" async></script>
@@ -129,6 +129,7 @@ html,body{width:100%;min-height:100%;font-family:'Helvetica Neue',Helvetica,Aria
 <script src="/pd-live.js" defer></script>
 <link rel="alternate" type="application/rss+xml" title="Pan.door.a — guide e approfondimenti" href="https://pandooragroup.it/feed.xml">
 <style id="pd-hero-fix">@keyframes pdIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}#back,#logoTop,.hero-num,.hero-title,.hero-sub,.hero-chips{animation:pdIn .55s ease-out .05s both}@media(prefers-reduced-motion:reduce){#back,#logoTop,.hero-num,.hero-title,.hero-sub,.hero-chips{animation:none;opacity:1;transform:none}}</style>
+<link rel="stylesheet" href="/pd-richiamo.css?v=1">
 </head>
 <body>
 <div class="grain"></div>
@@ -155,6 +156,7 @@ html,body{width:100%;min-height:100%;font-family:'Helvetica Neue',Helvetica,Aria
     <div class="hero-chips" id="hChips"><span class="chip">Sopralluogo a ordine confermato</span><span class="chip">Posa nostra</span><span class="chip">Fuori misura</span><span class="chip">Ritiro in stabilimento</span></div>
   </div>
 </section>
+<!--rc:card--><aside class="rc-card" aria-label="Ti chiamiamo noi"><div><p class="rc-h">Lascia il numero, ti chiamiamo noi</p><p class="rc-s">Basta il telefono. Ti richiamiamo di norma entro 24 ore lavorative: misure e dettagli li vediamo insieme a voce. <a href="/privacy/">Privacy</a></p></div><form class="rc-f" action="https://nvfbnwioyqifmftrpnbx.supabase.co/functions/v1/pd/modulo" method="POST"><input type="hidden" name="_subject" value="DA RICHIAMARE (IT)"><input type="hidden" name="Interesse" value="Porte"><input type="text" name="_honey" class="rc-hp" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="rc-cm"><label for="rc-c">Il tuo telefono</label><input type="tel" id="rc-c" name="Telefono" autocomplete="tel" inputmode="tel" maxlength="40" placeholder="Il tuo telefono" required></div><button type="submit" class="rc-b">Richiamatemi</button></form></aside><!--/rc:card-->
 
 <section class="sb sb-dark">
  <div class="sb-in">
@@ -349,5 +351,6 @@ html,body{width:100%;min-height:100%;font-family:'Helvetica Neue',Helvetica,Aria
 <script src="/lang.js" defer></script>
 <script src="/mobile-nav.js" defer></script>
 <script src="/shop-badge.js" defer></script>
+<!--rc:js--><script src="/pd-richiamo.js?v=1" defer></script><!--/rc:js-->
 </body>
 </html>

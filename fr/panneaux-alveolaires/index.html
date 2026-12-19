@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fr" data-pd="pannelli-tamburati-1">
+<html data-rc="n" lang="fr" data-pd="pannelli-tamburati-1">
 <head>
 <meta charset="UTF-8">
 <script src="/gads.js" async></script>
@@ -489,6 +489,7 @@ body:has(.pdlang.open) .pf-wa,body:has(.pdlang.open) .pf-top-btn{opacity:0;trans
 <noscript><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&amp;display=swap" rel="stylesheet"></noscript>
 <script src="/pd-live.js" defer></script>
 <style id="pd-a11y">:where(img[width][height]){height:auto}.pd-skip{position:absolute;left:-9999px;top:0;z-index:100000;background:#111;color:#fff;padding:12px 18px;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none;border-radius:0 0 8px 0}.pd-skip:focus{left:0}</style>
+<link rel="stylesheet" href="/pd-richiamo.css?v=1">
 </head>
 <body>
 <a class="pd-skip" href="#main">Aller au contenu</a>
@@ -562,6 +563,7 @@ body:has(.pdlang.open) .pf-wa,body:has(.pdlang.open) .pf-top-btn{opacity:0;trans
 
   <a class="hero-scroll" href="#componentistica"><span>Défiler</span><div class="scroll-dot"></div></a>
 </section>
+<!--rc:card--><aside class="rc-card" aria-label="Rappelez-moi"><div><p class="rc-h">Laissez votre numéro, nous vous rappelons</p><p class="rc-s">Le téléphone suffit. Nous vous recontactons en général sous 24 heures ouvrées, par téléphone ou WhatsApp : les dimensions, on les voit ensemble. <a href="/privacy/">Privacy</a></p></div><form class="rc-f" action="https://nvfbnwioyqifmftrpnbx.supabase.co/functions/v1/pd/modulo" method="POST"><input type="hidden" name="_subject" value="DA RICHIAMARE (FR)"><input type="hidden" name="Interesse" value="Pannelli tamburati"><input type="text" name="_honey" class="rc-hp" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="rc-cm"><label for="rc-c">Votre téléphone</label><input type="tel" id="rc-c" name="Telefono" autocomplete="tel" inputmode="tel" maxlength="40" placeholder="Votre téléphone" required></div><button type="submit" class="rc-b">Rappelez-moi</button></form></aside><!--/rc:card-->
 
 <!-- ══════════ FIERE ══════════ -->
 <div class="fiere">
@@ -1502,5 +1504,6 @@ plus que le choix du décor :</p>
 })();
 </script>
 
+<!--rc:js--><script src="/pd-richiamo.js?v=1" defer></script><!--/rc:js-->
 </body>
 </html>

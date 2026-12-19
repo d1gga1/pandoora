@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="it" data-pd="pannelli-tamburati-milano-fiera">
+<html data-rc="n" lang="it" data-pd="pannelli-tamburati-milano-fiera">
 <head>
 <meta charset="UTF-8">
 <script src="/gads.js" async></script>
@@ -131,6 +131,7 @@ html,body{width:100%;min-height:100%;font-family:'Helvetica Neue',Helvetica,Aria
 <script src="/pd-live.js" defer></script>
 <link rel="alternate" type="application/rss+xml" title="Pan.door.a — guide e approfondimenti" href="https://pandooragroup.it/feed.xml">
 <style id="pd-hero-fix">@keyframes pdIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}#back,#logoTop,.hero-num,.hero-title,.hero-sub,.hero-chips{animation:pdIn .55s ease-out .05s both}@media(prefers-reduced-motion:reduce){#back,#logoTop,.hero-num,.hero-title,.hero-sub,.hero-chips{animation:none;opacity:1;transform:none}}</style>
+<link rel="stylesheet" href="/pd-richiamo.css?v=1">
 </head>
 <body>
 <div class="grain"></div>
@@ -157,6 +158,7 @@ html,body{width:100%;min-height:100%;font-family:'Helvetica Neue',Helvetica,Aria
     <div class="hero-chips" id="hChips"><span class="chip">Ignifugo certificato</span><span class="chip">Fino a 6 metri</span><span class="chip">Pronta consegna</span><span class="chip">Consegna in fiera</span></div>
   </div>
 </section>
+<!--rc:card--><aside class="rc-card" aria-label="Ti chiamiamo noi"><div><p class="rc-h">Lascia il numero, ti chiamiamo noi</p><p class="rc-s">Basta il telefono. Ti richiamiamo di norma entro 24 ore lavorative: misure e dettagli li vediamo insieme a voce. <a href="/privacy/">Privacy</a></p></div><form class="rc-f" action="https://nvfbnwioyqifmftrpnbx.supabase.co/functions/v1/pd/modulo" method="POST"><input type="hidden" name="_subject" value="DA RICHIAMARE (IT)"><input type="hidden" name="Interesse" value="Pannelli tamburati"><input type="text" name="_honey" class="rc-hp" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="rc-cm"><label for="rc-c">Il tuo telefono</label><input type="tel" id="rc-c" name="Telefono" autocomplete="tel" inputmode="tel" maxlength="40" placeholder="Il tuo telefono" required></div><button type="submit" class="rc-b">Richiamatemi</button></form></aside><!--/rc:card-->
 
 <section class="sb sb-light">
  <div class="sb-in">
@@ -224,7 +226,9 @@ html,body{width:100%;min-height:100%;font-family:'Helvetica Neue',Helvetica,Aria
     <div class="sb-faq"><details><summary>Consegnate direttamente a Fiera Milano Rho?</summary><div class="sb-a"><p>Sì. Spediamo dal nostro stabilimento di Fontanelle (TV) con consegna diretta al quartiere fieristico, nella finestra di montaggio concordata. Fiera Milano Rho ha regole e orari di accesso precisi per i mezzi: segnalateci in fase d'ordine il padiglione, il numero di stand e la finestra assegnata, così organizziamo il trasporto di conseguenza.</p></div></details><details><summary>Quanto tempo ci vuole da Treviso a Milano?</summary><div class="sb-a"><p>Fontanelle dista poco più di 250 km da Rho, tutti di autostrada. È una tratta che si copre in giornata, ed è il motivo per cui riusciamo a coprire anche le urgenze del pre-montaggio. Le misure standard sono sempre disponibili a magazzino, quindi il tempo è quello del trasporto, non della produzione.</p></div></details><details><summary>I pannelli sono conformi al capitolato di Fiera Milano?</summary><div class="sb-a"><p>Tutti i nostri pannelli sono disponibili in versione ignifuga — MDF ignifugo, laminatino bianco e nero ignifughi, laccato ignifugo — e con l'acquisto forniamo tutta la documentazione e la certificazione tecnica di reazione al fuoco richiesta dalla normativa, quella che vi verrà chiesta in fase di approvazione del progetto stand. Verificate sempre il capitolato tecnico dell'edizione specifica prima di ordinare.</p></div></details><details><summary>Che altezze servono nei padiglioni di Rho?</summary><div class="sb-a"><p>Dipende dal padiglione e dal regolamento della manifestazione, che fissa l'altezza massima consentita per le pareti e per gli elementi sopraelevati. Noi produciamo pannelli fino a 6.000 mm di lunghezza, quindi copriamo anche gli allestimenti a doppia altezza. Per le pareti oltre i 4 metri consigliamo lo spessore 50 mm.</p></div></details><details><summary>Posso ordinare solo alcuni pannelli per integrare uno stand esistente?</summary><div class="sb-a"><p>Sì, non abbiamo alcun ordine minimo: accettiamo dal singolo pannello al carico pallet completo. È una richiesta frequente da parte degli allestitori che ruotano lo stesso parco pannelli su più fiere e devono integrarlo con i pezzi speciali del singolo progetto.</p></div></details></div>
     <div class="sb-chips"><a class="sb-chip" href="/pannelli-tamburati/">Guida ai pannelli tamburati</a><a class="sb-chip" href="/listino-pannelli-tamburati/">Listino 2026</a><a class="sb-chip" href="/pannelli-tamburati-verona/">Allestimenti a Verona</a><a class="sb-chip" href="/progetti/">Progetti realizzati</a></div>
     <p style="margin-top:22px"><a class="sb-cta" href="/preventivo/">Preventivo per il tuo stand a Rho →</a></p>
-  </section>
+  
+<!--rc:vedi--><p class="rc-vedi"><b>Vedi anche:</b> <a href="/pannelli-tamburati/ignifugo/">pannelli ignifughi</a></p><!--/rc:vedi-->
+</section>
  </div>
 </section>
 
@@ -382,5 +386,6 @@ html,body{width:100%;min-height:100%;font-family:'Helvetica Neue',Helvetica,Aria
 <script src="/lang.js" defer></script>
 <script src="/mobile-nav.js" defer></script>
 <script src="/shop-badge.js" defer></script>
+<!--rc:js--><script src="/pd-richiamo.js?v=1" defer></script><!--/rc:js-->
 </body>
 </html>

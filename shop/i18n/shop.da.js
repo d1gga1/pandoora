@@ -692,6 +692,7 @@ var PDI=(function(){
       w.href='https://wa.me/'+WA+'?text='+encodeURIComponent("Hej, jeg vil gerne have et tilbud på:"+'\n'+n+' × '+p.name+'\n'+cfgSummary(p,CUR.c)+'\n'+"Pris på hjemmesiden"+': '+eur.format(q.unit*n)+(v&&v.textContent?' ('+v.textContent+')':'')+'\n'+"Leveringsby"+': \n'+location.origin+location.pathname)}catch(e){w.href='https://wa.me/'+WA}}
     su();['pointerdown','focus','mouseenter','click'].forEach(function(e){w.addEventListener(e,su)});
     a.insertAdjacentElement('afterend',w);
+    if(window.pdRcTxt){var r=document.createElement('button');r.type='button';r.className='s-btn s-btn-o s-waq';r.setAttribute('data-rc','');r.textContent=window.pdRcTxt;w.insertAdjacentElement('afterend',r)}
   }
   function orderText(){
     var K=cartCalc(),s='Bestilling fra Pandoora Shop:\n\n';
@@ -725,6 +726,7 @@ var PDI=(function(){
                :(codeExpired()?'<div class="s-code exp"><span>Koden '+esc(N.code)+' er udløbet: den gjaldt i '+N.validDays+' dage efter tilmeldingen.</span></div>':'')+'<form class="s-code" id="s-code-f"><input id="s-code-in" placeholder="Rabatkode" aria-label="Rabatkode" autocomplete="off"><button type="submit">Anvend</button></form>'+(N.perc&&!nlDone()?'<button type="button" class="s-nl-mini" data-nl-open>Har du ingen kode? <b>Tilmeld dig og spar '+eur.format(Math.round(K.sub*N.perc/100))+'</b></button>':''))
           +payHTML()+assureHTML(ex)+(window.PDA?'<button type="button" class="s-btn s-btn-p s-btn-cta" id="s-checkout">Send bestillingen<small>en af vores medarbejdere kontakter dig om betalingen</small></button>':'')
           +'<a class="s-btn '+(window.PDA?'s-btn-o':'s-btn-p')+'" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(orderText())+'">Send bestillingen via WhatsApp</a>'
+          +(window.pdRcTxt?'<button type="button" class="s-btn s-btn-o" data-rc>'+window.pdRcTxt+'</button>':'')
           +'<a class="s-btn s-btn-o" href="mailto:'+MAIL+'?subject='+encodeURIComponent('Bestilling Pandoora Shop')+'&body='+encodeURIComponent(orderText())+'">Send via e-mail</a>'
           +'<p class="s-note">Ingen onlinebetaling: efter bestillingen kontakter en medarbejder dig for at bekræfte den og aftale betaling. Ved bekræftelse betaler du 50% i depositum, derefter tager vi mål; resten når varerne er klar'+(ex?'. Døre: ekskl. moms; fragt og montering kun inkluderet, hvis de er valgt (Veneto, FVG og Lombardiet)':'')+(tx?'. Fliser: ekskl. moms, fragt separat, pris og m² bekræftes med dig':'')+(bx?'. Håndvaske: ekskl. moms, tegning bekræftet med dig før produktionen':'')+'. Rabatter kan ikke kombineres: for hvert produkt gælder den højeste.</p>';
         $$('[data-rm]',b).forEach(function(x){x.onclick=function(){cart.splice(+x.dataset.rm,1);store('pdShopCart2',cart);counts();openDrawer('cart')}});

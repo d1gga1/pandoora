@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="sv">
+<html data-rc="p" lang="sv">
 <head>
 <meta charset="UTF-8">
 <script src="/gads.js" async></script>
@@ -95,6 +95,7 @@
 <noscript><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&amp;display=swap" rel="stylesheet"></noscript>
 <script src="/pd-live.js" defer></script>
 <style id="pd-a11y">:where(img[width][height]){height:auto}.pd-skip{position:absolute;left:-9999px;top:0;z-index:100000;background:#111;color:#fff;padding:12px 18px;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none;border-radius:0 0 8px 0}.pd-skip:focus{left:0}</style>
+<link rel="stylesheet" href="/pd-richiamo.css?v=1">
 </head>
 <body>
 <a class="pd-skip" href="#main">Hoppa till innehåll</a>
@@ -142,18 +143,26 @@
         <input type="hidden" name="_next" id="qNext" value="https://pandooragroup.it/sv/tack/">
         <input type="hidden" name="Lingua" value="SV">
         <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p class="rc-solo">Endast telefonnumret är obligatoriskt, resten är valfritt.</p>
         <div class="qrow">
-          <div class="qfield"><label for="nome">Namn <b>*</b></label><input type="text" id="nome" name="Nome" required></div>
+          <div class="qfield"><label for="telefono">Telefon</label><input type="tel" id="telefono" name="Telefono" autocomplete="tel" required></div>
           <div class="qfield"><label for="azienda">Företag</label><input type="text" id="azienda" name="Azienda"></div>
         </div>
         <div class="qrow">
-          <div class="qfield"><label for="email">E-mail <b>*</b></label><input type="email" id="email" name="Email" required></div>
-          <div class="qfield"><label for="telefono">Telefon <b>*</b></label><input type="tel" id="telefono" name="Telefono" autocomplete="tel" required></div>
+          <div class="qfield"><label for="email">E-mail</label><input type="email" id="email" name="Email"></div>
+          <div class="qfield"><label for="nome">Namn</label><input type="text" id="nome" name="Nome"></div>
         </div>
         <div class="qrow">
-          <div class="qfield"><label for="prodotto">Vad gäller det? <b>*</b></label>
-            <select id="prodotto" name="Prodotto" required><option value="" selected disabled>Välj…</option><option>Innerdörrar</option><option>Skjutdörrar / dolda dörrar / branddörrar</option>
-<option>Lackering</option><option>Bikakepaneler för mässmontrar</option><option>Annat</option></select></div>
+          <div class="qfield"><label for="prodotto">Vad gäller det?</label>
+            <select id="prodotto" name="Prodotto">
+              <option value="" selected disabled>Välj…</option>
+              <option>Innerdörrar</option>
+              <option>Bikakepaneler för mässmontrar</option>
+              <option>Klinker</option>
+              <option>Skjutdörrar / dolda dörrar / branddörrar</option>
+              <option>Lackering</option>
+              <option>Annat</option>
+            </select></div>
           <div class="qfield"><label for="paese">Leveransland</label><input type="text" id="paese" name="Paese" value="Sverige"></div>
         </div>
         <div class="qfield"><label for="messaggio">Beskriv förfrågan</label>
@@ -275,5 +284,6 @@
 <script>/* 03/12/2026: un solo invio del preventivo (dati private_area: invii ripetuti) */(function(){var f=document.getElementById("qForm");if(!f)return;f.addEventListener("submit",function(e){if(e.defaultPrevented)return;if(f.dataset.sent){e.preventDefault();return}f.dataset.sent="1";var b=f.querySelector("[type=submit]");if(b)setTimeout(function(){b.disabled=true;b.style.opacity=".6"},0)})})();</script>
 <script src="/pd-moduli.js" defer></script>
 <script src="/pd-tel.js" defer></script>
+<!--rc:js--><script src="/pd-richiamo.js?v=1" defer></script><!--/rc:js-->
 </body>
 </html>

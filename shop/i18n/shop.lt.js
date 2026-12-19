@@ -692,6 +692,7 @@ var PDI=(function(){
       w.href='https://wa.me/'+WA+'?text='+encodeURIComponent("Laba diena, norėčiau pasiūlymo:"+'\n'+n+' × '+p.name+'\n'+cfgSummary(p,CUR.c)+'\n'+"Kaina svetainėje"+': '+eur.format(q.unit*n)+(v&&v.textContent?' ('+v.textContent+')':'')+'\n'+"Pristatymo miestas"+': \n'+location.origin+location.pathname)}catch(e){w.href='https://wa.me/'+WA}}
     su();['pointerdown','focus','mouseenter','click'].forEach(function(e){w.addEventListener(e,su)});
     a.insertAdjacentElement('afterend',w);
+    if(window.pdRcTxt){var r=document.createElement('button');r.type='button';r.className='s-btn s-btn-o s-waq';r.setAttribute('data-rc','');r.textContent=window.pdRcTxt;w.insertAdjacentElement('afterend',r)}
   }
   function orderText(){
     var K=cartCalc(),s='Užsakymas iš Pandoora Shop:\n\n';
@@ -725,6 +726,7 @@ var PDI=(function(){
                :(codeExpired()?'<div class="s-code exp"><span>Kodas '+esc(N.code)+' nebegalioja: jis galiojo '+N.validDays+' dienų nuo užsiprenumeravimo.</span></div>':'')+'<form class="s-code" id="s-code-f"><input id="s-code-in" placeholder="Nuolaidos kodas" aria-label="Nuolaidos kodas" autocomplete="off"><button type="submit">Taikyti</button></form>'+(N.perc&&!nlDone()?'<button type="button" class="s-nl-mini" data-nl-open>Neturite kodo? <b>Užsiprenumeruokite ir sutaupykite '+eur.format(Math.round(K.sub*N.perc/100))+'</b></button>':''))
           +payHTML()+assureHTML(ex)+(window.PDA?'<button type="button" class="s-btn s-btn-p s-btn-cta" id="s-checkout">Siųsti užsakymą<small>dėl apmokėjimo su jumis susisieks mūsų vadybininkas</small></button>':'')
           +'<a class="s-btn '+(window.PDA?'s-btn-o':'s-btn-p')+'" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(orderText())+'">Siųsti užsakymą per WhatsApp</a>'
+          +(window.pdRcTxt?'<button type="button" class="s-btn s-btn-o" data-rc>'+window.pdRcTxt+'</button>':'')
           +'<a class="s-btn s-btn-o" href="mailto:'+MAIL+'?subject='+encodeURIComponent('Pandoora Shop užsakymas')+'&body='+encodeURIComponent(orderText())+'">Siųsti el. paštu</a>'
           +'<p class="s-note">Internetu nemokama: po užsakymo su jumis susisieks mūsų vadybininkas, kad jį patvirtintų ir aptartų apmokėjimą. Patvirtinus mokamas 50% avansas, tada atliekame matavimus; likutis, kai prekės paruoštos'+(ex?'. Durys: be PVM; transportavimas ir montavimas įskaičiuoti tik juos pasirinkus (Veneto, FVG ir Lombardijoje)':'')+(tx?'. Plytelės: be PVM, transportavimas atskirai, kaina ir m² suderinami su jumis':'')+(bx?'. Praustuvai: be PVM, brėžinys suderinamas su jumis prieš gamybą':'')+'. Nuolaidos nesumuojamos: kiekvienam gaminiui taikoma didžiausia.</p>';
         $$('[data-rm]',b).forEach(function(x){x.onclick=function(){cart.splice(+x.dataset.rm,1);store('pdShopCart2',cart);counts();openDrawer('cart')}});

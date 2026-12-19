@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="nl" data-pd="nl-schuifdeuren-binnen">
+<html data-rc="p" lang="nl" data-pd="nl-schuifdeuren-binnen">
 <head>
 <meta charset="UTF-8">
 <script src="/gads.js" async></script>
@@ -84,6 +84,7 @@
 <noscript><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&amp;display=swap" rel="stylesheet"></noscript>
 <script src="/pd-live.js" defer></script>
 <style id="pd-a11y">:where(img[width][height]){height:auto}.pd-skip{position:absolute;left:-9999px;top:0;z-index:100000;background:#111;color:#fff;padding:12px 18px;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none;border-radius:0 0 8px 0}.pd-skip:focus{left:0}</style>
+<link rel="stylesheet" href="/pd-richiamo.css?v=1">
 </head>
 <body>
 <a class="pd-skip" href="#main">Naar de inhoud</a>
@@ -114,6 +115,7 @@
     <div class="pg-stats"><div class="pg-stat"><b>280 cm</b><span>max. hoogte</span></div><div class="pg-stat"><b>2</b><span>systemen</span></div><div class="pg-stat"><b>RAL</b><span>elke kleur</span></div><div class="pg-stat"><b>Soft-close</b><span>optie</span></div></div>
   </div>
 </section>
+<!--rc:card--><aside class="rc-card" aria-label="Bel mij terug"><div><p class="rc-h">Laat uw nummer achter, wij nemen contact op</p><p class="rc-s">Alleen uw telefoonnummer is genoeg. Wij nemen meestal binnen 24 werkuren contact op, telefonisch of via WhatsApp: maten en details bespreken we dan. <a href="/privacy/">Privacy</a></p></div><form class="rc-f" action="https://nvfbnwioyqifmftrpnbx.supabase.co/functions/v1/pd/modulo" method="POST"><input type="hidden" name="_subject" value="DA RICHIAMARE (NL)"><input type="hidden" name="Interesse" value="Porte"><input type="text" name="_honey" class="rc-hp" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="rc-cm"><label for="rc-c">Uw telefoonnummer</label><input type="tel" id="rc-c" name="Telefono" autocomplete="tel" inputmode="tel" maxlength="40" placeholder="Uw telefoonnummer" required></div><button type="submit" class="rc-b">Neem contact op</button></form></aside><!--/rc:card-->
 
 <div class="pg-wrap">
 
@@ -243,5 +245,6 @@
 </script>
 <script src="/lang.js" defer></script>
 <script src="/mobile-nav.js" defer></script>
+<!--rc:js--><script src="/pd-richiamo.js?v=1" defer></script><!--/rc:js-->
 </body>
 </html>

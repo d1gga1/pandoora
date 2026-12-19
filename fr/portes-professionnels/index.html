@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fr" data-pd="fr-portes-professionnels">
+<html data-rc="p" lang="fr" data-pd="fr-portes-professionnels">
 <head>
 <meta charset="UTF-8">
 <script src="/gads.js" async></script>
@@ -65,6 +65,7 @@
 <script src="/pd-live.js" defer></script>
 <style id="pd-a11y">:where(img[width][height]){height:auto}.pd-skip{position:absolute;left:-9999px;top:0;z-index:100000;background:#111;color:#fff;padding:12px 18px;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none;border-radius:0 0 8px 0}.pd-skip:focus{left:0}</style>
 <script type="application/ld+json" id="pd-img-ld">{"@context":"https://schema.org","@type":"ImageGallery","@id":"https://pandooragroup.it/fr/portes-professionnels/#galleria","url":"https://pandooragroup.it/fr/portes-professionnels/","inLanguage":"fr","publisher":{"@id":"https://pandooragroup.it/#organization"},"image":[{"@type":"ImageObject","contentUrl":"https://pandooragroup.it/assets/ambienti/porta-interna-reception-tilt-grigio-platino.webp","name":"Porte intérieure, laquée RAL 7036 Gris platine, modèle Tilt, à l’accueil d’un bureau d’études","caption":"Tilt, RAL 7036 Gris platine","width":1536,"height":1024,"creditText":"PAN.DOOR.A. S.r.l.","creator":{"@type":"Organization","name":"PAN.DOOR.A. S.r.l.","url":"https://pandooragroup.it/"}},{"@type":"ImageObject","contentUrl":"https://pandooragroup.it/assets/ambienti/architetto-catalogo-porte-cliente.webp","name":"Architecte consultant le catalogue de portes avec un client","caption":"Architecte consultant le catalogue de portes avec un client","width":1536,"height":1024,"creditText":"PAN.DOOR.A. S.r.l.","creator":{"@type":"Organization","name":"PAN.DOOR.A. S.r.l.","url":"https://pandooragroup.it/"}}]}</script>
+<link rel="stylesheet" href="/pd-richiamo.css?v=1">
 </head>
 <body>
 <a class="pd-skip" href="#main">Aller au contenu</a>
@@ -214,7 +215,7 @@
 
     <div class="qcard" style="margin-top:26px">
       <h3 style="margin:0 0 6px">Demande pour entreprises et professionnels</h3>
-      <p class="qsub">Réservé aux entreprises et aux professionnels. Les champs marqués <b style="color:#c0392b">*</b> sont obligatoires.</p>
+      <p class="qsub">Réservé aux entreprises et aux professionnels.</p>
       <form id="bForm" action="https://nvfbnwioyqifmftrpnbx.supabase.co/functions/v1/pd/modulo" method="POST" enctype="multipart/form-data">
         <input type="hidden" name="_subject" value="Nouvelle demande B2B portes depuis le site (FR)">
         <input type="hidden" name="_template" value="table">
@@ -223,24 +224,25 @@
         <input type="hidden" name="Pagina" value="https://pandooragroup.it/fr/portes-professionnels/">
         <input type="hidden" name="Lingua" value="FR">
         <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p class="rc-solo">Seul le téléphone est obligatoire : le reste est facultatif.</p>
         <div class="qrow">
           <div class="qfield">
-            <label for="bnome">Nom et prénom <b>*</b></label>
-            <input type="text" id="bnome" name="Nome" placeholder="Jean Dupont" autocomplete="name" required>
+            <label for="btel">Téléphone</label>
+            <input type="tel" id="btel" name="Telefono" placeholder="+33 1 23 45 67 89" autocomplete="tel" required>
           </div>
           <div class="qfield">
-            <label for="bazienda">Raison sociale <b>*</b></label>
-            <input type="text" id="bazienda" name="Ragione sociale" placeholder="Nom de l&#x27;entreprise ou du cabinet" autocomplete="organization" required>
+            <label for="bazienda">Raison sociale</label>
+            <input type="text" id="bazienda" name="Ragione sociale" placeholder="Nom de l&#x27;entreprise ou du cabinet" autocomplete="organization">
           </div>
         </div>
         <div class="qrow">
           <div class="qfield">
-            <label for="bpiva">N° de TVA <b>*</b></label>
-            <input type="text" id="bpiva" name="Partita IVA" placeholder="FR12345678901" required>
+            <label for="bpiva">N° de TVA</label>
+            <input type="text" id="bpiva" name="Partita IVA" placeholder="FR12345678901">
           </div>
           <div class="qfield">
-            <label for="btipo">Type d'activité <b>*</b></label>
-            <select id="btipo" name="Tipo di attivita" required>
+            <label for="btipo">Type d'activité</label>
+            <select id="btipo" name="Tipo di attivita">
               <option value="" disabled selected>Choisir…</option>
               <option>Agence immobilière</option>
               <option>Cabinet d&#x27;architecture</option>
@@ -256,25 +258,25 @@
         </div>
         <div class="qrow">
           <div class="qfield">
-            <label for="bemail">Email <b>*</b></label>
-            <input type="email" id="bemail" name="email" placeholder="contact@entreprise.fr" autocomplete="email" required>
+            <label for="bemail">Email</label>
+            <input type="email" id="bemail" name="email" placeholder="contact@entreprise.fr" autocomplete="email">
           </div>
           <div class="qfield">
-            <label for="btel">Téléphone <b>*</b></label>
-            <input type="tel" id="btel" name="Telefono" placeholder="+33 1 23 45 67 89" autocomplete="tel" required>
+            <label for="bnome">Nom et prénom</label>
+            <input type="text" id="bnome" name="Nome" placeholder="Jean Dupont" autocomplete="name">
           </div>
         </div>
         <div class="qrow">
           <div class="qfield">
-            <label for="bneed">Votre besoin <b>*</b></label>
-            <select id="bneed" name="Richiesta" required>
+            <label for="bneed">Votre besoin</label>
+            <select id="bneed" name="Richiesta">
               <option selected>Portes intérieures</option>
               <option>Recommandation d&#x27;un client</option>
             </select>
           </div>
           <div class="qfield">
-            <label for="bluogo">Lieu de livraison <b>*</b></label>
-            <input type="text" id="bluogo" name="Luogo di consegna" placeholder="Ville et pays" required>
+            <label for="bluogo">Lieu de livraison</label>
+            <input type="text" id="bluogo" name="Luogo di consegna" placeholder="Ville et pays">
           </div>
         </div>
         <div class="qrow">
@@ -294,13 +296,11 @@
           </div>
         </div>
           <div class="qfield">
-            <label for="bmsg">Description du projet <b>*</b></label>
-            <textarea id="bmsg" name="Messaggio" placeholder="Type de projet (logements, hôtel, bureaux…), modèles ou finitions souhaités, exigences techniques, état du chantier…" required></textarea>
+            <label for="bmsg">Description du projet</label>
+            <textarea id="bmsg" name="Messaggio" placeholder="Type de projet (logements, hôtel, bureaux…), modèles ou finitions souhaités, exigences techniques, état du chantier…"></textarea>
           </div>
 
-        <label class="qcheck">
-          <input type="checkbox" required>
-          <span>J'ai lu et j'accepte le traitement de mes données personnelles conformément au <a href="/privacy/" target="_blank" rel="noopener">RGPD</a>, uniquement pour le traitement de cette demande. <b style="color:#c0392b">*</b></span>
+        <label class="qcheck"><input type="hidden" name="Privacy" value="Informativa letta: inviando la richiesta"> <span>J'ai lu et j'accepte le traitement de mes données personnelles conformément au <a href="/privacy/" target="_blank" rel="noopener">RGPD</a>, uniquement pour le traitement de cette demande.</span>
         </label>
         <button class="qsubmit" type="submit">Envoyer la demande
           <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
@@ -494,5 +494,6 @@
 <script src="/mobile-nav.js" defer></script>
 <script src="/pd-moduli.js" defer></script>
 <script src="/pd-tel.js" defer></script>
+<!--rc:js--><script src="/pd-richiamo.js?v=1" defer></script><!--/rc:js-->
 </body>
 </html>

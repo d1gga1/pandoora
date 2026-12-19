@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="it" data-pd="catalogo-porte">
+<html data-rc="p" lang="it" data-pd="catalogo-porte">
 <head>
 <meta charset="UTF-8">
 <script src="/gads.js" async></script>
@@ -64,6 +64,7 @@
 <style id="pd-a11y">:where(img[width][height]){height:auto}.pd-skip{position:absolute;left:-9999px;top:0;z-index:100000;background:#111;color:#fff;padding:12px 18px;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none;border-radius:0 0 8px 0}.pd-skip:focus{left:0}</style>
 <link rel="alternate" type="application/rss+xml" title="Pan.door.a — guide e approfondimenti" href="https://pandooragroup.it/feed.xml">
 <script type="application/ld+json" id="pd-img-ld">{"@context":"https://schema.org","@type":"ImageGallery","@id":"https://pandooragroup.it/catalogo-porte/#galleria","url":"https://pandooragroup.it/catalogo-porte/","inLanguage":"it","publisher":{"@id":"https://pandooragroup.it/#organization"},"image":[{"@type":"ImageObject","contentUrl":"https://pandooragroup.it/assets/ambienti/porte-interne-quattro-colori-ral.webp","name":"Quattro porte interne lisce laccate nei colori RAL 9010, 7044, 6021 e 5008 affiancate · Pandoora","caption":"RAL 9010, 7044, 6021 e 5008 · Pandoora","width":1536,"height":1024,"creditText":"PAN.DOOR.A. S.r.l.","creator":{"@type":"Organization","name":"PAN.DOOR.A. S.r.l.","url":"https://pandooragroup.it/"}},{"@type":"ImageObject","contentUrl":"https://pandooragroup.it/assets/ambienti/catalogo-porte-interne-campioni.webp","name":"Catalogo di porte interne con campioni di colore · Pandoora","caption":"Catalogo e campioni · Pandoora","width":1536,"height":1024,"creditText":"PAN.DOOR.A. S.r.l.","creator":{"@type":"Organization","name":"PAN.DOOR.A. S.r.l.","url":"https://pandooragroup.it/"}}]}</script>
+<link rel="stylesheet" href="/pd-richiamo.css?v=1">
 </head>
 <body>
 <a class="pd-skip" href="#main">Vai al contenuto</a>
@@ -151,31 +152,32 @@
 
     <div class="qcard" style="margin-top:26px">
       <h3 style="margin:0 0 6px">Ricevi il catalogo porte 2026</h3>
-      <p class="qsub">I campi con <b style="color:#c0392b">*</b> sono obbligatori.</p>
+      
       <form id="dForm" action="https://nvfbnwioyqifmftrpnbx.supabase.co/functions/v1/pd/modulo" method="POST">
         <input type="hidden" name="_subject" value="Download catalogo porte dal sito">
         <input type="hidden" name="_template" value="table">
         <input type="hidden" name="_captcha" value="false">
         <input type="hidden" name="_next" value="https://pandooragroup.it/catalogo-porte-pandoora-2026.pdf">
         <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p class="rc-solo">Obbligatorio solo il telefono: il resto è facoltativo, lo vediamo a voce.</p>
         <div class="qrow">
           <div class="qfield">
-            <label for="dnome">Nome e cognome <b>*</b></label>
-            <input type="text" id="dnome" name="Nome" placeholder="Mario Rossi" required>
+            <label for="dtel">Telefono</label>
+            <input type="tel" id="dtel" name="Telefono" autocomplete="tel" required>
           </div>
           <div class="qfield">
-            <label for="demail">Email <b>*</b></label>
-            <input type="email" id="demail" name="Email" placeholder="mario@email.it" required>
+            <label for="demail">Email</label>
+            <input type="email" id="demail" name="Email" placeholder="mario@email.it">
           </div>
         </div>
           <div class="qfield">
-            <label for="dtel">Telefono <b>*</b></label>
-            <input type="tel" id="dtel" name="Telefono" autocomplete="tel" required>
+            <label for="dnome">Nome e cognome</label>
+            <input type="text" id="dnome" name="Nome" placeholder="Mario Rossi">
           </div>
         <div class="qrow">
           <div class="qfield">
-            <label for="dtipo">Chi siete <b>*</b></label>
-            <select id="dtipo" name="Tipo contatto" required>
+            <label for="dtipo">Chi siete</label>
+            <select id="dtipo" name="Tipo contatto">
               <option value="" selected disabled>Seleziona…</option>
               <option>Privato — sto rifacendo casa</option>
               <option>Showroom / rivenditore</option>
@@ -196,9 +198,7 @@
             <textarea id="dmsg" name="Messaggio" placeholder="Quante porte, che finitura avete in mente, tempi previsti…"></textarea>
           </div>
 
-        <label class="qcheck">
-          <input type="checkbox" required>
-          <span>Ho letto e accetto il trattamento dei dati personali secondo il <a href="/privacy/" target="_blank" rel="noopener">GDPR</a>, per la sola gestione di questa richiesta. <b style="color:#c0392b">*</b></span>
+        <label class="qcheck"><input type="hidden" name="Privacy" value="Informativa letta: inviando la richiesta"> <span>Ho letto e accetto il trattamento dei dati personali secondo il <a href="/privacy/" target="_blank" rel="noopener">GDPR</a>, per la sola gestione di questa richiesta.</span>
         </label>
         <button class="qsubmit" type="submit">Scarica il catalogo PDF
           <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
@@ -403,5 +403,6 @@
 <script>/* ripristina il pulsante se si torna indietro dopo l'invio */(function(){var s=[];document.querySelectorAll('form button').forEach(function(b){s.push([b,b.innerHTML]);});addEventListener('pageshow',function(e){if(e.persisted)s.forEach(function(x){x[0].disabled=false;x[0].innerHTML=x[1];});});})();</script>
 <script src="/pd-moduli.js" defer></script>
 <script src="/pd-tel.js" defer></script>
+<!--rc:js--><script src="/pd-richiamo.js?v=1" defer></script><!--/rc:js-->
 </body>
 </html>

@@ -692,6 +692,7 @@ var PDI=(function(){
       w.href='https://wa.me/'+WA+'?text='+encodeURIComponent("Bună ziua, doresc o ofertă pentru:"+'\n'+n+' × '+p.name+'\n'+cfgSummary(p,CUR.c)+'\n'+"Prețul de pe site"+': '+eur.format(q.unit*n)+(v&&v.textContent?' ('+v.textContent+')':'')+'\n'+"Localitatea de livrare"+': \n'+location.origin+location.pathname)}catch(e){w.href='https://wa.me/'+WA}}
     su();['pointerdown','focus','mouseenter','click'].forEach(function(e){w.addEventListener(e,su)});
     a.insertAdjacentElement('afterend',w);
+    if(window.pdRcTxt){var r=document.createElement('button');r.type='button';r.className='s-btn s-btn-o s-waq';r.setAttribute('data-rc','');r.textContent=window.pdRcTxt;w.insertAdjacentElement('afterend',r)}
   }
   function orderText(){
     var K=cartCalc(),s='Comandă din Pandoora Shop:\n\n';
@@ -725,6 +726,7 @@ var PDI=(function(){
                :(codeExpired()?'<div class="s-code exp"><span>Codul '+esc(N.code)+' a expirat: era valabil '+N.validDays+' zile de la abonare.</span></div>':'')+'<form class="s-code" id="s-code-f"><input id="s-code-in" placeholder="Cod de reducere" aria-label="Cod de reducere" autocomplete="off"><button type="submit">Aplică</button></form>'+(N.perc&&!nlDone()?'<button type="button" class="s-nl-mini" data-nl-open>Nu aveți cod? <b>Abonați-vă și economisiți '+eur.format(Math.round(K.sub*N.perc/100))+'</b></button>':''))
           +payHTML()+assureHTML(ex)+(window.PDA?'<button type="button" class="s-btn s-btn-p s-btn-cta" id="s-checkout">Trimite comanda<small>pentru plată vă contactează un consultant</small></button>':'')
           +'<a class="s-btn '+(window.PDA?'s-btn-o':'s-btn-p')+'" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(orderText())+'">Trimite comanda pe WhatsApp</a>'
+          +(window.pdRcTxt?'<button type="button" class="s-btn s-btn-o" data-rc>'+window.pdRcTxt+'</button>':'')
           +'<a class="s-btn s-btn-o" href="mailto:'+MAIL+'?subject='+encodeURIComponent('Comandă Pandoora Shop')+'&body='+encodeURIComponent(orderText())+'">Trimite pe e-mail</a>'
           +'<p class="s-note">Nu se plătește online: după comandă vă contactează un consultant pentru confirmare și plată. La confirmare se achită un avans de 50%, apoi facem măsurătorile; restul când marfa este gata'+(ex?'. Uși: fără TVA; transport și montaj incluse doar dacă sunt alese (Veneto, FVG și Lombardia)':'')+(tx?'. Gresie: fără TVA, transport separat, preț și m² confirmate cu voi':'')+(bx?'. Lavoare: fără TVA, desen confirmat cu voi înainte de producție':'')+'. Reducerile nu se cumulează: la fiecare produs se aplică cea mai mare.</p>';
         $$('[data-rm]',b).forEach(function(x){x.onclick=function(){cart.splice(+x.dataset.rm,1);store('pdShopCart2',cart);counts();openDrawer('cart')}});

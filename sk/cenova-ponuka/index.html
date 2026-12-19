@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="sk" data-pd="sk-cenova-ponuka">
+<html data-rc="p" lang="sk" data-pd="sk-cenova-ponuka">
 <head>
 <meta charset="UTF-8">
 <script src="/gads.js" async></script>
@@ -73,6 +73,7 @@
 <noscript><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&amp;display=swap" rel="stylesheet"></noscript>
 <script src="/pd-live.js" defer></script>
 <style id="pd-a11y">:where(img[width][height]){height:auto}.pd-skip{position:absolute;left:-9999px;top:0;z-index:100000;background:#111;color:#fff;padding:12px 18px;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none;border-radius:0 0 8px 0}.pd-skip:focus{left:0}</style>
+<link rel="stylesheet" href="/pd-richiamo.css?v=1">
 </head>
 <body>
 <a class="pd-skip" href="#main">Prejsť na obsah</a>
@@ -127,22 +128,33 @@ výkres, <strong>množstvá</strong>, <strong>povrch</strong>,
         <input type="hidden" name="_captcha" value="false">
         <input type="hidden" name="_next" id="qNext" value="https://pandooragroup.it/sk/dakujeme/">
         <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p class="rc-solo">Povinný je len telefón, ostatné je nepovinné.</p>
         <div class="qrow">
-          <div class="qfield"><label for="nome">Meno a priezvisko <b>*</b></label>
-            <input type="text" id="nome" name="Nome" required></div>
+          <div class="qfield"><label for="telefono">Telefón</label>
+            <input type="tel" id="telefono" name="Telefono" autocomplete="tel" required placeholder="+39 333 123 4567"></div>
           <div class="qfield"><label for="azienda">Firma</label>
             <input type="text" id="azienda" name="Azienda" placeholder="Názov firmy alebo štúdia"></div>
         </div>
         <div class="qrow">
-          <div class="qfield"><label for="email">E-mail <b>*</b></label>
-            <input type="email" id="email" name="Email" required></div>
-          <div class="qfield"><label for="telefono">Telefón <b>*</b></label>
-            <input type="tel" id="telefono" name="Telefono" autocomplete="tel" required placeholder="+39 333 123 4567"></div>
+          <div class="qfield"><label for="email">E-mail</label>
+            <input type="email" id="email" name="Email"></div>
+          <div class="qfield"><label for="nome">Meno a priezvisko</label>
+            <input type="text" id="nome" name="Nome"></div>
         </div>
         <div class="qrow">
-          <div class="qfield"><label for="prodotto">Produkt, ktorý vás zaujíma <b>*</b></label>
-            <select id="prodotto" name="Prodotto" required>
-              <option value="" selected disabled>Vyberte…</option><option>Voštinové panely</option><option>Dvere</option><option>Podesty a podlahy</option><option>Parkety</option><option>Výstavné príslušenstvo</option><option>Lakovanie</option><option>Kompletný projekt</option><option>Iné</option></select></div>
+          <div class="qfield"><label for="prodotto">Produkt, ktorý vás zaujíma</label>
+            <select id="prodotto" name="Prodotto">
+              <option value="" selected disabled>Vyberte…</option>
+              <option>Dvere</option>
+              <option>Voštinové panely</option>
+              <option>Dlažba</option>
+              <option>Podesty a podlahy</option>
+              <option>Parkety</option>
+              <option>Výstavné príslušenstvo</option>
+              <option>Lakovanie</option>
+              <option>Kompletný projekt</option>
+              <option>Iné</option>
+            </select></div>
           <div class="qfield"><label for="quantita">Orientačné množstvo</label>
             <input type="text" id="quantita" name="Quantita" placeholder="napr. 40 panelov · 120 m²"></div>
         </div>
@@ -286,5 +298,6 @@ Možno kúpiť aj jeden panel a medzirozmer účtujeme cenou najbližšieho vä�
 <script>/* 03/12/2026: un solo invio del preventivo (dati private_area: invii ripetuti) */(function(){var f=document.getElementById("qForm");if(!f)return;f.addEventListener("submit",function(e){if(e.defaultPrevented)return;if(f.dataset.sent){e.preventDefault();return}f.dataset.sent="1";var b=f.querySelector("[type=submit]");if(b)setTimeout(function(){b.disabled=true;b.style.opacity=".6"},0)})})();</script>
 <script src="/pd-moduli.js" defer></script>
 <script src="/pd-tel.js" defer></script>
+<!--rc:js--><script src="/pd-richiamo.js?v=1" defer></script><!--/rc:js-->
 </body>
 </html>

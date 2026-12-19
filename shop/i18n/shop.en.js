@@ -692,6 +692,7 @@ var PDI=(function(){
       w.href='https://wa.me/'+WA+'?text='+encodeURIComponent("Hello, I would like a quote for:"+'\n'+n+' × '+p.name+'\n'+cfgSummary(p,CUR.c)+'\n'+"Price on the website"+': '+eur.format(q.unit*n)+(v&&v.textContent?' ('+v.textContent+')':'')+'\n'+"Delivery town and country"+': \n'+location.origin+location.pathname)}catch(e){w.href='https://wa.me/'+WA}}
     su();['pointerdown','focus','mouseenter','click'].forEach(function(e){w.addEventListener(e,su)});
     a.insertAdjacentElement('afterend',w);
+    if(window.pdRcTxt){var r=document.createElement('button');r.type='button';r.className='s-btn s-btn-o s-waq';r.setAttribute('data-rc','');r.textContent=window.pdRcTxt;w.insertAdjacentElement('afterend',r)}
   }
   function orderText(){
     var K=cartCalc(),s='Order from Pandoora Shop:\n\n';
@@ -725,6 +726,7 @@ var PDI=(function(){
                :(codeExpired()?'<div class="s-code exp"><span>The code '+esc(N.code)+' has expired: it was valid for '+N.validDays+' days from sign-up.</span></div>':'')+'<form class="s-code" id="s-code-f"><input id="s-code-in" placeholder="Discount code" aria-label="Discount code" autocomplete="off"><button type="submit">Apply</button></form>'+(N.perc&&!nlDone()?'<button type="button" class="s-nl-mini" data-nl-open>No code yet? <b>Sign up and save '+eur.format(Math.round(K.sub*N.perc/100))+'</b></button>':''))
           +payHTML()+assureHTML(ex)+(window.PDA?'<button type="button" class="s-btn s-btn-p s-btn-cta" id="s-checkout">Send the order<small>one of our managers will contact you about payment</small></button>':'')
           +'<a class="s-btn '+(window.PDA?'s-btn-o':'s-btn-p')+'" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(orderText())+'">Send the order on WhatsApp</a>'
+          +(window.pdRcTxt?'<button type="button" class="s-btn s-btn-o" data-rc>'+window.pdRcTxt+'</button>':'')
           +'<a class="s-btn s-btn-o" href="mailto:'+MAIL+'?subject='+encodeURIComponent('Pandoora Shop order')+'&body='+encodeURIComponent(orderText())+'">Send by email</a>'
           +'<p class="s-note">No online payment: after you order, one of our managers contacts you to confirm it and arrange payment. On confirmation you pay a 50% deposit, then we take the measurements; the balance is due when the goods are ready'+(ex?'. Doors: VAT excluded; delivery and fitting included only if selected (Veneto, FVG and Lombardy)':'')+(tx?'. Porcelain tiles: VAT excluded, shipping extra, price and m² confirmed with you':'')+(bx?'. Washbasins: VAT excluded, drawing confirmed with you before production':'')+'. Discounts cannot be combined: the higher one applies to each product.</p>';
         $$('[data-rm]',b).forEach(function(x){x.onclick=function(){cart.splice(+x.dataset.rm,1);store('pdShopCart2',cart);counts();openDrawer('cart')}});

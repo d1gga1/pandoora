@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="it" data-pd="pannelli-tamburati-1">
+<html data-rc="n" lang="it" data-pd="pannelli-tamburati-1">
 <head>
 <meta charset="UTF-8">
 <script src="/gads.js" async></script>
@@ -490,6 +490,7 @@ body:has(.pdlang.open) .pf-wa,body:has(.pdlang.open) .pf-top-btn{opacity:0;trans
 <script src="/pd-live.js" defer></script>
 <style id="pd-a11y">:where(img[width][height]){height:auto}.pd-skip{position:absolute;left:-9999px;top:0;z-index:100000;background:#111;color:#fff;padding:12px 18px;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none;border-radius:0 0 8px 0}.pd-skip:focus{left:0}</style>
 <link rel="alternate" type="application/rss+xml" title="Pan.door.a — guide e approfondimenti" href="https://pandooragroup.it/feed.xml">
+<link rel="stylesheet" href="/pd-richiamo.css?v=1">
 </head>
 <body>
 <a class="pd-skip" href="#main">Vai al contenuto</a>
@@ -567,6 +568,7 @@ body:has(.pdlang.open) .pf-wa,body:has(.pdlang.open) .pf-top-btn{opacity:0;trans
 
   <a class="hero-scroll" href="#componentistica"><span>Scroll</span><div class="scroll-dot"></div></a>
 </section>
+<!--rc:card--><aside class="rc-card" aria-label="Ti chiamiamo noi"><div><p class="rc-h">Lascia il numero, ti chiamiamo noi</p><p class="rc-s">Basta il telefono. Ti richiamiamo di norma entro 24 ore lavorative: misure e dettagli li vediamo insieme a voce. <a href="/privacy/">Privacy</a></p></div><form class="rc-f" action="https://nvfbnwioyqifmftrpnbx.supabase.co/functions/v1/pd/modulo" method="POST"><input type="hidden" name="_subject" value="DA RICHIAMARE (IT)"><input type="hidden" name="Interesse" value="Pannelli tamburati"><input type="text" name="_honey" class="rc-hp" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="rc-cm"><label for="rc-c">Il tuo telefono</label><input type="tel" id="rc-c" name="Telefono" autocomplete="tel" inputmode="tel" maxlength="40" placeholder="Il tuo telefono" required></div><button type="submit" class="rc-b">Richiamatemi</button></form></aside><!--/rc:card-->
 
 <!-- ══════════ FIERE ══════════ -->
 <div class="fiere">
@@ -1502,7 +1504,9 @@ document.querySelectorAll('.diagram .d-zone, .diagram .pin, .compo-cards .ccard'
         <div class="sb-a"><p>Sono pannelli costruiti a sandwich: telaio perimetrale in legno, anima a nido d'ape e due copertine incollate. Leggeri e dritti anche in grandi formati, si usano per pareti di stand, porte, ante e mensole spesse.</p></div>
       </details>
 </div>
-  </section>
+  
+<!--rc:vedi--><p class="rc-vedi"><b>Vedi anche:</b> <a href="/calendario-fiere-allestimenti/">calendario fiere 2027</a></p><!--/rc:vedi-->
+</section>
 
   <section class="sb-sec">
     <h2>Parliamo del tuo progetto</h2>
@@ -1760,5 +1764,6 @@ document.querySelectorAll('.diagram .d-zone, .diagram .pin, .compo-cards .ccard'
   <script src="/lang.js" defer></script>
 <script src="/transition.js" defer></script>
 <script src="/mobile-nav.js" defer></script>
+<!--rc:js--><script src="/pd-richiamo.js?v=1" defer></script><!--/rc:js-->
 </body>
 </html>

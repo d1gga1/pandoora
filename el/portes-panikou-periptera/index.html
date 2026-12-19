@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="el" data-pd="el-portes-panikou-periptera">
+<html data-rc="n" lang="el" data-pd="el-portes-panikou-periptera">
 <head>
 <meta charset="UTF-8">
 <script src="/gads.js" async></script>
@@ -103,6 +103,7 @@
 <link rel="stylesheet" href="/pd-base.css">
 <script src="/pd-live.js" defer></script>
 <style id="pd-a11y">:where(img[width][height]){height:auto}.pd-skip{position:absolute;left:-9999px;top:0;z-index:100000;background:#111;color:#fff;padding:12px 18px;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none;border-radius:0 0 8px 0}.pd-skip:focus{left:0}</style>
+<link rel="stylesheet" href="/pd-richiamo.css?v=1">
 </head>
 <body>
 <a class="pd-skip" href="#main">Μετάβαση στο περιεχόμενο</a>
@@ -132,6 +133,7 @@
     <div class="pg-stats"><div class="pg-stat"><b>EN 1125</b><span>μπάρα πανικού</span></div><div class="pg-stat"><b>1 · 2</b><span>1 ή 2 φύλλα</span></div><div class="pg-stat"><b>B-s1,d0</b><span>βραδύκαυστη έκδοση</span></div><div class="pg-stat"><b>RAL</b><span>κάθε χρώμα</span></div></div>
   </div>
 </section>
+<!--rc:card--><aside class="rc-card" aria-label="Καλέστε με"><div><p class="rc-h">Αφήστε τον αριθμό σας και επικοινωνούμε εμείς</p><p class="rc-s">Αρκεί το τηλέφωνο. Επικοινωνούμε συνήθως εντός 24 εργάσιμων ωρών, με τηλέφωνο ή WhatsApp: διαστάσεις και λεπτομέρειες τα βλέπουμε μαζί. <a href="/privacy/">Privacy</a></p></div><form class="rc-f" action="https://nvfbnwioyqifmftrpnbx.supabase.co/functions/v1/pd/modulo" method="POST"><input type="hidden" name="_subject" value="DA RICHIAMARE (EL)"><input type="hidden" name="Interesse" value="Pannelli tamburati"><input type="text" name="_honey" class="rc-hp" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="rc-cm"><label for="rc-c">Το τηλέφωνό σας</label><input type="tel" id="rc-c" name="Telefono" autocomplete="tel" inputmode="tel" maxlength="40" placeholder="Το τηλέφωνό σας" required></div><button type="submit" class="rc-b">Καλέστε με</button></form></aside><!--/rc:card-->
 
 <div class="pg-wrap">
 
@@ -253,5 +255,6 @@
 </script>
 <script src="/lang.js" defer></script>
 <script src="/mobile-nav.js" defer></script>
+<!--rc:js--><script src="/pd-richiamo.js?v=1" defer></script><!--/rc:js-->
 </body>
 </html>

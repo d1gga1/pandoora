@@ -692,6 +692,7 @@ var PDI=(function(){
       w.href='https://wa.me/'+WA+'?text='+encodeURIComponent("Përshëndetje, dua një ofertë për:"+'\n'+n+' × '+p.name+'\n'+cfgSummary(p,CUR.c)+'\n'+"Çmimi në faqe"+': '+eur.format(q.unit*n)+(v&&v.textContent?' ('+v.textContent+')':'')+'\n'+"Qyteti i dorëzimit"+': \n'+location.origin+location.pathname)}catch(e){w.href='https://wa.me/'+WA}}
     su();['pointerdown','focus','mouseenter','click'].forEach(function(e){w.addEventListener(e,su)});
     a.insertAdjacentElement('afterend',w);
+    if(window.pdRcTxt){var r=document.createElement('button');r.type='button';r.className='s-btn s-btn-o s-waq';r.setAttribute('data-rc','');r.textContent=window.pdRcTxt;w.insertAdjacentElement('afterend',r)}
   }
   function orderText(){
     var K=cartCalc(),s='Porosi nga Pandoora Shop:\n\n';
@@ -725,6 +726,7 @@ var PDI=(function(){
                :(codeExpired()?'<div class="s-code exp"><span>Kodi '+esc(N.code)+' ka skaduar: ishte i vlefshëm '+N.validDays+' ditë pas regjistrimit.</span></div>':'')+'<form class="s-code" id="s-code-f"><input id="s-code-in" placeholder="Kodi i zbritjes" aria-label="Kodi i zbritjes" autocomplete="off"><button type="submit">Apliko</button></form>'+(N.perc&&!nlDone()?'<button type="button" class="s-nl-mini" data-nl-open>Nuk keni kod? <b>Regjistrohuni dhe kurseni '+eur.format(Math.round(K.sub*N.perc/100))+'</b></button>':''))
           +payHTML()+assureHTML(ex)+(window.PDA?'<button type="button" class="s-btn s-btn-p s-btn-cta" id="s-checkout">Dërgo porosinë<small>për pagesën do t’ju kontaktojë një menaxher ynë</small></button>':'')
           +'<a class="s-btn '+(window.PDA?'s-btn-o':'s-btn-p')+'" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(orderText())+'">Dërgo porosinë në WhatsApp</a>'
+          +(window.pdRcTxt?'<button type="button" class="s-btn s-btn-o" data-rc>'+window.pdRcTxt+'</button>':'')
           +'<a class="s-btn s-btn-o" href="mailto:'+MAIL+'?subject='+encodeURIComponent('Porosi Pandoora Shop')+'&body='+encodeURIComponent(orderText())+'">Dërgo me email</a>'
           +'<p class="s-note">Nuk paguhet online: pas porosisë ju kontakton një menaxher ynë për ta konfirmuar dhe për pagesën. Në konfirmim paguani 50% paradhënie, pastaj marrim masat; pjesa tjetër kur malli është gati'+(ex?'. Dyert: pa TVSH; transporti dhe montimi të përfshira vetëm nëse zgjidhen (Veneto, FVG dhe Lombardi)':'')+(tx?'. Gresi: pa TVSH, transporti veçmas, çmimi dhe m² të konfirmuara me ju':'')+(bx?'. Lavamanët: pa TVSH, vizatimi i konfirmuar me ju para prodhimit':'')+'. Zbritjet nuk kumulohen: për çdo produkt vlen më e larta.</p>';
         $$('[data-rm]',b).forEach(function(x){x.onclick=function(){cart.splice(+x.dataset.rm,1);store('pdShopCart2',cart);counts();openDrawer('cart')}});

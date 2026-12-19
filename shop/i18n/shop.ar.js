@@ -692,6 +692,7 @@ var PDI=(function(){
       w.href='https://wa.me/'+WA+'?text='+encodeURIComponent("مرحباً، أود الحصول على عرض سعر لـ:"+'\n'+n+' × '+p.name+'\n'+cfgSummary(p,CUR.c)+'\n'+"السعر في الموقع"+': '+eur.format(q.unit*n)+(v&&v.textContent?' ('+v.textContent+')':'')+'\n'+"مدينة ودولة التسليم"+': \n'+location.origin+location.pathname)}catch(e){w.href='https://wa.me/'+WA}}
     su();['pointerdown','focus','mouseenter','click'].forEach(function(e){w.addEventListener(e,su)});
     a.insertAdjacentElement('afterend',w);
+    if(window.pdRcTxt){var r=document.createElement('button');r.type='button';r.className='s-btn s-btn-o s-waq';r.setAttribute('data-rc','');r.textContent=window.pdRcTxt;w.insertAdjacentElement('afterend',r)}
   }
   function orderText(){
     var K=cartCalc(),s='طلب من Pandoora Shop:\n\n';
@@ -725,6 +726,7 @@ var PDI=(function(){
                :(codeExpired()?'<div class="s-code exp"><span>الرمز '+esc(N.code)+' انتهت صلاحيته: كان صالحًا لمدة '+N.validDays+' يومًا من الاشتراك.</span></div>':'')+'<form class="s-code" id="s-code-f"><input id="s-code-in" placeholder="رمز الخصم" aria-label="رمز الخصم" autocomplete="off"><button type="submit">تطبيق</button></form>'+(N.perc&&!nlDone()?'<button type="button" class="s-nl-mini" data-nl-open>ليس لديكم رمز؟ <b>اشتركوا ووفّروا '+eur.format(Math.round(K.sub*N.perc/100))+'</b></button>':''))
           +payHTML()+assureHTML(ex)+(window.PDA?'<button type="button" class="s-btn s-btn-p s-btn-cta" id="s-checkout">إرسال الطلب<small>سيتواصل معكم أحد مسؤولينا بخصوص الدفع</small></button>':'')
           +'<a class="s-btn '+(window.PDA?'s-btn-o':'s-btn-p')+'" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(orderText())+'">إرسال الطلب عبر واتساب</a>'
+          +(window.pdRcTxt?'<button type="button" class="s-btn s-btn-o" data-rc>'+window.pdRcTxt+'</button>':'')
           +'<a class="s-btn s-btn-o" href="mailto:'+MAIL+'?subject='+encodeURIComponent('طلب Pandoora Shop')+'&body='+encodeURIComponent(orderText())+'">إرسال بالبريد الإلكتروني</a>'
           +'<p class="s-note">لا يتم الدفع عبر الإنترنت: بعد الطلب يتواصل معكم أحد مسؤولينا لتأكيده وللدفع. عند التأكيد تُدفع عربون بنسبة 50%، ثم نأخذ القياسات؛ والباقي عندما تكون البضاعة جاهزة'+(ex?'. الأبواب: بدون ضريبة القيمة المضافة؛ النقل والتركيب مشمولان فقط إذا تم اختيارهما (فينيتو وFVG ولومبارديا)':'')+(tx?'. البلاط: بدون ضريبة القيمة المضافة، النقل منفصل، السعر والأمتار المربعة تُؤكَّد معكم':'')+(bx?'. المغاسل: بدون ضريبة القيمة المضافة، الرسم يُؤكَّد معكم قبل الإنتاج':'')+'. الخصومات لا تُجمع: يُطبَّق الأعلى على كل منتج.</p>';
         $$('[data-rm]',b).forEach(function(x){x.onclick=function(){cart.splice(+x.dataset.rm,1);store('pdShopCart2',cart);counts();openDrawer('cart')}});

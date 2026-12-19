@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="de" data-pd="index">
+<html data-rc="p" lang="de" data-pd="index">
 <head>
 <meta charset="UTF-8">
 <script src="/gads.js" async></script>
@@ -549,7 +549,8 @@ body.introing #curRing{border-color:rgba(10,18,32,.16)}
 <link rel="stylesheet" href="/pd-base.css">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;display=swap" rel="stylesheet"></noscript>
 <script src="/pd-live.js" defer></script>
-<style id="pd-cur-fix">/* 20/11/2026: cursore visibile su sfondi chiari e scuri */#cur,#curRing{mix-blend-mode:difference}#cur{background:#fff}#cur.big{border-color:#fff;border-width:2px}#curRing{border-color:rgba(255,255,255,.6)}body.introing #cur,body.introing #curRing{mix-blend-mode:normal}body.introing #cur{background:#0a1220}html.pdsc-on #cur,html.pdsc-on #curRing{opacity:0!important}</style></head>
+<style id="pd-cur-fix">/* 20/11/2026: cursore visibile su sfondi chiari e scuri */#cur,#curRing{mix-blend-mode:difference}#cur{background:#fff}#cur.big{border-color:#fff;border-width:2px}#curRing{border-color:rgba(255,255,255,.6)}body.introing #cur,body.introing #curRing{mix-blend-mode:normal}body.introing #cur{background:#0a1220}html.pdsc-on #cur,html.pdsc-on #curRing{opacity:0!important}</style><link rel="stylesheet" href="/pd-richiamo.css?v=1">
+</head>
 <body>
 
 <!-- Cursor -->
@@ -742,6 +743,7 @@ body.introing #curRing{border-color:rgba(10,18,32,.16)}
       <div class="hs-stat"><b>24h</b><span>Antwortzeit für Angebote</span></div>
     </div>
   </section>
+<!--rc:card--><aside class="rc-card" aria-label="Rückruf anfordern"><div><p class="rc-h">Nummer hinterlassen, wir melden uns</p><p class="rc-s">Die Telefonnummer genügt. Wir melden uns in der Regel innerhalb von 24 Arbeitsstunden per Telefon oder WhatsApp, Maße und Details klären wir dann. <a href="/privacy/">Privacy</a></p></div><form class="rc-f" action="https://nvfbnwioyqifmftrpnbx.supabase.co/functions/v1/pd/modulo" method="POST"><input type="hidden" name="_subject" value="DA RICHIAMARE (DE)"><input type="hidden" name="Interesse" value="Porte"><input type="text" name="_honey" class="rc-hp" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="rc-cm"><label for="rc-c">Ihre Telefonnummer</label><input type="tel" id="rc-c" name="Telefono" autocomplete="tel" inputmode="tel" maxlength="40" placeholder="Ihre Telefonnummer" required></div><button type="submit" class="rc-b">Rückruf anfordern</button></form></aside><!--/rc:card-->
 
   <section class="hs-sec" id="lavorazioni">
     <span class="hs-eyebrow">Produktionsbereiche</span>
@@ -855,7 +857,9 @@ body.introing #curRing{border-color:rgba(10,18,32,.16)}
       <a class="hs-chip" href="/de/ueber-uns/">Über uns</a>
       <a class="hs-chip" href="/de/kontakt/">Kontakt</a>
     </div>
-  </section>
+  
+<!--rc:vedi--><p class="rc-vedi"><b>Siehe auch:</b> <a href="/de/leichtbauplatten-holz/">Wabenplatten aus Holz</a></p><!--/rc:vedi-->
+</section>
 
   <section class="hs-sec hs-cta">
     <h2>Erzählen Sie uns von Ihrem <em>Projekt</em></h2>
@@ -1140,5 +1144,6 @@ document.addEventListener('mousemove', e => {
   } else { pdCheck(); }
 })();
 </script>
-<!--DACH2309--></body>
+<!--DACH2309--><!--rc:js--><script src="/pd-richiamo.js?v=1" defer></script><!--/rc:js-->
+</body>
 </html>

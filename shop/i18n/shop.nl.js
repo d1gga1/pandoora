@@ -692,6 +692,7 @@ var PDI=(function(){
       w.href='https://wa.me/'+WA+'?text='+encodeURIComponent("Goedendag, ik wil graag een offerte voor:"+'\n'+n+' × '+p.name+'\n'+cfgSummary(p,CUR.c)+'\n'+"Prijs op de website"+': '+eur.format(q.unit*n)+(v&&v.textContent?' ('+v.textContent+')':'')+'\n'+"Plaats en land van levering"+': \n'+location.origin+location.pathname)}catch(e){w.href='https://wa.me/'+WA}}
     su();['pointerdown','focus','mouseenter','click'].forEach(function(e){w.addEventListener(e,su)});
     a.insertAdjacentElement('afterend',w);
+    if(window.pdRcTxt){var r=document.createElement('button');r.type='button';r.className='s-btn s-btn-o s-waq';r.setAttribute('data-rc','');r.textContent=window.pdRcTxt;w.insertAdjacentElement('afterend',r)}
   }
   function orderText(){
     var K=cartCalc(),s='Bestelling uit de Pandoora Shop:\n\n';
@@ -725,6 +726,7 @@ var PDI=(function(){
                :(codeExpired()?'<div class="s-code exp"><span>De code '+esc(N.code)+' is verlopen: hij was geldig '+N.validDays+' dagen na de inschrijving.</span></div>':'')+'<form class="s-code" id="s-code-f"><input id="s-code-in" placeholder="Kortingscode" aria-label="Kortingscode" autocomplete="off"><button type="submit">Toepassen</button></form>'+(N.perc&&!nlDone()?'<button type="button" class="s-nl-mini" data-nl-open>Geen code? <b>Schrijf u in en bespaar '+eur.format(Math.round(K.sub*N.perc/100))+'</b></button>':''))
           +payHTML()+assureHTML(ex)+(window.PDA?'<button type="button" class="s-btn s-btn-p s-btn-cta" id="s-checkout">Bestelling versturen<small>een van onze medewerkers neemt contact op voor de betaling</small></button>':'')
           +'<a class="s-btn '+(window.PDA?'s-btn-o':'s-btn-p')+'" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(orderText())+'">Bestelling versturen via WhatsApp</a>'
+          +(window.pdRcTxt?'<button type="button" class="s-btn s-btn-o" data-rc>'+window.pdRcTxt+'</button>':'')
           +'<a class="s-btn s-btn-o" href="mailto:'+MAIL+'?subject='+encodeURIComponent('Bestelling Pandoora Shop')+'&body='+encodeURIComponent(orderText())+'">Versturen per e-mail</a>'
           +'<p class="s-note">Niet online betalen: na de bestelling neemt een medewerker contact op om die te bevestigen en voor de betaling. Bij bevestiging betaalt u 50% aanbetaling, daarna meten we op; het restant wanneer de goederen klaar zijn'+(ex?'. Deuren: excl. btw; transport en montage alleen inbegrepen indien gekozen (Veneto, FVG en Lombardije)':'')+(tx?'. Keramiek: excl. btw, transport apart, prijs en m² met u bevestigd':'')+(bx?'. Wastafels: excl. btw, tekening met u bevestigd vóór de productie':'')+'. Kortingen zijn niet cumuleerbaar: per product geldt de hoogste.</p>';
         $$('[data-rm]',b).forEach(function(x){x.onclick=function(){cart.splice(+x.dataset.rm,1);store('pdShopCart2',cart);counts();openDrawer('cart')}});

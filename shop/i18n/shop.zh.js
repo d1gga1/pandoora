@@ -692,6 +692,7 @@ var PDI=(function(){
       w.href='https://wa.me/'+WA+'?text='+encodeURIComponent("您好，我想咨询报价："+'\n'+n+' × '+p.name+'\n'+cfgSummary(p,CUR.c)+'\n'+"网站价格"+': '+eur.format(q.unit*n)+(v&&v.textContent?' ('+v.textContent+')':'')+'\n'+"送货城市和国家"+': \n'+location.origin+location.pathname)}catch(e){w.href='https://wa.me/'+WA}}
     su();['pointerdown','focus','mouseenter','click'].forEach(function(e){w.addEventListener(e,su)});
     a.insertAdjacentElement('afterend',w);
+    if(window.pdRcTxt){var r=document.createElement('button');r.type='button';r.className='s-btn s-btn-o s-waq';r.setAttribute('data-rc','');r.textContent=window.pdRcTxt;w.insertAdjacentElement('afterend',r)}
   }
   function orderText(){
     var K=cartCalc(),s='来自 Pandoora Shop 的订单：\n\n';
@@ -725,6 +726,7 @@ var PDI=(function(){
                :(codeExpired()?'<div class="s-code exp"><span>代码 '+esc(N.code)+' 已过期：有效期为订阅后 '+N.validDays+' 天。</span></div>':'')+'<form class="s-code" id="s-code-f"><input id="s-code-in" placeholder="折扣代码" aria-label="折扣代码" autocomplete="off"><button type="submit">使用</button></form>'+(N.perc&&!nlDone()?'<button type="button" class="s-nl-mini" data-nl-open>没有代码？ <b>订阅即可节省 '+eur.format(Math.round(K.sub*N.perc/100))+'</b></button>':''))
           +payHTML()+assureHTML(ex)+(window.PDA?'<button type="button" class="s-btn s-btn-p s-btn-cta" id="s-checkout">发送订单<small>付款事宜将由我们的专员联系您</small></button>':'')
           +'<a class="s-btn '+(window.PDA?'s-btn-o':'s-btn-p')+'" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(orderText())+'">通过 WhatsApp 发送订单</a>'
+          +(window.pdRcTxt?'<button type="button" class="s-btn s-btn-o" data-rc>'+window.pdRcTxt+'</button>':'')
           +'<a class="s-btn s-btn-o" href="mailto:'+MAIL+'?subject='+encodeURIComponent('Pandoora Shop 订单')+'&body='+encodeURIComponent(orderText())+'">通过邮件发送</a>'
           +'<p class="s-note">不支持在线付款：下单后我们的专员会联系您确认订单和付款。确认时支付 50% 定金，然后上门测量；货物备好时支付余款'+(ex?'。门：不含增值税；仅在选择时含运输和安装（威尼托、FVG 和伦巴第）':'')+(tx?'。瓷砖：不含增值税，运费另计，价格和 m² 与您确认':'')+(bx?'。洗手台：不含增值税，图纸在生产前与您确认':'')+'。折扣不可叠加：每件产品按最高折扣计算。</p>';
         $$('[data-rm]',b).forEach(function(x){x.onclick=function(){cart.splice(+x.dataset.rm,1);store('pdShopCart2',cart);counts();openDrawer('cart')}});

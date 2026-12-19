@@ -692,6 +692,7 @@ var PDI=(function(){
       w.href='https://wa.me/'+WA+'?text='+encodeURIComponent("Guten Tag, ich hätte gern ein Angebot für:"+'\n'+n+' × '+p.name+'\n'+cfgSummary(p,CUR.c)+'\n'+"Preis auf der Website"+': '+eur.format(q.unit*n)+(v&&v.textContent?' ('+v.textContent+')':'')+'\n'+"Lieferort und Land"+': \n'+location.origin+location.pathname)}catch(e){w.href='https://wa.me/'+WA}}
     su();['pointerdown','focus','mouseenter','click'].forEach(function(e){w.addEventListener(e,su)});
     a.insertAdjacentElement('afterend',w);
+    if(window.pdRcTxt){var r=document.createElement('button');r.type='button';r.className='s-btn s-btn-o s-waq';r.setAttribute('data-rc','');r.textContent=window.pdRcTxt;w.insertAdjacentElement('afterend',r)}
   }
   function orderText(){
     var K=cartCalc(),s='Bestellung aus dem Pandoora Shop:\n\n';
@@ -725,6 +726,7 @@ var PDI=(function(){
                :(codeExpired()?'<div class="s-code exp"><span>Der Code '+esc(N.code)+' ist abgelaufen: er galt '+N.validDays+' Tage ab Anmeldung.</span></div>':'')+'<form class="s-code" id="s-code-f"><input id="s-code-in" placeholder="Rabattcode" aria-label="Rabattcode" autocomplete="off"><button type="submit">Einlösen</button></form>'+(N.perc&&!nlDone()?'<button type="button" class="s-nl-mini" data-nl-open>Noch keinen Code? <b>Anmelden und sparen '+eur.format(Math.round(K.sub*N.perc/100))+'</b></button>':''))
           +payHTML()+assureHTML(ex)+(window.PDA?'<button type="button" class="s-btn s-btn-p s-btn-cta" id="s-checkout">Bestellung senden<small>wegen der Zahlung meldet sich ein Mitarbeiter bei Ihnen</small></button>':'')
           +'<a class="s-btn '+(window.PDA?'s-btn-o':'s-btn-p')+'" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(orderText())+'">Bestellung per WhatsApp senden</a>'
+          +(window.pdRcTxt?'<button type="button" class="s-btn s-btn-o" data-rc>'+window.pdRcTxt+'</button>':'')
           +'<a class="s-btn s-btn-o" href="mailto:'+MAIL+'?subject='+encodeURIComponent('Bestellung Pandoora Shop')+'&body='+encodeURIComponent(orderText())+'">Per E-Mail senden</a>'
           +'<p class="s-note">Keine Online-Zahlung: Nach der Bestellung meldet sich ein Mitarbeiter, um sie zu bestätigen und die Zahlung zu klären. Bei Bestätigung zahlen Sie 50% an, dann nehmen wir Maß; der Rest ist fällig, wenn die Ware bereit ist'+(ex?'. Türen: zzgl. MwSt.; Lieferung und Montage nur inklusive, wenn gewählt (Venetien, FVG und Lombardei)':'')+(tx?'. Feinsteinzeug: zzgl. MwSt., Versand separat, Preis und m² mit Ihnen bestätigt':'')+(bx?'. Waschbecken: zzgl. MwSt., Zeichnung vor der Produktion mit Ihnen bestätigt':'')+'. Rabatte sind nicht kombinierbar: pro Produkt gilt der höchste.</p>';
         $$('[data-rm]',b).forEach(function(x){x.onclick=function(){cart.splice(+x.dataset.rm,1);store('pdShopCart2',cart);counts();openDrawer('cart')}});

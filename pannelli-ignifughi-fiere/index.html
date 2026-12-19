@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="it" data-pd="pannelli-ignifughi-fiere-guida">
+<html data-rc="n" lang="it" data-pd="pannelli-ignifughi-fiere-guida">
 <head>
 <meta charset="UTF-8">
 <script src="/gads.js" async></script>
@@ -129,6 +129,7 @@ html,body{width:100%;min-height:100%;font-family:'Helvetica Neue',Helvetica,Aria
 <script src="/pd-live.js" defer></script>
 <link rel="alternate" type="application/rss+xml" title="Pan.door.a — guide e approfondimenti" href="https://pandooragroup.it/feed.xml">
 <style id="pd-hero-fix">@keyframes pdIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}#back,#logoTop,.hero-num,.hero-title,.hero-sub,.hero-chips{animation:pdIn .55s ease-out .05s both}@media(prefers-reduced-motion:reduce){#back,#logoTop,.hero-num,.hero-title,.hero-sub,.hero-chips{animation:none;opacity:1;transform:none}}</style>
+<link rel="stylesheet" href="/pd-richiamo.css?v=1">
 </head>
 <body>
 <div class="grain"></div>
@@ -155,6 +156,7 @@ html,body{width:100%;min-height:100%;font-family:'Helvetica Neue',Helvetica,Aria
     <div class="hero-chips" id="hChips"><span class="chip">Certificazione inclusa</span><span class="chip">Tutta la gamma</span><span class="chip">Differenza a listino</span><span class="chip">Porte e pedane</span></div>
   </div>
 </section>
+<!--rc:card--><aside class="rc-card" aria-label="Ti chiamiamo noi"><div><p class="rc-h">Lascia il numero, ti chiamiamo noi</p><p class="rc-s">Basta il telefono. Ti richiamiamo di norma entro 24 ore lavorative: misure e dettagli li vediamo insieme a voce. <a href="/privacy/">Privacy</a></p></div><form class="rc-f" action="https://nvfbnwioyqifmftrpnbx.supabase.co/functions/v1/pd/modulo" method="POST"><input type="hidden" name="_subject" value="DA RICHIAMARE (IT)"><input type="hidden" name="Interesse" value="Pannelli tamburati"><input type="text" name="_honey" class="rc-hp" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="rc-cm"><label for="rc-c">Il tuo telefono</label><input type="tel" id="rc-c" name="Telefono" autocomplete="tel" inputmode="tel" maxlength="40" placeholder="Il tuo telefono" required></div><button type="submit" class="rc-b">Richiamatemi</button></form></aside><!--/rc:card-->
 
 <section class="sb sb-light">
  <div class="sb-in">
@@ -236,7 +238,9 @@ html,body{width:100%;min-height:100%;font-family:'Helvetica Neue',Helvetica,Aria
     sempre le prescrizioni dell'edizione specifica a cui partecipate.</p>
     <div class="sb-chips"><a class="sb-chip" href="/listino-pannelli-tamburati/">Listino 2026</a><a class="sb-chip" href="/guida-scelta-pannello-tamburato/">Come scegliere il pannello</a><a class="sb-chip" href="/pannelli-tamburati-milano-fiera/">Fiera Milano Rho</a><a class="sb-chip" href="/pannelli-tamburati-verona/">Veronafiere</a></div>
     <p style="margin-top:22px"><a class="sb-cta" href="/preventivo/">Chiedi un preventivo in versione ignifuga →</a></p>
-  </section>
+  
+<!--rc:vedi--><p class="rc-vedi"><b>Vedi anche:</b> <a href="/pannelli-tamburati/ignifugo/">pannelli ignifughi: prezzi e misure</a> · <a href="/calendario-fiere-allestimenti/">date delle fiere 2027</a></p><!--/rc:vedi-->
+</section>
  </div>
 </section>
 
@@ -383,5 +387,6 @@ html,body{width:100%;min-height:100%;font-family:'Helvetica Neue',Helvetica,Aria
 <script src="/lang.js" defer></script>
 <script src="/mobile-nav.js" defer></script>
 <script src="/shop-badge.js" defer></script>
+<!--rc:js--><script src="/pd-richiamo.js?v=1" defer></script><!--/rc:js-->
 </body>
 </html>

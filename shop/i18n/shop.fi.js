@@ -692,6 +692,7 @@ var PDI=(function(){
       w.href='https://wa.me/'+WA+'?text='+encodeURIComponent("Hei, haluaisin tarjouksen tuotteesta:"+'\n'+n+' × '+p.name+'\n'+cfgSummary(p,CUR.c)+'\n'+"Hinta sivustolla"+': '+eur.format(q.unit*n)+(v&&v.textContent?' ('+v.textContent+')':'')+'\n'+"Toimituspaikkakunta"+': \n'+location.origin+location.pathname)}catch(e){w.href='https://wa.me/'+WA}}
     su();['pointerdown','focus','mouseenter','click'].forEach(function(e){w.addEventListener(e,su)});
     a.insertAdjacentElement('afterend',w);
+    if(window.pdRcTxt){var r=document.createElement('button');r.type='button';r.className='s-btn s-btn-o s-waq';r.setAttribute('data-rc','');r.textContent=window.pdRcTxt;w.insertAdjacentElement('afterend',r)}
   }
   function orderText(){
     var K=cartCalc(),s='Tilaus Pandoora Shopista:\n\n';
@@ -725,6 +726,7 @@ var PDI=(function(){
                :(codeExpired()?'<div class="s-code exp"><span>Koodi '+esc(N.code)+' on vanhentunut: se oli voimassa '+N.validDays+' päivää tilauksesta.</span></div>':'')+'<form class="s-code" id="s-code-f"><input id="s-code-in" placeholder="Alennuskoodi" aria-label="Alennuskoodi" autocomplete="off"><button type="submit">Käytä</button></form>'+(N.perc&&!nlDone()?'<button type="button" class="s-nl-mini" data-nl-open>Eikö sinulla ole koodia? <b>Tilaa uutiskirje ja säästä '+eur.format(Math.round(K.sub*N.perc/100))+'</b></button>':''))
           +payHTML()+assureHTML(ex)+(window.PDA?'<button type="button" class="s-btn s-btn-p s-btn-cta" id="s-checkout">Lähetä tilaus<small>maksusta sinuun ottaa yhteyttä edustajamme</small></button>':'')
           +'<a class="s-btn '+(window.PDA?'s-btn-o':'s-btn-p')+'" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(orderText())+'">Lähetä tilaus WhatsAppissa</a>'
+          +(window.pdRcTxt?'<button type="button" class="s-btn s-btn-o" data-rc>'+window.pdRcTxt+'</button>':'')
           +'<a class="s-btn s-btn-o" href="mailto:'+MAIL+'?subject='+encodeURIComponent('Pandoora Shop -tilaus')+'&body='+encodeURIComponent(orderText())+'">Lähetä sähköpostilla</a>'
           +'<p class="s-note">Verkossa ei makseta: tilauksen jälkeen edustajamme ottaa yhteyttä vahvistaakseen sen ja sopiakseen maksusta. Vahvistettaessa maksetaan 50% ennakkoa, sitten teemme mittauksen; loppu kun tavara on valmis'+(ex?'. Ovet: ilman ALV:tä; kuljetus ja asennus sisältyvät vain, jos ne on valittu (Veneto, FVG ja Lombardia)':'')+(tx?'. Laatat: ilman ALV:tä, kuljetus erikseen, hinta ja m² vahvistetaan kanssasi':'')+(bx?'. Altaat: ilman ALV:tä, piirustus vahvistetaan kanssasi ennen valmistusta':'')+'. Alennukset eivät kumuloidu: kuhunkin tuotteeseen sovelletaan suurinta.</p>';
         $$('[data-rm]',b).forEach(function(x){x.onclick=function(){cart.splice(+x.dataset.rm,1);store('pdShopCart2',cart);counts();openDrawer('cart')}});

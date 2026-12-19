@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="sl" data-pd="sl-">
+<html data-rc="p" lang="sl" data-pd="sl-">
 <head>
 <meta charset="UTF-8">
 <script src="/gads.js" async></script>
@@ -101,6 +101,7 @@
 <noscript><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&amp;display=swap" rel="stylesheet"></noscript>
 <script src="/pd-live.js" defer></script>
 <style id="pd-a11y">:where(img[width][height]){height:auto}.pd-skip{position:absolute;left:-9999px;top:0;z-index:100000;background:#111;color:#fff;padding:12px 18px;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none;border-radius:0 0 8px 0}.pd-skip:focus{left:0}</style>
+<link rel="stylesheet" href="/pd-richiamo.css?v=1">
 </head>
 <body>
 <a class="pd-skip" href="#main">Skoči na vsebino</a>
@@ -131,6 +132,7 @@
     <div class="pg-stats"><div class="pg-stat"><b>250 km</b><span>do Ljubljane</span></div><div class="pg-stat"><b>6000 mm</b><span>v enem kosu</span></div><div class="pg-stat"><b>Brez minimuma</b><span>tudi en kos</span></div><div class="pg-stat"><b>7 dni</b><span>običajen rok</span></div></div>
   </div>
 </section>
+<!--rc:card--><aside class="rc-card" aria-label="Pokličite me"><div><p class="rc-h">Pustite številko, mi vas kontaktiramo</p><p class="rc-s">Dovolj je telefon. Običajno se oglasimo v 24 delovnih urah, po telefonu ali WhatsAppu: mere in podrobnosti uredimo skupaj. <a href="/privacy/">Privacy</a></p></div><form class="rc-f" action="https://nvfbnwioyqifmftrpnbx.supabase.co/functions/v1/pd/modulo" method="POST"><input type="hidden" name="_subject" value="DA RICHIAMARE (SL)"><input type="hidden" name="Interesse" value="Porte"><input type="text" name="_honey" class="rc-hp" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="rc-cm"><label for="rc-c">Vaš telefon</label><input type="tel" id="rc-c" name="Telefono" autocomplete="tel" inputmode="tel" maxlength="40" placeholder="Vaš telefon" required></div><button type="submit" class="rc-b">Pokličite me</button></form></aside><!--/rc:card-->
 
 <div class="pg-wrap">
   <section class="pg-sec" id="blizu">
@@ -201,7 +203,9 @@ objavljene, da lahko računate brez čakanja na ponudbo.</li>
   <section class="pg-sec" id="faq">
     <h2>Pogosta vprašanja</h2>
     <div class="pg-faq"><details><summary>Kako daleč ste od Slovenije?</summary><div class="pg-a"><p>Približno 250 km od Ljubljane in 320 km od Celja. To je najbližji tuji trg, ki ga oskrbujemo — bližje kot Milano. Tovornjak odide zjutraj in je na mestu v dopoldnevu, zato lahko absorbiramo tudi spremembo v zadnjem trenutku.</p></div></details><details><summary>Prodajate neposredno ali prek distributerja?</summary><div class="pg-a"><p>Neposredno. Smo proizvajalec: plošče zapustijo našo delavnico v Fontanellah (Treviso) in pridejo k vam brez trgovskega posrednika.</p></div></details><details><summary>Velja najmanjša količina naročila?</summary><div class="pg-a"><p>Ne. Brez najmanjše količine, kupite lahko tudi en kos, in ni pribitka za nestandardne mere: obračunamo jih po ceni naslednje večje standardne mere.</p></div></details><details><summary>V katerih jezikih lahko delamo z vami?</summary><div class="pg-a"><p>V slovenščini, angleščini, nemščini, francoščini in italijanščini — pri ponudbi in v tehnični dokumentaciji.</p></div></details></div>
-  </section>
+  
+<!--rc:vedi--><p class="rc-vedi"><b>Glejte tudi:</b> <a href="/sl/porcelanske-ploscice-umivalniki-po-meri/">keramične ploščice imitacija marmorja</a></p><!--/rc:vedi-->
+</section>
   <section class="pg-sec" id="cta">
     <h2>Stojnica za preračun?</h2>
     <p>Pošljite nam načrt, višine in količine: odgovorimo s pisno ponudbo, običajno v 24 delovnih urah, v slovenščini, angleščini, nemščini ali italijanščini.</p>
@@ -308,5 +312,6 @@ objavljene, da lahko računate brez čakanja na ponudbo.</li>
 </script>
 <script src="/lang.js" defer></script>
 <script src="/mobile-nav.js" defer></script>
+<!--rc:js--><script src="/pd-richiamo.js?v=1" defer></script><!--/rc:js-->
 </body>
 </html>

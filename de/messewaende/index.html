@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="de" data-pd="de-messewaende">
+<html data-rc="n" lang="de" data-pd="de-messewaende">
 <head>
 <meta charset="UTF-8">
 <script src="/gads.js" async></script>
@@ -67,6 +67,7 @@
 <noscript><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&amp;display=swap" rel="stylesheet"></noscript>
 <script src="/pd-live.js" defer></script>
 <style id="pd-a11y">:where(img[width][height]){height:auto}.pd-skip{position:absolute;left:-9999px;top:0;z-index:100000;background:#111;color:#fff;padding:12px 18px;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none;border-radius:0 0 8px 0}.pd-skip:focus{left:0}</style>
+<link rel="stylesheet" href="/pd-richiamo.css?v=1">
 </head>
 <body>
 <a class="pd-skip" href="#main">Zum Inhalt springen</a>
@@ -96,6 +97,7 @@
     <div class="pg-stats"><div class="pg-stat"><b>6.000 mm</b><span>aus einem Stück</span></div><div class="pg-stat"><b>40 · 50 mm</b><span>Stärken</span></div><div class="pg-stat"><b>Kein Minimum</b><span>auch Einzelstücke</span></div><div class="pg-stat"><b>7 Tage</b><span>üblicher Termin</span></div></div>
   </div>
 </section>
+<!--rc:card--><aside class="rc-card" aria-label="Rückruf anfordern"><div><p class="rc-h">Nummer hinterlassen, wir melden uns</p><p class="rc-s">Die Telefonnummer genügt. Wir melden uns in der Regel innerhalb von 24 Arbeitsstunden per Telefon oder WhatsApp, Maße und Details klären wir dann. <a href="/privacy/">Privacy</a></p></div><form class="rc-f" action="https://nvfbnwioyqifmftrpnbx.supabase.co/functions/v1/pd/modulo" method="POST"><input type="hidden" name="_subject" value="DA RICHIAMARE (DE)"><input type="hidden" name="Interesse" value="Pannelli tamburati"><input type="text" name="_honey" class="rc-hp" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="rc-cm"><label for="rc-c">Ihre Telefonnummer</label><input type="tel" id="rc-c" name="Telefono" autocomplete="tel" inputmode="tel" maxlength="40" placeholder="Ihre Telefonnummer" required></div><button type="submit" class="rc-b">Rückruf anfordern</button></form></aside><!--/rc:card-->
 
 <div class="pg-wrap">
   <section class="pg-sec" id="begriffe">
@@ -211,7 +213,9 @@ denen, die es ausführen würden.</p>
   <section class="pg-sec" id="faq">
     <h2>Häufige Fragen</h2>
     <div class="pg-faq"><details><summary>Was ist der Unterschied zwischen einer Messewand und einer Wabenplatte?</summary><div class="pg-a"><p>In der Praxis keiner: die auf- und abbaubare Messewand ist fast immer eine Wabenplatte — umlaufender Rahmen aus keilverzinktem Holz, Wabenkern, melaminbeschichtete oder lackierte Deckschichten. „Messewand" ist das Wort des Messebauers, „Wabenplatte" das des Herstellers.</p></div></details><details><summary>Welche maximale Höhe ist für eine Messewand möglich?</summary><div class="pg-a"><p>Wir fertigen bis 6.000 mm aus einem Stück, wodurch die waagerechte Fuge auf halber Höhe entfällt. Ab 3.000 mm sollten Eckrückführungen eingeplant werden: die Standsicherheit kommt aus dem Verbindungssystem, nicht aus der Platte allein.</p></div></details><details><summary>Muss eine Messewand in Deutschland schwer entflammbar sein?</summary><div class="pg-a"><p>Im Regelfall ja. Die Technischen Richtlinien der großen deutschen Messeplätze verlangen für Standbau- und Dekorationsmaterial mindestens B1 nach DIN 4102 oder C-s2, d0 nach EN 13501-1. Eine unbehandelte Holzwerkstoffplatte ist B2 und liegt darunter. Maßgeblich bleibt das Dokument Ihres Veranstalters.</p></div></details><details><summary>Sind Ihre Wände mit einem vorhandenen Aluminiumsystem kompatibel?</summary><div class="pg-a"><p>Wir fertigen im Maß der Zeichnung, auch als Füllung in einem bestehenden Raster. Schicken Sie uns die Innenmaße des Profils und die Falztiefe, dann fertigen wir die Platten auf dieses Maß.</p></div></details><details><summary>Was kostet eine Messewand?</summary><div class="pg-a"><p>Unsere Preisliste ist veröffentlicht: Maße, Stärken und Preise stehen vor jedem Angebot auf der Seite Datenblätter und Preisliste. Es gibt keine Mindestbestellmenge und keinen Aufpreis für Sondermaße — diese werden zum Preis des nächstgrößeren Standardmaßes berechnet.</p></div></details></div>
-  </section>
+  
+<!--rc:vedi--><p class="rc-vedi"><b>Siehe auch:</b> <a href="/de/brandschutzklassen-messestand/">Baustoffklasse B2</a> · <a href="/de/leichtbauplatten-holz/">Leichtbauplatten Holz</a></p><!--/rc:vedi-->
+</section>
   <section class="pg-sec" id="cta">
     <h2>Einen Stand zu kalkulieren?</h2>
     <p>Schicken Sie uns Zeichnung, Höhen und Stückzahlen: Sie bekommen ein schriftliches Angebot, in der Regel innerhalb von 24 Arbeitsstunden, auf Deutsch, Englisch, Französisch oder Italienisch.</p>
@@ -322,5 +326,6 @@ denen, die es ausführen würden.</p>
 </script>
 <script src="/lang.js" defer></script>
 <script src="/mobile-nav.js" defer></script>
+<!--rc:js--><script src="/pd-richiamo.js?v=1" defer></script><!--/rc:js-->
 </body>
 </html>

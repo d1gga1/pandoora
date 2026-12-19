@@ -692,6 +692,7 @@ var PDI=(function(){
       w.href='https://wa.me/'+WA+'?text='+encodeURIComponent("Dober dan, želim ponudbo za:"+'\n'+n+' × '+p.name+'\n'+cfgSummary(p,CUR.c)+'\n'+"Cena na spletni strani"+': '+eur.format(q.unit*n)+(v&&v.textContent?' ('+v.textContent+')':'')+'\n'+"Kraj dostave"+': \n'+location.origin+location.pathname)}catch(e){w.href='https://wa.me/'+WA}}
     su();['pointerdown','focus','mouseenter','click'].forEach(function(e){w.addEventListener(e,su)});
     a.insertAdjacentElement('afterend',w);
+    if(window.pdRcTxt){var r=document.createElement('button');r.type='button';r.className='s-btn s-btn-o s-waq';r.setAttribute('data-rc','');r.textContent=window.pdRcTxt;w.insertAdjacentElement('afterend',r)}
   }
   function orderText(){
     var K=cartCalc(),s='Naročilo iz Pandoora Shop:\n\n';
@@ -725,6 +726,7 @@ var PDI=(function(){
                :(codeExpired()?'<div class="s-code exp"><span>Koda '+esc(N.code)+' je potekla: veljala je '+N.validDays+' dni po prijavi.</span></div>':'')+'<form class="s-code" id="s-code-f"><input id="s-code-in" placeholder="Koda za popust" aria-label="Koda za popust" autocomplete="off"><button type="submit">Uporabi</button></form>'+(N.perc&&!nlDone()?'<button type="button" class="s-nl-mini" data-nl-open>Nimate kode? <b>Prijavite se in prihranite '+eur.format(Math.round(K.sub*N.perc/100))+'</b></button>':''))
           +payHTML()+assureHTML(ex)+(window.PDA?'<button type="button" class="s-btn s-btn-p s-btn-cta" id="s-checkout">Pošlji naročilo<small>glede plačila vas pokliče naš svetovalec</small></button>':'')
           +'<a class="s-btn '+(window.PDA?'s-btn-o':'s-btn-p')+'" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(orderText())+'">Pošlji naročilo prek WhatsAppa</a>'
+          +(window.pdRcTxt?'<button type="button" class="s-btn s-btn-o" data-rc>'+window.pdRcTxt+'</button>':'')
           +'<a class="s-btn s-btn-o" href="mailto:'+MAIL+'?subject='+encodeURIComponent('Naročilo Pandoora Shop')+'&body='+encodeURIComponent(orderText())+'">Pošlji po e-pošti</a>'
           +'<p class="s-note">Plačilo ni na spletu: po naročilu vas pokliče naš svetovalec, da ga potrdi in uredi plačilo. Ob potrditvi plačate 50% predplačila, nato opravimo izmero; preostanek, ko je blago pripravljeno'+(ex?'. Vrata: brez DDV; prevoz in montaža vključena samo, če ju izberete (Veneto, FVG in Lombardija)':'')+(tx?'. Keramika: brez DDV, prevoz posebej, cena in m² potrjeni z vami':'')+(bx?'. Umivalniki: brez DDV, risba potrjena z vami pred proizvodnjo':'')+'. Popusti se ne seštevajo: za vsak izdelek velja najvišji.</p>';
         $$('[data-rm]',b).forEach(function(x){x.onclick=function(){cart.splice(+x.dataset.rm,1);store('pdShopCart2',cart);counts();openDrawer('cart')}});

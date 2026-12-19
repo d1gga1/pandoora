@@ -669,6 +669,7 @@
       w.href='https://wa.me/'+WA+'?text='+encodeURIComponent("Buongiorno, vorrei un preventivo per:"+'\n'+n+' × '+p.name+'\n'+cfgSummary(p,CUR.c)+'\n'+"Prezzo sul sito"+': '+eur.format(q.unit*n)+(v&&v.textContent?' ('+v.textContent+')':'')+'\n'+"Comune di consegna"+': \n'+location.origin+location.pathname)}catch(e){w.href='https://wa.me/'+WA}}
     su();['pointerdown','focus','mouseenter','click'].forEach(function(e){w.addEventListener(e,su)});
     a.insertAdjacentElement('afterend',w);
+    if(window.pdRcTxt){var r=document.createElement('button');r.type='button';r.className='s-btn s-btn-o s-waq';r.setAttribute('data-rc','');r.textContent=window.pdRcTxt;w.insertAdjacentElement('afterend',r)}
   }
   function orderText(){
     var K=cartCalc(),s='Ordine dal Pandoora Shop:\n\n';
@@ -702,6 +703,7 @@
                :(codeExpired()?'<div class="s-code exp"><span>Il codice '+esc(N.code)+' è scaduto: valeva '+N.validDays+' giorni dall\'iscrizione.</span></div>':'')+'<form class="s-code" id="s-code-f"><input id="s-code-in" placeholder="Codice sconto" aria-label="Codice sconto" autocomplete="off"><button type="submit">Applica</button></form>'+(N.perc&&!nlDone()?'<button type="button" class="s-nl-mini" data-nl-open>Non avete un codice? <b>Iscrivetevi e risparmiate '+eur.format(Math.round(K.sub*N.perc/100))+'</b></button>':''))
           +payHTML()+assureHTML(ex)+(window.PDA?'<button type="button" class="s-btn s-btn-p s-btn-cta" id="s-checkout">Invia l\'ordine<small>per il pagamento vi contatta un nostro gestore</small></button>':'')
           +'<a class="s-btn '+(window.PDA?'s-btn-o':'s-btn-p')+'" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(orderText())+'">Invia l\'ordine su WhatsApp</a>'
+          +(window.pdRcTxt?'<button type="button" class="s-btn s-btn-o" data-rc>'+window.pdRcTxt+'</button>':'')
           +'<a class="s-btn s-btn-o" href="mailto:'+MAIL+'?subject='+encodeURIComponent('Ordine Pandoora Shop')+'&body='+encodeURIComponent(orderText())+'">Invia per email</a>'
           +'<p class="s-note">Non si paga online: dopo l\'ordine vi contatta un nostro gestore per confermarlo e per il pagamento. Alla conferma si versa il 50% di anticipo, poi facciamo il rilievo delle misure; il saldo quando la merce è pronta'+(ex?'. Porte: IVA esclusa; trasporto e montaggio inclusi solo se scelti (Veneto, FVG e Lombardia)':'')+(tx?'. Gres: IVA esclusa, trasporto a parte, prezzo e m² confermati con voi':'')+(bx?'. Lavabi: IVA esclusa, disegno confermato con voi prima della produzione':'')+'. Gli sconti non sono cumulabili: su ogni prodotto vale il più alto.</p>';
         $$('[data-rm]',b).forEach(function(x){x.onclick=function(){cart.splice(+x.dataset.rm,1);store('pdShopCart2',cart);counts();openDrawer('cart')}});
@@ -1022,6 +1024,9 @@
       var words=q.split(/\s+/);
       var res=P.filter(function(p){var h=norm(p.name+' '+(p.desc||'')+' '+(p.tags||[]).join(' ')+' '+catName(p.cat));return words.every(function(w){return h.indexOf(w)>=0})}).slice(0,7);
       box.innerHTML=res.length?res.map(function(p){return '<a href="?p='+esc(p.id)+'" data-s="'+esc(p.id)+'"><img '+imgAttrs(p)+' alt=""><span><b>'+esc(p.name)+'</b><small>'+esc(catName(p.cat))+'</small></span><em>'+priceTxt(p)+'</em></a>'}).join(''):'<p>Nessun prodotto per «'+esc(i.value)+'». Provate «comodino», «porta laccata» o «top».</p>'+'<p class="s-sg-wa"><a href="https://wa.me/393884706887?text='+encodeURIComponent('Pandoora shop: '+i.value)+'" target="_blank" rel="noopener" style="font-weight:700;text-decoration:underline">'+({it:'Non lo trovate? Lo produciamo su misura: chiedete su WhatsApp',en:'Can\'t find it? We make it to measure: ask on WhatsApp',de:'Nicht gefunden? Wir fertigen nach Maß: fragen Sie per WhatsApp',fr:'Introuvable ? Nous le fabriquons sur mesure : demandez sur WhatsApp',es:'¿No lo encuentra? Lo fabricamos a medida: pregunte por WhatsApp',nl:'Niet gevonden? Wij maken het op maat: vraag het via WhatsApp',hr:'Ne nalazite? Izrađujemo po mjeri: pitajte na WhatsAppu',sq:'Nuk e gjeni? E bëjmë me porosi: pyesni në WhatsApp',pl:'Nie znalazłeś? Zrobimy na wymiar: zapytaj na WhatsAppie'})[(document.documentElement.lang||'it').slice(0,2)]||'WhatsApp'+'</a></p>';
+      /* cose che cercano e che non sono in catalogo: si porta alla pagina giusta (area privata, ricerche interne) */
+      var alt=/pannel|tambur|stand|fier/.test(q)?['/pannelli-tamburati/','Pannelli tamburati su misura','da 23,80 € + IVA, anche un pezzo solo']:/ingress|blindat|portoncin|estern/.test(q)?['/porte-blindate/',"Porta d'ingresso blindata",'con pannello interno uguale alle porte di casa']:/posa|montag/.test(q)?['/montaggio-porte-interne/','Montaggio delle porte','Veneto, Friuli Venezia Giulia e Lombardia']:null;
+      if(alt){if(!res.length)box.innerHTML='';box.insertAdjacentHTML('afterbegin','<a href="'+alt[0]+'"><span style="grid-column:1/3"><b>'+alt[1]+'</b><small>'+alt[2]+'</small></span><em>→</em></a>')}
       cur=-1;f.classList.add('open');
       $$('[data-s]',box).forEach(function(a){a.onclick=function(e){e.preventDefault();f.classList.remove('open');openProduct(a.dataset.s)}});
     }

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fr" data-pd="verniciatura">
+<html data-rc="p" lang="fr" data-pd="verniciatura">
 <head>
 <meta charset="UTF-8">
 <script src="/gads.js" async></script>
@@ -209,6 +209,7 @@ html,body{width:100%;min-height:100%;font-family:'Helvetica Neue',Helvetica,Aria
 <link rel="stylesheet" href="/pd-base.css">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;display=swap" rel="stylesheet"></noscript>
 <script src="/pd-live.js" defer></script>
+<link rel="stylesheet" href="/pd-richiamo.css?v=1">
 </head>
 <body>
 <div class="grain"></div>
@@ -238,6 +239,7 @@ html,body{width:100%;min-height:100%;font-family:'Helvetica Neue',Helvetica,Aria
     </div>
   </div>
 </section>
+<!--rc:card--><aside class="rc-card" aria-label="Rappelez-moi"><div><p class="rc-h">Laissez votre numéro, nous vous rappelons</p><p class="rc-s">Le téléphone suffit. Nous vous recontactons en général sous 24 heures ouvrées, par téléphone ou WhatsApp : les dimensions, on les voit ensemble. <a href="/privacy/">Privacy</a></p></div><form class="rc-f" action="https://nvfbnwioyqifmftrpnbx.supabase.co/functions/v1/pd/modulo" method="POST"><input type="hidden" name="_subject" value="DA RICHIAMARE (FR)"><input type="hidden" name="Interesse" value="Porte"><input type="text" name="_honey" class="rc-hp" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="rc-cm"><label for="rc-c">Votre téléphone</label><input type="tel" id="rc-c" name="Telefono" autocomplete="tel" inputmode="tel" maxlength="40" placeholder="Votre téléphone" required></div><button type="submit" class="rc-b">Rappelez-moi</button></form></aside><!--/rc:card-->
 
 <section class="content">
   <div class="section-label">Caractéristiques</div>
@@ -574,5 +576,6 @@ window.addEventListener('load',()=>{ document.getElementById('heroBg').classList
 })();
 </script>
 
+<!--rc:js--><script src="/pd-richiamo.js?v=1" defer></script><!--/rc:js-->
 </body>
 </html>

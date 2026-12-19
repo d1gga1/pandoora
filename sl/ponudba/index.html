@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="sl" data-pd="sl-ponudba">
+<html data-rc="p" lang="sl" data-pd="sl-ponudba">
 <head>
 <meta charset="UTF-8">
 <script src="/gads.js" async></script>
@@ -73,6 +73,7 @@
 <noscript><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&amp;display=swap" rel="stylesheet"></noscript>
 <script src="/pd-live.js" defer></script>
 <style id="pd-a11y">:where(img[width][height]){height:auto}.pd-skip{position:absolute;left:-9999px;top:0;z-index:100000;background:#111;color:#fff;padding:12px 18px;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none;border-radius:0 0 8px 0}.pd-skip:focus{left:0}</style>
+<link rel="stylesheet" href="/pd-richiamo.css?v=1">
 </head>
 <body>
 <a class="pd-skip" href="#main">Skoči na vsebino</a>
@@ -126,22 +127,33 @@ na ogenj</a> — in <strong>rok ter kraj dobave</strong>.</p>
         <input type="hidden" name="_captcha" value="false">
         <input type="hidden" name="_next" id="qNext" value="https://pandooragroup.it/sl/hvala/">
         <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p class="rc-solo">Obvezen je samo telefon, ostalo ni obvezno.</p>
         <div class="qrow">
-          <div class="qfield"><label for="nome">Ime in priimek <b>*</b></label>
-            <input type="text" id="nome" name="Nome" required></div>
+          <div class="qfield"><label for="telefono">Telefon</label>
+            <input type="tel" id="telefono" name="Telefono" autocomplete="tel" required placeholder="+39 333 123 4567"></div>
           <div class="qfield"><label for="azienda">Podjetje</label>
             <input type="text" id="azienda" name="Azienda" placeholder="Ime podjetja ali studia"></div>
         </div>
         <div class="qrow">
-          <div class="qfield"><label for="email">E-pošta <b>*</b></label>
-            <input type="email" id="email" name="Email" required></div>
-          <div class="qfield"><label for="telefono">Telefon <b>*</b></label>
-            <input type="tel" id="telefono" name="Telefono" autocomplete="tel" required placeholder="+39 333 123 4567"></div>
+          <div class="qfield"><label for="email">E-pošta</label>
+            <input type="email" id="email" name="Email"></div>
+          <div class="qfield"><label for="nome">Ime in priimek</label>
+            <input type="text" id="nome" name="Nome"></div>
         </div>
         <div class="qrow">
-          <div class="qfield"><label for="prodotto">Izdelek, ki vas zanima <b>*</b></label>
-            <select id="prodotto" name="Prodotto" required>
-              <option value="" selected disabled>Izberite…</option><option>Satovne plošče</option><option>Vrata</option><option>Podesti in tla</option><option>Parket</option><option>Sejemska oprema</option><option>Lakiranje</option><option>Celoten projekt</option><option>Drugo</option></select></div>
+          <div class="qfield"><label for="prodotto">Izdelek, ki vas zanima</label>
+            <select id="prodotto" name="Prodotto">
+              <option value="" selected disabled>Izberite…</option>
+              <option>Vrata</option>
+              <option>Satovne plošče</option>
+              <option>Gres ploščice</option>
+              <option>Podesti in tla</option>
+              <option>Parket</option>
+              <option>Sejemska oprema</option>
+              <option>Lakiranje</option>
+              <option>Celoten projekt</option>
+              <option>Drugo</option>
+            </select></div>
           <div class="qfield"><label for="quantita">Okvirna količina</label>
             <input type="text" id="quantita" name="Quantita" placeholder="npr. 40 plošč · 120 m²"></div>
         </div>
@@ -285,5 +297,6 @@ lahko tudi eno ploščo, vmesno mero pa obračunamo po ceni naslednje večje sta
 <script>/* 03/12/2026: un solo invio del preventivo (dati private_area: invii ripetuti) */(function(){var f=document.getElementById("qForm");if(!f)return;f.addEventListener("submit",function(e){if(e.defaultPrevented)return;if(f.dataset.sent){e.preventDefault();return}f.dataset.sent="1";var b=f.querySelector("[type=submit]");if(b)setTimeout(function(){b.disabled=true;b.style.opacity=".6"},0)})})();</script>
 <script src="/pd-moduli.js" defer></script>
 <script src="/pd-tel.js" defer></script>
+<!--rc:js--><script src="/pd-richiamo.js?v=1" defer></script><!--/rc:js-->
 </body>
 </html>

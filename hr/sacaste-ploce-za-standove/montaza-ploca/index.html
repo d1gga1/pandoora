@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="hr-HR">
+<html data-rc="n" lang="hr-HR">
 <head>
 <meta charset="UTF-8">
 <script src="/gads.js" async></script>
@@ -109,6 +109,7 @@
 <link rel="stylesheet" href="/assets/3d/pd3d.css">
 <script src="/pd-live.js" defer></script>
 <style id="pd-a11y">:where(img[width][height]){height:auto}.pd-skip{position:absolute;left:-9999px;top:0;z-index:100000;background:#111;color:#fff;padding:12px 18px;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none;border-radius:0 0 8px 0}.pd-skip:focus{left:0}</style>
+<link rel="stylesheet" href="/pd-richiamo.css?v=1">
 </head>
 <body>
 <a class="pd-skip" href="#main">Prijeđi na sadržaj</a>
@@ -140,6 +141,7 @@
     <div class="pg-stats"><div class="pg-stat"><b>4 čvora</b><span>I · L · T · X</span></div><div class="pg-stat"><b>15 × 15 × 400</b><span>spojnica EG-I01</span></div><div class="pg-stat"><b>Gore i dolje</b><span>svaki spoj</span></div><div class="pg-stat"><b>Na suho</b><span>bez ljepila</span></div></div>
   </div>
 </section>
+<!--rc:card--><aside class="rc-card" aria-label="Nazovite me"><div><p class="rc-h">Ostavite broj, mi vam se javimo</p><p class="rc-s">Dovoljan je telefon. Obično se javimo u roku 24 radna sata, telefonom ili WhatsAppom: mjere i detalje dogovorimo zajedno. <a href="/privacy/">Privacy</a></p></div><form class="rc-f" action="https://nvfbnwioyqifmftrpnbx.supabase.co/functions/v1/pd/modulo" method="POST"><input type="hidden" name="_subject" value="DA RICHIAMARE (HR)"><input type="hidden" name="Interesse" value="Pannelli tamburati"><input type="text" name="_honey" class="rc-hp" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="rc-cm"><label for="rc-c">Vaš telefon</label><input type="tel" id="rc-c" name="Telefono" autocomplete="tel" inputmode="tel" maxlength="40" placeholder="Vaš telefon" required></div><button type="submit" class="rc-b">Nazovite me</button></form></aside><!--/rc:card-->
 
 <div class="pg-wrap">
   <section class="pg-sec" id="model-3d">
@@ -275,5 +277,6 @@
 <script src="/assets/3d/pd3d.js" defer></script>
 <script src="/lang.js" defer></script>
 <script src="/mobile-nav.js" defer></script>
+<!--rc:js--><script src="/pd-richiamo.js?v=1" defer></script><!--/rc:js-->
 </body>
 </html>

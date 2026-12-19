@@ -692,6 +692,7 @@ var PDI=(function(){
       w.href='https://wa.me/'+WA+'?text='+encodeURIComponent("Καλημέρα, θα ήθελα προσφορά για:"+'\n'+n+' × '+p.name+'\n'+cfgSummary(p,CUR.c)+'\n'+"Τιμή στην ιστοσελίδα"+': '+eur.format(q.unit*n)+(v&&v.textContent?' ('+v.textContent+')':'')+'\n'+"Πόλη παράδοσης"+': \n'+location.origin+location.pathname)}catch(e){w.href='https://wa.me/'+WA}}
     su();['pointerdown','focus','mouseenter','click'].forEach(function(e){w.addEventListener(e,su)});
     a.insertAdjacentElement('afterend',w);
+    if(window.pdRcTxt){var r=document.createElement('button');r.type='button';r.className='s-btn s-btn-o s-waq';r.setAttribute('data-rc','');r.textContent=window.pdRcTxt;w.insertAdjacentElement('afterend',r)}
   }
   function orderText(){
     var K=cartCalc(),s='Παραγγελία από το Pandoora Shop:\n\n';
@@ -725,6 +726,7 @@ var PDI=(function(){
                :(codeExpired()?'<div class="s-code exp"><span>Ο κωδικός '+esc(N.code)+' έληξε: ίσχυε για '+N.validDays+' ημέρες μετά την εγγραφή.</span></div>':'')+'<form class="s-code" id="s-code-f"><input id="s-code-in" placeholder="Κωδικός έκπτωσης" aria-label="Κωδικός έκπτωσης" autocomplete="off"><button type="submit">Εφαρμογή</button></form>'+(N.perc&&!nlDone()?'<button type="button" class="s-nl-mini" data-nl-open>Δεν έχετε κωδικό; <b>Εγγραφείτε και εξοικονομήστε '+eur.format(Math.round(K.sub*N.perc/100))+'</b></button>':''))
           +payHTML()+assureHTML(ex)+(window.PDA?'<button type="button" class="s-btn s-btn-p s-btn-cta" id="s-checkout">Αποστολή παραγγελίας<small>για την πληρωμή θα επικοινωνήσει μαζί σας συνεργάτης μας</small></button>':'')
           +'<a class="s-btn '+(window.PDA?'s-btn-o':'s-btn-p')+'" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(orderText())+'">Αποστολή παραγγελίας στο WhatsApp</a>'
+          +(window.pdRcTxt?'<button type="button" class="s-btn s-btn-o" data-rc>'+window.pdRcTxt+'</button>':'')
           +'<a class="s-btn s-btn-o" href="mailto:'+MAIL+'?subject='+encodeURIComponent('Παραγγελία Pandoora Shop')+'&body='+encodeURIComponent(orderText())+'">Αποστολή με email</a>'
           +'<p class="s-note">Δεν πληρώνετε online: μετά την παραγγελία επικοινωνεί μαζί σας συνεργάτης μας για επιβεβαίωση και πληρωμή. Με την επιβεβαίωση καταβάλλετε προκαταβολή 50%, μετά κάνουμε τη μέτρηση· το υπόλοιπο όταν τα προϊόντα είναι έτοιμα'+(ex?'. Πόρτες: χωρίς ΦΠΑ· μεταφορά και τοποθέτηση περιλαμβάνονται μόνο αν επιλεγούν (Βένετο, FVG και Λομβαρδία)':'')+(tx?'. Πλακίδια: χωρίς ΦΠΑ, μεταφορά χωριστά, τιμή και m² επιβεβαιώνονται μαζί σας':'')+(bx?'. Νιπτήρες: χωρίς ΦΠΑ, σχέδιο επιβεβαιωμένο μαζί σας πριν από την παραγωγή':'')+'. Οι εκπτώσεις δεν αθροίζονται: σε κάθε προϊόν ισχύει η μεγαλύτερη.</p>';
         $$('[data-rm]',b).forEach(function(x){x.onclick=function(){cart.splice(+x.dataset.rm,1);store('pdShopCart2',cart);counts();openDrawer('cart')}});

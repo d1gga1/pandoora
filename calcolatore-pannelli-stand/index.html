@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="it" data-pd="pannelli-tamburati-prezzi">
+<html data-rc="n" lang="it" data-pd="pannelli-tamburati-prezzi">
 <head>
 <meta charset="UTF-8">
 <script src="/gads.js" async></script>
@@ -43,6 +43,7 @@
 <style id="pd-a11y">:where(img[width][height]){height:auto}.pd-skip{position:absolute;left:-9999px;top:0;z-index:100000;background:#111;color:#fff;padding:12px 18px;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none;border-radius:0 0 8px 0}.pd-skip:focus{left:0}</style>
 <link rel="alternate" type="application/rss+xml" title="Pan.door.a — guide e approfondimenti" href="https://pandooragroup.it/feed.xml">
 <script type="application/ld+json" id="pd-img-ld">{"@context":"https://schema.org","@type":"ImageGallery","@id":"https://pandooragroup.it/calcolatore-pannelli-stand/#galleria","url":"https://pandooragroup.it/calcolatore-pannelli-stand/","inLanguage":"it","publisher":{"@id":"https://pandooragroup.it/#organization"},"image":[{"@type":"ImageObject","contentUrl":"https://pandooragroup.it/assets/ambienti/pianta-stand-calcolo-pannelli.webp","name":"Pianta di uno stand con calcolatrice per il calcolo dei pannelli","caption":"Dalla pianta al numero di pannelli","width":1536,"height":1024,"creditText":"PAN.DOOR.A. S.r.l.","creator":{"@type":"Organization","name":"PAN.DOOR.A. S.r.l.","url":"https://pandooragroup.it/"}}]}</script>
+<link rel="stylesheet" href="/pd-richiamo.css?v=1">
 </head>
 <body>
 <a class="pd-skip" href="#main">Vai al contenuto</a>
@@ -75,6 +76,7 @@
     <div class="pg-stats"><div class="pg-stat"><b>Listino 2026</b><span>prezzi reali</span></div><div class="pg-stat"><b>15 codici</b><span>a catalogo</span></div><div class="pg-stat"><b>24 ore</b><span>risposta al preventivo</span></div><div class="pg-stat"><b>0</b><span>ordine minimo</span></div></div>
   </div>
 </section>
+<!--rc:card--><aside class="rc-card" aria-label="Ti chiamiamo noi"><div><p class="rc-h">Lascia il numero, ti chiamiamo noi</p><p class="rc-s">Basta il telefono. Ti richiamiamo di norma entro 24 ore lavorative: misure e dettagli li vediamo insieme a voce. <a href="/privacy/">Privacy</a></p></div><form class="rc-f" action="https://nvfbnwioyqifmftrpnbx.supabase.co/functions/v1/pd/modulo" method="POST"><input type="hidden" name="_subject" value="DA RICHIAMARE (IT)"><input type="hidden" name="Interesse" value="Pannelli tamburati"><input type="text" name="_honey" class="rc-hp" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="rc-cm"><label for="rc-c">Il tuo telefono</label><input type="tel" id="rc-c" name="Telefono" autocomplete="tel" inputmode="tel" maxlength="40" placeholder="Il tuo telefono" required></div><button type="submit" class="rc-b">Richiamatemi</button></form></aside><!--/rc:card-->
 
 <div class="pg-wrap">
 
@@ -436,5 +438,6 @@
 </script>
 <script src="/lang.js" defer></script>
 <script src="/mobile-nav.js" defer></script>
+<!--rc:js--><script src="/pd-richiamo.js?v=1" defer></script><!--/rc:js-->
 </body>
 </html>

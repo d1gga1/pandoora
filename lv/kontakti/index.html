@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="lv">
+<html data-rc="p" lang="lv">
 <head>
 <meta charset="UTF-8">
 <script src="/gads.js" async></script>
@@ -95,6 +95,7 @@
 <noscript><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&amp;display=swap" rel="stylesheet"></noscript>
 <script src="/pd-live.js" defer></script>
 <style id="pd-a11y">:where(img[width][height]){height:auto}.pd-skip{position:absolute;left:-9999px;top:0;z-index:100000;background:#111;color:#fff;padding:12px 18px;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none;border-radius:0 0 8px 0}.pd-skip:focus{left:0}</style>
+<link rel="stylesheet" href="/pd-richiamo.css?v=1">
 </head>
 <body>
 <a class="pd-skip" href="#main">Pāriet uz saturu</a>
@@ -142,18 +143,26 @@
         <input type="hidden" name="_next" id="qNext" value="https://pandooragroup.it/lv/paldies/">
         <input type="hidden" name="Lingua" value="LV">
         <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p class="rc-solo">Obligāts ir tikai tālrunis, pārējais nav obligāts.</p>
         <div class="qrow">
-          <div class="qfield"><label for="nome">Vārds, uzvārds <b>*</b></label><input type="text" id="nome" name="Nome" required></div>
+          <div class="qfield"><label for="telefono">Tālrunis</label><input type="tel" id="telefono" name="Telefono" autocomplete="tel" required></div>
           <div class="qfield"><label for="azienda">Uzņēmums</label><input type="text" id="azienda" name="Azienda"></div>
         </div>
         <div class="qrow">
-          <div class="qfield"><label for="email">E-mail <b>*</b></label><input type="email" id="email" name="Email" required></div>
-          <div class="qfield"><label for="telefono">Tālrunis <b>*</b></label><input type="tel" id="telefono" name="Telefono" autocomplete="tel" required></div>
+          <div class="qfield"><label for="email">E-mail</label><input type="email" id="email" name="Email"></div>
+          <div class="qfield"><label for="nome">Vārds, uzvārds</label><input type="text" id="nome" name="Nome"></div>
         </div>
         <div class="qrow">
-          <div class="qfield"><label for="prodotto">Par ko ir pieprasījums? <b>*</b></label>
-            <select id="prodotto" name="Prodotto" required><option value="" selected disabled>Izvēlieties…</option><option>Iekšdurvis</option><option>Bīdāmās / slēptās / ugunsdrošās durvis</option>
-<option>Krāsošana</option><option>Šūnveida paneļi izstāžu stendiem</option><option>Cits</option></select></div>
+          <div class="qfield"><label for="prodotto">Par ko ir pieprasījums?</label>
+            <select id="prodotto" name="Prodotto">
+              <option value="" selected disabled>Izvēlieties…</option>
+              <option>Iekšdurvis</option>
+              <option>Šūnveida paneļi izstāžu stendiem</option>
+              <option>Flīzes</option>
+              <option>Bīdāmās / slēptās / ugunsdrošās durvis</option>
+              <option>Krāsošana</option>
+              <option>Cits</option>
+            </select></div>
           <div class="qfield"><label for="paese">Piegādes valsts</label><input type="text" id="paese" name="Paese" value="Latvija"></div>
         </div>
         <div class="qfield"><label for="messaggio">Aprakstiet pieprasījumu</label>
@@ -275,5 +284,6 @@
 <script>/* 03/12/2026: un solo invio del preventivo (dati private_area: invii ripetuti) */(function(){var f=document.getElementById("qForm");if(!f)return;f.addEventListener("submit",function(e){if(e.defaultPrevented)return;if(f.dataset.sent){e.preventDefault();return}f.dataset.sent="1";var b=f.querySelector("[type=submit]");if(b)setTimeout(function(){b.disabled=true;b.style.opacity=".6"},0)})})();</script>
 <script src="/pd-moduli.js" defer></script>
 <script src="/pd-tel.js" defer></script>
+<!--rc:js--><script src="/pd-richiamo.js?v=1" defer></script><!--/rc:js-->
 </body>
 </html>

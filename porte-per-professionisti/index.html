@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="it" data-pd="porte-per-professionisti">
+<html data-rc="p" lang="it" data-pd="porte-per-professionisti">
 <head>
 <meta charset="UTF-8">
 <script src="/gads.js" async></script>
@@ -66,6 +66,7 @@
 <style id="pd-a11y">:where(img[width][height]){height:auto}.pd-skip{position:absolute;left:-9999px;top:0;z-index:100000;background:#111;color:#fff;padding:12px 18px;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none;border-radius:0 0 8px 0}.pd-skip:focus{left:0}</style>
 <link rel="alternate" type="application/rss+xml" title="Pan.door.a — guide e approfondimenti" href="https://pandooragroup.it/feed.xml">
 <script type="application/ld+json" id="pd-img-ld">{"@context":"https://schema.org","@type":"ImageGallery","@id":"https://pandooragroup.it/porte-per-professionisti/#galleria","url":"https://pandooragroup.it/porte-per-professionisti/","inLanguage":"it","publisher":{"@id":"https://pandooragroup.it/#organization"},"image":[{"@type":"ImageObject","contentUrl":"https://pandooragroup.it/assets/ambienti/porta-interna-reception-tilt-grigio-platino.webp","name":"Porta interna laccata RAL 7036 Grigio platino, modello Tilt, nella reception di uno studio di progettazione · Pandoora","caption":"Tilt, RAL 7036 Grigio platino · Pandoora","width":1536,"height":1024,"creditText":"PAN.DOOR.A. S.r.l.","creator":{"@type":"Organization","name":"PAN.DOOR.A. S.r.l.","url":"https://pandooragroup.it/"}},{"@type":"ImageObject","contentUrl":"https://pandooragroup.it/assets/ambienti/architetto-catalogo-porte-cliente.webp","name":"Architetto che consulta il catalogo porte con un cliente · Pandoora","caption":"Consulenza per professionisti · Pandoora","width":1536,"height":1024,"creditText":"PAN.DOOR.A. S.r.l.","creator":{"@type":"Organization","name":"PAN.DOOR.A. S.r.l.","url":"https://pandooragroup.it/"}}]}</script>
+<link rel="stylesheet" href="/pd-richiamo.css?v=1">
 </head>
 <body>
 <a class="pd-skip" href="#main">Vai al contenuto</a>
@@ -220,7 +221,7 @@
 
     <div class="qcard" style="margin-top:26px">
       <h3 style="margin:0 0 6px">Richiesta per aziende e professionisti</h3>
-      <p class="qsub">Modulo riservato ad aziende e professionisti. I campi con <b style="color:#c0392b">*</b> sono obbligatori.</p>
+      <p class="qsub">Modulo riservato ad aziende e professionisti.</p>
       <form id="bForm" action="https://nvfbnwioyqifmftrpnbx.supabase.co/functions/v1/pd/modulo" method="POST" enctype="multipart/form-data">
         <input type="hidden" name="_subject" value="Nuova richiesta B2B porte dal sito">
         <input type="hidden" name="_template" value="table">
@@ -229,24 +230,25 @@
         <input type="hidden" name="Pagina" value="https://pandooragroup.it/porte-per-professionisti/">
         <input type="hidden" name="Lingua" value="IT">
         <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p class="rc-solo">Obbligatorio solo il telefono: il resto è facoltativo, lo vediamo a voce.</p>
         <div class="qrow">
           <div class="qfield">
-            <label for="bnome">Nome e cognome <b>*</b></label>
-            <input type="text" id="bnome" name="Nome" placeholder="Mario Rossi" autocomplete="name" required>
+            <label for="btel">Telefono</label>
+            <input type="tel" id="btel" name="Telefono" placeholder="+39 333 123 4567" autocomplete="tel" required>
           </div>
           <div class="qfield">
-            <label for="bazienda">Ragione sociale <b>*</b></label>
-            <input type="text" id="bazienda" name="Ragione sociale" placeholder="Nome dell&#x27;azienda o dello studio" autocomplete="organization" required>
+            <label for="bazienda">Ragione sociale</label>
+            <input type="text" id="bazienda" name="Ragione sociale" placeholder="Nome dell&#x27;azienda o dello studio" autocomplete="organization">
           </div>
         </div>
         <div class="qrow">
           <div class="qfield">
-            <label for="bpiva">Partita IVA / VAT <b>*</b></label>
-            <input type="text" id="bpiva" name="Partita IVA" placeholder="IT01234567890" required>
+            <label for="bpiva">Partita IVA / VAT</label>
+            <input type="text" id="bpiva" name="Partita IVA" placeholder="IT01234567890">
           </div>
           <div class="qfield">
-            <label for="btipo">Tipo di attività <b>*</b></label>
-            <select id="btipo" name="Tipo di attivita" required>
+            <label for="btipo">Tipo di attività</label>
+            <select id="btipo" name="Tipo di attivita">
               <option value="" disabled selected>Seleziona…</option>
               <option>Agenzia immobiliare</option>
               <option>Studio di architettura</option>
@@ -262,25 +264,25 @@
         </div>
         <div class="qrow">
           <div class="qfield">
-            <label for="bemail">Email <b>*</b></label>
-            <input type="email" id="bemail" name="email" placeholder="info@azienda.it" autocomplete="email" required>
+            <label for="bemail">Email</label>
+            <input type="email" id="bemail" name="email" placeholder="info@azienda.it" autocomplete="email">
           </div>
           <div class="qfield">
-            <label for="btel">Telefono <b>*</b></label>
-            <input type="tel" id="btel" name="Telefono" placeholder="+39 333 123 4567" autocomplete="tel" required>
+            <label for="bnome">Nome e cognome</label>
+            <input type="text" id="bnome" name="Nome" placeholder="Mario Rossi" autocomplete="name">
           </div>
         </div>
         <div class="qrow">
           <div class="qfield">
-            <label for="bneed">Cosa vi serve <b>*</b></label>
-            <select id="bneed" name="Richiesta" required>
+            <label for="bneed">Cosa vi serve</label>
+            <select id="bneed" name="Richiesta">
               <option selected>Porte interne</option>
               <option>Segnalazione di un cliente</option>
             </select>
           </div>
           <div class="qfield">
-            <label for="bluogo">Luogo di consegna <b>*</b></label>
-            <input type="text" id="bluogo" name="Luogo di consegna" placeholder="Città, provincia o Paese" required>
+            <label for="bluogo">Luogo di consegna</label>
+            <input type="text" id="bluogo" name="Luogo di consegna" placeholder="Città, provincia o Paese">
           </div>
         </div>
         <div class="qrow">
@@ -300,13 +302,11 @@
           </div>
         </div>
           <div class="qfield">
-            <label for="bmsg">Descrizione del progetto <b>*</b></label>
-            <textarea id="bmsg" name="Messaggio" placeholder="Tipo di progetto (residenziale, hotel, uffici…), modelli o finiture che vi interessano, requisiti tecnici, stato del cantiere…" required></textarea>
+            <label for="bmsg">Descrizione del progetto</label>
+            <textarea id="bmsg" name="Messaggio" placeholder="Tipo di progetto (residenziale, hotel, uffici…), modelli o finiture che vi interessano, requisiti tecnici, stato del cantiere…"></textarea>
           </div>
 
-        <label class="qcheck">
-          <input type="checkbox" required>
-          <span>Ho letto e accetto il trattamento dei dati personali secondo il <a href="/privacy/" target="_blank" rel="noopener">GDPR</a>, per la sola gestione di questa richiesta. <b style="color:#c0392b">*</b></span>
+        <label class="qcheck"><input type="hidden" name="Privacy" value="Informativa letta: inviando la richiesta"> <span>Ho letto e accetto il trattamento dei dati personali secondo il <a href="/privacy/" target="_blank" rel="noopener">GDPR</a>, per la sola gestione di questa richiesta.</span>
         </label>
         <button class="qsubmit" type="submit">Invia la richiesta
           <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
@@ -524,5 +524,6 @@
 <script>/* ripristina il pulsante se si torna indietro dopo l'invio */(function(){var s=[];document.querySelectorAll('form button').forEach(function(b){s.push([b,b.innerHTML]);});addEventListener('pageshow',function(e){if(e.persisted)s.forEach(function(x){x[0].disabled=false;x[0].innerHTML=x[1];});});})();</script>
 <script src="/pd-moduli.js" defer></script>
 <script src="/pd-tel.js" defer></script>
+<!--rc:js--><script src="/pd-richiamo.js?v=1" defer></script><!--/rc:js-->
 </body>
 </html>

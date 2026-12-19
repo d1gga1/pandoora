@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html data-rc="n" lang="zh-CN">
 <head>
 <meta charset="UTF-8">
 <script src="/gads.js" async></script>
@@ -75,6 +75,7 @@ html[lang^=zh] em{font-style:normal}
 </style>
 <script src="/pd-live.js" defer></script>
 <style id="pd-a11y">:where(img[width][height]){height:auto}.pd-skip{position:absolute;left:-9999px;top:0;z-index:100000;background:#111;color:#fff;padding:12px 18px;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none;border-radius:0 0 8px 0}.pd-skip:focus{left:0}</style>
+<link rel="stylesheet" href="/pd-richiamo.css?v=1">
 </head>
 <body>
 <a class="pd-skip" href="#main">跳到内容</a>
@@ -105,6 +106,7 @@ html[lang^=zh] em{font-style:normal}
     <div class="pg-stats"><div class="pg-stat"><b>EN 13501-1</b><span>欧盟分级标准</span></div><div class="pg-stat"><b>B-s1,d0</b><span>我们阻燃板的等级</span></div><div class="pg-stat"><b>1 级</b><span>意大利分级</span></div><div class="pg-stat"><b>每批</b><span>附符合性声明</span></div></div>
   </div>
 </section>
+<!--rc:card--><aside class="rc-card" aria-label="请联系我"><div><p class="rc-h">留下电话，我们联系您</p><p class="rc-s">只需电话号码。我们通常在 24 个工作小时内通过电话或 WhatsApp 联系您，尺寸和细节再一起确认。 <a href="/privacy/">Privacy</a></p></div><form class="rc-f" action="https://nvfbnwioyqifmftrpnbx.supabase.co/functions/v1/pd/modulo" method="POST"><input type="hidden" name="_subject" value="DA RICHIAMARE (ZH)"><input type="hidden" name="Interesse" value="Pannelli tamburati"><input type="text" name="_honey" class="rc-hp" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="rc-cm"><label for="rc-c">您的电话</label><input type="tel" id="rc-c" name="Telefono" autocomplete="tel" inputmode="tel" maxlength="40" placeholder="您的电话" required></div><button type="submit" class="rc-b">请联系我</button></form></aside><!--/rc:card-->
 
 <div class="pg-wrap">
 
@@ -232,5 +234,6 @@ html[lang^=zh] em{font-style:normal}
 </script>
 <script src="/lang.js" defer></script>
 <script src="/mobile-nav.js" defer></script>
+<!--rc:js--><script src="/pd-richiamo.js?v=1" defer></script><!--/rc:js-->
 </body>
 </html>

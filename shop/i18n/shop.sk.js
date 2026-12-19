@@ -692,6 +692,7 @@ var PDI=(function(){
       w.href='https://wa.me/'+WA+'?text='+encodeURIComponent("Dobrý deň, mám záujem o ponuku na:"+'\n'+n+' × '+p.name+'\n'+cfgSummary(p,CUR.c)+'\n'+"Cena na webe"+': '+eur.format(q.unit*n)+(v&&v.textContent?' ('+v.textContent+')':'')+'\n'+"Miesto dodania"+': \n'+location.origin+location.pathname)}catch(e){w.href='https://wa.me/'+WA}}
     su();['pointerdown','focus','mouseenter','click'].forEach(function(e){w.addEventListener(e,su)});
     a.insertAdjacentElement('afterend',w);
+    if(window.pdRcTxt){var r=document.createElement('button');r.type='button';r.className='s-btn s-btn-o s-waq';r.setAttribute('data-rc','');r.textContent=window.pdRcTxt;w.insertAdjacentElement('afterend',r)}
   }
   function orderText(){
     var K=cartCalc(),s='Objednávka z Pandoora Shop:\n\n';
@@ -725,6 +726,7 @@ var PDI=(function(){
                :(codeExpired()?'<div class="s-code exp"><span>Kód '+esc(N.code)+' vypršal: platil '+N.validDays+' dní od prihlásenia.</span></div>':'')+'<form class="s-code" id="s-code-f"><input id="s-code-in" placeholder="Zľavový kód" aria-label="Zľavový kód" autocomplete="off"><button type="submit">Použiť</button></form>'+(N.perc&&!nlDone()?'<button type="button" class="s-nl-mini" data-nl-open>Nemáte kód? <b>Prihláste sa a ušetrite '+eur.format(Math.round(K.sub*N.perc/100))+'</b></button>':''))
           +payHTML()+assureHTML(ex)+(window.PDA?'<button type="button" class="s-btn s-btn-p s-btn-cta" id="s-checkout">Odoslať objednávku<small>kvôli platbe vás kontaktuje náš pracovník</small></button>':'')
           +'<a class="s-btn '+(window.PDA?'s-btn-o':'s-btn-p')+'" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(orderText())+'">Odoslať objednávku cez WhatsApp</a>'
+          +(window.pdRcTxt?'<button type="button" class="s-btn s-btn-o" data-rc>'+window.pdRcTxt+'</button>':'')
           +'<a class="s-btn s-btn-o" href="mailto:'+MAIL+'?subject='+encodeURIComponent('Objednávka Pandoora Shop')+'&body='+encodeURIComponent(orderText())+'">Odoslať e-mailom</a>'
           +'<p class="s-note">Neplatí sa online: po objednávke vás kontaktuje náš pracovník, aby ju potvrdil a dohodol platbu. Pri potvrdení zaplatíte zálohu 50%, potom urobíme zameranie; doplatok, keď bude tovar pripravený'+(ex?'. Dvere: bez DPH; doprava a montáž v cene len ak sú zvolené (Veneto, FVG a Lombardia)':'')+(tx?'. Dlažba: bez DPH, doprava zvlášť, cena a m² potvrdené s vami':'')+(bx?'. Umývadlá: bez DPH, výkres potvrdený s vami pred výrobou':'')+'. Zľavy sa nesčítavajú: pri každom produkte platí tá najvyššia.</p>';
         $$('[data-rm]',b).forEach(function(x){x.onclick=function(){cart.splice(+x.dataset.rm,1);store('pdShopCart2',cart);counts();openDrawer('cart')}});
