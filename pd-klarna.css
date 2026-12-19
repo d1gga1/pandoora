@@ -19,3 +19,14 @@
 .kl-chip{margin:0 0 20px!important;line-height:1!important;max-width:none!important}
 .kl-chip a{display:inline-flex;align-items:center;gap:12px;padding:9px 20px 9px 10px;border-radius:14px;background:#fff;border:1px solid #ffc4da;color:#0d1524!important;font:700 15.5px/1.2 Inter,Manrope,system-ui,sans-serif;letter-spacing:0;text-transform:none;text-decoration:none!important}
 .kl-chip a:hover{background:#fff0f6}.kl-chip a:focus-visible{outline:3px solid #c0392b;outline-offset:3px}
+/* Klarna e Apple Pay affiancati (marchi alla stessa altezza) */
+.kl-ban{background:#fff;border-color:#e6e3df}
+.kl-in{align-items:stretch}.kl-in>.kl-c{flex:1 1 400px;display:flex;gap:18px;align-items:flex-start;padding:18px 20px;border-radius:16px;background:#fff0f6;box-sizing:border-box}
+.kl-in>.kl-c.ap{flex-grow:.8;flex-basis:320px;background:#f4f4f6}.kl-c>div{min-width:0}.kl-in>.kl-cta{align-self:center}
+.kl-chip{display:flex;flex-wrap:wrap;gap:10px}.kl-chip a.ap{border-color:#d9d9de}.kl-chip a.ap:hover{background:#f4f4f6}
+.hero .kl-chip{justify-content:center}
+.pa-ap{display:flex;align-items:center;gap:12px;margin:0;font:500 13.5px/1.45 var(--body,system-ui)}
+@media(max-width:600px){.kl-in>.kl-c,.kl-in>.kl-c.ap{flex-basis:100%;padding:16px;gap:14px}.kl-c>.kl-logo{height:34px!important}.kl-chip a{font-size:14.5px;padding-right:15px}}
+.kl-m{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin:0}.kl-c .kl-m{margin-bottom:12px}.pg-sec>.kl-m{margin:0 0 16px}
+.kl-ban .kl-c.ap .kl-h{font-size:19px!important}.pdp-trust .kl-li.ap{flex-wrap:wrap}.pdp-trust .kl-li.ap>span:last-child{flex:1 1 200px}.pa-ap{flex-wrap:wrap}.pa-ap>span:last-child{flex:1 1 220px}
+@media(max-width:600px){.kl-ban.mini .kl-in{padding:12px 18px;gap:10px}.kl-ban.mini .kl-c{padding:12px 14px}.kl-ban.mini .kl-s,.kl-ban.mini .kl-m~.kl-h,.kl-ban.mini .ap .kl-p{display:none}.kl-ban.mini .kl-m{margin:0}}

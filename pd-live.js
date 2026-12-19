@@ -10,7 +10,7 @@
   // popup −5% newsletter sulle pagine italiane del sito (nello shop c'è già quello di shop.js)
   try { if (!/^\/(shop|private_area)(\/|$)/.test(location.pathname) && /^it/i.test(document.documentElement.lang || '')) { var pdsc = document.createElement('script'); pdsc.src = '/pd-sconto.js?v=2'; pdsc.defer = true; (document.head || document.documentElement).appendChild(pdsc); } } catch (e) {}
   // Klarna per le porte per interni: riquadri e avvisi (compaiono solo se Klarna è acceso, vedi pd-klarna.js)
-  try { if (/^(it|en|de|fr|es|nl|pt|fi|el)/i.test(document.documentElement.lang || '') && (/^\/(shop|en\/shop|de\/shop|fr\/boutique|es\/tienda|nl\/winkel|pt\/loja|fi\/kauppa|el\/katastima)\//.test(location.pathname) || document.querySelector('link[href^="/pd-klarna.css"]'))) { var pdkl = document.createElement('script'); pdkl.src = '/pd-klarna.js?v=3'; (document.head || document.documentElement).appendChild(pdkl); } } catch (e) {}
+  try { if (/^\/(shop|en\/shop|de\/shop|fr\/boutique|es\/tienda|nl\/winkel|pt\/loja|fi\/kauppa|el\/katastima)\//.test(location.pathname) || document.querySelector('link[href^="/pd-klarna.css"]')) { var pdkl = document.createElement('script'); pdkl.src = '/pd-klarna.js?v=4'; (document.head || document.documentElement).appendChild(pdkl); } } catch (e) {}
   var URL_ = window.PD_LIVE_URL || 'https://nvfbnwioyqifmftrpnbx.supabase.co/functions/v1/pd/s';
   var LS = null; try { LS = window.localStorage; LS.setItem('pd_t', '1'); LS.removeItem('pd_t'); } catch (e) { LS = null; }
   var get = function (k) { try { return LS ? LS.getItem(k) : null; } catch (e) { return null; } };

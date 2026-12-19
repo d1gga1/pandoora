@@ -23,19 +23,22 @@
     fi: ['Maksa Klarnalla', 'Katso Klarnan vaihtoehdot', 'Koko summa: {x}, sis. ALV', 'Sisäovet: maksa Klarnalla', 'FI', 'fi-FI'],
     el: ['Πλήρωσε με την Klarna', 'Δείτε τις επιλογές της Klarna', 'Συνολικό ποσό: {x}, με ΦΠΑ', 'Εσωτερικές πόρτες: πλήρωσε με την Klarna', 'GR', 'el-GR']
   }[LG];
-  if (!TX) return;
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var conf = null, attesa = [];
-  var eur = function (c) { return new Intl.NumberFormat(TX[5], { style: 'currency', currency: 'EUR' }).format(c / 100); };
+  var eur = function (c) { return new Intl.NumberFormat((TX || [])[5] || 'en-IE', { style: 'currency', currency: 'EUR' }).format(c / 100); };
   var lordo = function (netto) { return Math.round(netto * (100 + IVA) / 100); };
 
   /* ---------- acceso o spento? (risposta tenuta 30 minuti, per non chiedere a ogni pagina) ---------- */
   function leggi(cb) {
-    try { var m = JSON.parse(sessionStorage.getItem('pdKl') || 'null'); if (m && Date.now() - m.t < 18e5) return cb(m.k); } catch (e) {}
+    try { var m = JSON.parse(sessionStorage.getItem('pdKl2') || 'null'); if (m && Date.now() - m.t < 18e5) return cb(m.k, m.p); } catch (e) {}
     fetch(API + '?a=stato', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (j) {
-      var k = j && j.pag && j.pag.klarna ? { pk: j.pag.klarna, max: (j.pag.klarna_max || 4000) * 100 } : null;
-      try { sessionStorage.setItem('pdKl', JSON.stringify({ t: Date.now(), k: k })); } catch (e) {}
-      cb(k);
+      var g = (j && j.pag) || {}, z = g.klarna_paesi, k = null, p = !!(j && j.pag);
+      if (g.klarna && TX) { // massimo del Paese della lingua; in inglese il più alto, il Paese lo controlla il pagamento
+        var mx = z && !z.length ? (LG === 'en' ? Math.max.apply(null, Object.keys(z).map(function (c) { return z[c]; })) : z[TX[4]]) : 4000;
+        k = { pk: g.klarna, max: (mx || 4000) * 100 };
+      }
+      try { sessionStorage.setItem('pdKl2', JSON.stringify({ t: Date.now(), k: k, p: p })); } catch (e) {}
+      cb(k, p);
     }).catch(function () { cb(undefined); }); // server non raggiungibile: gli avvisi nelle pagine restano
   }
 
@@ -79,7 +82,7 @@
   var LOGO = function (h) { return '<img class="kl-logo" src="/assets/klarna/klarna.svg" onerror="this.onerror=null;this.src=\'https://x.klarnacdn.net/payment-method/assets/badges/generic/klarna.svg\'" alt="Klarna" height="' + h + '" style="height:' + h + 'px;width:auto">'; };
   function stile() { // di norma è già nell'HTML (_seo-tools/klarna_pagine.py)
     if ($('link[href^="/pd-klarna.css"]')) return;
-    var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = '/pd-klarna.css?v=1'; document.head.appendChild(l);
+    var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = '/pd-klarna.css?v=2'; document.head.appendChild(l);
   }
   function pagina() {
     stile();
@@ -107,12 +110,16 @@
     new MutationObserver(function () { clearTimeout(t); t = setTimeout(function () { var x = document.getElementById('s-pm-tot'); if (x && x.dataset.v !== el.__u) { el.__u = x.dataset.v; agg(); } }, 400); })
       .observe(document.getElementById('pdp-cfg') || B, { subtree: true, childList: true, attributes: true, attributeFilter: ['data-v'] });
   }
-  window.PDKlarna = { logo: LOGO, riquadro: function (el, c, s) { conf ? riquadro(el, c, s) : attesa.push([el, c, s]); } };
-  leggi(function (k) {
+  var MELA = function (h) { // marchi ufficiali; se ne manca uno si leggono i nomi
+    var N = ['Apple Pay', 'Google Pay', 'Revolut Pay'];
+    return '<span class="kl-m">' + N.map(function (n) { return '<img class="kl-logo" src="/assets/pagamenti/' + n.toLowerCase().replace(' ', '-') + '.svg" onerror="this.outerHTML=\'<b>' + n + '</b>\'" alt="' + n + '" height="' + h + '" style="height:' + h + 'px;width:auto">'; }).join('') + '</span>';
+  };
+  window.PDKlarna = { logo: LOGO, apple: MELA, riquadro: function (el, c, s) { conf ? riquadro(el, c, s) : attesa.push([el, c, s]); } };
+  leggi(function (k, p) {
     conf = k;
     if (k === undefined) return;
-    if (!k) { // Klarna spento: si nascondono anche gli avvisi scritti nelle pagine
-      [].forEach.call(document.querySelectorAll('.kl-ban,.kl-li,.kl-chip'), function (x) { x.remove(); }); return;
+    if (!k) { // Klarna spento: spariscono i suoi avvisi. Pagamenti online spenti del tutto: anche quelli di Apple Pay
+      [].forEach.call(document.querySelectorAll(p ? '.kl-k,.kl-li:not(.ap),.kl-chip a:not(.ap)' : '.kl-ban,.kl-li,.kl-chip'), function (x) { x.remove(); }); return;
     }
     stile();
     attesa.forEach(function (a) { riquadro(a[0], a[1], a[2]); });
