@@ -4,7 +4,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://pandooragroup.it/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/"/>
@@ -78,7 +78,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/azienda/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/azienda/"/>
@@ -162,7 +162,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/catalogo-porte/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/catalogo-porte/"/>
@@ -174,7 +174,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/certificazioni/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/certificazioni/"/>
@@ -186,7 +186,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/contatti/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/contatti/"/>
@@ -249,7 +249,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/contract-porte-progettisti/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/contract-porte-progettisti/"/>
@@ -261,7 +261,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/falegnameria-conegliano/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/falegnameria-conegliano/"/>
@@ -269,7 +269,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/falegnameria-oderzo/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/falegnameria-oderzo/"/>
@@ -277,7 +277,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/falegnameria-padova/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/falegnameria-padova/"/>
@@ -285,7 +285,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/falegnameria-pordenone/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/falegnameria-pordenone/"/>
@@ -293,7 +293,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/falegnameria-portogruaro/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/falegnameria-portogruaro/"/>
@@ -301,7 +301,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/falegnameria-treviso/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/falegnameria-treviso/"/>
@@ -309,7 +309,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/falegnameria-udine/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/falegnameria-udine/"/>
@@ -325,7 +325,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/falegnameria-trieste/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/falegnameria-trieste/"/>
@@ -333,7 +333,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/falegnameria-gorizia/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/falegnameria-gorizia/"/>
@@ -341,7 +341,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/falegnameria-belluno/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/falegnameria-belluno/"/>
@@ -349,7 +349,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/falegnameria-rovigo/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/falegnameria-rovigo/"/>
@@ -357,7 +357,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/falegnameria-veneto-friuli/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/falegnameria-veneto-friuli/"/>
@@ -365,7 +365,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/falegnameria-venezia/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/falegnameria-venezia/"/>
@@ -373,7 +373,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/falegnameria-vicenza/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/falegnameria-vicenza/"/>
@@ -381,7 +381,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/falegnameria-vittorio-veneto/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/falegnameria-vittorio-veneto/"/>
@@ -389,7 +389,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/faq/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/faq/"/>
@@ -409,7 +409,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/guida-scelta-pannello-tamburato/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/guida-scelta-pannello-tamburato/"/>
@@ -422,7 +422,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/guide/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/guide/"/>
@@ -526,7 +526,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-tamburati-cersaie/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-tamburati-cersaie/"/>
@@ -595,7 +595,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-tamburati-padova-fiera/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-tamburati-padova-fiera/"/>
@@ -611,7 +611,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-tamburati-salone-del-mobile/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-tamburati-salone-del-mobile/"/>
@@ -619,7 +619,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-tamburati-verona/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-tamburati-verona/"/>
@@ -627,7 +627,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-tamburati-vinitaly/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-tamburati-vinitaly/"/>
@@ -727,7 +727,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/parquet-prezzi-al-mq/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/parquet-prezzi-al-mq/"/>
@@ -735,7 +735,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/parquet-spina-di-pesce/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/parquet-spina-di-pesce/"/>
@@ -771,7 +771,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-filo-muro/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puerta-oculta/"/>
@@ -791,7 +791,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-abano-terme/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-abano-terme/"/>
@@ -801,7 +801,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-adria/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-adria/"/>
@@ -811,7 +811,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-azzano-decimo/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-azzano-decimo/"/>
@@ -821,7 +821,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-bassano-del-grappa/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-bassano-del-grappa/"/>
@@ -831,7 +831,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-belluno/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-belluno/"/>
@@ -841,7 +841,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-castelfranco-veneto/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-castelfranco-veneto/"/>
@@ -851,7 +851,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-cervignano-del-friuli/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-cervignano-del-friuli/"/>
@@ -861,7 +861,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-codroipo/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-codroipo/"/>
@@ -871,7 +871,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-conegliano/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-conegliano/"/>
@@ -881,7 +881,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-cortina-dampezzo/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-cortina-dampezzo/"/>
@@ -891,7 +891,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-feltre/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-feltre/"/>
@@ -911,7 +911,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-gorizia/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-gorizia/"/>
@@ -921,7 +921,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-grado/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-grado/"/>
@@ -931,7 +931,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-jesolo/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-jesolo/"/>
@@ -941,7 +941,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-lago-di-garda/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-lago-di-garda/"/>
@@ -951,7 +951,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-laminate/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-laminate/"/>
@@ -997,7 +997,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-latisana/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-latisana/"/>
@@ -1007,7 +1007,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-lignano-sabbiadoro/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-lignano-sabbiadoro/"/>
@@ -1017,7 +1017,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-mestre/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-mestre/"/>
@@ -1027,7 +1027,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-mogliano-veneto/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-mogliano-veneto/"/>
@@ -1037,7 +1037,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-monfalcone/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-monfalcone/"/>
@@ -1047,7 +1047,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-monselice/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-monselice/"/>
@@ -1057,7 +1057,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-montebelluna/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-montebelluna/"/>
@@ -1067,7 +1067,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-motta-di-livenza/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-motta-di-livenza/"/>
@@ -1077,7 +1077,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-oderzo/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-oderzo/"/>
@@ -1107,7 +1107,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-portogruaro/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-portogruaro/"/>
@@ -1117,7 +1117,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-prezzi/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="el" href="https://pandooragroup.it/el/esoterikes-portes-times/"/>
@@ -1134,7 +1134,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-rovigo/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-rovigo/"/>
@@ -1144,7 +1144,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-sacile/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-sacile/"/>
@@ -1154,7 +1154,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-san-bonifacio/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-san-bonifacio/"/>
@@ -1164,7 +1164,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-san-dona-di-piave/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-san-dona-di-piave/"/>
@@ -1174,7 +1174,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-schio/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-schio/"/>
@@ -1184,7 +1184,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-thiene/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-thiene/"/>
@@ -1194,7 +1194,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-treviso/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-treviso/"/>
@@ -1224,7 +1224,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-valdobbiadene/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-valdobbiadene/"/>
@@ -1234,7 +1234,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-montaggio-incluso/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-montaggio-incluso/"/>
@@ -1256,7 +1256,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-venezia/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-venezia/"/>
@@ -1286,7 +1286,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-vittorio-veneto/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-vittorio-veneto/"/>
@@ -1386,7 +1386,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-scorrevoli-interno-muro/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-scorrevoli-interno-muro/"/>
@@ -1421,7 +1421,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-tamburate/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-tamburate/"/>
@@ -1485,7 +1485,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/posa-parquet/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/posa-parquet/"/>
@@ -1493,7 +1493,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/preventivo/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/preventivo/"/>
@@ -1543,7 +1543,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/condizioni-di-vendita/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/condizioni-di-vendita/"/>
@@ -1551,7 +1551,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/progetti/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/progetti/"/>
@@ -1606,7 +1606,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/i-nostri-lavori/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/i-nostri-lavori/"/>
@@ -1625,7 +1625,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/progetti/porte-palissandro-white-casier/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/progetti/porte-palissandro-white-casier/"/>
@@ -1665,7 +1665,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/progetti/porte-bianche-laminate-cordenons/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/progetti/porte-bianche-laminate-cordenons/"/>
@@ -1705,7 +1705,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/progetti/porte-palissandro-white-vetro-cordenons/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/progetti/porte-palissandro-white-vetro-cordenons/"/>
@@ -1751,7 +1751,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/progetti/porte-laccate-3-bugne-casier/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/progetti/porte-laccate-3-bugne-casier/"/>
@@ -1790,7 +1790,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/progetti/porte-bianche-laminate-prata-di-pordenone/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/progetti/porte-bianche-laminate-prata-di-pordenone/"/>
@@ -1828,7 +1828,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/progetti/porte-scorrevoli-3-bugne-freeze-padova/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/progetti/porte-scorrevoli-3-bugne-freeze-padova/"/>
@@ -1866,7 +1866,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/progetti/porte-laccate-2-bugne-padova/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/progetti/porte-laccate-2-bugne-padova/"/>
@@ -1902,7 +1902,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/progetti/porte-bianche-laminate-brugnera/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/progetti/porte-bianche-laminate-brugnera/"/>
@@ -1944,7 +1944,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/progetti/porte-laccate-arche-casier/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/progetti/porte-laccate-arche-casier/"/>
@@ -1984,7 +1984,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/progetti/porte-laccate-horizon-casarsa-della-delizia/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/progetti/porte-laccate-horizon-casarsa-della-delizia/"/>
@@ -2025,7 +2025,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/progetti/porta-laccata-horizon-venezia/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/progetti/porta-laccata-horizon-venezia/"/>
@@ -2061,7 +2061,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/progetti/porte-bianche-laminate-udine/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/progetti/porte-bianche-laminate-udine/"/>
@@ -2098,7 +2098,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/progetti/porte-scorrevoli-laccate-2-bugne-oderzo/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/progetti/porte-scorrevoli-laccate-2-bugne-oderzo/"/>
@@ -2143,7 +2143,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/rivenditori-porte/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/rivenditori-porte/"/>
@@ -2167,7 +2167,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/spedizione-porte-italia-estero/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/spedizione-porte-italia-estero/"/>
@@ -2239,7 +2239,7 @@
     </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-tamburati/pannello-stand/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-tamburati/pannello-stand/"/>
@@ -2335,7 +2335,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-tamburati/electric/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-tamburati/electric/"/>
@@ -2351,7 +2351,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-tamburati/acustico-microforato/</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-tamburati/acustico-microforato/"/>
@@ -2377,7 +2377,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-tamburati/rinforzato/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-tamburati/rinforzato/"/>
@@ -2391,7 +2391,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-tamburati/griglia/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-tamburati/griglia/"/>
@@ -2404,7 +2404,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-tamburati/curvo/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-tamburati/curvo/"/>
@@ -2427,7 +2427,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-tamburati/specchio/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-tamburati/specchio/"/>
@@ -2443,7 +2443,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-tamburati/muretti/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-tamburati/muretti/"/>
@@ -2464,7 +2464,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-tamburati/porte-per-stand/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-tamburati/porte-per-stand/"/>
@@ -2503,7 +2503,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-tamburati/accessori-giunzione/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-tamburati/accessori-giunzione/"/>
@@ -2532,7 +2532,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-tamburati/colonne-folding/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-tamburati/colonne-folding/"/>
@@ -2547,7 +2547,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-tamburati-pronta-consegna/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-tamburati-pronta-consegna/"/>
@@ -2575,7 +2575,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/tamburato-cos-e/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/tamburato-cos-e/"/>
@@ -2587,7 +2587,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-nido-d-ape/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-nido-d-ape/"/>
@@ -2596,7 +2596,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-cividale-del-friuli/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-cividale-del-friuli/"/>
@@ -2606,7 +2606,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-gemona-del-friuli/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-gemona-del-friuli/"/>
@@ -2616,7 +2616,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-tolmezzo/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-tolmezzo/"/>
@@ -2626,7 +2626,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-maniago/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-maniago/"/>
@@ -2636,7 +2636,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-caorle/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-caorle/"/>
@@ -2646,7 +2646,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-chioggia/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-chioggia/"/>
@@ -2656,7 +2656,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-legnago/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-legnago/"/>
@@ -2666,7 +2666,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-villafranca-di-verona/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-villafranca-di-verona/"/>
@@ -2676,7 +2676,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-piove-di-sacco/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-piove-di-sacco/"/>
@@ -2686,7 +2686,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-camposampiero/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-camposampiero/"/>
@@ -2696,7 +2696,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-in-legno-per-interni/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-de-madera-interior/"/>
@@ -2778,7 +2778,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-scorrevoli-interne/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-scorrevoli-interne/"/>
@@ -2874,7 +2874,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-vetro/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-interior-con-cristal/"/>
@@ -2890,7 +2890,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/misure-porte-interne/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/medidas-puertas-interior/"/>
@@ -2905,7 +2905,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-bianche/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-lacadas-blancas/"/>
@@ -2940,7 +2940,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-moderne/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-interior-modernas/"/>
@@ -2960,7 +2960,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-a-libro-soffietto/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-plegables/"/>
@@ -2988,7 +2988,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-rototraslanti/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-rototraslanti/"/>
@@ -3011,7 +3011,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-insonorizzate/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-insonorizzate/"/>
@@ -3024,7 +3024,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/catalogo-pannelli-tamburati-2026/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/catalogo-pannelli-tamburati-2026/"/>
@@ -3057,7 +3057,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-albania/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-albania/"/>
@@ -3070,7 +3070,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-tamburati/porte-antipanico-stand/</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-tamburati/porte-antipanico-stand/"/>
@@ -3149,7 +3149,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-tamburati-usati-noleggio/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-tamburati-usati-noleggio/"/>
@@ -3176,7 +3176,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-tagliafuoco-rei/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-cortafuegos/"/>
@@ -3188,7 +3188,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-blindate/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-blindate/"/>
@@ -3201,7 +3201,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/lavorazioni-conto-terzi/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/lavorazioni-conto-terzi/"/>
@@ -3214,7 +3214,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/noleggio-pareti-stand/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/noleggio-pareti-stand/"/>
@@ -3224,7 +3224,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pavimento-sopraelevato-stand/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pavimento-sopraelevato-stand/"/>
@@ -3238,7 +3238,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-per-hotel/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="el" href="https://pandooragroup.it/el/portes-xenodocheion/"/>
@@ -3258,7 +3258,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-tamburati-magazzino-olanda/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-tamburati-magazzino-olanda/"/>
@@ -3272,7 +3272,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-ignifughi/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-ignifughi/"/>
@@ -3280,7 +3280,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-mdf-su-misura/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-mdf-su-misura/"/>
@@ -3292,7 +3292,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/laccatura-porte-conto-terzi/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/laccatura-porte-conto-terzi/"/>
@@ -3303,7 +3303,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/montaggio-pannelli-tamburati/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/montaggio-pannelli-tamburati/"/>
@@ -3376,7 +3376,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/montaggio-pedane-livellanti/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/montaggio-pedane-livellanti/"/>
@@ -8268,7 +8268,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-per-professionisti/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-per-professionisti/"/>
@@ -8282,7 +8282,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-agenzie-immobiliari/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-agenzie-immobiliari/"/>
@@ -8296,7 +8296,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-arredatori-interior-designer/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-arredatori-interior-designer/"/>
@@ -8311,7 +8311,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-general-contractor/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-general-contractor/"/>
@@ -8327,7 +8327,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/lavora-con-noi/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/lavora-con-noi/"/>
@@ -8335,7 +8335,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/offerta-lavoro-operatore-cnc-pantografo/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/offerta-lavoro-operatore-cnc-pantografo/"/>
@@ -8343,7 +8343,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/offerta-lavoro-programmatore-cnc/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/offerta-lavoro-programmatore-cnc/"/>
@@ -8351,7 +8351,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/offerta-lavoro-disegnatore-3d-solidworks/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/offerta-lavoro-disegnatore-3d-solidworks/"/>
@@ -8359,7 +8359,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/offerta-lavoro-falegname/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/offerta-lavoro-falegname/"/>
@@ -8367,7 +8367,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/cerchiamo-agenti/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/cerchiamo-agenti/"/>
@@ -8376,7 +8376,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/agenti-pannelli-tamburati-allestimenti/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/agenti-pannelli-tamburati-allestimenti/"/>
@@ -8384,7 +8384,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/agenti-porte-interne-arredi/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/agenti-porte-interne-arredi/"/>
@@ -9372,7 +9372,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/lavabi-su-misura-gres/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/lavabi-su-misura-gres/"/>
@@ -9388,7 +9388,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/showroom-ceramica-milano/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/showroom-ceramica-milano/"/>
@@ -9398,7 +9398,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/top-cucina-gres-porcellanato/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/top-cucina-gres-porcellanato/"/>
@@ -9412,7 +9412,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/come-pulire-gres-porcellanato/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/come-pulire-gres-porcellanato/"/>
@@ -9423,7 +9423,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-economiche/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-economiche/"/>
@@ -9448,7 +9448,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/verniciatura-porte-interne/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/verniciatura-porte-interne/"/>
@@ -9460,7 +9460,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/outlet-gres-porcellanato-milano/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/outlet-gres-porcellanato-milano/"/>
@@ -9468,7 +9468,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/gres-porcellanato-effetto-marmo/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/gres-porcellanato-effetto-marmo/"/>
@@ -9482,7 +9482,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/gres-porcellanato-effetto-legno/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/gres-porcellanato-effetto-legno/"/>
@@ -9499,7 +9499,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/gres-porcellanato-esterni/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/gres-porcellanato-esterni/"/>
@@ -9544,7 +9544,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/gres-porcellanato-effetto-pietra-cemento/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/gres-porcellanato-effetto-pietra-cemento/"/>
@@ -9558,7 +9558,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/gres-porcellanato-prezzi/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/gres-porcellanato-prezzi/"/>
@@ -9567,7 +9567,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/formati-gres-porcellanato/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/formati-gres-porcellanato/"/>
@@ -9579,7 +9579,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/gres-porcellanato-lucido-opaco/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/gres-porcellanato-lucido-opaco/"/>
@@ -9590,7 +9590,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/gres-porcellanato-veneto-friuli/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/gres-porcellanato-veneto-friuli/"/>
@@ -9607,7 +9607,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/gres-porcellanato-oderzo-conegliano/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/gres-porcellanato-oderzo-conegliano/"/>
@@ -9621,7 +9621,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/gres-porcellanato-treviso/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/gres-porcellanato-treviso/"/>
@@ -9635,7 +9635,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/gres-porcellanato-pordenone/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/gres-porcellanato-pordenone/"/>
@@ -9649,7 +9649,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/gres-porcellanato-udine/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/gres-porcellanato-udine/"/>
@@ -9677,7 +9677,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/gres-porcellanato-padova/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/gres-porcellanato-padova/"/>
@@ -9691,7 +9691,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/gres-porcellanato-verona/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/gres-porcellanato-verona/"/>
@@ -9705,7 +9705,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/lavamani-gres-su-misura/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/lavamani-gres-su-misura/"/>
@@ -14850,7 +14850,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/come-pulire-porte-laccate/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/come-pulire-porte-laccate/"/>
@@ -14873,7 +14873,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/come-nasce-una-porta-interna/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/come-nasce-una-porta-interna/"/>
@@ -14905,7 +14905,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porta-filo-muro-o-tradizionale/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porta-filo-muro-o-tradizionale/"/>
@@ -14917,7 +14917,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-laccate-o-laminate/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-laccate-o-laminate/"/>
@@ -14930,7 +14930,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-tamburati-eicma/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-tamburati-eicma/"/>
@@ -14940,7 +14940,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-tamburati-host-milano/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-tamburati-host-milano/"/>
@@ -14950,7 +14950,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-tamburati-mido/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-tamburati-mido/"/>
@@ -14960,7 +14960,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-tamburati-marmomac/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-tamburati-marmomac/"/>
@@ -14970,7 +14970,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-tamburati-sigep/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-tamburati-sigep/"/>
@@ -14980,7 +14980,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-tamburati-ecomondo/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-tamburati-ecomondo/"/>
@@ -14990,7 +14990,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-tamburati-pordenone-fiere/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-tamburati-pordenone-fiere/"/>
@@ -15000,7 +15000,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-tamburati-dusseldorf-euroshop/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-tamburati-dusseldorf-euroshop/"/>
@@ -15008,7 +15008,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-tamburati-monaco-bau/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-tamburati-monaco-bau/"/>
@@ -15018,7 +15018,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-tamburati-hannover-messe/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-tamburati-hannover-messe/"/>
@@ -15028,7 +15028,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-tamburati-madrid-ifema/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-tamburati-madrid-ifema/"/>
@@ -15037,7 +15037,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-tamburati-amsterdam-rai/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-tamburati-amsterdam-rai/"/>
@@ -15046,7 +15046,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-tamburati-dubai/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-tamburati-dubai/"/>
@@ -15056,7 +15056,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/tamburato-mdf-truciolare-alluminio-stand/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/tamburato-mdf-truciolare-alluminio-stand/"/>
@@ -15065,7 +15065,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/stand-fieristici-sostenibili/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/stand-fieristici-sostenibili/"/>
@@ -15075,7 +15075,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-temporary-pop-up-store/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-temporary-pop-up-store/"/>
@@ -15086,7 +15086,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-scenografie-eventi/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-scenografie-eventi/"/>
@@ -15095,7 +15095,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/pannelli-allestimento-showroom/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-allestimento-showroom/"/>
@@ -15105,7 +15105,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/showroom-porte-fontanelle/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/showroom-porte-fontanelle/"/>
@@ -15119,7 +15119,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-ponte-di-piave/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-ponte-di-piave/"/>
@@ -15144,7 +15144,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-grigie/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-grigie/"/>
@@ -15178,7 +15178,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-antracite/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-antracite/"/>
@@ -15197,7 +15197,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-nere/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-nere/"/>
@@ -15254,7 +15254,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-tortora/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-tortora/"/>
@@ -15306,7 +15306,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-blu/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-blu/"/>
@@ -16329,7 +16329,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-lombardia/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-lombardia/"/>
@@ -16339,7 +16339,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-milano/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-milano/"/>
@@ -16349,7 +16349,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-monza/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-monza/"/>
@@ -16359,7 +16359,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-bergamo/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-bergamo/"/>
@@ -16369,7 +16369,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-brescia/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-brescia/"/>
@@ -16379,7 +16379,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-lodi/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-lodi/"/>
@@ -16389,7 +16389,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-pavia/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-pavia/"/>
@@ -16399,7 +16399,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-como/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-como/"/>
@@ -16409,7 +16409,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-lecco/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-lecco/"/>
@@ -16419,7 +16419,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-varese/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-varese/"/>
@@ -16429,7 +16429,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-cremona/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-cremona/"/>
@@ -16439,7 +16439,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-piacenza/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-piacenza/"/>
@@ -16449,7 +16449,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/porte-interne-novara/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-novara/"/>
@@ -16459,7 +16459,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/showroom-porte-san-giuliano-milanese/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/showroom-porte-san-giuliano-milanese/"/>
