@@ -866,7 +866,7 @@
     /* prezzo grande in testa alla pagina prodotto ("da 445 € + IVA…"): segue l'apertura scelta, in ogni lingua */
     var testa=null;
     function prezzoTesta(){
-      var el=document.body.dataset.id===p.id&&!p.ap&&$('.sp-price');if(!el)return;
+      var el=document.body.dataset.id===p.id&&(!p.ap||window.PDAP)&&$('.sp-price');if(!el)return;
       var nuovo=apPrice(fmGrezza(c)?'laminata':p.line,c);
       if(!testa)testa={html:el.innerHTML,b:Math.max(D.lines[p.line],(opening('battente')||{}).min||0)};
       var vecchio=testa.b,M=[[vecchio,nuovo],[Math.round(vecchio*122)/100,Math.round(nuovo*122)/100],[vecchio+150,nuovo+150]];
@@ -1190,7 +1190,8 @@
     var id=document.body.dataset.cat,cat=CAT.categories.find(function(c){return c.id===id});
     var state={sub:(location.hash||'').replace('#',''),sort:'rel',custom:false,fin:'',price:''};
     var grid=$('#s-grid'),cnt=$('#s-count');
-    var mine=P.filter(function(p){return p.cat===id});
+    var solo=document.body.dataset.solo?document.body.dataset.solo.split(','):null; /* cataloghi porte-scorrevoli e porte-a-libro */
+    var mine=P.filter(function(p){return p.cat===id&&(!solo||(p.subs||[p.sub]).some(function(x){return solo.indexOf(x)>=0}))});
     $$('#s-subs .s-sub').forEach(function(b){var n=b.dataset.sub?mine.filter(function(p){return (p.subs||[p.sub]).indexOf(b.dataset.sub)>=0}).length:mine.length;var e=document.createElement('em');e.textContent=n;b.appendChild(e)});
     var fins={};mine.forEach(function(p){(p.finishes||[]).forEach(function(f){fins[f]=1})});
     var ffs=null;if(mine.some(function(p){return p.type==='tile'})){var fm={};mine.forEach(function(p){if(p.type==='tile')fmtsOf(p).forEach(function(f){fm[f]=(fm[f]||0)+1})});
@@ -1447,6 +1448,8 @@
     bindCards(root,'');staggerIn($$('.sp-rel .s-card',root));
     $$('.pdp-comp-alt').forEach(function(b){b.onclick=function(){var big=b.parentNode.querySelector('img'),s=big.src,sm=b.querySelector('img');var o=big.dataset.orig;if(big.getAttribute('src')===o){big.src=b.dataset.swap;sm.src=o.replace('.webp','_min.webp')}else{big.src=o;sm.src=b.dataset.swap.replace('.webp','_min.webp')}}});
     var id=document.body.dataset.id,p=byId(id),hero=$('#pdp-cfg');
+    /* lingue estere: la pagina è della porta base, l'apertura arriva dal codice prodotto della pagina o dall'indirizzo (#a-libro) */
+    if(p&&hero&&typeof PDI!=='undefined'&&!p.ap){var am=$('meta[property="product:retailer_item_id"]'),ac=am&&byId(am.content),ah=byId(id+'-'+(location.hash||'').slice(1)),ax=ac&&ac.ap?ac:ah&&ah.ap?ah:null;if(ax){if(ax===ah){window.PDAP=1;var t1=$('h1',root);if(t1)t1.textContent=ax.name}p=ax;id=ax.id;document.body.dataset.id=id}}
     if(!p||!hero)return;
     var h=(location.hash||'').slice(1),sub=['scorrevoli','filo-muro'].indexOf(h)>=0?h:'';
     hero.classList.add('live');
@@ -1599,9 +1602,10 @@
     if(x)x.onclick=closeDrawer;if(sc)sc.onclick=closeDrawer;
     document.addEventListener('keydown',function(e){if(e.key==='Escape'){var sh=document.getElementById('s-sheet');if(sh&&sh.classList.contains('open')){sh.classList.remove('show','open');return}if(PM&&PM.classList.contains('open'))closeProduct();else closeDrawer()}});
     var top=$('#pfTop');if(top)top.onclick=function(){scrollTo({top:0,behavior:RM?'auto':'smooth'})};
-    Promise.all([fetch('/shop/data/catalog.json',{cache:'no-cache'}).then(function(r){return r.json()}),fetch('/shop/data/products.json',{cache:'no-cache'}).then(function(r){return r.json()}),/^it/.test(document.documentElement.lang||'it')?fetch('/shop/data/porte-aperture.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).catch(function(){return null}):null]).then(function(r){
+    Promise.all([fetch('/shop/data/catalog.json',{cache:'no-cache'}).then(function(r){return r.json()}),fetch('/shop/data/products.json',{cache:'no-cache'}).then(function(r){return r.json()}),(typeof PDI!=='undefined'||/^it/.test(document.documentElement.lang||'it'))?fetch(typeof PDI!=='undefined'?'/shop/i18n/porte-aperture.'+PDI.lang+'.json':'/shop/data/porte-aperture.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).catch(function(){return null}):null]).then(function(r){
       CAT=r[0];P=r[1].products||[];PR=r[1].pricing;
       /* 08/12/2026: porte per tipo di apertura (solo italiano), da _seo-tools/shop_aperture.py */
+      if(r[2]&&typeof PDI!=='undefined'){PDI.prod(r[2]);r[2].products.forEach(function(p){PDI.u[p.cat+'/'+p.id]=p.url})} /* lingue: shop/i18n/porte-aperture.<lingua>.json, da _seo-tools/shop_aperture_lingue.py */
       if(r[2]){var BT=r[2].battenti||{};P.forEach(function(p){var o=BT[p.id];if(o){var ph=o.photos;Object.keys(o).forEach(function(k){p[k]=o[k]})}});var bs={};r[2].products.forEach(function(q){bs[q.base]=1});P.forEach(function(p){if(bs[p.id])p.subs=(p.subs||[]).filter(function(x){return x!=='scorrevoli'})});P=P.concat(r[2].products);PR.door.openings=PR.door.openings.concat(r[2].openings);CAT.categories.forEach(function(c){if(c.id==='porte-per-interni')c.subs=c.subs.concat(r[2].subs)})}
       initSearch();
       var pg=document.body.dataset.page;

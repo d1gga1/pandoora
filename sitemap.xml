@@ -1573,7 +1573,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/misure-porte-interne/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/misurare-vano-porta-interna.webp</image:loc><image:title>Misurazione della larghezza del vano porta con metro a nastro</image:title></image:image>
@@ -8754,6 +8754,18 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-ingresso-panto-2-bianco.webp</image:loc><image:title>Porta interna laccata RAL 9016 Bianco traffico, modello Pantografata 2 Bugne, nell’ingresso ampio di una villa contemporanea</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-laccata-bianca-soggiorno.webp</image:loc><image:title>Porta interna a battente laccata bianco opaco con maniglia nera in un soggiorno moderno</image:title></image:image>
   </url>
+  <url>
+    <loc>https://pandooragroup.it/shop/porte-scorrevoli/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/shop/porte-a-libro/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
   <url><loc>https://pandooragroup.it/porte-interne-klarna/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url>
     <loc>https://pandooragroup.it/en/</loc>
@@ -14881,6 +14893,18 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://pandooragroup.it/en/shop/sliding-doors/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/en/shop/bi-fold-doors/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
   <url><loc>https://pandooragroup.it/en/interior-doors-klarna/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url>
     <loc>https://pandooragroup.it/de/</loc>
@@ -20789,6 +20813,18 @@
     <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porte-bianche-laminate-prata-di-pordenone-1.webp</image:loc><image:title>Weiße Laminattüren — Prata di Pordenone, Foto 1</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porte-bianche-laminate-prata-di-pordenone-2.webp</image:loc><image:title>Weiße Laminattüren — Prata di Pordenone, Foto 2</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/wp/2026/12/porte-bianche-laminate-prata-di-pordenone-3.webp</image:loc><image:title>Weiße Laminattüren — Prata di Pordenone, Foto 3</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/de/shop/schiebetueren/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/de/shop/falttueren/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url><loc>https://pandooragroup.it/de/innentueren-klarna/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url>
@@ -27331,6 +27367,18 @@
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/lavabo-gres-grandi-formati.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/es/tienda/puertas-correderas/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/es/tienda/puertas-plegables/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url><loc>https://pandooragroup.it/es/puertas-de-interior-klarna/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url>
@@ -34013,6 +34061,18 @@
     <priority>0.6</priority>
     <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/lavabo-gres-grandi-formati.webp</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://pandooragroup.it/fr/boutique/portes-coulissantes/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/fr/boutique/portes-pliantes/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
   <url><loc>https://pandooragroup.it/fr/portes-interieures-klarna/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url>
     <loc>https://pandooragroup.it/nl/beurswanden-huren-of-kopen/</loc>
@@ -35039,6 +35099,18 @@
     <priority>0.6</priority>
     <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/lavabo-gres-grandi-formati.webp</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://pandooragroup.it/nl/winkel/schuifdeuren/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/nl/winkel/vouwdeuren/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
   <url><loc>https://pandooragroup.it/nl/binnendeuren-klarna/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url>
     <loc>https://pandooragroup.it/pl/ceny-plyt-komorkowych/</loc>
@@ -35996,6 +36068,18 @@
     <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/lavabo-gres-grandi-formati.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://pandooragroup.it/pl/sklep/drzwi-przesuwne/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/pl/sklep/drzwi-lamane/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://pandooragroup.it/cs/ceny-vostinovych-desek/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -36891,6 +36975,18 @@
     <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/lavabo-gres-grandi-formati.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://pandooragroup.it/cs/obchod/posuvne-dvere/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/cs/obchod/skladaci-dvere/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://pandooragroup.it/sk/cenova-ponuka/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -37784,6 +37880,18 @@
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/lavabo-gres-grandi-formati.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/sk/obchod/posuvne-dvere/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/sk/obchod/skladacie-dvere/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pandooragroup.it/sl/cene-satovnih-plosc/</loc>
@@ -38735,6 +38843,18 @@
     <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/lavabo-gres-grandi-formati.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://pandooragroup.it/sl/trgovina/drsna-vrata/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/sl/trgovina/zlozljiva-vrata/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://pandooragroup.it/tr/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
@@ -39634,6 +39754,18 @@
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/lavabo-gres-grandi-formati.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/tr/magaza/surgulu-kapilar/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/tr/magaza/katlanir-kapilar/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/</loc>
@@ -40633,6 +40765,18 @@
     <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/lavabo-gres-grandi-formati.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://pandooragroup.it/hr/trgovina/klizna-vrata/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/hr/trgovina/preklopna-vrata/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://pandooragroup.it/sq/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -41601,6 +41745,18 @@
     <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/lavabo-gres-grandi-formati.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://pandooragroup.it/sq/dyqan/dyer-rreshqitese/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/sq/dyqan/dyer-si-liber/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://pandooragroup.it/sr/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -42514,6 +42670,18 @@
     <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/lavabo-gres-grandi-formati.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://pandooragroup.it/sr/prodavnica/klizna-vrata/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/sr/prodavnica/preklopna-vrata/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://pandooragroup.it/ar/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -43374,6 +43542,18 @@
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/lavabo-gres-grandi-formati.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/ar/shop/sliding-doors/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/ar/shop/bi-fold-doors/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pandooragroup.it/bg/</loc>
@@ -44259,6 +44439,18 @@
     <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/lavabo-gres-grandi-formati.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://pandooragroup.it/bg/magazin/plazgashti-vrati/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/bg/magazin/sgavaemi-vrati/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://pandooragroup.it/da/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -45140,6 +45332,18 @@
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/lavabo-gres-grandi-formati.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/da/butik/skydedore/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/da/butik/foldedore/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pandooragroup.it/el/</loc>
@@ -46046,6 +46250,18 @@
     <priority>0.6</priority>
     <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/lavabo-gres-grandi-formati.webp</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://pandooragroup.it/el/katastima/syromenes-portes/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/el/katastima/spastes-portes/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
   <url><loc>https://pandooragroup.it/el/esoterikes-portes-klarna/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url>
     <loc>https://pandooragroup.it/et/</loc>
@@ -46931,6 +47147,18 @@
     <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/lavabo-gres-grandi-formati.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://pandooragroup.it/et/pood/lukanduksed/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/et/pood/volditavad-uksed/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://pandooragroup.it/fi/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -47812,6 +48040,18 @@
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/lavabo-gres-grandi-formati.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/fi/kauppa/liukuovet/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/fi/kauppa/taiteovet/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url><loc>https://pandooragroup.it/fi/sisaovet-klarna/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url>
@@ -48698,6 +48938,18 @@
     <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/lavabo-gres-grandi-formati.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://pandooragroup.it/hu/webaruhaz/toloajtok/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/hu/webaruhaz/harmonikaajtok/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://pandooragroup.it/lt/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -49579,6 +49831,18 @@
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/lavabo-gres-grandi-formati.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/lt/parduotuve/stumdomos-durys/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/lt/parduotuve/sulankstomos-durys/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://pandooragroup.it/lv/</loc>
@@ -50464,6 +50728,18 @@
     <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/lavabo-gres-grandi-formati.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://pandooragroup.it/lv/veikals/bidamas-durvis/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/lv/veikals/salokamas-durvis/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://pandooragroup.it/no/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -51347,6 +51623,18 @@
     <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/lavabo-gres-grandi-formati.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://pandooragroup.it/no/butikk/skyvedorer/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/no/butikk/foldedorer/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://pandooragroup.it/pt/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -52222,6 +52510,18 @@
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/lavabo-gres-grandi-formati.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/pt/loja/portas-de-correr/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/pt/loja/portas-em-livro/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url><loc>https://pandooragroup.it/pt/portas-interiores-klarna/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url>
@@ -53108,6 +53408,18 @@
     <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/lavabo-gres-grandi-formati.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://pandooragroup.it/ro/magazin/usi-glisante/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/ro/magazin/usi-pliante/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://pandooragroup.it/sv/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -53991,6 +54303,18 @@
     <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/lavabo-gres-grandi-formati.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://pandooragroup.it/sv/butik/skjutdorrar/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/sv/butik/vikdorrar/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://pandooragroup.it/zh/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -54852,5 +55176,17 @@
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://pandooragroup.it/shop/img/prodotti/lavabo-gres-grandi-formati.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/zh/shangdian/tuilamen/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/zh/shangdian/zhediemen/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>
