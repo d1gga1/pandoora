@@ -92,7 +92,7 @@
       var tr = $('.s-promo-track');
       if (tr && (page === 'home' || cat === 'porte-per-interni')) ['', ' aria-hidden="true"'].forEach(function (h, i) {
         var sp = tr.querySelectorAll('span' + (i ? '[aria-hidden]' : ':not([aria-hidden])')), x = document.createElement('span'); if (i) x.setAttribute('aria-hidden', 'true');
-        x.innerHTML = '<i></i>' + TX[3]; if (sp[0]) tr.insertBefore(x, sp[0]);
+        x.innerHTML = '<i></i>' + TX[3]; if (sp.length) sp[sp.length - 1].insertAdjacentElement('afterend', x); // in coda: davanti spostava tutta la scritta mentre si caricava
       });
       if (page === 'product' && cat === 'porte-per-interni') prodotto();
       return;

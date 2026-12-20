@@ -16,10 +16,14 @@
 .ft-nota{margin:14px 0 0!important;font-size:15px!important;line-height:1.55!important;color:#4a5462!important}
 .ft-gr{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:14px}.ft-gr img{border-radius:14px}
 .pg-sec:has(>.ft-in),.sb-sec:has(>.ft-in){display:flow-root}
-.ft-in{float:right;width:min(42%,370px);margin:6px 0 18px 30px}.ft-in.sx{float:left;margin:6px 30px 18px 0}.ft-in img{border-radius:16px;max-height:470px;object-fit:cover}
-.ft-d2{display:grid;grid-template-columns:1fr 1fr;gap:20px}.ft-d2 img{border-radius:18px;aspect-ratio:3/2;object-fit:cover}
+.ft-in{float:right;width:min(42%,370px);margin:6px 0 18px 30px}.ft-in.sx{float:left;margin:6px 30px 18px 0}.ft-in img{border-radius:16px}
+.ft-d2{display:grid;grid-template-columns:1fr 1fr;gap:20px}.ft-d2 img{border-radius:18px;aspect-ratio:3/2;object-fit:contain}
 @media(max-width:760px){.ft-d2{grid-template-columns:1fr;gap:18px}}
 @media(min-width:1000px){.ft-gr{grid-template-columns:repeat(7,1fr)}}
 @media(max-width:760px){.ft-tec{margin:20px 12px 40px;padding:20px 16px}.pg-wrap .ft-tec{padding:0;margin:20px 0 44px}.ft-row img{height:250px}.ft-str{padding:26px 0 28px}.ft-tec .ft-2{grid-template-columns:1fr;gap:16px}
-.ft-in,.ft-in.sx{float:none;width:100%;margin:0 0 20px}.ft-in img{max-height:380px}.ft-gr{display:flex;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:8px;margin-inline:-20px;padding-inline:20px;scroll-padding:20px}.ft-gr figure{flex:0 0 168px;scroll-snap-align:start}}
+.ft-in,.ft-in.sx{float:none;width:100%;margin:0 0 20px}.ft-gr{display:flex;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:8px;margin-inline:-20px;padding-inline:20px;scroll-padding:20px}.ft-gr figure{flex:0 0 168px;scroll-snap-align:start}}
 @media print{.ft-row{flex-wrap:wrap;overflow:visible}}
+/* logo sulle porte ritagliate del catalogo: sta nella pagina e non nel file, che serve per cambiare colore */
+.dphotow::after{content:"";position:absolute;z-index:3;right:2%;bottom:1%;width:clamp(54px,24%,84px);aspect-ratio:560/373;background:url(/pandoora_logo.webp) center/contain no-repeat;pointer-events:none}
+.dgi{position:relative}.dgi::after{content:"";position:absolute;right:8px;top:132px;width:42px;height:28px;background:url(/pandoora_logo.webp) center/contain no-repeat;pointer-events:none}
+@media(max-width:760px){.dgi::after{right:4px;top:88px;width:34px;height:23px}}

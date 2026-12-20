@@ -1496,7 +1496,7 @@ body:has(.pdp-bar.on:not(.off)) .s-nl-tz{bottom:96px}
   .s-dj .dj-floor,.s-dj .dj-wall,.s-dj .dj-shadows,.s-dj .dj-spill,.s-dj .dj-anchor,.s-dj .dj-hole,
   .s-dj .dj-dust,.s-dj .dj-spots,.s-dj .dj-light,.s-dj .dj-hint,.s-dj .dj-end{display:none!important}
   .s-dj .dj-copy{position:relative;inset:auto;order:1;display:block;padding:24px 0 20px}
-  .s-dj .dj-room{position:relative;inset:auto;order:2;margin:0 16px 22px;aspect-ratio:4/5;max-height:72svh;
+  .s-dj .dj-room{position:relative;inset:auto;order:2;margin:0 16px 22px;aspect-ratio:1800/1007;
     border-radius:20px;overflow:hidden;box-shadow:0 22px 50px -24px rgba(40,30,20,.45)}
   .s-dj .dj-room img{transform:none!important;object-fit:cover;object-position:55% 55%;will-change:auto}
 }
@@ -1511,5 +1511,20 @@ fieldset.s-opt[disabled] .s-chips,fieldset.s-opt[disabled] .s-dims{opacity:.45;p
 /* /partite */
 
 /* 19/12/2026: due categorie (porte e gres) + preventivo WhatsApp */
-.s-tiles.due{grid-template-columns:1fr 1fr;grid-template-rows:460px}.s-tiles.due .s-tile:first-child{grid-row:auto;grid-column:auto}@media(max-width:700px){.s-tiles.due{grid-template-columns:1fr;grid-template-rows:none;grid-auto-rows:280px}}
+.s-tiles.due{grid-template-columns:1fr 1fr;grid-template-rows:auto}.s-tiles.due .s-tile:first-child{grid-row:auto;grid-column:auto}@media(max-width:700px){.s-tiles.due{grid-template-columns:1fr;grid-template-rows:none;grid-auto-rows:auto}}
 .s-pm-foot .s-waq{grid-column:1/-1;display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;border-color:#128c4b;color:#0e6f3b}.s-pm-foot .s-waq:hover{background:#128c4b;color:#fff;border-color:#128c4b}
+
+/* 19/12/2026 — foto sempre intere, così si vede tutto il prodotto e il logo in basso a destra */
+.s-tiles.due .s-tile{display:flex;flex-direction:column;background:var(--ink)}.s-tiles.due .s-tile img{position:static;width:100%;height:auto;transform:none!important}.s-tiles.due .s-tile::after{display:none}.s-tiles.due .s-tile-c{position:relative;inset:auto;padding:18px 22px 22px;text-shadow:none}
+.s-card[data-type="tile"] .s-card-img{aspect-ratio:4/3}
+.pdp-thumbs img.cov,.pdp-thumbs .pdp-realth img{object-fit:contain}
+/* etichetta "Porta Horizon" della scena iniziale: .sp-price delle schede la ingrandiva a 44px sopra il testo */
+.dj-spots .sp-price{gap:10px;margin:0;flex-wrap:nowrap;align-items:center}.dj-spots .sp-price b{font:800 13px var(--body);letter-spacing:0}.dj-spots .sp-price small{font:600 11.5px var(--body)}
+/* carrello su telefono: la parte in basso era più larga del pannello e il totale usciva dallo schermo */
+.s-drawer-f{grid-template-columns:minmax(0,1fr)}.s-drawer-f .s-pay ol{grid-template-columns:repeat(3,minmax(0,1fr))}.s-cl>div{min-width:0}.s-cl-act{flex-wrap:wrap}
+@media(max-width:480px){.s-drawer-f{padding-inline:16px}.s-drawer-b{padding-inline:16px}.s-drawer-f .s-pay ol{grid-template-columns:1fr;gap:6px}.s-drawer-f .s-pay li{flex-direction:row;align-items:center;gap:10px}}
+/* logo sulle porte ritagliate ("Anta di fronte") e viste di dettaglio sempre intere */
+.pdp-stage .s-pm-media.door.opaque>img.pdp-xphoto,.pdp-xphoto{object-fit:contain!important}
+.s-pm-media:has(>.pdp-xphoto:not([hidden])[src*="/shop/img/porte/"]:not([src*="/aperture/"]))::after{content:"";position:absolute;z-index:5;right:18px;bottom:14px;width:clamp(72px,19%,110px);aspect-ratio:560/373;background:url(/pandoora_logo.webp) center/contain no-repeat;pointer-events:none}
+/* posto per "Accedi", che arriva dopo: la barra di ricerca non si muove */
+@media(min-width:1081px){.s-icons{min-width:264px;justify-content:flex-end}}

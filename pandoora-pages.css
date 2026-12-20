@@ -277,7 +277,8 @@ body:has(.pdlang.open) .pf-wa,body:has(.pdlang.open) .pf-top-btn{opacity:0;trans
   background:rgba(0,0,0,.04);object-fit:cover}
 .pg-foto figcaption{margin-top:12px;font-size:14px;line-height:1.6;
   color:var(--ink-soft);max-width:74ch}
-.pg-foto--lead img{max-height:520px}
+/* 19/12/2026: foto intera, mai tagliata */
+.pg-foto--lead img{max-height:640px;object-fit:contain;background:none}
 /* 15/12/2026: foto sempre INTERE (mai height fissa + object-fit:cover).
    --r = proporzione della foto (larghezza/altezza), --h = altezza base della riga */
 .pg-foto-grid{display:flex;flex-wrap:wrap;gap:24px 20px;justify-content:center;align-items:flex-start;margin:28px 0 24px}
@@ -286,7 +287,7 @@ body:has(.pdlang.open) .pf-wa,body:has(.pdlang.open) .pf-top-btn{opacity:0;trans
 .pg-foto-grid img{width:100%;height:auto;display:block;border-radius:12px;background:rgba(0,0,0,.04)}
 .pg-foto-grid figcaption{margin-top:10px;font-size:13.5px;line-height:1.55;color:var(--ink-soft)}
 @media(max-width:640px){
-  .pg-foto--lead img{max-height:360px}
+  .pg-foto--lead img{max-height:none}
 }
 @media(max-width:640px){
   .pg-foto-grid{gap:18px 14px}

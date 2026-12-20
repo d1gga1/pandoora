@@ -122,7 +122,7 @@
       lx.style.setProperty('--a1',COL[i][0]);lx.style.setProperty('--pc',COL[i][1]);lx.style.setProperty('--a2',COL[i][2]);
       var lk=$('[data-lx-link]',lx);if(lk)lk.href='/shop/porte-per-interni/#'+(['battenti','laccate-ral','laccate-ral'][i]);}
     setLine(0);
-    var lt=g.timeline({defaults:{ease:'none'},scrollTrigger:{trigger:lx,start:'top top',end:'+=220%',pin:lxPin,scrub:.7,anticipatePin:1,
+    var lt=g.timeline({defaults:{ease:'none'},scrollTrigger:{trigger:stick(lxPin,function(){return 0},function(){return innerHeight*2.2}),start:'top top',end:function(){return '+='+innerHeight*2.2},scrub:.7,
       onUpdate:function(s){var p=s.progress;setLine(p<.4?0:p<.75?1:2);
         bars.forEach(function(b,k){var f=g.utils.clamp(0,1,(p-k/3)*3);g.set($('b',b),vert?{scaleX:f}:{scaleY:f})})}}});
     // ingresso
@@ -157,6 +157,14 @@
   });
 
   /* ---------- carte prodotto ---------- */
+  /* sezioni "bloccate" mentre si scorre: position:sticky al posto del pin di ScrollTrigger (19/12/2026).
+     Il pin passa da relative a fixed a ogni inizio e fine: per Google sono salti di layout (CLS) e con la rotella sfarfalla. */
+  function stick(el,top,dist){
+    var w=document.createElement('div');w.className='pdm-stick';el.parentNode.insertBefore(w,el);w.appendChild(el);
+    el.style.position='sticky';
+    var size=function(){el.style.top=top()+'px';w.style.height='';w.style.height=Math.round(el.offsetHeight+dist())+'px'};
+    size();ScrollTrigger.addEventListener('refreshInit',size);return w;
+  }
   function cardsIn(nodes,instant){
     if(!nodes||!nodes.length)return;
     g.set(nodes,{opacity:0,y:60,rotateX:-12,transformPerspective:900,transformOrigin:'50% 100%'});
@@ -173,7 +181,7 @@
     if(!r||!DESK)return;
     var sec=r.closest('section');sec.classList.add('pdm-pin');
     var dist=function(){return Math.max(0,r.scrollWidth-r.clientWidth+40)};
-    g.to(r,{x:function(){return -dist()},ease:'none',scrollTrigger:{trigger:sec,start:'top top+=40',end:function(){return '+='+dist()},pin:true,scrub:.6,invalidateOnRefresh:true,anticipatePin:1,refreshPriority:1}});
+    g.to(r,{x:function(){return -dist()},ease:'none',scrollTrigger:{trigger:stick(sec,function(){return 40},dist),start:'top top+=40',end:function(){return '+='+dist()},scrub:.6,invalidateOnRefresh:true,refreshPriority:1}});
     ScrollTrigger.sort();ScrollTrigger.refresh();
   }
 
@@ -187,6 +195,7 @@
       PW=pin.clientWidth;PH=pin.clientHeight;
       var pr=pin.getBoundingClientRect(),ar=anchor.getBoundingClientRect();
       B={x:ar.left-pr.left,y:ar.top-pr.top,w:ar.width,h:ar.height};
+      if(!(B.w>0&&B.h>0)){B={};return}   // pagina non ancora disposta: si rimisura al prossimo refresh
       var s=Math.max(PW/B.w,PH/B.h)*1.35;
       B.tw=B.w*s;B.th=B.h*s;B.tx=(PW-B.tw)/2;B.ty=(PH-B.th)/2+B.th*.04;
       wallS.setAttribute('viewBox','0 0 '+PW+' '+PH);
@@ -194,10 +203,13 @@
     }
     function seg(p,a,b){return g.utils.clamp(0,1,(p-a)/(b-a))}
     var ein=g.parseEase('power3.in'),eio=g.parseEase('power2.inOut');
+    var TRA='translate' in document.documentElement.style;
+    function pos(e,x,y){if(TRA){e.style.left=e.style.top='0';e.style.translate=x+'px '+y+'px'}else{e.style.left=x+'px';e.style.top=y+'px'}}   // translate: si muove senza salti di layout
     function render(){
+      if(!B.w)return;
       var p=st.p,k=ein(seg(p,.2,.88));
       var x=B.x+(B.tx-B.x)*k,y=B.y+(B.ty-B.y)*k,w=B.w+(B.tw-B.w)*k,h=B.h+(B.th-B.h)*k;
-      hole.style.left=x+'px';hole.style.top=y+'px';hole.style.width=w+'px';hole.style.height=h+'px';hole.style.bottom='auto';
+      pos(hole,x,y);hole.style.width=w+'px';hole.style.height=h+'px';hole.style.bottom='auto';
       wallP.setAttribute('d','M0 0H'+PW+'V'+PH+'H0Z M'+x.toFixed(1)+' '+y.toFixed(1)+'h'+w.toFixed(1)+'v'+h.toFixed(1)+'h'+(-w).toFixed(1)+'Z');
       hole.style.setProperty('--persp',Math.round(w*4.2)+'px');
       leaf.style.setProperty('--t',(w*4.4/80).toFixed(1)+'px');
@@ -205,7 +217,7 @@
       leaf.style.transform='rotateY('+(-ang).toFixed(2)+'deg)';
       leaf.style.setProperty('--shade',(ang/100*.8).toFixed(2));
       // luce che entra dalla porta socchiusa
-      if(spill){var sw=Math.max(PW*.5,w*2.4),sh=h*1.05;spill.style.left=(x+w*.15-sw)+'px';spill.style.top=(y+h-sh)+'px';spill.style.width=sw+'px';spill.style.height=sh+'px';spill.style.opacity=(Math.min(1,ang/30)*(1-seg(p,.05,.3))).toFixed(2)}
+      if(spill){var sw=Math.max(PW*.5,w*2.4),sh=h*1.05;pos(spill,x+w*.15-sw,y+h-sh);spill.style.width=sw+'px';spill.style.height=sh+'px';spill.style.opacity=(Math.min(1,ang/30)*(1-seg(p,.05,.3))).toFixed(2)}
       // etichette ancorate alla porta
       if(spots.length&&PW>900){var vis=1-seg(p,0,.12);
         place(spots[0],x-18,y+h*.30,vis,true);
@@ -245,7 +257,8 @@
         for(var i=0;i<P.length;i++){var pt=P[i];pt.y-=pt.s;pt.a+=.01;if(pt.y<0)pt.y=1;var px=ox+(pt.x+Math.sin(pt.a)*.02)*ow,py=oy+pt.y*oh;
           cx.globalAlpha=pt.o*(.5+.5*Math.sin(pt.a*1.7))*fade*Math.min(1,st.ajar/20);cx.fillStyle='#fff6e2';cx.beginPath();cx.arc(px,py,pt.r*dpr,0,6.283);cx.fill()}});}
     measure();
-    var tl=g.timeline({defaults:{ease:'none'},scrollTrigger:{trigger:dj,start:function(){return 'top top+='+(hdrEl?hdrEl.offsetHeight:0)},end:'+=170%',pin:pin,scrub:.8,anticipatePin:1,invalidateOnRefresh:true,refreshPriority:10,onRefresh:measure}});
+    var hTop=function(){return hdrEl?hdrEl.offsetHeight:0};
+    var tl=g.timeline({defaults:{ease:'none'},scrollTrigger:{trigger:stick(pin,hTop,function(){return innerHeight*1.7}),start:function(){return 'top top+='+hTop()},end:function(){return '+='+innerHeight*1.7},scrub:.8,invalidateOnRefresh:true,refreshPriority:10,onRefresh:measure}});
     tl.fromTo(st,{p:0},{p:1,duration:1,onUpdate:render},0)
       .fromTo(copy,{y:0,opacity:1},{y:-90,opacity:0,duration:.18},0)
       .fromTo(hint,{opacity:1},{opacity:0,duration:.08},0)
