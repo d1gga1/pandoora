@@ -334,5 +334,8 @@ body:has(.pdlang.open) .pf-wa,body:has(.pdlang.open) .pf-top-btn{opacity:0;trans
   .pg-table:not(:has(tr > :nth-child(3))){min-width:0}
   .pg-table:not(:has(tr > :nth-child(3))) td:first-child,.pg-table:not(:has(tr > :nth-child(3))) th{white-space:normal;width:38%}
   .pg-table th,.pg-table td{padding:12px 12px}
+  /* 20/12/2026: anche con tre colonne i prezzi si vedono senza scorrere di lato */
+  .pg-table:has(tr > :nth-child(3)):not(:has(tr > :nth-child(4))){min-width:0}
+  .pg-table:has(tr > :nth-child(3)):not(:has(tr > :nth-child(4))) :is(th,td){white-space:normal;padding:11px 9px;overflow-wrap:break-word}
   .pg-table{font-size:14px}
 }
