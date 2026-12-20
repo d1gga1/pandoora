@@ -10,9 +10,9 @@
   var N1 = new Intl.NumberFormat('it-IT', { maximumFractionDigits: 1 });
   var dg = function (g) { var p = String(g || '').split('-'); return p.length === 3 ? p[2] + '/' + p[1] + '/' + p[0] : '—'; };
   var escludi = function () { try { var v = JSON.parse(localStorage.getItem('pdlive_escludi') || 'null'); if (Array.isArray(v)) return v; } catch (e) {} return ['CN', 'US', 'CA', 'SA', 'SG', 'EC', 'MY', 'TW']; };
-  function api(a, post) {
+  function api(a, post, corpo) {
     var opt = { cache: 'no-store', headers: PDADM.headers() };
-    if (post) { opt.method = 'POST'; opt.headers['Content-Type'] = 'application/json'; opt.body = '{}'; }
+    if (post) { opt.method = 'POST'; opt.headers['Content-Type'] = 'application/json'; opt.body = JSON.stringify(corpo || {}); }
     return fetch(PDADM.url('a=' + a + '&escludi=' + encodeURIComponent(escludi().join(','))), opt).then(function (r) { if (r.status === 401) { PDADM.esci(); throw new Error('accesso'); } return r.json(); });
   }
 
@@ -31,10 +31,11 @@
     '.cp-liv.poco{background:rgba(34,196,147,.16);color:#6fe0bb}.cp-liv.medio{background:rgba(255,197,61,.16);color:#ffd27a}.cp-liv.molto{background:rgba(255,107,107,.18);color:#ff9b9b}' +
     '.cp-tx{font-size:14.5px;line-height:1.6;color:var(--ink-2);margin:10px 0 0;max-width:95ch}.cp-tx b{color:var(--ink)}' +
     '.cp-k{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))!important;margin-top:16px}.cp-k span{display:block}' +
-    '#cp-corpo>.card.mt,#cp-corpo>.cols2{margin-top:14px}#cp-corpo .table-wrap{max-height:none}#cp-corpo th.num{text-align:right}.cp-tab{min-width:860px}.cp-tab td{vertical-align:middle}.cp-tab tbody tr.cp-r{cursor:pointer}' +
+    '#cp-corpo>.card.mt,#cp-corpo>.cols2{margin-top:14px}#cp-corpo .table-wrap{max-height:none}#cp-corpo th.num,#cp-pres th.num{text-align:right}.cp-tab{min-width:860px}.cp-tab td{vertical-align:middle}.cp-tab tbody tr.cp-r{cursor:pointer}' +
     '.cp-pos{display:inline-block;min-width:38px;text-align:center;font-weight:800;border-radius:8px;padding:3px 8px;background:rgba(255,107,107,.14);color:#ff9b9b}.cp-pos.a{background:rgba(34,196,147,.16);color:#6fe0bb}.cp-pos.b{background:rgba(255,197,61,.14);color:#ffd27a}' +
     '.cp-d{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;padding:6px 0 10px;white-space:normal}.cp-d ol{margin:6px 0 0;padding-left:22px;line-height:1.7}.cp-noi{color:#6fe0bb;font-weight:700}' +
     '.cp-v{display:grid;grid-template-columns:minmax(120px,190px) 1fr 54px;gap:10px;align-items:center;font-size:13px;padding:5px 0}.cp-v i{display:block;height:12px;border-radius:4px;background:#3987e5;min-width:2px}.cp-v.noi i{background:#22c493}.cp-v.noi span{color:#6fe0bb;font-weight:700}.cp-v b{text-align:right;font-variant-numeric:tabular-nums}.cp-v span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}' +
+    '#cp-pres>.card{margin-bottom:14px}.cp-h{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:10px}.cp-h h3{margin:0}.cp-h .sp{flex:1}.cp-ric{max-height:420px;overflow:auto;margin-top:8px}.cp-su{color:var(--good)!important;font-weight:700}.cp-giu{color:var(--bad)!important;font-weight:700}' +
     '@media(max-width:700px){.cp-v{grid-template-columns:110px 1fr 46px}}';
   document.head.appendChild(css);
 
@@ -42,7 +43,7 @@
     '<div class="cp-bar" id="cp-bar"><button class="cp-c" data-c="pannelli">Pannelli tamburati</button><button class="cp-c" data-c="porte">Porte per interni</button>' +
       '<select id="cp-zona" aria-label="Zona"><option value="it">Ricerche in tutta Italia</option><option value="vf">Solo Veneto e Friuli</option></select><span class="sp"></span>' +
       '<span id="cp-quando" class="small muted"></span><button id="cp-agg" class="btn">Rileggi Google adesso</button></div>' +
-    '<p id="cp-msg" class="small" role="status" style="margin:0 0 12px" hidden></p><div id="cp-corpo"></div>';
+    '<p id="cp-msg" class="small" role="status" style="margin:0 0 12px" hidden></p><div id="cp-pres"></div><div id="cp-corpo"></div>';
 
   var R = null, cat = 'pannelli', zona = 'it', aperta = '';
   try { cat = localStorage.getItem('pdlive_comp') === 'porte' ? 'porte' : 'pannelli'; } catch (e) {}
@@ -113,7 +114,7 @@
     var tab = '<table class="tbl cp-tab"><thead><tr><th>Ricerca</th><th class="num">Al mese</th><th>Noi oggi</th><th>La nostra media in 28 giorni</th><th>Primi tre competitor</th><th class="num">Annunci sopra</th></tr></thead><tbody>' +
       T.righe.map(function (r) {
         var s = r.p.serp, alt = s.org.map(function (o) { return o.d; }).filter(function (d, i, a) { return d !== R.dominio && a.indexOf(d) === i; }).slice(0, 3), ap = aperta === r.p.k;
-        return '<tr class="cp-r" data-k="' + esc(r.p.k) + '" tabindex="0" aria-expanded="' + ap + '"><td><b>' + esc(r.p.k) + '</b></td><td class="num">' + n(r.vol) + '</td>' +
+        return '<tr class="cp-r" data-k="' + esc(r.p.k) + '" tabindex="0" aria-expanded="' + ap + '"><td><b>' + esc(r.p.k) + '</b></td><td class="num">' + (r.vol ? n(r.vol) : '<span class="muted">meno di 10</span>') + '</td>' +
           '<td><span class="cp-pos ' + (r.pos ? (r.pos <= 3 ? 'a' : 'b') : '') + '">' + (r.pos ? r.pos + 'º' : 'fuori') + '</span>' + diff(r) + '</td>' +
           '<td>' + (r.g ? 'posizione ' + N1.format(r.g.pos) + ' · ' + n(r.g.clic) + ' clic' : R.google ? '<span class="muted">nessun dato</span>' : '<span class="muted">—</span>') + '</td>' +
           '<td>' + alt.map(esc).join(', ') + '</td><td class="num">' + (r.k || '<span class="muted">0</span>') + '</td></tr>' +
@@ -142,8 +143,67 @@
         (R.chiave ? '' : '<br><b>Per l\'aggiornamento automatico</b> serve la chiave gratuita di SerpApi: in Supabase → Edge Functions → Secrets aggiungete <code>SERPAPI_KEY</code> (passaggi in _supabase/GUIDA-SUPABASE.md). Fino ad allora la classifica resta quella del ' + dg(ult[ult.length - 1]) + '.') + '</p></div>';
   }
 
+  /* ---------- la nostra presenza, ora per ora (Search Console) ---------- */
+  var P = null, vista = 'ore', met = 'viste', graf = null, cerca = '', tutte = false, orologio = null;
+  var dq = function (t) { return new Date(t * 1000).toLocaleString('it-IT', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }); };
+  var NOMET = { viste: 'Visualizzazioni', clic: 'Clic', pos: 'Posizione media' };
+  function somma(l) { var s = { clic: 0, viste: 0, pp: 0 }; l.forEach(function (x) { s.clic += x.clic; s.viste += x.viste; s.pp += (x.pos || 0) * x.viste; }); s.pos = s.viste ? s.pp / s.viste : null; return s; }
+  function variaz(a, b, meglioBasso) { if (a == null || !b) return ''; var d = meglioBasso ? b - a : (a - b) / b * 100; if (Math.abs(d) < (meglioBasso ? .1 : 1)) return 'come prima'; return '<span class="' + (d > 0 ? 'cp-su' : 'cp-giu') + '">' + (d > 0 ? '▲ ' : '▼ ') + (meglioBasso ? N1.format(Math.abs(d)) + ' posizioni' : n(Math.abs(d)) + '%') + '</span>'; }
+  function mostraPres() {
+    var box = $('#cp-pres'); if (!P) { box.innerHTML = ''; return; }
+    var D = P.dettaglio, testa = '<div class="cp-h"><h3>La nostra presenza su Google, ora per ora</h3>', stato = (P.acceso ? '<b style="color:var(--good)">Controllo acceso</b>, ogni ora' : '<b>Controllo spento</b>') + (P.quando ? ' · ultimo ' + dq(P.quando) : '');
+    var comandi = '<span class="sp"></span><span class="small muted">' + stato + '</span><button class="ghost" id="cp-pa">' + (P.acceso ? 'Spegni' : 'Accendi') + '</button><button class="ghost" id="cp-pg">Controlla adesso</button></div>';
+    var guasto = P.esito || P.avviso ? '<p class="small" style="color:var(--bad);margin:0 0 8px">' + esc(P.esito || P.avviso) + '</p>' : '';
+    if (!D) { box.innerHTML = '<div class="card">' + testa + comandi + guasto + '<p class="muted">Ancora nessun dato.</p></div>'; agganci(); return; }
+    var O = P.ore.filter(function (x) { return x.c === cat; }), f = D.fine, H = 3600, tra = function (a, b) { return somma(O.filter(function (x) { return x.t >= f - a * H && x.t < f - b * H; })); };
+    var h = tra(24, 0), s7 = tra(192, 24), m = { viste: s7.viste / 7, clic: s7.clic / 7, pos: s7.pos }, L = D.ricerche.filter(function (r) { return r.c === cat; });
+    var viste24 = L.filter(function (r) { return r.h.viste; }), prima = viste24.filter(function (r) { return r.h.pos <= 10; }).length;
+    var d = m.viste ? (h.viste - m.viste) / m.viste : 0, liv = h.viste + m.viste < 20 ? ['medio', 'Pochi dati'] : d >= .15 ? ['poco', 'In aumento'] : d <= -.15 ? ['molto', 'In calo'] : ['medio', 'Stabile'];
+    // salite e scese: ultimi 3 giorni contro i 6 prima, solo dove siamo stati visti abbastanza da fidarsi
+    var mossi = L.filter(function (r) { return r.t3.viste >= 5 && r.t6.viste >= 5; }).map(function (r) { return { r: r, d: r.t6.pos - r.t3.pos }; });
+    var su = mossi.filter(function (x) { return x.d >= .5; }).sort(function (a, b) { return b.d - a.d; }).slice(0, 8), giu = mossi.filter(function (x) { return x.d <= -.5; }).sort(function (a, b) { return a.d - b.d; }).slice(0, 8);
+    var lista = function (l, v) { return l.length ? l.map(function (x) { return '<div class="rk nolink"><span class="lb">' + esc(x.r.q) + '<small>da ' + N1.format(x.r.t6.pos) + ' a ' + N1.format(x.r.t3.pos) + ' · ' + n(x.r.t3.viste) + ' visualizzazioni</small></span><b class="' + (x.d > 0 ? 'cp-su' : 'cp-giu') + '">' + (x.d > 0 ? '▲ ' : '▼ ') + N1.format(Math.abs(x.d)) + '</b></div>'; }).join('') : '<p class="muted small">' + v + '</p>'; };
+    box.innerHTML = '<div class="card">' + testa + '<span class="cp-liv ' + liv[0] + '" style="margin:0">' + liv[1] + '</span>' + comandi + guasto +
+      '<p class="small muted" style="margin:0">Ultime 24 ore disponibili, fino al ' + dq(f) + ' (Google ha qualche ora di ritardo), contro la media dei 7 giorni prima. Solo Italia, senza chi cerca Pandoora.</p>' +
+      '<div class="mini-kpi cp-k">' + [[n(h.viste), 'volte visti in 24 ore', variaz(h.viste, m.viste) || '—'], [n(h.clic), 'clic in 24 ore', 'di solito ' + N1.format(m.clic)], [h.pos ? N1.format(h.pos) : '—', 'posizione media', variaz(h.pos, m.pos, true) || '—'], [n(viste24.length), 'ricerche in cui siamo usciti', n(prima) + ' in prima pagina']].map(function (k) { return '<div><b>' + k[0] + '</b><span>' + k[1] + '</span><span class="muted">' + k[2] + '</span></div>'; }).join('') + '</div>' +
+      '<div class="cp-h" style="margin:16px 0 8px"><div class="seg small" id="cp-vi">' + [['ore', 'Ora per ora'], ['giorni', 'Giorno per giorno']].map(function (x) { return '<button data-v="' + x[0] + '"' + (vista === x[0] ? ' class="on"' : '') + '>' + x[1] + '</button>'; }).join('') + '</div><div class="seg small" id="cp-me">' + Object.keys(NOMET).map(function (k) { return '<button data-m="' + k + '"' + (met === k ? ' class="on"' : '') + '>' + NOMET[k] + '</button>'; }).join('') + '</div></div>' +
+      '<div class="chart-box" style="height:240px"><canvas id="cp-gr"></canvas></div>' +
+      '<div class="cols2" style="margin-top:14px"><div><h3>Ricerche in salita</h3><div class="rank">' + lista(su, 'Nessuna salita netta negli ultimi 3 giorni.') + '</div></div><div><h3>Ricerche in discesa</h3><div class="rank">' + lista(giu, 'Nessuna discesa netta negli ultimi 3 giorni.') + '</div></div></div>' +
+      '<div class="cp-h" style="margin:16px 0 0"><h3>Tutte le ricerche in cui usciamo <span class="muted">(' + n(L.length) + ')</span></h3><span class="sp"></span><input type="search" id="cp-ce" placeholder="Cerca una parola…" value="' + esc(cerca) + '" style="background:var(--page);border:1px solid var(--line-2);border-radius:11px;padding:7px 11px;color:inherit"></div><div class="cp-ric" id="cp-ri"></div></div>';
+    tabRic(); grafico(O); agganci();
+  }
+  function tabRic() {
+    var L = P.dettaglio.ricerche.filter(function (r) { return r.c === cat && (!cerca || r.q.indexOf(cerca) >= 0); }), v = L.slice(0, tutte ? 600 : 40), ps = function (x) { return x.pos ? '<span class="cp-pos ' + (x.pos <= 3.5 ? 'a' : x.pos <= 10 ? 'b' : '') + '">' + N1.format(x.pos) + '</span>' : '<span class="muted">—</span>'; };
+    $('#cp-ri').innerHTML = !v.length ? '<p class="muted small">Nessuna ricerca trovata.</p>' : '<table class="tbl"><thead><tr><th>Ricerca</th><th>Ultime 24 ore</th><th>Ultimi 3 giorni</th><th>6 giorni prima</th><th class="num">Viste in 10 giorni</th><th class="num">Clic</th></tr></thead><tbody>' +
+      v.map(function (r) { return '<tr><td><b>' + esc(r.q) + '</b></td><td>' + ps(r.h) + '</td><td>' + ps(r.t3) + '</td><td>' + ps(r.t6) + '</td><td class="num">' + n(r.tot.viste) + '</td><td class="num">' + n(r.tot.clic) + '</td></tr>'; }).join('') + '</tbody></table>' +
+      (L.length > v.length ? '<button class="ghost" id="cp-tu" style="margin-top:8px">Mostra tutte (' + n(L.length) + ')</button>' : '');
+    var b = $('#cp-tu'); if (b) b.onclick = function () { tutte = true; tabRic(); };
+  }
+  function grafico(O) {
+    if (graf) { graf.destroy(); graf = null; } if (!window.Chart) return;
+    var lab = [], val = [], per = {}, f = P.dettaglio.fine;
+    if (vista === 'ore') { O.forEach(function (x) { per[x.t] = x; }); for (var t = f - 240 * 3600; t < f; t += 3600) { lab.push(dq(t)); var x = per[t]; val.push(x ? x[met] : met === 'pos' ? null : 0); } }
+    else P.giorni.filter(function (x, i, a) { return x.c === cat && x.g !== a[a.length - 1].g; }).forEach(   // l'ultimo giorno è a metà: sembrerebbe un calo
+      function (x) { lab.push(x.g.slice(8) + '/' + x.g.slice(5, 7)); val.push(x[met]); });
+    var pos = met === 'pos';
+    graf = new Chart($('#cp-gr'), { type: pos || vista === 'giorni' ? 'line' : 'bar', data: { labels: lab, datasets: [{ label: NOMET[met], data: val, borderColor: '#3987e5', backgroundColor: pos || vista === 'giorni' ? 'rgba(57,135,229,.12)' : '#3987e5', borderWidth: pos || vista === 'giorni' ? 2 : 0, borderRadius: 2, pointRadius: 0, pointHoverRadius: 4, tension: .25, fill: !pos, spanGaps: true }] },
+      options: { responsive: true, maintainAspectRatio: false, animation: false, interaction: { mode: 'index', intersect: false }, plugins: { legend: { display: false } },
+        scales: { x: { ticks: { color: '#7f8aa0', maxTicksLimit: 10, maxRotation: 0 }, grid: { display: false } }, y: { reverse: pos, beginAtZero: !pos, suggestedMin: pos ? 1 : 0, title: { display: pos, text: 'in alto = meglio', color: '#7f8aa0' }, ticks: { color: '#7f8aa0', precision: pos ? 1 : 0 }, grid: { color: 'rgba(255,255,255,.06)' } } } } });
+  }
+  function agganci() {
+    $('#cp-pa').onclick = function () { this.disabled = true; caricaPres('comp_pos_auto', { acceso: !P.acceso }); };
+    $('#cp-pg').onclick = function () { this.disabled = true; this.textContent = 'Controllo…'; caricaPres('comp_pos_aggiorna', {}); };
+    $$('#cp-vi button').forEach(function (b) { b.onclick = function () { vista = b.dataset.v; mostraPres(); }; });
+    $$('#cp-me button').forEach(function (b) { b.onclick = function () { met = b.dataset.m; mostraPres(); }; });
+    var c = $('#cp-ce'); if (c) c.oninput = function () { cerca = c.value.trim().toLowerCase(); tabRic(); };
+  }
+  function caricaPres(a, corpo) {
+    return api(a || 'comp_presenza', !!corpo, corpo).then(function (r) { if (!r.presenza) { if (!r.ok) throw new Error(r.errore === 'azione' ? '' : r.errore); throw new Error('Per il controllo ogni ora va aggiornata la funzione "pd" su Supabase.'); } P = r; mostraPres(); })
+      .catch(function (e) { if (e.message === 'accesso' || !e.message) return; if (P) mostraPres(); msg(e.message, true); });
+  }
+
   /* ---------- comandi ---------- */
-  $('#cp-bar').addEventListener('click', function (e) { var b = e.target.closest('.cp-c'); if (!b || !R) return; cat = b.dataset.c; aperta = ''; try { localStorage.setItem('pdlive_comp', cat); } catch (x) {} disegna(); });
+  $('#cp-bar').addEventListener('click', function (e) { var b = e.target.closest('.cp-c'); if (!b || !R) return; cat = b.dataset.c; aperta = ''; try { localStorage.setItem('pdlive_comp', cat); } catch (x) {} tutte = false; disegna(); mostraPres(); });
   $('#cp-zona').addEventListener('change', function (e) { zona = e.target.value; if (R) disegna(); });
   function apriRiga(e) { var t = e.target.closest('.cp-r'); if (!t || e.target.closest('a')) return; aperta = aperta === t.dataset.k ? '' : t.dataset.k; disegna(); var x = $$('.cp-r').filter(function (y) { return y.dataset.k === t.dataset.k; })[0]; if (x) x.focus({ preventScroll: true }); }
   $('#cp-corpo').addEventListener('click', apriRiga);
@@ -156,7 +216,7 @@
   }
   $('#cp-agg').addEventListener('click', function () { var b = this; b.disabled = true; b.textContent = 'Leggo Google…'; carica('comp_aggiorna', true).then(function () { b.textContent = 'Rileggi Google adesso'; b.disabled = !(R && R.chiave); }); });
   $('#cp-agg').disabled = true;
-  function apri(t) { if (t === 'competitor' && !R) { msg('Carico i dati…'); carica('comp_stato'); } }
+  function apri(t) { if (t === 'competitor' && !R) { msg('Carico i dati…'); carica('comp_stato').then(function () { caricaPres(); }); clearInterval(orologio); orologio = setInterval(function () { if (!document.hidden && $('#tab-competitor').classList.contains('on') && document.activeElement !== $('#cp-ce')) caricaPres(); }, 600000); } }
   document.addEventListener('pd-tab', function (e) { apri(e.detail); });
   var att = $('.tabs button.on'); if (att) apri(att.dataset.tab);
 })();
