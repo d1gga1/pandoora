@@ -31,13 +31,13 @@
   function api(q) {
     return fetch(PDADM.url(q), { cache: 'no-store', headers: PDADM.headers() }).then(function (r) { if (r.status === 401) { PDADM.esci(); throw new Error('accesso'); } return r.json(); });
   }
-  var st = { p: '30', q: '', noti: '', azione: '', min_visite: '', ordina: 'recenti', paese: '' };
+  var st = { p: '30', q: '', noti: '', azione: '', min_visite: '', ordina: 'recenti', paese: '', prodotto: '' };
   try { var sv = JSON.parse(localStorage.getItem('pdlive_persone') || 'null'); if (sv) for (var k in sv) st[k] = sv[k]; } catch (e) {}
   var salva = function () { try { localStorage.setItem('pdlive_persone', JSON.stringify(st)); } catch (e) {} };
   var giorno = function (off) { var d = new Date(); d.setDate(d.getDate() - off); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
   var intervallo = function () { var g = { oggi: 0, '7': 6, '30': 29, '90': 89, '365': 364, tutto: 3650 }[st.p]; return { da: giorno(g == null ? 29 : g), a_: giorno(0) }; };
   var query = function () {
-    var iv = intervallo(), o = { a: 'persone', da: iv.da, a_: iv.a_, q: st.q, noti: st.noti, azione: st.azione, min_visite: st.min_visite, ordina: st.ordina, paese: st.paese };
+    var iv = intervallo(), o = { a: 'persone', da: iv.da, a_: iv.a_, q: st.q, noti: st.noti, azione: st.azione, min_visite: st.min_visite, ordina: st.ordina, paese: st.paese, prodotto: st.prodotto };
     return Object.keys(o).filter(function (k) { return o[k] !== '' && o[k] != null; }).map(function (k) { return k + '=' + encodeURIComponent(o[k]); }).join('&');
   };
 
@@ -49,6 +49,7 @@
       + '<div class="card"><div class="p-filters">'
       + '<div class="seg" id="p-per">' + [['oggi', 'Oggi'], ['7', '7 giorni'], ['30', '30 giorni'], ['90', '90 giorni'], ['365', '12 mesi'], ['tutto', 'Tutto']].map(function (x) { return '<button data-p="' + x[0] + '">' + x[1] + '</button>'; }).join('') + '</div>'
       + '<div class="grow"><input type="search" id="p-q" placeholder="Cerca nome, email, telefono, città, provider o codice Rif. WhatsApp…"></div>'
+      + '<select id="p-prod" aria-label="Prodotto visto"><option value="">Tutti i prodotti</option><option value="porte">🚪 Ha visto porte</option><option value="pannelli">🧱 Ha visto pannelli tamburati</option><option value="gres">◻️ Ha visto gres</option><option value="lavabi">🚰 Ha visto lavabi</option></select>'
       + '<select id="p-noti"><option value="">Tutti i visitatori</option><option value="1">★ Solo contatti noti</option><option value="0">Solo anonimi</option></select>'
       + '<select id="p-az"><option value="">Qualsiasi azione</option>' + ['whatsapp', 'telefono', 'email', 'carrello', 'carrello_tolto', 'preferito', 'checkout', 'modulo', 'scelta', 'aiuto', 'ordine', 'paga_avvio', 'paga_ok', 'paga_indietro', 'paga_no', 'paga_scaduto', 'preventivo', 'ricerca', 'copia', 'iscrizione', 'registrazione', 'download'].map(function (k) { return '<option value="' + k + '">' + azIc(k) + ' Ha fatto: ' + azNm(k) + '</option>'; }).join('') + '</select>'
       + '<select id="p-min"><option value="">Qualsiasi n. visite</option><option value="2">Tornati almeno 2 volte</option><option value="3">Almeno 3 visite</option><option value="5">Almeno 5 visite</option><option value="10">Almeno 10 visite</option></select>'
@@ -59,7 +60,7 @@
       + '<div class="p-list" id="p-list"></div>';
     $$('#p-per button', sec).forEach(function (b) { b.onclick = function () { st.p = b.dataset.p; carica(); }; });
     var t = null; $('#p-q', sec).oninput = function (e) { clearTimeout(t); t = setTimeout(function () { st.q = e.target.value.trim(); carica(); }, 350); };
-    [['#p-noti', 'noti'], ['#p-az', 'azione'], ['#p-min', 'min_visite'], ['#p-ord', 'ordina']].forEach(function (x) { $(x[0], sec).onchange = function (e) { st[x[1]] = e.target.value; carica(); }; });
+    [['#p-prod', 'prodotto'], ['#p-noti', 'noti'], ['#p-az', 'azione'], ['#p-min', 'min_visite'], ['#p-ord', 'ordina']].forEach(function (x) { $(x[0], sec).onchange = function (e) { st[x[1]] = e.target.value; carica(); }; });
     $('#p-csv', sec).onclick = csv;
     // pannello laterale del profilo
     var d = document.createElement('div'); d.className = 'drawer'; d.id = 'p-drawer'; d.hidden = true;
@@ -73,13 +74,14 @@
   function carica() {
     salva();
     $$('#p-per button', sec).forEach(function (b) { b.classList.toggle('on', b.dataset.p === st.p); });
-    $('#p-q', sec).value = st.q; $('#p-noti', sec).value = st.noti; $('#p-az', sec).value = st.azione; $('#p-min', sec).value = st.min_visite; $('#p-ord', sec).value = st.ordina;
+    $('#p-q', sec).value = st.q; $('#p-prod', sec).value = st.prodotto; $('#p-noti', sec).value = st.noti; $('#p-az', sec).value = st.azione; $('#p-min', sec).value = st.min_visite; $('#p-ord', sec).value = st.ordina;
     var L = $('#p-list', sec);
     if (!ultimi.length) L.innerHTML = '<div class="skel"></div><div class="skel"></div><div class="skel"></div>';
     else L.style.opacity = .55;
     return api(query()).then(function (r) {
       L.style.opacity = 1;
       if (!r.ok) { L.innerHTML = '<div class="card empty">Errore nel caricamento.</div>'; return; }
+      if (st.prodotto && r.prodotto !== st.prodotto) { L.innerHTML = '<div class="card empty">Il filtro per prodotto non è ancora attivo: prima va aggiornata la funzione "pd" su Supabase.</div>'; return; }
       ultimi = r.persone || [];
       var T = r.totali || {}, tutti = +T.tutti || 0, noti = +T.noti || 0;
       $('#p-kpi', sec).innerHTML = [['Visitatori', n(tutti), ''], ['★ Contatti noti', n(noti), tutti ? Math.round(noti / tutti * 100) + '% dei visitatori' : ''],

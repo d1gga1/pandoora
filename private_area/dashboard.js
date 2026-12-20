@@ -378,7 +378,7 @@
   var S = store.get('storico', { p: '30', da: '', a: '', f: {}, m: 'visitatori' });
   S.f = S.f || {};
   var storicoCaricato = false, grafico = null, datiSto = null;
-  var ETICHETTE = { paese: 'Paese', canale: 'Canale', sorgente: 'Sorgente', dispositivo: 'Dispositivo', tipo: 'Tipo', citta: 'Città', pagina: 'Pagina vista', ingresso: 'Ingresso', browser: 'Browser', so: 'Sistema', lingua: 'Lingua', regione: 'Regione', isp: 'Provider', azione: 'Azione', noti: 'Contatti', persona: 'Persona' };
+  var ETICHETTE = { paese: 'Paese', canale: 'Canale', sorgente: 'Sorgente', dispositivo: 'Dispositivo', tipo: 'Tipo', citta: 'Città', pagina: 'Pagina vista', ingresso: 'Ingresso', browser: 'Browser', so: 'Sistema', lingua: 'Lingua', regione: 'Regione', isp: 'Provider', azione: 'Azione', noti: 'Contatti', persona: 'Persona', prodotto: 'Prodotto visto' };
   var CANALI = ['Ricerca', 'AI', 'Social', 'Diretto', 'Altri siti', 'Email', 'Pubblicità', 'Campagne'];
   CANALI.forEach(function (c) { var o = document.createElement('option'); o.value = o.textContent = c; $('#f-canale').appendChild(o); });
 
@@ -407,13 +407,13 @@
     });
   });
   $('#f-applica').addEventListener('click', function () { if ($('#f-da').value && $('#f-a').value) { S.p = 'custom'; S.da = $('#f-da').value; S.a = $('#f-a').value; caricaStorico(); } });
-  ['paese', 'canale', 'dispositivo', 'tipo', 'noti', 'azione'].forEach(function (k) { $('#f-' + k).addEventListener('change', function (e) { setFiltro(k, e.target.value); }); });
+  ['prodotto', 'paese', 'canale', 'dispositivo', 'tipo', 'noti', 'azione'].forEach(function (k) { $('#f-' + k).addEventListener('change', function (e) { setFiltro(k, e.target.value); }); });
   $$('#metrica button').forEach(function (b) { b.addEventListener('click', function () { S.m = b.dataset.m; store.set('storico', S); disegnaGrafico(); }); });
 
   function caricaStorico() {
     storicoCaricato = true; store.set('storico', S);
     $$('#periodi button').forEach(function (b) { b.classList.toggle('on', b.dataset.p === S.p); });
-    ['paese', 'canale', 'dispositivo', 'tipo', 'noti', 'azione'].forEach(function (k) { $('#f-' + k).value = S.f[k] || ''; });
+    ['prodotto', 'paese', 'canale', 'dispositivo', 'tipo', 'noti', 'azione'].forEach(function (k) { $('#f-' + k).value = S.f[k] || ''; });
     $('#csv').href = PDADM.link('a=csv&' + query());
     $('#kpis').style.opacity = .5;
     return api('a=storico&' + query()).then(function (d) {
@@ -423,7 +423,7 @@
   }
 
   function chips() {
-    var el = $('#chips'), extra = Object.keys(S.f).filter(function (k) { return ['paese', 'canale', 'dispositivo', 'tipo', 'noti', 'azione'].indexOf(k) < 0; });
+    var el = $('#chips'), extra = Object.keys(S.f).filter(function (k) { return ['prodotto', 'paese', 'canale', 'dispositivo', 'tipo', 'noti', 'azione'].indexOf(k) < 0; });
     el.innerHTML = extra.map(function (k) { return '<span class="chip">' + ETICHETTE[k] + ': <b>' + esc(S.f[k]) + '</b><button data-k="' + k + '" aria-label="Togli filtro">×</button></span>'; }).join('') +
       (Object.keys(S.f).length ? '<button class="ghost" id="azzera" style="padding:3px 10px;font-size:12px">Togli tutti i filtri</button>' : '');
     $$('button[data-k]', el).forEach(function (b) { b.addEventListener('click', function () { setFiltro(b.dataset.k, ''); }); });
@@ -440,6 +440,8 @@
 
   function disegnaStorico(d) {
     chips();
+    // funzione sul server non ancora aggiornata: il filtro prodotto non verrebbe applicato, meglio dirlo che mostrare numeri sbagliati
+    if (S.f.prodotto && d.prodotto !== S.f.prodotto) $('#chips').insertAdjacentHTML('afterbegin', '<div class="note" style="width:100%">Il filtro per prodotto non è attivo: i numeri qui sotto sono di tutti i visitatori. Prima va aggiornata la funzione "pd" su Supabase.</div>');
     var k = d.kpi, p = d.prec;
     var tiles = [
       ['Visitatori unici', n(k.visitatori), delta(k.visitatori, p.visitatori)],
