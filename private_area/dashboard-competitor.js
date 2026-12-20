@@ -35,7 +35,7 @@
     '.cp-pos{display:inline-block;min-width:38px;text-align:center;font-weight:800;border-radius:8px;padding:3px 8px;background:rgba(255,107,107,.14);color:#ff9b9b}.cp-pos.a{background:rgba(34,196,147,.16);color:#6fe0bb}.cp-pos.b{background:rgba(255,197,61,.14);color:#ffd27a}' +
     '.cp-d{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;padding:6px 0 10px;white-space:normal}.cp-d ol{margin:6px 0 0;padding-left:22px;line-height:1.7}.cp-noi{color:#6fe0bb;font-weight:700}' +
     '.cp-v{display:grid;grid-template-columns:minmax(120px,190px) 1fr 54px;gap:10px;align-items:center;font-size:13px;padding:5px 0}.cp-v i{display:block;height:12px;border-radius:4px;background:#3987e5;min-width:2px}.cp-v.noi i{background:#22c493}.cp-v.noi span{color:#6fe0bb;font-weight:700}.cp-v b{text-align:right;font-variant-numeric:tabular-nums}.cp-v span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}' +
-    '#cp-pres>.card{margin-bottom:14px}.cp-h{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:10px}.cp-h h3{margin:0}.cp-h .sp{flex:1}.cp-ric{max-height:420px;overflow:auto;margin-top:8px}.cp-su{color:var(--good)!important;font-weight:700}.cp-giu{color:var(--bad)!important;font-weight:700}' +
+    '#cp-pres>.card,#cp-quad>.card{margin-bottom:14px}#cp-quad .table-wrap{max-height:none}#cp-quad th.num{text-align:right}.cp-st{display:inline-block;font-size:12px;font-weight:700;border-radius:8px;padding:3px 9px;white-space:nowrap}.cp-st.a{background:rgba(34,196,147,.16);color:#6fe0bb}.cp-st.b{background:rgba(255,197,61,.14);color:#ffd27a}.cp-st.c{background:rgba(57,135,229,.18);color:#8fbcf3}.cp-st.d{background:rgba(255,107,107,.14);color:#ff9b9b}.cp-fare{padding:10px 12px;border-left:3px solid var(--s3);background:rgba(25,158,112,.07);border-radius:0 8px 8px 0;margin-top:10px}.cp-h{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:10px}.cp-h h3{margin:0}.cp-h .sp{flex:1}.cp-ric{max-height:420px;overflow:auto;margin-top:8px}.cp-su{color:var(--good)!important;font-weight:700}.cp-giu{color:var(--bad)!important;font-weight:700}' +
     '@media(max-width:700px){.cp-v{grid-template-columns:110px 1fr 46px}}';
   document.head.appendChild(css);
 
@@ -43,7 +43,7 @@
     '<div class="cp-bar" id="cp-bar"><button class="cp-c" data-c="pannelli">Pannelli tamburati</button><button class="cp-c" data-c="porte">Porte per interni</button>' +
       '<select id="cp-zona" aria-label="Zona"><option value="it">Ricerche in tutta Italia</option><option value="vf">Solo Veneto e Friuli</option></select><span class="sp"></span>' +
       '<span id="cp-quando" class="small muted"></span><button id="cp-agg" class="btn">Rileggi Google adesso</button></div>' +
-    '<p id="cp-msg" class="small" role="status" style="margin:0 0 12px" hidden></p><div id="cp-pres"></div><div id="cp-corpo"></div>';
+    '<p id="cp-msg" class="small" role="status" style="margin:0 0 12px" hidden></p><div id="cp-pres"></div><div id="cp-quad"></div><div id="cp-corpo"></div>';
 
   var R = null, cat = 'pannelli', zona = 'it', aperta = '';
   try { cat = localStorage.getItem('pdlive_comp') === 'porte' ? 'porte' : 'pannelli'; } catch (e) {}
@@ -172,8 +172,37 @@
       '<div class="cp-h" style="margin:16px 0 0"><h3>Tutte le ricerche in cui usciamo <span class="muted">(' + n(L.length) + ')</span></h3><span class="sp"></span><input type="search" id="cp-ce" placeholder="Cerca una parola…" value="' + esc(cerca) + '" style="background:var(--page);border:1px solid var(--line-2);border-radius:11px;padding:7px 11px;color:inherit"></div><div class="cp-ric" id="cp-ri"></div></div>';
     tabRic(); grafico(O); agganci();
   }
+  /* ---------- argomento per argomento: perché usciamo, perché no, cosa fare ---------- */
+  var tema = '';
+  function stato(t) {
+    var g = t.guida && R && R.parole.filter(function (p) { return p.k === t.guida; })[0], o = g && g.serp && g.serp.org.filter(function (x) { return x.d === R.dominio; })[0], p = o ? o.p : null;
+    if (p && p <= 3 || !p && t.pos && t.pos <= 3.5) return { o: 1, c: 'a', t: 'Forti', g: g, p: p };
+    if (!p && g && g.serp && t.viste < t.vol * .02) return { o: 2, c: 'd', t: 'Lontani', g: g, p: p };   // visti pochissimo rispetto a quanto si cerca
+    if (p && p <= 10 || t.pos && t.pos <= 10.5) return { o: 3, c: 'b', t: 'In prima pagina', g: g, p: p };
+    if (t.pos && t.pos <= 20) return { o: 4, c: 'c', t: 'A un passo', g: g, p: p };
+    return { o: 2, c: 'd', t: 'Lontani', g: g, p: p };
+  }
+  function mostraQuad() {
+    var box = $('#cp-quad'), Q = P && P.quadro; if (!Q) { box.innerHTML = ''; return; }
+    // prima gli argomenti dove si guadagna di più: quelli in cui ci vedono ma non siamo ancora in alto
+    var L = Q.temi.filter(function (t) { return t.cat === cat; }).map(function (t) { var s = stato(t); return { t: t, s: s, peso: (s.c === 'a' ? .05 : s.c === 'd' ? .25 : 1) * (t.viste + 20) }; }).sort(function (a, b) { return b.peso - a.peso; });
+    var conta = function (c) { return L.filter(function (x) { return x.s.c === c; }).length; };
+    box.innerHTML = '<div class="card"><h3>Perché usciamo, perché no e cosa fare</h3><p class="small muted" style="margin:4px 0 10px">Tutte le ricerche italiane dal ' + dg(Q.da) + ' al ' + dg(Q.a) + ', raggruppate per argomento. In cima quelli dove si guadagna di più. Cliccate per il motivo e i consigli (analisi del 20/12/2026).</p>' +
+      '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px"><span class="cp-st a">Forti: ' + conta('a') + '</span><span class="cp-st b">In prima pagina: ' + conta('b') + '</span><span class="cp-st c">A un passo: ' + conta('c') + '</span><span class="cp-st d">Lontani: ' + conta('d') + '</span></div>' +
+      '<div class="table-wrap"><table class="tbl cp-tab"><thead><tr><th>Argomento</th><th>Come siamo messi</th><th class="num">Posizione media</th><th class="num">Volte visti</th><th class="num">Clic</th><th class="num">Ricerche diverse</th><th class="num">Cercato al mese</th></tr></thead><tbody>' +
+      L.map(function (x) {
+        var t = x.t, ap = tema === t.n, g = x.s.g, avanti = g && g.serp ? g.serp.org.map(function (o) { return o.d; }).filter(function (d, i, a) { return d !== R.dominio && a.indexOf(d) === i; }).slice(0, 5) : [];
+        return '<tr class="cp-r" data-t="' + esc(t.n) + '" tabindex="0" aria-expanded="' + ap + '"><td><b>' + esc(t.n) + '</b></td><td><span class="cp-st ' + x.s.c + '">' + x.s.t + '</span></td><td class="num">' + (t.pos ? N1.format(t.pos) : '—') + '</td><td class="num">' + n(t.viste) + '</td><td class="num">' + n(t.clic) + '</td><td class="num">' + n(t.nric) + '</td><td class="num">' + n(t.vol) + '</td></tr>' +
+          (ap ? '<tr><td colspan="7"><div style="white-space:normal;max-width:100ch;line-height:1.6"><b>Perché</b><br>' + esc(t.perche) + '<div class="cp-fare"><b>Cosa fare</b><br>' + esc(t.fare) + '</div></div><div class="cp-d" style="margin-top:12px"><div><b>Le ricerche più viste</b><ol>' + (t.ricerche.slice(0, 12).map(function (r) { return '<li>' + esc(r.k) + ' <span class="muted">posizione ' + N1.format(r.pos) + ' · ' + n(r.viste) + '</span></li>'; }).join('') || '<span class="muted">Nessuna.</span>') + '</ol></div>' +
+            '<div><b>Le nostre pagine che escono</b><ol>' + (t.pagine.map(function (p) { return '<li style="word-break:break-all">' + esc(p.k) + ' <span class="muted">posizione ' + N1.format(p.pos) + '</span></li>'; }).join('') || '<span class="muted">Nessuna.</span>') + '</ol><b>Pagina da spingere</b><br><a target="_blank" rel="noopener" href="https://' + esc(R.dominio + t.pag) + '">' + esc(t.pag) + '</a></div>' +
+            (avanti.length ? '<div><b>Chi c\'è per "' + esc(t.guida) + '"</b><ol>' + avanti.map(function (d) { return '<li>' + esc(d) + '</li>'; }).join('') + '</ol><span class="muted">Noi: ' + (x.s.p ? x.s.p + 'º' : 'fuori dalla prima pagina') + ' il ' + dg(g.serp.giorno) + '</span></div>' : '') + '</div></td></tr>' : '');
+      }).join('') + '</tbody></table></div></div>';
+  }
+  function apriTema(e) { var t = e.target.closest('.cp-r'); if (!t || e.target.closest('a')) return; tema = tema === t.dataset.t ? '' : t.dataset.t; mostraQuad(); var x = $$('#cp-quad .cp-r').filter(function (y) { return y.dataset.t === t.dataset.t; })[0]; if (x) x.focus({ preventScroll: true }); }
+  $('#cp-quad').addEventListener('click', apriTema);
+  $('#cp-quad').addEventListener('keydown', function (e) { if ((e.key === 'Enter' || e.key === ' ') && e.target.classList.contains('cp-r')) { e.preventDefault(); apriTema(e); } });
   function tabRic() {
-    var L = P.dettaglio.ricerche.filter(function (r) { return r.c === cat && (!cerca || r.q.indexOf(cerca) >= 0); }), v = L.slice(0, tutte ? 600 : 40), ps = function (x) { return x.pos ? '<span class="cp-pos ' + (x.pos <= 3.5 ? 'a' : x.pos <= 10 ? 'b' : '') + '">' + N1.format(x.pos) + '</span>' : '<span class="muted">—</span>'; };
+    var L = P.dettaglio.ricerche.filter(function (r) { return r.c === cat && (!cerca || r.q.indexOf(cerca) >= 0); }), v = L.slice(0, tutte ? 1500 : 40), ps = function (x) { return x.pos ? '<span class="cp-pos ' + (x.pos <= 3.5 ? 'a' : x.pos <= 10 ? 'b' : '') + '">' + N1.format(x.pos) + '</span>' : '<span class="muted">—</span>'; };
     $('#cp-ri').innerHTML = !v.length ? '<p class="muted small">Nessuna ricerca trovata.</p>' : '<table class="tbl"><thead><tr><th>Ricerca</th><th>Ultime 24 ore</th><th>Ultimi 3 giorni</th><th>6 giorni prima</th><th class="num">Viste in 10 giorni</th><th class="num">Clic</th></tr></thead><tbody>' +
       v.map(function (r) { return '<tr><td><b>' + esc(r.q) + '</b></td><td>' + ps(r.h) + '</td><td>' + ps(r.t3) + '</td><td>' + ps(r.t6) + '</td><td class="num">' + n(r.tot.viste) + '</td><td class="num">' + n(r.tot.clic) + '</td></tr>'; }).join('') + '</tbody></table>' +
       (L.length > v.length ? '<button class="ghost" id="cp-tu" style="margin-top:8px">Mostra tutte (' + n(L.length) + ')</button>' : '');
@@ -198,14 +227,14 @@
     var c = $('#cp-ce'); if (c) c.oninput = function () { cerca = c.value.trim().toLowerCase(); tabRic(); };
   }
   function caricaPres(a, corpo) {
-    return api(a || 'comp_presenza', !!corpo, corpo).then(function (r) { if (!r.presenza) { if (!r.ok) throw new Error(r.errore === 'azione' ? '' : r.errore); throw new Error('Per il controllo ogni ora va aggiornata la funzione "pd" su Supabase.'); } P = r; mostraPres(); })
+    return api(a || 'comp_presenza', !!corpo, corpo).then(function (r) { if (!r.presenza) { if (!r.ok) throw new Error(r.errore === 'azione' ? '' : r.errore); throw new Error('Per il controllo ogni ora va aggiornata la funzione "pd" su Supabase.'); } P = r; mostraPres(); mostraQuad(); })
       .catch(function (e) { if (e.message === 'accesso' || !e.message) return; if (P) mostraPres(); msg(e.message, true); });
   }
 
   /* ---------- comandi ---------- */
-  $('#cp-bar').addEventListener('click', function (e) { var b = e.target.closest('.cp-c'); if (!b || !R) return; cat = b.dataset.c; aperta = ''; try { localStorage.setItem('pdlive_comp', cat); } catch (x) {} tutte = false; disegna(); mostraPres(); });
+  $('#cp-bar').addEventListener('click', function (e) { var b = e.target.closest('.cp-c'); if (!b || !R) return; cat = b.dataset.c; aperta = ''; try { localStorage.setItem('pdlive_comp', cat); } catch (x) {} tutte = false; tema = ''; disegna(); mostraPres(); mostraQuad(); });
   $('#cp-zona').addEventListener('change', function (e) { zona = e.target.value; if (R) disegna(); });
-  function apriRiga(e) { var t = e.target.closest('.cp-r'); if (!t || e.target.closest('a')) return; aperta = aperta === t.dataset.k ? '' : t.dataset.k; disegna(); var x = $$('.cp-r').filter(function (y) { return y.dataset.k === t.dataset.k; })[0]; if (x) x.focus({ preventScroll: true }); }
+  function apriRiga(e) { var t = e.target.closest('.cp-r'); if (!t || e.target.closest('a')) return; aperta = aperta === t.dataset.k ? '' : t.dataset.k; disegna(); var x = $$('#cp-corpo .cp-r').filter(function (y) { return y.dataset.k === t.dataset.k; })[0]; if (x) x.focus({ preventScroll: true }); }
   $('#cp-corpo').addEventListener('click', apriRiga);
   $('#cp-corpo').addEventListener('keydown', function (e) { if ((e.key === 'Enter' || e.key === ' ') && e.target.classList.contains('cp-r')) { e.preventDefault(); apriRiga(e); } });
   function carica(a, post) {
