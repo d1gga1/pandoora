@@ -34,9 +34,9 @@
     '#cp-corpo>.card.mt,#cp-corpo>.cols2{margin-top:14px}#cp-corpo .table-wrap{max-height:none}#cp-corpo th.num,#cp-pres th.num{text-align:right}.cp-tab{min-width:860px}.cp-tab td{vertical-align:middle}.cp-tab tbody tr.cp-r{cursor:pointer}' +
     '.cp-pos{display:inline-block;min-width:38px;text-align:center;font-weight:800;border-radius:8px;padding:3px 8px;background:rgba(255,107,107,.14);color:#ff9b9b}.cp-pos.a{background:rgba(34,196,147,.16);color:#6fe0bb}.cp-pos.b{background:rgba(255,197,61,.14);color:#ffd27a}' +
     '.cp-d{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;padding:6px 0 10px;white-space:normal}.cp-d ol{margin:6px 0 0;padding-left:22px;line-height:1.7}.cp-noi{color:#6fe0bb;font-weight:700}' +
-    '.cp-v{display:grid;grid-template-columns:minmax(120px,190px) 1fr 54px;gap:10px;align-items:center;font-size:13px;padding:5px 0}.cp-v i{display:block;height:12px;border-radius:4px;background:#3987e5;min-width:2px}.cp-v.noi i{background:#22c493}.cp-v.noi span{color:#6fe0bb;font-weight:700}.cp-v b{text-align:right;font-variant-numeric:tabular-nums}.cp-v span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}' +
+    '.cp-v{display:grid;grid-template-columns:minmax(140px,210px) 1fr 96px;gap:10px;align-items:center;font-size:13px;padding:5px 0}.cp-v i{display:block;height:12px;border-radius:4px;background:#3987e5;min-width:2px}.cp-v.noi i{background:#22c493}.cp-v.noi span{color:#6fe0bb;font-weight:700}.cp-v b{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.cp-v b small{font-weight:400;opacity:.6;margin-left:6px;font-size:11px}.cp-v em{font-style:normal;opacity:.45;font-size:11px;display:inline-block;min-width:20px}.cp-vl{max-height:720px;overflow:auto;padding-right:4px}.cp-v span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}' +
     '#cp-pres>.card,#cp-quad>.card{margin-bottom:14px}#cp-quad .table-wrap{max-height:none}#cp-quad th.num{text-align:right}.cp-st{display:inline-block;font-size:12px;font-weight:700;border-radius:8px;padding:3px 9px;white-space:nowrap}.cp-st.a{background:rgba(34,196,147,.16);color:#6fe0bb}.cp-st.b{background:rgba(255,197,61,.14);color:#ffd27a}.cp-st.c{background:rgba(57,135,229,.18);color:#8fbcf3}.cp-st.d{background:rgba(255,107,107,.14);color:#ff9b9b}.cp-fare{padding:10px 12px;border-left:3px solid var(--s3);background:rgba(25,158,112,.07);border-radius:0 8px 8px 0;margin-top:10px}.cp-h{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:10px}.cp-h h3{margin:0}.cp-h .sp{flex:1}.cp-ric{max-height:420px;overflow:auto;margin-top:8px}.cp-su{color:var(--good)!important;font-weight:700}.cp-giu{color:var(--bad)!important;font-weight:700}' +
-    '@media(max-width:700px){.cp-v{grid-template-columns:110px 1fr 46px}}';
+    '@media(max-width:700px){.cp-v{grid-template-columns:120px 1fr 84px}}';
   document.head.appendChild(css);
 
   $('#tab-competitor').innerHTML =
@@ -45,14 +45,14 @@
       '<span id="cp-quando" class="small muted"></span><button id="cp-agg" class="btn">Rileggi Google adesso</button></div>' +
     '<p id="cp-msg" class="small" role="status" style="margin:0 0 12px" hidden></p><div id="cp-pres"></div><div id="cp-quad"></div><div id="cp-corpo"></div>';
 
-  var R = null, cat = 'pannelli', zona = 'it', aperta = '';
+  var R = null, cat = 'pannelli', zona = 'it', aperta = '', ordVis = 'quota', tuttiVis = false;
   try { cat = localStorage.getItem('pdlive_comp') === 'porte' ? 'porte' : 'pannelli'; } catch (e) {}
   var msg = function (t, male) { var p = $('#cp-msg'); p.hidden = !t; p.textContent = t || ''; p.style.color = male ? 'var(--bad)' : 'var(--good)'; };
 
   /* ---------- calcoli ---------- */
   function conti() {
     var L = R.parole.filter(function (p) { return p.cat === cat && p.serp; });
-    var T = { vol: 0, conAnnunci: 0, suAnnunci: 0, persi: 0, piu: 0, costo: 0, clic: 0, top3: 0, prima: 0, righe: [] }, vis = {}, ads = {}, totVis = 0;
+    var T = { vol: 0, conAnnunci: 0, suAnnunci: 0, persi: 0, piu: 0, costo: 0, clic: 0, top3: 0, prima: 0, righe: [] }, vis = {}, ads = {}, totVis = 0, pres = {};
     L.forEach(function (p) {
       var s = p.serp, vol = cat === 'porte' && zona === 'vf' ? p.vf : p.vol, k = s.su.length, q = quota(k);
       var noi = s.org.filter(function (o) { return o.d === R.dominio; }), pos = noi.length ? noi[0].p : null, g = p.google && p.google.adesso;
@@ -61,13 +61,13 @@
       var m = Math.min(4, k + 1), comprati = vol * COPERTURA * quota(m) / m, nuovi = comprati * (1 - (pos ? ctr(pos) : 0));
       T.vol += vol; if (k) T.conAnnunci += vol; T.suAnnunci += vol * q; T.persi += persi; T.piu += nuovi; T.costo += comprati * (p.c1 + p.c2) / 2; T.clic += clic;
       if (pos) { T.prima++; if (pos <= 3) T.top3++; }
-      s.org.forEach(function (o) { var c = vol * ctr(o.p) * (1 - q); vis[o.d] = (vis[o.d] || 0) + c; totVis += c; });
+      s.org.forEach(function (o) { var c = vol * ctr(o.p) * (1 - q); vis[o.d] = (vis[o.d] || 0) + c; totVis += c; var x = pres[o.d] = pres[o.d] || { k: [], best: 99 }; if (x.k.indexOf(p.k) < 0) x.k.push(p.k); if (o.p < x.best) x.best = o.p; });
       s.su.concat(s.giu).filter(function (d, i, a) { return a.indexOf(d) === i; }).forEach(function (d) { var x = ads[d] = ads[d] || { d: d, su: 0, tot: 0, k: [] }; x.tot++; if (s.su.indexOf(d) >= 0) x.su++; x.k.push(p.k); });
       var st = p.storia || [], prec = st[1];
       T.righe.push({ p: p, vol: vol, pos: pos, g: g, persi: persi, k: k, delta: prec && prec.pos && pos ? prec.pos - pos : null, uscita: !!(prec && prec.pos && !pos), entrata: !!(prec && !prec.pos && pos) });
     });
     T.n = L.length;
-    T.vis = Object.keys(vis).map(function (d) { return { d: d, q: totVis ? vis[d] / totVis * 100 : 0 }; }).sort(function (a, b) { return b.q - a.q; });
+    T.vis = Object.keys(vis).map(function (d) { return { d: d, q: totVis ? vis[d] / totVis * 100 : 0, n: pres[d].k.length, k: pres[d].k, best: pres[d].best }; }).sort(function (a, b) { return b.q - a.q || b.n - a.n; });
     T.ads = Object.keys(ads).map(function (d) { return ads[d]; }).sort(function (a, b) { return b.su - a.su || b.tot - a.tot; });
     // se ci sono abbastanza visite da annunci si usa la loro resa vera, altrimenti quella delle ricerche normali
     var v = R.visite && R.visite[cat], daAds = !!(v && v.pubblicita.n >= 50), o = v && (daAds ? v.pubblicita : v.ricerca);
@@ -124,19 +124,24 @@
             '<br><br><b>Costo per clic</b><br>da ' + String(r.p.c1.toFixed(2)).replace('.', ',') + ' a ' + String(r.p.c2.toFixed(2)).replace('.', ',') + ' €' + (r.p.cs ? ' (preso da "pannelli tamburati", Google non lo indica)' : '') + '</div></div></td></tr>' : '');
       }).join('') + '</tbody></table>';
 
-    var mostra = T.vis.slice(0, 12); if (iNoi >= 12) mostra.push(T.vis[iNoi]);
-    var mx = mostra.length ? mostra[0].q : 1;
-    var barre = mostra.map(function (x) { return '<div class="cp-v' + (x.d === R.dominio ? ' noi' : '') + '"><span title="' + esc(x.d) + '">' + esc(x.d) + '</span><i style="width:' + Math.max(1, x.q / mx * 100).toFixed(1) + '%"></i><b>' + N1.format(x.q) + '%</b></div>'; }).join('') +
-      (iNoi < 0 ? '<div class="cp-v noi"><span>' + esc(R.dominio) + '</span><i style="width:0"></i><b>0%</b></div>' : '');
+    // tutti i siti visti in prima pagina: per clic stimati o per numero di ricerche in cui compaiono
+    var ordinati = ordVis === 'ricerche' ? T.vis.slice().sort(function (a, b) { return b.n - a.n || b.q - a.q; }) : T.vis;
+    var LIM = 30, mostra = tuttiVis ? ordinati.slice() : ordinati.slice(0, LIM), jNoi = ordinati.map(function (x) { return x.d; }).indexOf(R.dominio);
+    if (jNoi >= mostra.length) mostra.push(ordinati[jNoi]);
+    var val = function (x) { return ordVis === 'ricerche' ? x.n : x.q; }, mx = mostra.length ? Math.max.apply(null, mostra.map(val)) || 1 : 1;
+    var barre = '<div class="seg small cp-ov" style="margin:0 0 10px">' + [['quota', 'Per clic stimati'], ['ricerche', 'Per numero di ricerche']].map(function (x) { return '<button data-vo="' + x[0] + '"' + (ordVis === x[0] ? ' class="on"' : '') + '>' + x[1] + '</button>'; }).join('') + '</div>' +
+      '<div class="cp-vl">' + mostra.map(function (x) { var pos = ordinati.indexOf(x) + 1; return '<div class="cp-v' + (x.d === R.dominio ? ' noi' : '') + '" title="' + esc(x.d + ' — migliore posizione ' + x.best + 'ª · ' + x.k.join(', ')) + '"><span><em>' + pos + '</em> ' + esc(x.d) + '</span><i style="width:' + Math.max(1, val(x) / mx * 100).toFixed(1) + '%"></i><b>' + (x.q > 0 && x.q < .05 ? '&lt;0,1' : N1.format(x.q)) + '%<small>' + x.n + ' ric.</small></b></div>'; }).join('') +
+      (iNoi < 0 ? '<div class="cp-v noi"><span>' + esc(R.dominio) + '</span><i style="width:0"></i><b>0%<small>0 ric.</small></b></div>' : '') + '</div>' +
+      (ordinati.length > LIM ? '<button class="btn" id="cp-vt" style="margin-top:10px">' + (tuttiVis ? 'Mostra solo i primi ' + LIM : 'Vedi tutti (' + ordinati.length + ')') + '</button>' : '');
     corpo.innerHTML =
       '<div class="card"><h3>Quanto ci pesa non fare pubblicità <span class="cp-liv ' + T.livello + '">' + { poco: 'Poco', medio: 'Abbastanza', molto: 'Molto' }[T.livello] + '</span></h3>' +
         frasi.map(function (f) { return '<p class="cp-tx">' + f + '</p>'; }).join('') +
         '<div class="mini-kpi cp-k">' + kp.map(function (k) { return '<div><b>' + k[0] + '</b><span>' + k[1] + '</span><span class="muted" style="opacity:.75">' + esc(k[2]) + '</span></div>'; }).join('') + '</div>' + pubbl +
         '<p class="small muted" style="margin:12px 0 0">Gli annunci comprano spazio, non posizione: secondo Google fare pubblicità non fa salire né scendere nei risultati normali.</p></div>' +
       '<div class="card mt"><h3>Dove usciamo noi e dove escono gli altri</h3><p class="small muted" style="margin:4px 0 10px">Cliccate una ricerca per vedere tutta la prima pagina.</p><div class="table-wrap">' + tab + '</div></div>' +
-      '<div class="cols2 mt"><div class="card"><h3>Chi si vede di più</h3><p class="small muted" style="margin:4px 0 10px">Quota dei clic stimati sui risultati normali della prima pagina. Verde: noi.</p>' + barre + '</div>' +
+      '<div class="cols2 mt"><div class="card"><h3>Chi si vede di più</h3><p class="small muted" style="margin:4px 0 10px">' + T.vis.length + ' siti visti nei risultati normali della prima pagina in ' + T.n + ' ricerche. La percentuale è la quota dei clic stimati; «ric.» dice in quante ricerche compare. Passate sopra un nome per vedere quali. Verde: noi.</p>' + barre + '</div>' +
       '<div class="card"><h3>Chi fa pubblicità</h3><p class="small muted" style="margin:4px 0 10px">Aziende viste con un annuncio e in quante ricerche su ' + T.n + '.</p>' +
-        (T.ads.length ? '<div class="table-wrap"><table class="tbl"><thead><tr><th>Azienda</th><th class="num">Sopra i risultati</th><th class="num">In tutto</th></tr></thead><tbody>' + T.ads.slice(0, 15).map(function (x) { return '<tr title="' + esc(x.k.join(', ')) + '"><td>' + dom(x.d) + '</td><td class="num">' + x.su + '</td><td class="num">' + x.tot + '</td></tr>'; }).join('') + '</tbody></table></div>' : '<p class="muted">Nessuna.</p>') + '</div></div>' +
+        (T.ads.length ? '<div class="table-wrap"><table class="tbl"><thead><tr><th>Azienda</th><th class="num">Sopra i risultati</th><th class="num">In tutto</th></tr></thead><tbody>' + T.ads.map(function (x) { return '<tr title="' + esc(x.k.join(', ')) + '"><td>' + dom(x.d) + '</td><td class="num">' + x.su + '</td><td class="num">' + x.tot + '</td></tr>'; }).join('') + '</tbody></table></div>' : '<p class="muted">Nessuna.</p>') + '</div></div>' +
       '<div class="card mt"><h3>Da dove vengono i numeri</h3><p class="small muted" style="line-height:1.6;margin:6px 0 0;max-width:110ch">' +
         '<b>Misurati:</b> prima pagina e annunci letti su Google dalla zona di Treviso' + (R.google ? '; posizione media e clic da Search Console, solo Italia, dal ' + dg(R.google.da) + ' al ' + dg(R.google.a) : '') + '; ricerche al mese e costo per clic dal Pianificatore di Google Ads (novembre 2025 – ottobre 2026' + (senzaCosto ? '; per alcune ricerche Google non dà il costo e si usa quello di "pannelli tamburati"' : '') + ').<br>' +
         '<b>Stimati:</b> con 1, 2, 3 o 4 annunci in alto vanno agli annunci l\'8, 13, 17 o 20% delle ricerche; un nostro annuncio comparirebbe in 6 ricerche su 10 e si dividerebbe i clic con gli altri; il costo è la media tra minimo e massimo. Servono per capire l\'ordine di grandezza, non come previsione. Gli annunci cambiano da un\'ora all\'altra.' +
@@ -236,6 +241,7 @@
   $('#cp-zona').addEventListener('change', function (e) { zona = e.target.value; if (R) disegna(); });
   function apriRiga(e) { var t = e.target.closest('.cp-r'); if (!t || e.target.closest('a')) return; aperta = aperta === t.dataset.k ? '' : t.dataset.k; disegna(); var x = $$('#cp-corpo .cp-r').filter(function (y) { return y.dataset.k === t.dataset.k; })[0]; if (x) x.focus({ preventScroll: true }); }
   $('#cp-corpo').addEventListener('click', apriRiga);
+  $('#cp-corpo').addEventListener('click', function (e) { var b = e.target.closest('[data-vo]'); if (b) { ordVis = b.dataset.vo; disegna(); return; } if (e.target.closest('#cp-vt')) { tuttiVis = !tuttiVis; disegna(); } });
   $('#cp-corpo').addEventListener('keydown', function (e) { if ((e.key === 'Enter' || e.key === ' ') && e.target.classList.contains('cp-r')) { e.preventDefault(); apriRiga(e); } });
   function carica(a, post) {
     return api(a, post).then(function (r) {
