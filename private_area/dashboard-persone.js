@@ -37,7 +37,8 @@
   var giorno = function (off) { var d = new Date(); d.setDate(d.getDate() - off); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
   var intervallo = function () { var g = { oggi: 0, '7': 6, '30': 29, '90': 89, '365': 364, tutto: 3650 }[st.p]; return { da: giorno(g == null ? 29 : g), a_: giorno(0) }; };
   var query = function () {
-    var iv = intervallo(), o = { a: 'persone', da: iv.da, a_: iv.a_, q: st.q, noti: st.noti, azione: st.azione, min_visite: st.min_visite, ordina: st.ordina, paese: st.paese, prodotto: st.prodotto };
+    var esc0 = ['CN', 'US', 'CA', 'SA', 'SG', 'EC', 'MY', 'TW']; try { var ev = JSON.parse(localStorage.getItem('pdlive_escludi') || 'null'); if (Array.isArray(ev)) esc0 = ev; } catch (e) {}
+    var iv = intervallo(), o = { escludi: esc0.join(','), a: 'persone', da: iv.da, a_: iv.a_, q: st.q, noti: st.noti, azione: st.azione, min_visite: st.min_visite, ordina: st.ordina, paese: st.paese, prodotto: st.prodotto };
     return Object.keys(o).filter(function (k) { return o[k] !== '' && o[k] != null; }).map(function (k) { return k + '=' + encodeURIComponent(o[k]); }).join('&');
   };
 
@@ -192,5 +193,6 @@
   window.PDPersona = { apri: apri };
 
   document.addEventListener('pd-tab', function (e) { if (e.detail === 'persone') { monta(); carica(); } });
+  document.addEventListener('pd-paesi', function () { var s = document.getElementById('tab-persone'); if (montata && s && s.classList.contains('on')) carica(); });   // filtro Paesi cambiato (21/12/2026)
   if ((localStorage.getItem('pdlive_tab') || '').indexOf('persone') >= 0) { monta(); carica(); }
 })();

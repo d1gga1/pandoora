@@ -314,6 +314,9 @@
     if (!i) { i = document.createElement('i'); i.className = 'cnt'; b.appendChild(i); }
     i.textContent = n; i.hidden = !n;
   }
-  function contatore() { api('c_riepilogo').then(function (r) { if (r.ok) segnaNuovi(((r.stati.ricevuto || {}).n || 0) + (+r.bozze_aperte || 0)); }).catch(function () {}); }
+  var ultimoN = null;
+  function contatore() { api('c_riepilogo').then(function (r) { if (!r.ok) return; var nn = ((r.stati.ricevuto || {}).n || 0) + (+r.bozze_aperte || 0); segnaNuovi(nn);
+    var so = $('#tab-ordini'); if (ultimoN !== null && nn !== ultimoN && fatto.o && so && so.classList.contains('on') && $('#modal').hidden) caricaOrdini();   // nuova richiesta con la scheda aperta (21/12/2026)
+    ultimoN = nn; }).catch(function () {}); }
   contatore(); setInterval(function () { if (!document.hidden) contatore(); }, 60000);
 })();

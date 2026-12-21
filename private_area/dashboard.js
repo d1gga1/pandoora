@@ -314,7 +314,7 @@
   function salvaEscl() {
     store.set('escludi', ESCL); etichettaPaesi();
     clearTimeout(ricarica);
-    ricarica = setTimeout(function () { disegnaLive._firma = null; caricaLive(); if (storicoCaricato) caricaStorico(); }, 500);
+    ricarica = setTimeout(function () { disegnaLive._firma = null; caricaLive(); if (storicoCaricato) caricaStorico(); document.dispatchEvent(new CustomEvent('pd-paesi', { detail: ESCL.slice() })); }, 500);
   }
   btnPaesi.addEventListener('click', function () {
     apriModal('<h2>Paesi</h2><p class="small muted">Togliete la spunta ai paesi da non contare: spariscono da Live, statistiche, grafici e tabelle. Le loro visite restano consultabili nella tabella a parte sotto «Ultime visite».</p>' +

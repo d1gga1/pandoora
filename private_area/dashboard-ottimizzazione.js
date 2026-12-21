@@ -282,7 +282,7 @@
     });
   });
   var aperta = false;
-  function apri(t) { if (t === 'ottimizzazione' && !aperta) { aperta = true; carica('ott_stato'); } }
+  function apri(t) { if (t === 'ottimizzazione' && (!aperta || Date.now() - aperta > 300000)) { aperta = Date.now(); carica('ott_stato'); } }   // 21/12/2026: si rilegge dopo 5 minuti
   document.addEventListener('pd-tab', function (e) { apri(e.detail); });
   var att = $('.tabs button.on'); if (att) apri(att.dataset.tab);
 })();

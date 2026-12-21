@@ -117,7 +117,8 @@
       D = x[0]; N = { linee: x[1].pricing.door.lines }; msg(''); disegna();
     }).catch(function (e) { if (e.message !== 'accesso') msg(e.message, true); });
   }
-  function apri(t) { if (t === 'prezzi' && !D) carica(); }
+  var letto = 0;
+  function apri(t) { if (t === 'prezzi' && (!D || Date.now() - letto > 300000)) { letto = Date.now(); carica(); } }   // 21/12/2026: si rilegge dopo 5 minuti
   document.addEventListener('pd-tab', function (e) { apri(e.detail); });
   var att = $('.tabs button.on'); if (att) apri(att.dataset.tab);
 })();

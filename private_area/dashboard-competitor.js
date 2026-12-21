@@ -251,7 +251,10 @@
   }
   $('#cp-agg').addEventListener('click', function () { var b = this; b.disabled = true; b.textContent = 'Leggo Google…'; carica('comp_aggiorna', true).then(function () { b.textContent = 'Rileggi Google adesso'; b.disabled = !(R && R.chiave); }); });
   $('#cp-agg').disabled = true;
-  function apri(t) { if (t === 'competitor' && !R) { msg('Carico i dati…'); carica('comp_stato').then(function () { caricaPres(); }); clearInterval(orologio); orologio = setInterval(function () { if (!document.hidden && $('#tab-competitor').classList.contains('on') && document.activeElement !== $('#cp-ce')) caricaPres(); }, 600000); } }
+  var lettoR = 0;
+  function apri(t) { if (t === 'competitor' && R && Date.now() - lettoR > 1800000) { lettoR = Date.now(); carica('comp_stato').then(function () { caricaPres(); }); return; }   // 21/12/2026
+    if (t === 'competitor' && !R) { lettoR = Date.now(); msg('Carico i dati…'); carica('comp_stato').then(function () { caricaPres(); }); clearInterval(orologio); orologio = setInterval(function () { if (!document.hidden && $('#tab-competitor').classList.contains('on') && document.activeElement !== $('#cp-ce')) caricaPres(); }, 600000); } }
   document.addEventListener('pd-tab', function (e) { apri(e.detail); });
+  document.addEventListener('pd-paesi', function () { if (!R) return; R = null; if ($('#tab-competitor').classList.contains('on')) apri('competitor'); });   // filtro Paesi cambiato (21/12/2026)
   var att = $('.tabs button.on'); if (att) apri(att.dataset.tab);
 })();
