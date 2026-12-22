@@ -560,10 +560,10 @@
     var dims=p.type==='cube'?'<span class="s-dim">'+s.w+' × '+s.d+' × '+s.h+' cm · '+p.preset.cols*p.preset.rows+' vani</span>':s?'<span class="s-dim">'+s.w+' × '+s.d+' × '+s.h+' cm'+(p.std.length>1?' · '+p.std.length+' misure':'')+'</span>':'<span class="s-dim">L 60–90 × H 210 cm · anche fuori misura</span>';
     var sw='<span class="s-swatches">'+(p.finishes||[]).slice(0,5).map(function(f){return '<i title="'+esc(f)+'" style="background:'+swatch(f)+'"></i>'}).join('')+'</span>';
     return '<article class="s-card" data-type="'+p.type+'"'+(p.ap||p.amb?' data-amb="1"':'')+' data-id="'+esc(p.id)+'">'
-      +'<a class="s-card-img" href="'+pURL(p)+'" tabindex="-1" aria-label="Apri '+esc(p.name)+'"><img '+(p._thumb?'src="'+p._thumb+'"':imgAttrs(p))+' alt="'+esc(p.alt||p.name)+'" loading="lazy" decoding="async"><span class="glare"></span>'
+      +'<a class="s-card-img" href="'+pURL(p)+(sub==='filo-muro'&&p.type==='door'&&!p.onlyOpen?'#filo-muro':'')+'" tabindex="-1" aria-label="Apri '+esc(p.name)+'"><img '+(p._thumb?'src="'+p._thumb+'"':imgAttrs(p))+' alt="'+esc(p.alt||p.name)+'" loading="lazy" decoding="async"><span class="glare"></span>'
       +(p.badge?'<span class="s-badge">'+esc(p.badge)+'</span>':'')+(p.custom||p.type==='door'?'<span class="s-badge g r2">Su misura</span>':'')
       +'<span class="s-card-q">'+IC.eye+'Scopri e configura</span></a>'
-      +top+'<h3><a href="'+pURL(p)+'">'+esc(p.name)+'</a></h3><p class="s-desc">'+esc(p.desc||'')+'</p>'+dims+sw
+      +top+'<h3><a href="'+pURL(p)+(sub==='filo-muro'&&p.type==='door'&&!p.onlyOpen?'#filo-muro':'')+'">'+esc(p.name)+'</a></h3><p class="s-desc">'+esc(p.desc||'')+'</p>'+dims+sw
       +'<div class="s-price">'+(many?'<small>da</small>':'')+eur.format(price)+(p.type==='door'?'<span>+ IVA · con posa in Veneto, FVG e Lombardia '+eur.format(price+150)+'</span>':'')+'</div>'
       +'<div class="s-card-foot"><button class="s-add" type="button" data-add="'+esc(p.id)+'" aria-label="Aggiungi '+esc(p.name)+' al carrello">'+IC.plus+'<span>Aggiungi</span></button>'
       +'<button class="s-fav" type="button" data-fav="'+esc(p.id)+'" aria-pressed="'+fav+'" aria-label="Salva nei preferiti">'+IC.heart+'</button></div>'
@@ -1191,6 +1191,7 @@
     var state={sub:(location.hash||'').replace('#',''),sort:'rel',custom:false,fin:'',price:''};
     var grid=$('#s-grid'),cnt=$('#s-count');
     var solo=document.body.dataset.solo?document.body.dataset.solo.split(','):null; /* cataloghi porte-scorrevoli e porte-a-libro */
+    if(solo&&solo.length===1&&solo[0]==='filo-muro'&&!state.sub)state.sub='filo-muro'; /* catalogo porte filo muro (22/12/2026): schede e prezzi in versione filo muro */
     var mine=P.filter(function(p){return p.cat===id&&(!solo||(p.subs||[p.sub]).some(function(x){return solo.indexOf(x)>=0}))});
     $$('#s-subs .s-sub').forEach(function(b){var n=b.dataset.sub?mine.filter(function(p){return (p.subs||[p.sub]).indexOf(b.dataset.sub)>=0}).length:mine.length;var e=document.createElement('em');e.textContent=n;b.appendChild(e)});
     var fins={};mine.forEach(function(p){(p.finishes||[]).forEach(function(f){fins[f]=1})});
