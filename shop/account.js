@@ -10,13 +10,25 @@
   function tokenLeggi() { try { return localStorage.getItem(TK) || sessionStorage.getItem(TK) || ''; } catch (e) { return ''; } }
   function tokenSalva(t, ricorda) { try { localStorage.removeItem(TK); sessionStorage.removeItem(TK); if (t) { (ricorda === false ? sessionStorage : localStorage).setItem(TK, t); localStorage.setItem('pdHaAcc', '1'); } } catch (e) {} }
   function intestazioni(json) { var h = { 'X-PD': '1' }; if (json) h['Content-Type'] = 'application/json'; var t = tokenLeggi(); if (t) h['X-PD-Token'] = t; return h; }
-  var ACC = '/shop/account/';
+  /* Lingua della pagina. I testi italiani sono in questo file; quelli delle altre 27 lingue in /shop/i18n/conto.<lingua>.js
+     (window.PD_CONTO), scritti da _seo-tools/conto_lingue_20261222/gen.py: si caricano solo sulle pagine estere. */
+  var LG = String(document.documentElement.lang || 'it').slice(0, 2).toLowerCase(); if (LG === 'nb') LG = 'no';
+  var LOC = { it: 'it-IT', en: 'en-IE', no: 'nb-NO', sr: 'sr-Latn-RS', ar: 'ar-AE-u-nu-latn', zh: 'zh-CN' }[LG] || LG;
+  var LP = LG === 'it', attesaL = [], TA2 = {}; // LP = testi della lingua pronti
+  function A(x) { return TA2[x] || x; } // testi della pagina "Il mio account"
+  function quandoLingua(f) { if (LP) f(); else attesaL.push(f); }
+  if (!LP) (function () {
+    var e = document.createElement('script'); e.src = '/shop/i18n/conto.' + LG + '.js?v=1';
+    e.onload = e.onerror = function () { var D = window.PD_CONTO; if (D) { Object.assign(T, D.t); Object.assign(TC, D.c); PG = D.p; TA2 = D.a || {}; } LP = true; var q = attesaL; attesaL = []; q.forEach(function (f) { f(); }); };
+    document.head.appendChild(e);
+  })();
+  var SHOP = (LG !== 'it' && (/^(\/[a-z]{2}\/[a-z-]+\/)/.exec(location.pathname) || [])[1] || '/shop/'), ACC = SHOP + 'account/';
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
-  var EUR = new Intl.NumberFormat('it-IT', { style: 'currency', currency: 'EUR', maximumFractionDigits: 2, minimumFractionDigits: 0 });
+  var EUR = new Intl.NumberFormat(LOC, { style: 'currency', currency: 'EUR', maximumFractionDigits: 2, minimumFractionDigits: 0 });
   var eur = function (x) { return EUR.format(+x || 0); };
-  var dataIt = function (t, ora) { var d = new Date(t * 1000); return d.toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric' }) + (ora ? ', ' + d.toLocaleTimeString('it-IT', { hour: '2-digit', minute: '2-digit' }) : ''); };
+  var dataIt = function (t, ora) { var d = new Date(t * 1000); return d.toLocaleDateString(LOC, { day: 'numeric', month: 'long', year: 'numeric' }) + (ora ? ', ' + d.toLocaleTimeString(LOC, { hour: '2-digit', minute: '2-digit' }) : ''); };
   function ls(k, v) { try { if (v === undefined) return JSON.parse(localStorage.getItem(k) || 'null'); localStorage.setItem(k, JSON.stringify(v)); } catch (e) { return null; } }
   var IC = {
     user: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>',
@@ -32,10 +44,14 @@
     plus: '<svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" fill="none" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>'
   };
 
+  /* bottone in alto nella lingua della pagina: accedi | accedi o registrati | il mio account */
+  var TA = ({"en": "Sign in|Sign in or register|My account", "de": "Anmelden|Anmelden oder registrieren|Mein Konto", "fr": "Connexion|Se connecter ou s’inscrire|Mon compte", "es": "Acceder|Acceder o registrarse|Mi cuenta", "pt": "Entrar|Entrar ou registar-se|A minha conta", "nl": "Inloggen|Inloggen of registreren|Mijn account", "pl": "Zaloguj się|Zaloguj się lub zarejestruj|Moje konto", "cs": "Přihlásit|Přihlásit se nebo zaregistrovat|Můj účet", "sk": "Prihlásiť|Prihlásiť sa alebo zaregistrovať|Môj účet", "sl": "Prijava|Prijava ali registracija|Moj račun", "hr": "Prijava|Prijava ili registracija|Moj račun", "sr": "Prijava|Prijava ili registracija|Moj nalog", "sq": "Hyr|Hyr ose regjistrohu|Llogaria ime", "el": "Σύνδεση|Σύνδεση ή εγγραφή|Ο λογαριασμός μου", "tr": "Giriş|Giriş yap veya kaydol|Hesabım", "ar": "دخول|تسجيل الدخول أو إنشاء حساب|حسابي", "zh": "登录|登录或注册|我的账户", "ro": "Intră în cont|Autentificare sau înregistrare|Contul meu", "hu": "Belépés|Belépés vagy regisztráció|Fiókom", "bg": "Вход|Вход или регистрация|Моят профил", "sv": "Logga in|Logga in eller registrera dig|Mitt konto", "da": "Log ind|Log ind eller opret konto|Min konto", "no": "Logg inn|Logg inn eller registrer deg|Min konto", "fi": "Kirjaudu|Kirjaudu tai rekisteröidy|Oma tili", "lt": "Prisijungti|Prisijungti arba registruotis|Mano paskyra", "lv": "Ieiet|Ieiet vai reģistrēties|Mans konts", "et": "Logi sisse|Logi sisse või registreeru|Minu konto"}[(document.documentElement.lang || 'it').slice(0, 2)] || 'Accedi|Accedi o registrati|Il mio account').split('|');
+
   /* ---------------- stato e chiamate al server ---------------- */
   var S = { pronto: false, utente: null, indirizzi: [], n_ordini: 0, offline: false };
   var attesa = [];
   function api(a, dati) {
+    if (/^(accedi|registra|recupera|ordine)$/.test(a)) try { localStorage.setItem('pdAccDove', SHOP); } catch (e) {} // i link delle email aprono la pagina italiana: da lì si torna alla lingua del cliente
     var get = a === 'stato';
     var attesaMs = a === 'ordine' ? 45000 : 12000; // l'ordine salva i dati e invia le email: gli diamo più tempo
     var tempo = new Promise(function (ok) { setTimeout(function () { ok(null); }, attesaMs); }); // se il server non risponde in tempo
@@ -43,15 +59,22 @@
       method: 'POST', cache: 'no-store',
       headers: intestazioni(true), body: JSON.stringify(Object.assign({ a: a, pdv: window.pdVisitatore ? window.pdVisitatore() : '' }, dati || {}))
     }).then(function (r) {
-      return r.json().catch(function () { return { ok: false, errore: 'Risposta non valida dal server.' }; }).then(function (j) {
+      return r.json().catch(function () { return { ok: false, errore: T.gen }; }).then(function (j) {
         if (j && j.token) tokenSalva(j.token, j.ricorda);
         if (a === 'esci' || a === 'elimina' && j && j.ok) tokenSalva('');
         if (a === 'stato' && j && j.ok && !j.utente) tokenSalva('');
         if (r.status === 401 && a !== 'accedi' && j && j.errore === 'Accesso richiesto') { tokenSalva(''); S.utente = null; aggiornaHeader(); } // password sbagliata: resta collegato
+        if (LG !== 'it' && j && j.errore) j.errore = erroreLingua(a, j, r.status);
         return j;
       });
-    })]).then(function (r) { return r || { ok: false, offline: true, errore: a === 'ordine' ? 'La risposta sta tardando. Prima di reinviare, controllate la vostra email: se entro qualche minuto non arriva il riepilogo dell\'ordine, scriveteci su WhatsApp al +39 388 470 6887.' : 'Il server non risponde. Riprovate tra qualche minuto, oppure inviate l\'ordine su WhatsApp dal carrello.' }; })
-      .catch(function () { return { ok: false, offline: true, errore: 'Connessione non riuscita. Controllate la rete e riprovate.' }; });
+    })]).then(function (r) { return r || { ok: false, offline: true, errore: a === 'ordine' ? T.lenta : T.srv }; })
+      .catch(function () { return { ok: false, offline: true, errore: T.rete }; });
+  }
+  function erroreLingua(a, j, stato) {
+    if (j.campo === 'paga') return T.prezzi;
+    if (j.campo === 'email') return stato === 409 ? T.esiste : T.eMail;
+    if (stato === 401 && /^(accedi|email|elimina|password)$/.test(a)) return a === 'accedi' ? T.log : A('Password non corretta.');
+    return T[{ telefono: 'eTel', privacy: 'ePriv', password: 'ePw', nuova: 'ePw' }[j.campo]] || (j.campo ? T.eCampi : T.gen);
   }
   function carrelloLocale() { return ls('pdShopCart2') || []; }
   function preferitiLocali() { return ls('pdShopFav') || []; }
@@ -100,9 +123,9 @@
           applica(d, false); sporco = { carrello: 1, preferiti: 1 }; invia();
         } else applica(d, true);
       } else applica(d, false);
-    }).then(function () { attesa.forEach(function (f) { f(); }); attesa = []; });
+    }).then(function () { quandoLingua(function () { var q = attesa; attesa = []; q.forEach(function (f) { f(); }); }); });
   }
-  function quandoPronto(f) { if (S.pronto) f(); else attesa.push(f); }
+  function quandoPronto(f) { if (S.pronto) quandoLingua(f); else attesa.push(f); }
 
   /* ---------------- pulsante nell'intestazione ---------------- */
   function aggiornaHeader() {
@@ -115,22 +138,19 @@
     }
     var u = S.utente;
     b.classList.toggle('pa-in', !!u);
-    b.setAttribute('aria-label', u ? 'Il mio account' : 'Accedi o registrati');
-    b.innerHTML = IC.user + (u ? esc(u.nome || 'Account') : 'Accedi') + (u ? '<span class="pa-ini" aria-hidden="true">' + esc((u.nome || '?').charAt(0).toUpperCase()) + '</span>' : '');
+    b.setAttribute('aria-label', u ? TA[2] : TA[1]);
+    b.innerHTML = IC.user + (u ? esc(u.nome || 'Account') : TA[0]) + (u ? '<span class="pa-ini" aria-hidden="true">' + esc((u.nome || '?').charAt(0).toUpperCase()) + '</span>' : '');
   }
 
   /* ---------------- moduli ---------------- */
 
-  /* PD_CO_I18N: testi del modulo d'ordine nelle lingue principali (03/12/2026). Le altre lingue usano l'inglese. */
-  var COL = String(document.documentElement.lang || 'it').slice(0, 2).toLowerCase();
-  var COT = {"it": {"x": "Chiudi", "coT": "Richiesta d'ordine", "coI": "Inviando la richiesta non pagate ancora nulla e non serve nessuna carta. <b>Per il pagamento vi contatta un nostro gestore dopo l'ordine</b>: insieme confermate ordine, tempi e prezzo (50% di anticipo alla conferma, 50% quando la merce è pronta). Il rilievo delle misure si fa dopo la conferma e l'anticipo.", "sconti": "Sconti", "hai": "Avete già un account?", "acc": "Accedi", "via": "Via e numero civico", "cap": "CAP", "citta": "Città", "prov": "Provincia", "provPh": "es. TV", "paese": "Paese", "paeseV": "Italia", "note": "Note per noi (facoltative)", "noteP": "Misure del vano, piano, orari, richieste…", "crea": "Create il mio account con questi dati: ritrovo ordini, carrello e preferiti", "pw": "Scegliete una password (almeno 8 caratteri)", "nl": "Voglio ricevere la newsletter con offerte e novità", "priv2": "Ho letto l'<a href=\"/privacy/\" target=\"_blank\">informativa privacy</a> e acconsento al trattamento dei dati per gestire la richiesta.", "invia": "Invia la richiesta d'ordine", "consegna": "Consegna", "siete": "Siete", "priv_": "Privato", "az": "Azienda", "prof": "Professionista", "nome1": "Nome", "cogn": "Cognome", "telL": "Telefono", "zona": "Zona <small style=\"font-weight:400;opacity:.7\">(facoltativa: città o provincia)</small>", "zonaPh": "es. Treviso", "rs": "Ragione sociale", "piva": "Partita IVA", "cf": "Codice fiscale", "invio": "Invio in corso…", "ok1": "Ottima scelta", "ordN": "Ordine", "okP": "Avete comprato direttamente da chi produce: niente ricarichi da rivenditore, misure fatte sul vostro vano e una squadra che vi segue fino alla consegna. Vi abbiamo mandato il riepilogo via email.", "st1": "Entro 24 ore lavorative", "st1s": "vi contatta un nostro gestore per rivedere l'ordine e il prezzo e per indicarvi come pagare", "cont": "Continua sullo shop", "dom": "Domande sul prodotto o sul pagamento?", "o": "o", "eCampi": "Compilate i campi evidenziati.", "eMail": "Controllate l'indirizzo email.", "ePriv": "Serve il consenso all'informativa privacy.", "ePw": "La password deve avere almeno 8 caratteri.", "eTel": "Controllate il numero di telefono."}, "en": {"x": "Close", "coT": "Order request", "coI": "Sending the request costs nothing and no card is needed. <b>For payment, one of our managers contacts you after the order</b>: together you confirm the order, lead time and price (50% deposit on confirmation, 50% when the goods are ready). Site measurement is done after confirmation and deposit.", "sconti": "Discounts", "hai": "Already have an account?", "acc": "Log in", "via": "Street and number", "cap": "Postcode", "citta": "City", "prov": "County / region", "provPh": "", "paese": "Country", "paeseV": "", "note": "Notes for us (optional)", "noteP": "Opening sizes, floor, delivery times, requests…", "crea": "Create my account with these details: orders, cart and favourites in one place", "pw": "Choose a password (at least 8 characters)", "nl": "I want to receive the newsletter with offers and news", "priv2": "I have read the <a href=\"/privacy/\" target=\"_blank\">privacy policy</a> and agree to my data being used to handle the request.", "invia": "Send the order request", "consegna": "Delivery", "siete": "You are", "priv_": "Private customer", "az": "Company", "prof": "Professional", "nome1": "First name", "cogn": "Last name", "telL": "Phone", "zona": "Area <small style=\"font-weight:400;opacity:.7\">(optional: city or region)</small>", "zonaPh": "e.g. Brussels", "rs": "Company name", "piva": "VAT number", "cf": "Tax code (optional)", "invio": "Sending…", "ok1": "Great choice", "ordN": "Order", "okP": "You bought directly from the manufacturer: no dealer mark-up, made to your exact sizes and a team that follows you until delivery. We have emailed you a summary.", "st1": "Within 24 working hours", "st1s": "one of our managers contacts you to review order and price and to explain how to pay", "cont": "Back to the shop", "dom": "Questions about the product or payment?", "o": "or", "eCampi": "Please fill in the highlighted fields.", "eMail": "Please check the email address.", "ePriv": "Please accept the privacy policy.", "ePw": "The password must be at least 8 characters.", "eTel": "Please check the phone number."}, "de": {"x": "Schließen", "coT": "Bestellanfrage", "coI": "Mit der Anfrage zahlen Sie noch nichts, eine Karte ist nicht nötig. <b>Für die Zahlung meldet sich nach der Bestellung ein Ansprechpartner bei Ihnen</b>: gemeinsam bestätigen Sie Bestellung, Lieferzeit und Preis (50% Anzahlung bei Bestätigung, 50% wenn die Ware fertig ist). Das Aufmaß erfolgt nach Bestätigung und Anzahlung.", "sconti": "Rabatte", "hai": "Schon ein Konto?", "acc": "Anmelden", "via": "Straße und Hausnummer", "cap": "PLZ", "citta": "Ort", "prov": "Bundesland / Region", "provPh": "", "paese": "Land", "paeseV": "", "note": "Hinweise für uns (optional)", "noteP": "Maße der Öffnung, Stockwerk, Lieferzeiten, Wünsche…", "crea": "Mit diesen Daten mein Konto anlegen: Bestellungen, Warenkorb und Favoriten", "pw": "Passwort wählen (mindestens 8 Zeichen)", "nl": "Ich möchte den Newsletter mit Angeboten und Neuheiten erhalten", "priv2": "Ich habe die <a href=\"/privacy/\" target=\"_blank\">Datenschutzerklärung</a> gelesen und bin mit der Verarbeitung meiner Daten zur Bearbeitung der Anfrage einverstanden.", "invia": "Bestellanfrage senden", "consegna": "Lieferung", "siete": "Sie sind", "priv_": "Privatkunde", "az": "Unternehmen", "prof": "Fachbetrieb", "nome1": "Vorname", "cogn": "Nachname", "telL": "Telefon", "zona": "Gebiet <small style=\"font-weight:400;opacity:.7\">(optional: Stadt oder Region)</small>", "zonaPh": "z. B. München", "rs": "Firmenname", "piva": "USt-IdNr.", "cf": "Steuernummer (optional)", "invio": "Wird gesendet…", "ok1": "Gute Wahl", "ordN": "Bestellung", "okP": "Sie kaufen direkt beim Hersteller: kein Händleraufschlag, Fertigung nach Ihren Maßen und ein Team, das Sie bis zur Lieferung begleitet. Die Zusammenfassung haben wir Ihnen per E-Mail geschickt.", "st1": "Innerhalb von 24 Arbeitsstunden", "st1s": "meldet sich ein Ansprechpartner, prüft Bestellung und Preis und erklärt die Zahlung", "cont": "Weiter im Shop", "dom": "Fragen zum Produkt oder zur Zahlung?", "o": "oder", "eCampi": "Bitte füllen Sie die markierten Felder aus.", "eMail": "Bitte prüfen Sie die E-Mail-Adresse.", "ePriv": "Bitte stimmen Sie der Datenschutzerklärung zu.", "ePw": "Das Passwort muss mindestens 8 Zeichen haben.", "eTel": "Bitte prüfen Sie die Telefonnummer."}, "fr": {"x": "Fermer", "coT": "Demande de commande", "coI": "L'envoi de la demande ne vous engage à aucun paiement et aucune carte n'est demandée. <b>Pour le paiement, un responsable vous contacte après la commande</b> : ensemble vous confirmez commande, délais et prix (50 % d'acompte à la confirmation, 50 % quand la marchandise est prête). La prise de mesures se fait après confirmation et acompte.", "sconti": "Remises", "hai": "Vous avez déjà un compte ?", "acc": "Se connecter", "via": "Rue et numéro", "cap": "Code postal", "citta": "Ville", "prov": "Département / région", "provPh": "", "paese": "Pays", "paeseV": "", "note": "Notes pour nous (facultatives)", "noteP": "Mesures de la baie, étage, horaires, demandes…", "crea": "Créer mon compte avec ces données : commandes, panier et favoris", "pw": "Choisissez un mot de passe (8 caractères minimum)", "nl": "Je souhaite recevoir la newsletter avec offres et nouveautés", "priv2": "J'ai lu la <a href=\"/privacy/\" target=\"_blank\">politique de confidentialité</a> et j'accepte le traitement de mes données pour gérer la demande.", "invia": "Envoyer la demande de commande", "consegna": "Livraison", "siete": "Vous êtes", "priv_": "Particulier", "az": "Entreprise", "prof": "Professionnel", "nome1": "Prénom", "cogn": "Nom", "telL": "Téléphone", "zona": "Zone <small style=\"font-weight:400;opacity:.7\">(facultatif : ville ou région)</small>", "zonaPh": "ex. Lyon", "rs": "Raison sociale", "piva": "N° de TVA", "cf": "Identifiant fiscal (facultatif)", "invio": "Envoi en cours…", "ok1": "Excellent choix", "ordN": "Commande", "okP": "Vous achetez directement au fabricant : pas de marge de revendeur, fabrication à vos mesures et une équipe qui vous suit jusqu'à la livraison. Nous vous avons envoyé le récapitulatif par e-mail.", "st1": "Sous 24 heures ouvrées", "st1s": "un responsable vous contacte pour revoir la commande et le prix et vous indiquer comment payer", "cont": "Continuer sur la boutique", "dom": "Une question sur le produit ou le paiement ?", "o": "ou", "eCampi": "Veuillez remplir les champs en surbrillance.", "eMail": "Vérifiez l'adresse e-mail.", "ePriv": "Veuillez accepter la politique de confidentialité.", "ePw": "Le mot de passe doit comporter au moins 8 caractères.", "eTel": "Vérifiez le numéro de téléphone."}, "es": {"x": "Cerrar", "coT": "Solicitud de pedido", "coI": "Al enviar la solicitud no paga nada y no se necesita tarjeta. <b>Para el pago le contacta uno de nuestros gestores después del pedido</b>: juntos confirman pedido, plazos y precio (50 % de anticipo a la confirmación, 50 % cuando la mercancía está lista). La toma de medidas se hace tras la confirmación y el anticipo.", "sconti": "Descuentos", "hai": "¿Ya tiene una cuenta?", "acc": "Acceder", "via": "Calle y número", "cap": "Código postal", "citta": "Ciudad", "prov": "Provincia / región", "provPh": "", "paese": "País", "paeseV": "", "note": "Notas para nosotros (opcionales)", "noteP": "Medidas del hueco, planta, horarios, peticiones…", "crea": "Crear mi cuenta con estos datos: pedidos, carrito y favoritos", "pw": "Elija una contraseña (mínimo 8 caracteres)", "nl": "Quiero recibir la newsletter con ofertas y novedades", "priv2": "He leído la <a href=\"/privacy/\" target=\"_blank\">política de privacidad</a> y acepto el tratamiento de mis datos para gestionar la solicitud.", "invia": "Enviar la solicitud de pedido", "consegna": "Entrega", "siete": "Usted es", "priv_": "Particular", "az": "Empresa", "prof": "Profesional", "nome1": "Nombre", "cogn": "Apellidos", "telL": "Teléfono", "zona": "Zona <small style=\"font-weight:400;opacity:.7\">(opcional: ciudad o provincia)</small>", "zonaPh": "p. ej. Madrid", "rs": "Razón social", "piva": "NIF-IVA", "cf": "NIF (opcional)", "invio": "Enviando…", "ok1": "Excelente elección", "ordN": "Pedido", "okP": "Ha comprado directamente al fabricante: sin margen de distribuidor, fabricado a sus medidas y un equipo que le acompaña hasta la entrega. Le hemos enviado el resumen por email.", "st1": "En 24 horas laborables", "st1s": "le contacta un gestor para revisar pedido y precio y explicarle cómo pagar", "cont": "Seguir en la tienda", "dom": "¿Preguntas sobre el producto o el pago?", "o": "o", "eCampi": "Rellene los campos marcados.", "eMail": "Compruebe la dirección de email.", "ePriv": "Debe aceptar la política de privacidad.", "ePw": "La contraseña debe tener al menos 8 caracteres.", "eTel": "Compruebe el número de teléfono."}};
-  var T = COT[COL] || COT.en;
-  /* PD_CO_I18N_2 */ var COT2 = {"it": {"steps": "<li><b>Conferma e anticipo del 50%</b><span>l'ordine diventa definitivo</span></li><li><b>Rilievo delle misure</b><span>dopo l'anticipo, per produrre sul vostro vano al millimetro</span></li><li><b>Produzione a Fontanelle (TV)</b><span>nel nostro stabilimento, con i controlli prima della spedizione</span></li><li><b>Saldo del 50% e consegna</b><span>quando la merce è pronta; posa compresa in Veneto, Friuli Venezia Giulia e Lombardia, se l'avete scelta</span></li>", "gar": "Porte con garanzia di 2 anni e 10 anni su cerniere e serratura AGB.", "come": "Ordinate come", "mod": "Modifica", "nuovo": "Nuovo indirizzo", "ritiro": "Ritiro in sede o da concordare", "salva": "Salva nel mio account", "segui": "Segui l'ordine"}, "en": {"steps": "<li><b>Confirmation and 50% deposit</b><span>the order becomes final</span></li><li><b>Measurement</b><span>after the deposit, so we build to your opening to the millimetre</span></li><li><b>Production in Fontanelle (Italy)</b><span>in our own factory, checked before shipping</span></li><li><b>50% balance and delivery</b><span>when the goods are ready; shipping across Europe on a pallet</span></li>", "gar": "Doors with a 2-year warranty and 10 years on AGB hinges and lock.", "come": "Ordering as", "mod": "Edit", "nuovo": "New address", "ritiro": "Collection from our factory or to be agreed", "salva": "Save to my account", "segui": "Track the order"}, "de": {"steps": "<li><b>Bestätigung und 50% Anzahlung</b><span>die Bestellung wird verbindlich</span></li><li><b>Aufmaß</b><span>nach der Anzahlung, damit wir millimetergenau fertigen</span></li><li><b>Fertigung in Fontanelle (Italien)</b><span>im eigenen Werk, mit Kontrolle vor dem Versand</span></li><li><b>50% Restzahlung und Lieferung</b><span>wenn die Ware fertig ist; Versand auf Palette in ganz Europa</span></li>", "gar": "Türen mit 2 Jahren Garantie und 10 Jahren auf AGB-Bänder und -Schloss.", "come": "Sie bestellen als", "mod": "Ändern", "nuovo": "Neue Adresse", "ritiro": "Abholung im Werk oder nach Absprache", "salva": "In meinem Konto speichern", "segui": "Bestellung verfolgen"}, "fr": {"steps": "<li><b>Confirmation et acompte de 50 %</b><span>la commande devient définitive</span></li><li><b>Prise de mesures</b><span>après l'acompte, pour fabriquer au millimètre</span></li><li><b>Fabrication à Fontanelle (Italie)</b><span>dans notre usine, contrôlée avant l'expédition</span></li><li><b>Solde de 50 % et livraison</b><span>quand la marchandise est prête ; expédition sur palette dans toute l'Europe</span></li>", "gar": "Portes garanties 2 ans et 10 ans sur charnières et serrure AGB.", "come": "Vous commandez en tant que", "mod": "Modifier", "nuovo": "Nouvelle adresse", "ritiro": "Retrait à l'usine ou à convenir", "salva": "Enregistrer dans mon compte", "segui": "Suivre la commande"}, "es": {"steps": "<li><b>Confirmación y anticipo del 50 %</b><span>el pedido pasa a ser definitivo</span></li><li><b>Toma de medidas</b><span>tras el anticipo, para fabricar al milímetro</span></li><li><b>Producción en Fontanelle (Italia)</b><span>en nuestra fábrica, con controles antes del envío</span></li><li><b>Saldo del 50 % y entrega</b><span>cuando la mercancía está lista; envío en palé a toda Europa</span></li>", "gar": "Puertas con 2 años de garantía y 10 años en bisagras y cerradura AGB.", "come": "Pide como", "mod": "Modificar", "nuovo": "Nueva dirección", "ritiro": "Recogida en fábrica o a convenir", "salva": "Guardar en mi cuenta", "segui": "Seguir el pedido"}}; Object.assign(T, COT2[COL] || COT2.en);
+  /* testi del modulo d'ordine, dell'accesso e degli avvisi */
+  var COL = LG, T = {"x": "Chiudi", "coT": "Richiesta d'ordine", "coI": "Inviando la richiesta non pagate ancora nulla e non serve nessuna carta. <b>Per il pagamento vi contatta un nostro gestore dopo l'ordine</b>: insieme confermate ordine, tempi e prezzo (50% di anticipo alla conferma, 50% quando la merce è pronta). Il rilievo delle misure si fa dopo la conferma e l'anticipo.", "sconti": "Sconti", "hai": "Avete già un account?", "acc": "Accedi", "via": "Via e numero civico", "cap": "CAP", "citta": "Città", "prov": "Provincia", "provPh": "es. TV", "paese": "Paese", "paeseV": "Italia", "note": "Note per noi (facoltative)", "noteP": "Misure del vano, piano, orari, richieste…", "crea": "Create il mio account con questi dati: ritrovo ordini, carrello e preferiti", "pw": "Scegliete una password (almeno 8 caratteri)", "nl": "Voglio ricevere la newsletter con offerte e novità", "priv2": "Ho letto l'<a href=\"/privacy/\" target=\"_blank\">informativa privacy</a> e acconsento al trattamento dei dati per gestire la richiesta.", "invia": "Invia la richiesta d'ordine", "consegna": "Consegna", "siete": "Siete", "priv_": "Privato", "az": "Azienda", "prof": "Professionista", "nome1": "Nome", "cogn": "Cognome", "telL": "Telefono", "zona": "Zona <small style=\"font-weight:400;opacity:.7\">(facoltativa: città o provincia)</small>", "zonaPh": "es. Treviso", "rs": "Ragione sociale", "piva": "Partita IVA", "cf": "Codice fiscale", "invio": "Invio in corso…", "ok1": "Ottima scelta", "ordN": "Ordine", "okP": "Avete comprato direttamente da chi produce: niente ricarichi da rivenditore, misure fatte sul vostro vano e una squadra che vi segue fino alla consegna. Vi abbiamo mandato il riepilogo via email.", "st1": "Entro 24 ore lavorative", "st1s": "vi contatta un nostro gestore per rivedere l'ordine e il prezzo e per indicarvi come pagare", "cont": "Continua sullo shop", "dom": "Domande sul prodotto o sul pagamento?", "o": "o", "eCampi": "Compilate i campi evidenziati.", "eMail": "Controllate l'indirizzo email.", "ePriv": "Serve il consenso all'informativa privacy.", "ePw": "La password deve avere almeno 8 caratteri.", "eTel": "Controllate il numero di telefono.", "steps": "<li><b>Conferma e anticipo del 50%</b><span>l'ordine diventa definitivo</span></li><li><b>Rilievo delle misure</b><span>dopo l'anticipo, per produrre sul vostro vano al millimetro</span></li><li><b>Produzione a Fontanelle (TV)</b><span>nel nostro stabilimento, con i controlli prima della spedizione</span></li><li><b>Saldo del 50% e consegna</b><span>quando la merce è pronta; posa compresa in Veneto, Friuli Venezia Giulia e Lombardia, se l'avete scelta</span></li>", "gar": "Porte con garanzia di 2 anni e 10 anni su cerniere e serratura AGB.", "come": "Ordinate come", "mod": "Modifica", "nuovo": "Nuovo indirizzo", "ritiro": "Ritiro in sede o da concordare", "salva": "Salva nel mio account", "segui": "Segui l'ordine", "em": "Email", "pwL": "Password", "mos": "Mostra", "nas": "Nascondi", "mom": "Un attimo…", "resta": "Resta collegato", "dim": "Password dimenticata?", "recT": "Scrivete l'email del vostro account: vi mandiamo un link per scegliere una nuova password.", "recB": "Mandami il link", "recI": "Torna all'accesso", "recOk": "Fatto. Se l'email corrisponde a un account, tra poco ricevete il link (controllate anche nello spam). Il link vale 1 ora.", "gen": "Qualcosa non ha funzionato.", "log": "Email o password non corretti.", "lenta": "La risposta sta tardando. Prima di reinviare, controllate la vostra email: se entro qualche minuto non arriva il riepilogo dell'ordine, scriveteci su WhatsApp al +39 388 470 6887.", "srv": "Il server non risponde. Riprovate tra qualche minuto, oppure inviate l'ordine su WhatsApp dal carrello.", "rete": "Connessione non riuscita. Controllate la rete e riprovate.", "noreg": "L'ordine non è stato registrato. Riprovate, oppure inviatelo su WhatsApp dal carrello.", "scad": "Il vostro accesso è scaduto: accedete di nuovo (link \"Accedi\" qui sopra) oppure inserite i vostri dati. Il carrello è salvato.", "pronto": "<b>Il vostro account è pronto:</b> confermate l'email dal messaggio che vi abbiamo inviato.", "esiste": "Con questa email esiste già un account: accedete per ritrovare ordini, carrello e preferiti.", "prezzi": ""};
   function campo(n, lab, o) {
     o = o || {};
     var t = o.type || 'text', v = o.v == null ? '' : o.v, cls = o.w ? ' class="w"' : '';
     if (t === 'textarea') return '<label' + cls + '>' + lab + '<textarea name="' + n + '" maxlength="' + (o.max || 1000) + '" placeholder="' + esc(o.ph || '') + '">' + esc(v) + '</textarea></label>';
-    if (t === 'password') return '<label' + cls + '>' + lab + '<span class="pa-pw"><input name="' + n + '" type="password" autocomplete="' + (o.ac || 'current-password') + '" minlength="8" maxlength="200"' + (o.req === false ? '' : ' required') + '><button type="button" data-pw>' + ({it:'Mostra',en:'Show',de:'Anzeigen',fr:'Afficher',es:'Mostrar'}[COL] || 'Show') + '</button></span></label>';
+    if (t === 'password') return '<label' + cls + '>' + lab + '<span class="pa-pw"><input name="' + n + '" type="password" autocomplete="' + (o.ac || 'current-password') + '" minlength="8" maxlength="200"' + (o.req === false ? '' : ' required') + '><button type="button" data-pw>' + T.mos + '</button></span></label>';
     return '<label' + cls + '>' + lab + '<input name="' + n + '" type="' + t + '" value="' + esc(v) + '"' + (o.ac ? ' autocomplete="' + o.ac + '"' : '') + (o.im ? ' inputmode="' + o.im + '"' : '') + (o.ph ? ' placeholder="' + esc(o.ph) + '"' : '') + (o.req ? ' required' : '') + ' maxlength="' + (o.max || 190) + '"></label>';
   }
   function anagraficaHTML(u, conEmail) {
@@ -139,14 +159,14 @@
     return '<div class="pa-lab">' + T.siete + '<div class="pa-seg" data-tipo>' + [['privato', T.priv_], ['azienda', T.az], ['professionista', T.prof]].map(function (x) {
       return '<button type="button" data-v="' + x[0] + '" aria-pressed="' + (tipo === x[0]) + '">' + x[1] + '</button>'; }).join('') + '</div><input type="hidden" name="tipo" value="' + esc(tipo) + '"></div>'
       + '<div class="pa-g">' + campo('nome', T.nome1, { v: u.nome, ac: 'given-name', req: 1, max: 80 }) + campo('cognome', T.cogn, { v: u.cognome, ac: 'family-name', req: 1, max: 80 })
-      + (conEmail ? campo('email', 'Email', { type: 'email', v: u.email, ac: 'email', req: 1 }) : '')
+      + (conEmail ? campo('email', T.em, { type: 'email', v: u.email, ac: 'email', req: 1 }) : '')
       + campo('telefono', T.telL, { type: 'tel', v: u.telefono, ac: 'tel', im: 'tel', req: 1, max: 40, w: !conEmail ? 0 : 0 })
       + campo('zona', T.zona, { v: u.zona, ac: 'address-level2', max: 120, w: 1, ph: T.zonaPh }) + '</div>'
       + '<div class="pa-g" data-azienda' + (tipo === 'privato' ? ' hidden' : '') + '>' + campo('azienda', T.rs, { v: u.azienda, ac: 'organization', w: 1, max: 160 })
       + campo('piva', T.piva, { v: u.piva, max: 30 }) + campo('cf', T.cf, { v: u.cf, max: 30 }) + '</div>';
   }
   function legaModulo(f) {
-    $$('[data-pw]', f).forEach(function (b) { b.onclick = function () { var i = b.previousElementSibling; i.type = i.type === 'password' ? 'text' : 'password'; b.textContent = i.type === 'password' ? 'Mostra' : 'Nascondi'; }; });
+    $$('[data-pw]', f).forEach(function (b) { b.onclick = function () { var i = b.previousElementSibling; i.type = i.type === 'password' ? 'text' : 'password'; b.textContent = i.type === 'password' ? T.mos : T.nas; }; });
     var seg = $('[data-tipo]', f);
     if (seg) $$('button', seg).forEach(function (b) {
       b.onclick = function () {
@@ -174,12 +194,12 @@
     return o;
   }
   function erroreModulo(f, r) {
-    var m = $('.pa-msg', f); if (m) { m.className = 'pa-msg'; m.textContent = r.errore || 'Qualcosa non ha funzionato.'; }
+    var m = $('.pa-msg', f); if (m) { m.className = 'pa-msg'; m.textContent = r.errore || T.gen; }
     if (r.campo) { var i = $('[name="' + r.campo + '"]', f); if (i) { i.classList.add('err'); i.focus(); } }
   }
   function attendi(f, si, testo) {
     var b = $('button[type=submit]', f); if (!b) return;
-    if (si) { b.dataset.t = b.textContent; b.textContent = testo || 'Un attimo…'; b.disabled = true; } else { b.textContent = b.dataset.t || b.textContent; b.disabled = false; }
+    if (si) { b.dataset.t = b.textContent; b.textContent = testo || T.mom; b.disabled = true; } else { b.textContent = b.dataset.t || b.textContent; b.disabled = false; }
     var n = $('[data-nopaga]', f); if (n) n.disabled = !!si;
   }
   function controllaPrima(f) { // controllo veloce prima di inviare
@@ -198,9 +218,9 @@
 
   /* modulo di accesso (usato nella pagina account e nella richiesta d'ordine) */
   function moduloAccesso(box, fatto, extra) {
-    box.innerHTML = '<form class="pa-f" novalidate>' + campo('email', 'Email', { type: 'email', ac: 'email', req: 1 }) + campo('password', 'Password', { type: 'password' })
-      + '<div class="pa-row"><label class="pa-chk"><input type="checkbox" name="ricordami" checked> Resta collegato</label><button type="button" class="pa-link" data-recupera>Password dimenticata?</button></div>'
-      + '<p class="pa-msg" role="alert"></p><button type="submit" class="s-btn s-btn-p">Accedi</button>' + (extra || '') + '</form>';
+    box.innerHTML = '<form class="pa-f" novalidate>' + campo('email', T.em, { type: 'email', ac: 'email', req: 1 }) + campo('password', T.pwL, { type: 'password' })
+      + '<div class="pa-row"><label class="pa-chk"><input type="checkbox" name="ricordami" checked> ' + T.resta + '</label><button type="button" class="pa-link" data-recupera>' + T.dim + '</button></div>'
+      + '<p class="pa-msg" role="alert"></p><button type="submit" class="s-btn s-btn-p">' + T.acc + '</button>' + (extra || '') + '</form>';
     var f = $('form', box); legaModulo(f);
     $('[data-recupera]', f).onclick = function () { moduloRecupero(box, function () { moduloAccesso(box, fatto, extra); }, $('[name=email]', f).value); };
     f.onsubmit = function (e) {
@@ -215,16 +235,16 @@
     return f;
   }
   function moduloRecupero(box, indietro, email) {
-    box.innerHTML = '<form class="pa-f" novalidate><p class="pa-sub" style="margin:0">Scrivete l\'email del vostro account: vi mandiamo un link per scegliere una nuova password.</p>'
-      + campo('email', 'Email', { type: 'email', ac: 'email', req: 1, v: email }) + '<p class="pa-msg" role="alert"></p><button type="submit" class="s-btn s-btn-p">Mandami il link</button>'
-      + '<div class="pa-alt"><button type="button" class="pa-link" data-back>Torna all\'accesso</button></div></form>';
+    box.innerHTML = '<form class="pa-f" novalidate><p class="pa-sub" style="margin:0">' + T.recT + '</p>'
+      + campo('email', T.em, { type: 'email', ac: 'email', req: 1, v: email }) + '<p class="pa-msg" role="alert"></p><button type="submit" class="s-btn s-btn-p">' + T.recB + '</button>'
+      + '<div class="pa-alt"><button type="button" class="pa-link" data-back>' + T.recI + '</button></div></form>';
     var f = $('form', box); legaModulo(f);
     $('[data-back]', f).onclick = indietro;
     f.onsubmit = function (e) {
       e.preventDefault(); if (!controllaPrima(f)) return; attendi(f, true);
       api('recupera', { email: valori(f).email }).then(function (r) {
         attendi(f, false); if (!r.ok) return erroreModulo(f, r);
-        var m = $('.pa-msg', f); m.className = 'pa-msg ok'; m.textContent = 'Fatto. Se l\'email corrisponde a un account, tra poco ricevete il link (controllate anche nello spam). Il link vale 1 ora.';
+        var m = $('.pa-msg', f); m.className = 'pa-msg ok'; m.textContent = T.recOk;
         $('button[type=submit]', f).hidden = true;
       });
     };
@@ -254,16 +274,8 @@
   }
 
 
-  /* ---------------- testi nuovi nelle lingue principali (il resto del modulo è in italiano) ---------------- */
-  var LG = String(document.documentElement.lang || 'it').slice(0, 2).toLowerCase();
-  var TXC = {
-    it: { t1: 'Prima di tutto, come vi contattiamo?', s1: 'Così, se qualcosa non vi convince o vi serve una mano con misure e consegna, possiamo aiutarvi anche se non completate subito la richiesta.', nome: 'Nome e cognome', tel: 'Telefono (anche WhatsApp)', priv: 'Ho letto l\'<a href="/privacy/" target="_blank">informativa privacy</a> e acconsento al trattamento dei dati per gestire la richiesta, anche per essere ricontattato se non la completo.', avanti: 'Continua', ah: 'Possiamo aiutarvi?', as: 'Dubbi su misure, finitura, consegna o prezzo? Scriveteci: vi risponde direttamente chi produce.', wa: 'WhatsApp', call: 'Chiamateci', waTxt: 'Buongiorno, stavo per fare un ordine sul vostro shop e avrei una domanda.', tot: 'Totale indicativo' },
-    en: { t1: 'First of all, how can we reach you?', s1: 'If something is unclear or you need help with sizes and delivery, we can help you even if you don\'t complete the request right away.', nome: 'Full name', tel: 'Phone (WhatsApp too)', priv: 'I have read the <a href="/privacy/" target="_blank">privacy policy</a> and agree to my data being used to handle the request, including being contacted if I don\'t complete it.', avanti: 'Continue', ah: 'Can we help?', as: 'Questions about sizes, finish, delivery or price? Message us: you talk directly to the manufacturer.', wa: 'WhatsApp', call: 'Call us', waTxt: 'Hello, I was about to order from your shop and I have a question.', tot: 'Estimated total' },
-    de: { t1: 'Zuerst: Wie erreichen wir Sie?', s1: 'So können wir Ihnen bei Maßen, Ausführung und Lieferung helfen, auch wenn Sie die Anfrage nicht sofort abschließen.', nome: 'Vor- und Nachname', tel: 'Telefon (auch WhatsApp)', priv: 'Ich habe die <a href="/privacy/" target="_blank">Datenschutzerklärung</a> gelesen und bin mit der Verarbeitung meiner Daten zur Bearbeitung der Anfrage einverstanden, auch für eine Kontaktaufnahme, falls ich sie nicht abschließe.', avanti: 'Weiter', ah: 'Können wir helfen?', as: 'Fragen zu Maßen, Ausführung, Lieferung oder Preis? Schreiben Sie uns: Sie sprechen direkt mit dem Hersteller.', wa: 'WhatsApp', call: 'Anrufen', waTxt: 'Guten Tag, ich wollte in Ihrem Shop bestellen und habe eine Frage.', tot: 'Voraussichtliche Summe' },
-    fr: { t1: 'D\'abord, comment vous contacter ?', s1: 'Ainsi, si vous avez un doute sur les mesures ou la livraison, nous pouvons vous aider même si vous ne terminez pas la demande tout de suite.', nome: 'Nom et prénom', tel: 'Téléphone (WhatsApp aussi)', priv: 'J\'ai lu la <a href="/privacy/" target="_blank">politique de confidentialité</a> et j\'accepte le traitement de mes données pour gérer la demande, y compris pour être recontacté si je ne la termine pas.', avanti: 'Continuer', ah: 'Pouvons-nous vous aider ?', as: 'Une question sur les mesures, la finition, la livraison ou le prix ? Écrivez-nous : vous parlez directement au fabricant.', wa: 'WhatsApp', call: 'Appeler', waTxt: 'Bonjour, j\'allais commander sur votre boutique et j\'ai une question.', tot: 'Total indicatif' },
-    es: { t1: 'Primero, ¿cómo le contactamos?', s1: 'Así, si tiene dudas sobre medidas o entrega, podemos ayudarle aunque no complete la solicitud enseguida.', nome: 'Nombre y apellidos', tel: 'Teléfono (también WhatsApp)', priv: 'He leído la <a href="/privacy/" target="_blank">política de privacidad</a> y acepto el tratamiento de mis datos para gestionar la solicitud, también para ser contactado si no la completo.', avanti: 'Continuar', ah: '¿Le ayudamos?', as: '¿Dudas sobre medidas, acabado, entrega o precio? Escríbanos: habla directamente con el fabricante.', wa: 'WhatsApp', call: 'Llamar', waTxt: 'Hola, iba a hacer un pedido en su tienda y tengo una pregunta.', tot: 'Total orientativo' }
-  };
-  var TC = TXC[LG] || TXC.en;
+  /* ---------------- contatti e aiuto ---------------- */
+  var TC = {"t1": "Prima di tutto, come vi contattiamo?", "s1": "Così, se qualcosa non vi convince o vi serve una mano con misure e consegna, possiamo aiutarvi anche se non completate subito la richiesta.", "nome": "Nome e cognome", "tel": "Telefono (anche WhatsApp)", "priv": "Ho letto l'<a href=\"/privacy/\" target=\"_blank\">informativa privacy</a> e acconsento al trattamento dei dati per gestire la richiesta, anche per essere ricontattato se non la completo.", "avanti": "Continua", "ah": "Possiamo aiutarvi?", "as": "Dubbi su misure, finitura, consegna o prezzo? Scriveteci: vi risponde direttamente chi produce.", "wa": "WhatsApp", "call": "Chiamateci", "waTxt": "Buongiorno, stavo per fare un ordine sul vostro shop e avrei una domanda.", "tot": "Totale indicativo"};
   var WA_NUM = '393884706887', TEL_NUM = '+393884706887';
   var CO = null; // ordine aperto nella finestra
   var rifVis = function () { return window.pdRif ? window.pdRif() : ''; };
@@ -275,8 +287,8 @@
     var st = document.createElement('style'); st.id = 'pa-extra-css';
     st.textContent = '.pa-step1{background:var(--soft,#f4f2ee);border-radius:16px;padding:16px 16px 18px;margin-top:14px}.pa-step1 h3{margin:0 0 4px;font:800 16px var(--body)}.pa-step1 .pa-sub{margin:0 0 12px;font-size:13.5px}'
       + '.pa-help{position:fixed;right:18px;bottom:18px;z-index:2147483000;width:min(360px,calc(100vw - 36px));background:#fff;color:var(--ink,#0d1524);border-radius:18px;box-shadow:0 18px 50px rgba(13,21,36,.22);padding:18px 18px 16px;font:500 14px/1.45 var(--body,system-ui);transform:translateY(20px);opacity:0;transition:transform .35s,opacity .35s}'
-      + '.pa-help.show{transform:none;opacity:1}.pa-help h4{margin:0 26px 6px 0;font:800 17px var(--body,system-ui)}.pa-help p{margin:0 0 12px;color:var(--ink2,#3a4252)}.pa-help .s-btns{display:flex;gap:8px;flex-wrap:wrap}.pa-help .s-btn{flex:1 1 0;min-width:0;padding-left:12px;padding-right:12px;text-align:center;justify-content:center;white-space:nowrap}'
-      + '.pa-help .pa-hx{position:absolute;top:10px;right:10px;border:0;background:none;width:30px;height:30px;cursor:pointer;color:inherit;opacity:.6}.pa-help .pa-hx svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2}'
+      + '.pa-help.show{transform:none;opacity:1}.pa-help h4{margin:0 0 6px;margin-inline-end:26px;font:800 17px var(--body,system-ui)}.pa-help p{margin:0 0 12px;color:var(--ink2,#3a4252)}.pa-help .s-btns{display:flex;gap:8px;flex-wrap:wrap}.pa-help .s-btn{flex:1 1 0;min-width:0;padding-left:12px;padding-right:12px;text-align:center;justify-content:center;white-space:nowrap}'
+      + '.pa-help .pa-hx{position:absolute;top:10px;inset-inline-end:10px;border:0;background:none;width:30px;height:30px;cursor:pointer;color:inherit;opacity:.6}.pa-help .pa-hx svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2}'
       + '.pa-pag{display:grid;gap:6px;margin-top:-8px}.pa-pr{display:flex;justify-content:space-between;gap:12px}.pa-pr span{color:var(--ink2)}.pa-pr.ora{border-top:1px solid var(--line);padding-top:10px;font-size:17px}.pa-pr.ora span{color:inherit;font-weight:800}.pa-pag small{font-size:13px;color:var(--ink2)}.pa-cond{margin:0;font:500 13px/1.5 var(--body);color:var(--ink2)}.pa-cond a{color:var(--ink);font-weight:700}'
       + '@media(max-width:600px){.pa-help{right:12px;left:12px;bottom:12px;width:auto}}';
     document.head.appendChild(st);
@@ -300,103 +312,129 @@
     window.pdEvento && window.pdEvento('aiuto', 'proposto dopo aver chiuso l\'ordine · ' + Math.round(o.tot || 0) + ' €');
   }
 
-  /* ---------------- pagamento online dell'anticipo, solo porte (Stripe, 19/12/2026) ----------------
+  /* ---------------- pagamento online, solo porte (Stripe) ----------------
      Si attiva da solo quando la funzione "pd" ha le chiavi Stripe (S.pag). La cifra la ricalcola il server:
-     qui si mostra e basta; se i due conti non coincidono il server non apre il pagamento. */
-  var PGT = {"it": {"intro": "Ordinando <b>pagate adesso solo l'anticipo del {p}% sulle porte</b>, IVA compresa. Poi vi contattiamo per il rilievo delle misure e il costo della spedizione; il saldo si paga quando la merce è pronta.", "rp": "Porte, IVA esclusa", "iva": "IVA {i}%", "tot": "Totale porte, IVA inclusa", "ora": "Da pagare adesso ({p}%)", "sped": "Spedizione calcolata a parte.", "altri": "Gli altri prodotti non si pagano online: li confermiamo insieme a voi.", "paga": "Ordina e paga {x}", "no": "Invia la richiesta senza pagare ora", "cond": "Ordinando accettate le <a href=\"/condizioni-di-vendita/\" target=\"_blank\">condizioni di vendita</a>. Le porte sono fatte su misura: il diritto di recesso è escluso.", "cart": "Ordina e paga l'anticipo<small>{x} · {p}% delle porte, IVA inclusa</small>", "nota": "Porte: online si paga solo l'anticipo del {p}%, IVA {i}% compresa; il saldo quando la merce è pronta. La spedizione la calcoliamo a parte.", "sc": "Gli sconti non sono cumulabili: su ogni prodotto vale il più alto.", "vado": "Vi portiamo al pagamento…", "att": "Controlliamo il pagamento…", "ok": "Anticipo ricevuto, grazie", "okP": "Abbiamo ricevuto <b>{x}</b> per l'ordine. Vi abbiamo mandato la conferma via email.", "ok1": "Entro 24 ore lavorative", "ok1s": "vi contatta un nostro gestore per il rilievo delle misure, i tempi e la spedizione", "ok2": "Saldo porte di {y}", "ok2s": "quando la merce è pronta", "el": "Pagamento in elaborazione", "elP": "La banca lo sta ancora confermando. Vi scriviamo appena arriva: non serve pagare di nuovo.", "ko": "L'anticipo non è stato pagato", "koP": "Il vostro ordine è salvato. Potete riprovare adesso oppure scriverci per pagare in un altro modo.", "rip": "Paga {x}", "rim": "Pagamento rimborsato", "rimP": "L'anticipo di questo ordine è stato rimborsato. Per qualsiasi domanda scriveteci.", "err": "Non riusciamo a verificare il pagamento", "errP": "Scriveteci su WhatsApp con il numero d'ordine: controlliamo subito noi.", "npaese": "Per questa destinazione l'IVA può essere diversa: non avete pagato nulla, vi indichiamo noi come fare.", "nerr": "Il pagamento online non si è aperto e non avete pagato nulla. L'ordine è arrivato lo stesso: vi contattiamo noi."}, "en": {"intro": "By ordering you <b>pay now only the {p}% deposit on the doors</b>, VAT included. We then contact you about measurements and the shipping cost; the balance is due when the goods are ready.", "rp": "Doors, excl. VAT", "iva": "VAT {i}%", "tot": "Doors total, incl. VAT", "ora": "To pay now ({p}%)", "sped": "Shipping is quoted separately.", "altri": "The other products are not paid online: we confirm them with you.", "paga": "Order and pay {x}", "no": "Send the request without paying now", "cond": "By ordering you accept the <a href=\"/condizioni-di-vendita/\" target=\"_blank\">terms of sale</a>. Doors are made to measure: the right of withdrawal does not apply.", "cart": "Order and pay the deposit<small>{x} · {p}% of the doors, VAT included</small>", "nota": "Doors: you pay online only the {p}% deposit, {i}% VAT included; the balance when the goods are ready. Shipping is quoted separately.", "sc": "Discounts cannot be combined: the highest one applies to each product.", "vado": "Taking you to payment…", "att": "Checking the payment…", "ok": "Deposit received, thank you", "okP": "We have received <b>{x}</b> for your order. We have emailed you the confirmation.", "ok1": "Within 24 working hours", "ok1s": "one of our managers contacts you about measurements, lead time and shipping", "ok2": "Doors balance of {y}", "ok2s": "when the goods are ready", "el": "Payment being processed", "elP": "The bank is still confirming it. We will email you as soon as it arrives: no need to pay again.", "ko": "The deposit has not been paid", "koP": "Your order is saved. You can try again now, or write to us to pay another way.", "rip": "Pay {x}", "rim": "Payment refunded", "rimP": "The deposit for this order has been refunded. Write to us with any questions.", "err": "We cannot verify the payment", "errP": "Message us on WhatsApp with your order number and we will check it right away.", "npaese": "VAT may differ for this destination: you have not paid anything, we will tell you how to proceed.", "nerr": "The online payment did not open and you have not paid anything. We have received your order and will contact you."}, "de": {"intro": "Mit der Bestellung <b>zahlen Sie jetzt nur die Anzahlung von {p} % auf die Türen</b>, inkl. MwSt. Danach melden wir uns zu Aufmaß und Versandkosten; der Rest ist fällig, wenn die Ware fertig ist.", "rp": "Türen, zzgl. MwSt.", "iva": "MwSt. {i} %", "tot": "Türen gesamt, inkl. MwSt.", "ora": "Jetzt zu zahlen ({p} %)", "sped": "Der Versand wird separat berechnet.", "altri": "Die übrigen Produkte werden nicht online bezahlt: Wir bestätigen sie mit Ihnen.", "paga": "Zahlungspflichtig bestellen · {x}", "no": "Anfrage senden, ohne jetzt zu zahlen", "cond": "Mit der Bestellung akzeptieren Sie die <a href=\"/condizioni-di-vendita/\" target=\"_blank\">Verkaufsbedingungen</a>. Türen werden nach Maß gefertigt: Das Widerrufsrecht ist ausgeschlossen.", "cart": "Bestellen und anzahlen<small>{x} · {p} % der Türen, inkl. MwSt.</small>", "nota": "Türen: Online zahlen Sie nur die Anzahlung von {p} %, inkl. {i} % MwSt.; den Rest, wenn die Ware fertig ist. Der Versand wird separat berechnet.", "sc": "Rabatte sind nicht kombinierbar: Pro Produkt gilt der höchste.", "vado": "Weiter zur Zahlung…", "att": "Zahlung wird geprüft…", "ok": "Anzahlung erhalten, vielen Dank", "okP": "Wir haben <b>{x}</b> für Ihre Bestellung erhalten. Die Bestätigung kommt per E-Mail.", "ok1": "Innerhalb von 24 Arbeitsstunden", "ok1s": "melden wir uns zu Aufmaß, Lieferzeit und Versand", "ok2": "Restzahlung Türen: {y}", "ok2s": "wenn die Ware fertig ist", "el": "Zahlung in Bearbeitung", "elP": "Die Bank bestätigt sie noch. Wir schreiben Ihnen, sobald sie eingeht: Bitte nicht erneut zahlen.", "ko": "Die Anzahlung wurde nicht bezahlt", "koP": "Ihre Bestellung ist gespeichert. Versuchen Sie es jetzt erneut oder schreiben Sie uns für eine andere Zahlungsart.", "rip": "{x} zahlen", "rim": "Zahlung erstattet", "rimP": "Die Anzahlung für diese Bestellung wurde erstattet. Bei Fragen schreiben Sie uns.", "err": "Wir können die Zahlung nicht prüfen", "errP": "Schreiben Sie uns per WhatsApp mit Ihrer Bestellnummer: Wir prüfen es sofort.", "npaese": "Für dieses Ziel kann die MwSt. abweichen: Sie haben nichts bezahlt, wir sagen Ihnen, wie es weitergeht.", "nerr": "Die Online-Zahlung wurde nicht geöffnet, Sie haben nichts bezahlt. Ihre Bestellung ist eingegangen, wir melden uns."}, "fr": {"intro": "En commandant, <b>vous payez maintenant uniquement l'acompte de {p} % sur les portes</b>, TVA comprise. Nous vous contactons ensuite pour les mesures et le coût de la livraison ; le solde est dû quand la marchandise est prête.", "rp": "Portes, hors TVA", "iva": "TVA {i} %", "tot": "Total portes, TVA comprise", "ora": "À payer maintenant ({p} %)", "sped": "Livraison calculée à part.", "altri": "Les autres produits ne se paient pas en ligne : nous les confirmons avec vous.", "paga": "Commander et payer {x}", "no": "Envoyer la demande sans payer maintenant", "cond": "En commandant, vous acceptez les <a href=\"/condizioni-di-vendita/\" target=\"_blank\">conditions de vente</a>. Les portes sont fabriquées sur mesure : le droit de rétractation est exclu.", "cart": "Commander et payer l'acompte<small>{x} · {p} % des portes, TVA comprise</small>", "nota": "Portes : en ligne, vous payez uniquement l'acompte de {p} %, TVA {i} % comprise ; le solde quand la marchandise est prête. Livraison calculée à part.", "sc": "Les remises ne sont pas cumulables : la plus élevée s'applique à chaque produit.", "vado": "Nous vous dirigeons vers le paiement…", "att": "Vérification du paiement…", "ok": "Acompte reçu, merci", "okP": "Nous avons reçu <b>{x}</b> pour votre commande. La confirmation vous a été envoyée par e-mail.", "ok1": "Sous 24 heures ouvrées", "ok1s": "nous vous contactons pour les mesures, les délais et la livraison", "ok2": "Solde portes de {y}", "ok2s": "quand la marchandise est prête", "el": "Paiement en cours de traitement", "elP": "La banque le confirme encore. Nous vous écrivons dès réception : inutile de payer à nouveau.", "ko": "L'acompte n'a pas été payé", "koP": "Votre commande est enregistrée. Vous pouvez réessayer maintenant ou nous écrire pour payer autrement.", "rip": "Payer {x}", "rim": "Paiement remboursé", "rimP": "L'acompte de cette commande a été remboursé. Écrivez-nous pour toute question.", "err": "Impossible de vérifier le paiement", "errP": "Écrivez-nous sur WhatsApp avec votre numéro de commande : nous vérifions tout de suite.", "npaese": "La TVA peut être différente pour cette destination : vous n'avez rien payé, nous vous indiquerons comment faire.", "nerr": "Le paiement en ligne ne s'est pas ouvert et vous n'avez rien payé. Votre commande est bien arrivée : nous vous contactons."}, "es": {"intro": "Al pedir <b>paga ahora solo el anticipo del {p} % de las puertas</b>, IVA incluido. Después le contactamos para las medidas y el coste del envío; el saldo se paga cuando la mercancía está lista.", "rp": "Puertas, sin IVA", "iva": "IVA {i} %", "tot": "Total puertas, IVA incluido", "ora": "A pagar ahora ({p} %)", "sped": "El envío se calcula aparte.", "altri": "Los demás productos no se pagan en línea: los confirmamos con usted.", "paga": "Pedir y pagar {x}", "no": "Enviar la solicitud sin pagar ahora", "cond": "Al pedir acepta las <a href=\"/condizioni-di-vendita/\" target=\"_blank\">condiciones de venta</a>. Las puertas se fabrican a medida: no se aplica el derecho de desistimiento.", "cart": "Pedir y pagar el anticipo<small>{x} · {p} % de las puertas, IVA incluido</small>", "nota": "Puertas: en línea se paga solo el anticipo del {p} %, IVA {i} % incluido; el saldo cuando la mercancía está lista. El envío se calcula aparte.", "sc": "Los descuentos no son acumulables: en cada producto se aplica el más alto.", "vado": "Le llevamos al pago…", "att": "Comprobando el pago…", "ok": "Anticipo recibido, gracias", "okP": "Hemos recibido <b>{x}</b> para su pedido. Le hemos enviado la confirmación por correo.", "ok1": "En 24 horas laborables", "ok1s": "le contactamos para las medidas, los plazos y el envío", "ok2": "Saldo puertas de {y}", "ok2s": "cuando la mercancía está lista", "el": "Pago en proceso", "elP": "El banco aún lo está confirmando. Le escribimos en cuanto llegue: no hace falta pagar de nuevo.", "ko": "El anticipo no se ha pagado", "koP": "Su pedido está guardado. Puede intentarlo de nuevo ahora o escribirnos para pagar de otra forma.", "rip": "Pagar {x}", "rim": "Pago reembolsado", "rimP": "El anticipo de este pedido ha sido reembolsado. Si tiene preguntas, escríbanos.", "err": "No podemos verificar el pago", "errP": "Escríbanos por WhatsApp con su número de pedido: lo comprobamos enseguida.", "npaese": "Para este destino el IVA puede ser diferente: no ha pagado nada, le indicaremos cómo hacerlo.", "nerr": "El pago en línea no se ha abierto y no ha pagado nada. Su pedido ha llegado: le contactamos nosotros."}}, PG = PGT[LG] || PGT.en;
-  var EURC = new Intl.NumberFormat(({ it: 'it-IT', de: 'de-DE', fr: 'fr-FR', es: 'es-ES' })[LG] || 'en-IE', { style: 'currency', currency: 'EUR' });
-  /* Klarna (19/12/2026): si paga tutto subito, niente anticipo. Solo privati; il Paese di consegna lo controlla anche il server (PAG_KLARNA).
+     qui si mostra e basta; se i due conti non coincidono il server non apre il pagamento.
+     Regole (22/12/2026): porte con montaggio = anticipo del 50% o tutto subito; porte senza montaggio = tutto subito.
+     Ogni importo si paga con tutti i metodi accesi su Stripe: il metodo si sceglie là, qui si sceglie solo quanto. */
+  var PG = {"rp": "Porte, IVA esclusa", "iva": "IVA {i}%", "tot": "Totale porte, IVA inclusa", "sped": "Spedizione calcolata a parte.", "altri": "Gli altri prodotti non si pagano online: li confermiamo insieme a voi.", "paga": "Ordina e paga {x}", "no": "Invia la richiesta senza pagare ora", "cond": "Ordinando accettate le <a href=\"/condizioni-di-vendita/\" target=\"_blank\">condizioni di vendita</a>. Le porte sono fatte su misura: il diritto di recesso è escluso.", "sc": "Gli sconti non sono cumulabili: su ogni prodotto vale il più alto.", "vado": "Vi portiamo al pagamento…", "att": "Controlliamo il pagamento…", "ok": "Anticipo ricevuto, grazie", "okP": "Abbiamo ricevuto <b>{x}</b> per l'ordine. Vi abbiamo mandato la conferma via email.", "ok1": "Entro 24 ore lavorative", "ok1s": "vi contatta un nostro gestore per il rilievo delle misure, i tempi e la spedizione", "ok2": "Saldo porte di {y}", "ok2s": "quando la merce è pronta", "el": "Pagamento in elaborazione", "elP": "La banca lo sta ancora confermando. Vi scriviamo appena arriva: non serve pagare di nuovo.", "rip": "Paga {x}", "rim": "Pagamento rimborsato", "rimP": "L'anticipo di questo ordine è stato rimborsato. Per qualsiasi domanda scriveteci.", "err": "Non riusciamo a verificare il pagamento", "errP": "Scriveteci su WhatsApp con il numero d'ordine: controlliamo subito noi.", "npaese": "Per questa destinazione l'IVA può essere diversa: non avete pagato nulla, vi indichiamo noi come fare.", "nerr": "Il pagamento online non si è aperto e non avete pagato nulla. L'ordine è arrivato lo stesso: vi contattiamo noi.", "introA": "Per le porte con montaggio <b>potete pagare solo l'anticipo del {p}% oppure tutto subito</b>, IVA compresa. Poi vi contattiamo per il rilievo delle misure e il costo della spedizione.", "introM": "Le porte <b>senza montaggio si pagano per intero con l'ordine</b>; per quelle con montaggio basta l'anticipo del {p}%. Poi vi contattiamo per le misure e il costo della spedizione.", "introT": "Le porte <b>senza montaggio si pagano per intero con l'ordine</b>, IVA compresa. Poi vi contattiamo per confermare le misure e il costo della spedizione.", "ora": "Da pagare adesso", "tut": "Oppure tutto subito", "come": "Quanto volete pagare adesso", "a": "Solo l'anticipo, {x}", "aM": "Il minimo, {x}", "sal": "Il saldo di {y} quando la merce è pronta, oppure online quando volete.", "t": "Tutto subito, {t}", "ts": "Le porte restano pagate per intero.", "met": "Nella pagina di pagamento scegliete il metodo: carta di credito o debito e i servizi disponibili sul vostro dispositivo{k}.", "k": ", oppure Klarna (solo privati, serve l'approvazione di Klarna)", "cartA": "Vai al pagamento<small>anticipo di {x}, oppure tutto subito</small>", "cartT": "Ordina e paga<small>{t} · porte, IVA inclusa</small>", "notaA": "Porte con montaggio: anticipo del {p}% con l'ordine e saldo a merce pronta, oppure tutto subito. IVA {i}% compresa.", "notaT": "Porte senza montaggio: si paga tutto con l'ordine, IVA {i}% compresa.", "met2": "Carta, Apple Pay, Google Pay, Revolut Pay{k}.", "k2": " o Klarna", "sp": "La spedizione la calcoliamo a parte.", "okT": "Pagamento ricevuto, grazie", "okTP": "Le porte sono pagate per intero: <b>{t}</b>. Vi abbiamo mandato la conferma via email.", "okK": "Se avete scelto Klarna, quello che dovete ancora pagare lo versate a Klarna, con le scadenze indicate da Klarna.", "mis": "vi contatta un nostro gestore per confermare le misure, i tempi e la spedizione", "ko": "Il pagamento non è stato completato", "koP": "Il vostro ordine è salvato. Potete riprovare adesso, anche con un altro metodo, oppure scriverci.", "po": "Pagate l'ordine online", "poP": "Potete pagare adesso le porte di questo ordine, IVA compresa. La spedizione si calcola a parte.", "chiuso": "Questo ordine non si può più pagare online. Per qualsiasi domanda scriveteci.", "saT": "Saldo dell'ordine", "saP": "Porte: {t}, già pagati {x}. Restano <b>{y}</b>, IVA compresa. La spedizione si calcola a parte.", "saOk": "Saldo ricevuto, grazie", "saOkP": "Le porte sono pagate per intero: <b>{t}</b>. Vi abbiamo mandato la conferma via email.", "saB": "Paga il saldo, {y}", "saKo": "Il saldo non è stato pagato", "bonus": "Per la detrazione fiscale serve di norma il bonifico parlante: in quel caso inviate la richiesta senza pagare ora."};
+  var EURC = new Intl.NumberFormat(LOC, { style: 'currency', currency: 'EUR' });
+  /* Klarna: solo privati; il Paese di consegna e il massimo li controlla il server (PAG_KLARNA).
      Niente promesse su rate o interessi scritte da noi: le condizioni le mostra Klarna. */
   var KLP = 'AT BE DE ES FI FR GR IE IT NL PT'.split(' ');
-  var KLT = {
-    it: { co: ' Oppure potete pagare subito tutto <b>con Klarna</b>.', ant: 'Anticipo con carta o wallet ({p}%)', tut: 'Oppure tutto subito con Klarna', come: 'Come volete pagare', k: 'Klarna: tutto subito, {t}', ks: 'Le opzioni disponibili le vedete sulla pagina di Klarna. Serve l\'approvazione di Klarna. Solo privati, consegna in: {c}.', a: 'Carta di credito o debito, Apple Pay, Google Pay o Revolut Pay: anticipo del {p}%, {x}', as: 'Il saldo di {y} quando la merce è pronta.', btn: 'Ordina e paga {t} con Klarna', cart: 'Vai al pagamento<small>anticipo {x} con carta, oppure tutto con Klarna</small>', nota: ' Con Klarna pagate subito l\'intero importo delle porte.', ok: 'Pagamento ricevuto, grazie', okP: 'Le porte sono pagate per intero con Klarna: <b>{t}</b>. Vi abbiamo mandato la conferma via email.', okD: 'Quello che dovete ancora pagare lo versate a Klarna, con le scadenze indicate da Klarna.', ko: 'Il pagamento non è stato completato', koP: 'Il vostro ordine è salvato. Se Klarna non ha approvato la richiesta potete versare solo l\'anticipo con carta, riprovare, oppure scriverci.', b1: 'Anticipo con carta, {x}', b2: 'Tutto con Klarna, {t}' },
-    en: { co: ' Or you can pay the full amount now <b>with Klarna</b>.', ant: 'Deposit by card or wallet ({p}%)', tut: 'Or the full amount now with Klarna', come: 'How would you like to pay?', k: 'Klarna: full amount, {t}', ks: 'You see the available options on the Klarna page. Subject to approval by Klarna. Private customers only, delivery in: {c}.', a: 'Credit or debit card, Apple Pay, Google Pay or Revolut Pay: {p}% deposit, {x}', as: 'The balance of {y} when the goods are ready.', btn: 'Order and pay {t} with Klarna', cart: 'Go to payment<small>{x} deposit by card, or the full amount with Klarna</small>', nota: ' With Klarna you pay the full price of the doors now.', ok: 'Payment received, thank you', okP: 'Your doors are paid in full with Klarna: <b>{t}</b>. We have sent you a confirmation by email.', okD: 'Anything still due is paid to Klarna, on the dates Klarna gives you.', ko: 'The payment was not completed', koP: 'Your order is saved. If Klarna did not approve the request you can pay just the deposit by card, try again, or write to us.', b1: 'Deposit by card, {x}', b2: 'Full amount with Klarna, {t}' },
-    de: { co: ' Oder Sie bezahlen den vollen Betrag jetzt <b>mit Klarna</b>.', ant: 'Anzahlung mit Karte oder Wallet ({p} %)', tut: 'Oder der volle Betrag jetzt mit Klarna', come: 'Wie möchten Sie bezahlen?', k: 'Klarna: voller Betrag, {t}', ks: 'Die verfügbaren Optionen sehen Sie auf der Seite von Klarna. Klarna entscheidet über die Annahme. Nur Privatkunden, Lieferländer: {c}.', a: 'Kredit- oder Debitkarte, Apple Pay, Google Pay oder Revolut Pay: {p} % Anzahlung, {x}', as: 'Der Rest von {y}, wenn die Ware fertig ist.', btn: 'Bestellen und {t} mit Klarna bezahlen', cart: 'Zur Zahlung<small>{x} Anzahlung mit Karte oder alles mit Klarna</small>', nota: ' Mit Klarna bezahlen Sie sofort den vollen Preis der Türen.', ok: 'Zahlung erhalten, vielen Dank', okP: 'Ihre Türen sind mit Klarna vollständig bezahlt: <b>{t}</b>. Die Bestätigung haben wir Ihnen per E-Mail geschickt.', okD: 'Offene Beträge zahlen Sie an Klarna, zu den von Klarna genannten Terminen.', ko: 'Die Zahlung wurde nicht abgeschlossen', koP: 'Ihre Bestellung ist gespeichert. Hat Klarna nicht zugestimmt, können Sie nur die Anzahlung mit Karte leisten, es erneut versuchen oder uns schreiben.', b1: 'Anzahlung mit Karte, {x}', b2: 'Alles mit Klarna, {t}' },
-    fr: { co: ' Ou bien payez tout de suite le montant total <b>avec Klarna</b>.', ant: 'Acompte par carte ou wallet ({p} %)', tut: 'Ou le montant total avec Klarna', come: 'Comment souhaitez-vous payer ?', k: 'Klarna : montant total, {t}', ks: 'Les options disponibles s\'affichent sur la page de Klarna. Sous réserve d\'acceptation par Klarna. Particuliers uniquement, pays de livraison : {c}.', a: 'Carte de crédit ou débit, Apple Pay, Google Pay ou Revolut Pay : acompte de {p} %, {x}', as: 'Le solde de {y} quand la marchandise est prête.', btn: 'Commander et payer {t} avec Klarna', cart: 'Passer au paiement<small>acompte de {x} par carte, ou le total avec Klarna</small>', nota: ' Avec Klarna, vous payez tout de suite le prix total des portes.', ok: 'Paiement reçu, merci', okP: 'Vos portes sont entièrement payées avec Klarna : <b>{t}</b>. Nous vous avons envoyé la confirmation par e-mail.', okD: 'Ce qu\'il vous reste à payer est à verser à Klarna, aux dates indiquées par Klarna.', ko: 'Le paiement n\'a pas abouti', koP: 'Votre commande est enregistrée. Si Klarna n\'a pas accepté la demande, vous pouvez verser seulement l\'acompte par carte, réessayer ou nous écrire.', b1: 'Acompte par carte, {x}', b2: 'Total avec Klarna, {t}' },
-    es: { co: ' O puede pagar ahora el importe completo <b>con Klarna</b>.', ant: 'Anticipo con tarjeta o wallet ({p} %)', tut: 'O el importe completo con Klarna', come: '¿Cómo quiere pagar?', k: 'Klarna: importe completo, {t}', ks: 'Las opciones disponibles aparecen en la página de Klarna. Sujeto a la aprobación de Klarna. Solo particulares, países de entrega: {c}.', a: 'Tarjeta de crédito o débito, Apple Pay, Google Pay o Revolut Pay: anticipo del {p} %, {x}', as: 'El resto, {y}, cuando la mercancía esté lista.', btn: 'Pedir y pagar {t} con Klarna', cart: 'Ir al pago<small>anticipo de {x} con tarjeta, o todo con Klarna</small>', nota: ' Con Klarna paga ahora el precio completo de las puertas.', ok: 'Pago recibido, gracias', okP: 'Sus puertas están pagadas por completo con Klarna: <b>{t}</b>. Le hemos enviado la confirmación por correo.', okD: 'Lo que le quede por pagar se abona a Klarna, en las fechas que indique Klarna.', ko: 'El pago no se ha completado', koP: 'Su pedido está guardado. Si Klarna no ha aprobado la solicitud, puede pagar solo el anticipo con tarjeta, volver a intentarlo o escribirnos.', b1: 'Anticipo con tarjeta, {x}', b2: 'Todo con Klarna, {t}' }
-  };
-  var KX = KLT[LG] || KLT.en;
   var klMax = function () { var z = (S.pag || {}).klarna_paesi; return z && !z.length ? z : null; }; // massimo in € per Paese, dal server
-  var klPaesi = function (tot) { var z = klMax(), q = KLP.filter(function (c) { return !z || !tot || tot <= z[c] * 100; }); try { var l = KLT[LG] ? LG : 'en', n = new Intl.DisplayNames([l], { type: 'region' }); return q.map(function (c) { return n.of(c); }).sort(function (a, b) { return a.localeCompare(b, l); }).join(', '); } catch (e) { return q.join(', '); } };
-  function klt(k, c) { return KX[k].replace('{p}', (S.pag || {}).anticipo || 50).replace('{t}', c ? EURC.format(c.tot / 100) : '').replace('{x}', c ? EURC.format(c.ant / 100) : '').replace('{y}', c ? EURC.format((c.tot - c.ant) / 100) : '').replace('{c}', k === 'ks' ? klPaesi(c && c.tot) : ''); }
   // solo nelle lingue dei Paesi in cui Klarna accetta euro, e all'estero solo se il server sa già gestirlo (klarna_paesi)
   var klarnaSi = function (tot) {
     var g = S.pag || {}, z = klMax(), cc = { it: 'IT', de: 'DE', fr: 'FR', es: 'ES', nl: 'NL', pt: 'PT', fi: 'FI', el: 'GR' }[LG];
     if (!g.klarna || !(cc || LG === 'en') || (LG !== 'it' && !g.klarna_paesi)) return false;
     return tot <= (!z ? g.klarna_max || 4000 : cc ? z[cc] : Math.max.apply(null, KLP.map(function (c) { return z[c] || 0; }))) * 100;
   };
-  var APT = { it: 'Per l\'anticipo, nella pagina di pagamento trovate carta di credito o debito e i servizi disponibili sul vostro dispositivo.', en: 'For the deposit, the payment page shows credit and debit cards and the services available on your device.', de: 'Für die Anzahlung zeigt die Zahlungsseite Kredit- und Debitkarten und die auf Ihrem Gerät verfügbaren Dienste.', fr: 'Pour l\'acompte, la page de paiement affiche les cartes de crédit et de débit et les services disponibles sur votre appareil.', es: 'Para el anticipo, la página de pago muestra las tarjetas de crédito y débito y los servicios disponibles en su dispositivo.' };
-  function pgt(k, c) { var g = S.pag || {}; return PG[k].replace('{p}', g.anticipo || 50).replace('{i}', g.iva || 22).replace('{x}', c ? EURC.format(c.ant / 100) : '').replace('{y}', c ? EURC.format((c.tot - c.ant) / 100) : ''); }
-  function pagDi(o) { // importi in centesimi, oppure null se non c'è niente da pagare online
+  function pgt(k, c) { var g = S.pag || {}, e = function (v) { return c ? EURC.format(v / 100) : ''; }; return (PG[k] || '').replace('{p}', g.anticipo || 50).replace('{i}', g.iva || 22).replace('{x}', c ? e(c.ant) : '').replace('{t}', c ? e(c.tot) : '').replace('{y}', c ? e(c.tot - c.ant) : ''); }
+  var senzaPosa = function (l) { return l.type === 'door' && !/"serv":"posa"/.test(l.key || ''); };
+  function pagDi(o) { // importi in centesimi (ant = il minimo da pagare con l'ordine), oppure null se non c'è niente da pagare online
     if (!S.pag || !o) return null;
-    var porte = o.righe.filter(function (l) { return l.type === 'door'; });
+    var porte = o.righe.filter(function (l) { return l.type === 'door'; }), nuovo = S.pag.regole >= 2; // server non ancora aggiornato: valgono le regole di prima
     if (!porte.length) return null;
-    var net = porte.reduce(function (a, l) { return a + l.gross - l.amount; }, 0), tot = Math.round(net * (100 + S.pag.iva));
-    return { net: net * 100, tot: tot, ant: Math.round(tot * S.pag.anticipo / 100), klarna: klarnaSi(tot), altri: porte.length < o.righe.length };
+    var som = function (r) { return r.reduce(function (a, l) { return a + l.gross - l.amount; }, 0); }, net = som(porte), k = 100 + S.pag.iva, tot = Math.round(net * k);
+    var libere = nuovo ? porte.filter(senzaPosa) : [], posa = tot - (libere.length ? Math.round(som(libere) * k) : 0);
+    var ant = tot - posa + Math.round(posa * S.pag.anticipo / 100), kt = klarnaSi(tot);
+    return { net: Math.round(net * 100), tot: tot, ant: ant, scelta: ant < tot && (nuovo || kt), senza: libere.length > 0, nuovo: nuovo, klarna: kt, klAnt: nuovo && klarnaSi(ant), altri: porte.length < o.righe.length };
   }
+  function pagIntro(c) { return pgt(c.ant >= c.tot ? 'introT' : c.senza ? 'introM' : 'introA'); }
   function pagRiepilogo(o) {
     var c = pagDi(o); if (!c) return '';
     var r = function (t, v, x) { return '<div class="pa-pr' + (x || '') + '"><span>' + t + '</span><b>' + EURC.format(v / 100) + '</b></div>'; };
-    return '<div class="pa-sum pa-pag">' + r(pgt('rp'), c.net) + r(pgt('iva'), c.tot - c.net) + r(pgt('tot'), c.tot) + (c.klarna ? r(klt('ant'), c.ant, ' ora') + r(klt('tut'), c.tot) : r(pgt('ora'), c.ant, ' ora')) + '<small>' + pgt('sped') + (c.altri ? ' ' + pgt('altri') : '') + '</small></div>';
+    return '<div class="pa-sum pa-pag">' + r(pgt('rp'), c.net) + r(pgt('iva'), c.tot - c.net) + r(pgt('tot'), c.tot) + r(pgt('ora'), c.ant, ' ora') + (c.scelta ? r(pgt('tut'), c.tot) : '') + '<small>' + pgt('sped') + (c.altri ? ' ' + pgt('altri') : '') + '</small></div>';
   }
+  var metodi = function (k, kl) { return pgt(k).replace('{k}', kl ? PG[k === 'met' ? 'k' : 'k2'] : ''); };
   function bottoniInvio(o) {
     var c = pagDi(o); if (!c) return '<button type="submit" class="s-btn s-btn-p">' + T.invia + '</button>';
-    var modi = !c.klarna ? '' : '<p class="pa-sec-t">' + klt('come') + '</p><div class="pa-pick" data-modi>'
-      + '<label><input type="radio" name="pmodo" value="klarna"><span>' + (window.PDKlarna ? window.PDKlarna.logo(26) : '') + '<b>' + klt('k', c) + '</b><br>' + klt('ks', c) + '</span></label>'
-      + '<label><input type="radio" name="pmodo" value="anticipo" checked><span><b>' + klt('a', c) + '</b><br>' + klt('as', c) + '</span></label></div>'
-      + '<div data-kw="' + c.tot + '" hidden></div>';
-    var bonus = LG === 'it' ? ' Per la detrazione fiscale serve di norma il bonifico parlante: in quel caso inviate la richiesta senza pagare ora.' : '';
-    return modi + '<p class="pa-ap">' + (window.PDKlarna ? window.PDKlarna.apple(26) : '') + '<span>' + (APT[LG] || APT.en) + '</span></p><p class="pa-cond">' + pgt('cond') + bonus + '</p><button type="submit" class="s-btn s-btn-p">' + pgt('paga', c) + '</button><button type="button" class="s-btn s-btn-o" data-nopaga>' + pgt('no') + '</button>';
+    var modi = !c.scelta ? '' : '<p class="pa-sec-t">' + pgt('come') + '</p><div class="pa-pick" data-modi>'
+      + '<label><input type="radio" name="pmodo" value="anticipo" checked><span><b>' + pgt(c.senza ? 'aM' : 'a', c) + '</b><br>' + pgt('sal', c) + '</span></label>'
+      + '<label><input type="radio" name="pmodo" value="tutto"><span><b>' + pgt('t', c) + '</b><br>' + pgt('ts') + '</span></label></div>';
+    var kl = c.klarna || c.klAnt, PK = window.PDKlarna;
+    return modi + (kl ? '<div data-kw hidden></div>' : '') + '<p class="pa-ap">' + (PK ? (kl ? PK.logo(26) : '') + PK.apple(26) : '') + '<span>' + metodi('met', kl) + '</span></p><p class="pa-cond">' + pgt('cond') + (PG.bonus ? ' ' + PG.bonus : '') + '</p><button type="submit" class="s-btn s-btn-p">' + pgt('paga', c) + '</button>'
+      + '<button type="button" class="s-btn s-btn-o" data-nopaga>' + pgt('no') + '</button>';
   }
   function legaModi(f, o) {
-    var c = pagDi(o), w = $('[data-kw]', f), b = $('button[type=submit]', f);
-    $$('[name=pmodo]', f).forEach(function (x) { x.onchange = function () {
-      var k = valori(f).pmodo === 'klarna';
-      b.textContent = k ? klt('btn', c) : pgt('paga', c);
-      if (w) { w.hidden = !k; if (k && window.PDKlarna) window.PDKlarna.riquadro(w, c.tot, true); }
-    }; });
+    var c = pagDi(o), w = $('[data-kw]', f), b = $('button[type=submit]', f); if (!c) return;
+    var agg = function () {
+      var tutto = valori(f).pmodo === 'tutto' || c.ant >= c.tot, v = tutto ? c.tot : c.ant, k = tutto ? c.klarna : c.klAnt;
+      b.textContent = pgt('paga', { ant: v, tot: c.tot });
+      if (w) { w.hidden = !k; if (k && window.PDKlarna) window.PDKlarna.riquadro(w, v, false, v < c.tot); }
+    };
+    $$('[name=pmodo]', f).forEach(function (x) { x.onchange = agg; }); agg();
   }
   function legaNoPaga(f) { var b = $('[data-nopaga]', f); if (b) b.onclick = function () { f.dataset.nopaga = '1'; f.onsubmit({ preventDefault: function () {} }); delete f.dataset.nopaga; }; }
   /* chiamata da shop.js ogni volta che si apre il carrello */
   function carrelloPaga(f) {
     quandoPronto(function () {
       var b = $('#s-checkout', f), o = window.PDShop && window.PDShop.ordine(), c = pagDi(o); if (!b || !c) return;
-      b.innerHTML = c.klarna ? klt('cart', c) : pgt('cart', c);
+      b.innerHTML = pgt(c.scelta ? 'cartA' : c.nuovo ? 'cartT' : 'cartA', c);
       if (c.klarna && window.PDKlarna && !$('.kl-cart', f)) { var k = document.createElement('div'); k.className = 'kl-cart'; b.parentNode.insertBefore(k, b); window.PDKlarna.riquadro(k, c.tot); }
-      var n = $('p.s-note', f); if (n) n.textContent = pgt('nota') + (c.altri ? ' ' + pgt('altri') : '') + (c.klarna ? KX.nota : '') + ' ' + pgt('sc');
+      var n = $('p.s-note', f); if (n) n.textContent = [c.senza ? pgt('notaT') : '', c.ant < c.tot ? pgt('notaA') : '', metodi('met2', c.klarna || c.klAnt), pgt('sp'), c.altri ? pgt('altri') : '', pgt('sc')].filter(Boolean).join(' ');
     });
   }
-  /* ritorno da Stripe, o link "Paga l'anticipo" ricevuto via email */
+  /* "Modalità di pagamento" nel configuratore e nel carrello, chiamata da shop.js. std = elenco 50/50 scritto da shop.js
+     k: '' solo porte con montaggio o altri prodotti · tutto · misto · altri (porte senza montaggio + altri prodotti) */
+  var PMOD = {"it": ["<b>Senza montaggio</b> si paga tutto con l'ordine", "<b>Con montaggio</b> anticipo con l'ordine, saldo a merce pronta", "<b>Misure confermate</b> insieme prima di produrre"], "en": ["<b>Without installation</b> full payment with the order", "<b>With installation</b> deposit with the order, balance when ready", "<b>Measurements confirmed</b> with you before production"], "de": ["<b>Ohne Montage</b> voller Betrag mit der Bestellung", "<b>Mit Montage</b> Anzahlung mit der Bestellung, Rest bei Fertigstellung", "<b>Maße bestätigt</b> gemeinsam vor der Produktion"], "fr": ["<b>Sans pose</b> paiement total à la commande", "<b>Avec pose</b> acompte à la commande, solde marchandise prête", "<b>Mesures confirmées</b> ensemble avant la production"], "es": ["<b>Sin montaje</b> se paga todo con el pedido", "<b>Con montaje</b> anticipo con el pedido, saldo con la mercancía lista", "<b>Medidas confirmadas</b> juntos antes de producir"], "nl": ["<b>Zonder montage</b> volledig betalen bij de bestelling", "<b>Met montage</b> aanbetaling bij de bestelling, rest als alles klaar is", "<b>Maten bevestigd</b> samen vóór de productie"], "pl": ["<b>Bez montażu</b> całość płatna przy zamówieniu", "<b>Z montażem</b> zaliczka przy zamówieniu, reszta gdy towar jest gotowy", "<b>Wymiary potwierdzone</b> wspólnie przed produkcją"], "pt": ["<b>Sem montagem</b> paga-se tudo com a encomenda", "<b>Com montagem</b> sinal com a encomenda, saldo com a mercadoria pronta", "<b>Medidas confirmadas</b> em conjunto antes da produção"], "ro": ["<b>Fără montaj</b> se plătește integral la comandă", "<b>Cu montaj</b> avans la comandă, restul când marfa este gata", "<b>Măsuri confirmate</b> împreună înainte de producție"], "sk": ["<b>Bez montáže</b> celá suma pri objednávke", "<b>S montážou</b> záloha pri objednávke, doplatok keď je tovar hotový", "<b>Rozmery potvrdené</b> spoločne pred výrobou"], "sl": ["<b>Brez montaže</b> celotno plačilo ob naročilu", "<b>Z montažo</b> predplačilo ob naročilu, ostalo ko je blago pripravljeno", "<b>Mere potrjene</b> skupaj pred izdelavo"], "sq": ["<b>Pa montim</b> paguhet e gjitha me porosinë", "<b>Me montim</b> paradhënie me porosinë, pjesa tjetër kur malli është gati", "<b>Masat e konfirmuara</b> së bashku para prodhimit"], "sr": ["<b>Bez montaže</b> sve se plaća uz porudžbinu", "<b>Sa montažom</b> avans uz porudžbinu, ostatak kada je roba spremna", "<b>Mere potvrđene</b> zajedno pre proizvodnje"], "sv": ["<b>Utan montering</b> betalas allt med beställningen", "<b>Med montering</b> handpenning med beställningen, resten när varan är klar", "<b>Måtten bekräftas</b> tillsammans före produktion"], "tr": ["<b>Montajsız</b> tutarın tamamı siparişle ödenir", "<b>Montajlı</b> siparişte ön ödeme, kalan ürün hazır olduğunda", "<b>Ölçüler onaylanır</b> üretimden önce birlikte"], "bg": ["<b>Без монтаж</b> цялата сума с поръчката", "<b>С монтаж</b> аванс с поръчката, остатък при готова стока", "<b>Потвърдени размери</b> заедно преди производството"], "cs": ["<b>Bez montáže</b> celá částka s objednávkou", "<b>S montáží</b> záloha s objednávkou, doplatek když je zboží hotové", "<b>Rozměry potvrzené</b> společně před výrobou"], "da": ["<b>Uden montering</b> betales alt med ordren", "<b>Med montering</b> udbetaling med ordren, resten når varen er klar", "<b>Mål bekræftet</b> sammen før produktion"], "el": ["<b>Χωρίς τοποθέτηση</b> πληρώνετε όλο το ποσό με την παραγγελία", "<b>Με τοποθέτηση</b> προκαταβολή με την παραγγελία, υπόλοιπο όταν είναι έτοιμο", "<b>Επιβεβαίωση μέτρων</b> μαζί πριν από την παραγωγή"], "et": ["<b>Ilma paigalduseta</b> kogu summa tellimisel", "<b>Paigaldusega</b> ettemaks tellimisel, ülejäänu kui kaup on valmis", "<b>Mõõdud kinnitatud</b> koos enne tootmist"], "fi": ["<b>Ilman asennusta</b> koko summa tilattaessa", "<b>Asennuksella</b> ennakko tilattaessa, loput kun tuote on valmis", "<b>Mitat vahvistetaan</b> yhdessä ennen tuotantoa"], "hr": ["<b>Bez montaže</b> sve se plaća uz narudžbu", "<b>S montažom</b> predujam uz narudžbu, ostatak kad je roba spremna", "<b>Mjere potvrđene</b> zajedno prije proizvodnje"], "hu": ["<b>Szerelés nélkül</b> a teljes összeg a rendeléskor", "<b>Szereléssel</b> előleg a rendeléskor, a többi, amikor az áru elkészült", "<b>Méretek egyeztetve</b> közösen a gyártás előtt"], "lt": ["<b>Be montavimo</b> visa suma su užsakymu", "<b>Su montavimu</b> avansas su užsakymu, likutis kai prekė paruošta", "<b>Matmenys patvirtinti</b> kartu prieš gamybą"], "lv": ["<b>Bez montāžas</b> visa summa ar pasūtījumu", "<b>Ar montāžu</b> avanss ar pasūtījumu, atlikums kad prece ir gatava", "<b>Izmēri apstiprināti</b> kopā pirms ražošanas"], "no": ["<b>Uten montering</b> betales alt med bestillingen", "<b>Med montering</b> forskudd med bestillingen, resten når varen er klar", "<b>Mål bekreftet</b> sammen før produksjon"], "ar": ["<b>بدون تركيب</b> يُدفع كامل المبلغ مع الطلب", "<b>مع التركيب</b> دفعة مقدمة مع الطلب والباقي عند جاهزية البضاعة", "<b>تأكيد المقاسات</b> معًا قبل الإنتاج"], "zh": ["<b>不含安装</b> 下单时付全款", "<b>含安装</b> 下单时付定金，货物备妥时付余款", "<b>尺寸确认</b> 生产前与您共同核对"]};
+  function modoPaga(k, std) {
+    var m = PMOD[LG] || PMOD.en, li = function (i, t, v) { return '<li><i' + (v ? ' class="m"' : '') + '>' + i + '</i><span>' + t + '</span></li>'; };
+    return k === 'tutto' ? li('100%', m[0]) + li('✓', m[2], 1) : k === 'misto' ? li('100%', m[0]) + li('50%', m[1]) + li('✓', m[2], 1) : k === 'altri' ? li('100%', m[0]) + std : std;
+  }
+  /* ritorno da Stripe, o link di pagamento ricevuto via email */
   function ritornoPagamento() {
     var q = new URLSearchParams(location.search), come = q.get('pagamento'), d = { numero: q.get('o') || '', k: q.get('k') || '', come: come };
     if (!come || !d.numero || !d.k) return;
     ['pagamento', 'o', 'k'].forEach(function (x) { q.delete(x); });
     history.replaceState(null, '', location.pathname + (String(q) ? '?' + q : '') + location.hash);
+    finestraPagamento(d);
+  }
+  /* finestra di un ordine già salvato: d = numero, firma e motivo (ok, no, riprova, saldo, saldo_ok) */
+  function finestraPagamento(d) {
     stileExtra();
+    var come = d.come, saldo = /^saldo/.test(come); if (saldo) d.parte = 'saldo';
     var box = apriFinestra('<p class="pa-sub" role="status">' + PG.att + '</p>'), giro = 0;
     var wa = '<a class="s-btn s-btn-o" target="_blank" rel="noopener" href="https://wa.me/' + WA_NUM + '?text=' + encodeURIComponent(d.numero) + '">WhatsApp</a>', chiudi = '<button type="button" class="s-btn s-btn-o" data-chiudi>' + T.cont + '</button>';
+    var segui = S.utente ? '<a class="s-btn s-btn-p" href="' + ACC + '#ordini">' + T.segui + '</a>' : '', P2 = '</p><p class="pa-sub">';
     function mostra(tit, testo, bot, ok) {
       box.innerHTML = '<div class="pa-done">' + (ok ? '<div class="ic">' + IC.check + '</div>' : '') + '<h2>' + tit + '</h2><div class="num">' + T.ordN + ' ' + esc(d.numero) + '</div><p class="pa-sub">' + testo + '</p><p class="pa-msg" role="alert"></p><div class="s-btns">' + bot + '</div></div>';
       var x = $('[data-chiudi]', box); if (x) x.onclick = function () { chiudiFinestra(); };
+      $$('[data-paga]', box).forEach(function (b) { b.onclick = function () {
+        b.disabled = true;
+        api('paga_ora', Object.assign({ modo: b.dataset.paga }, d)).then(function (x) {
+          if (x.ok && x.url) { addEventListener('pageshow', function (e) { if (e.persisted) location.reload(); }); location.href = x.url; return; }
+          b.disabled = false; if (x.ok) return leggi(); $('.pa-msg', box).textContent = x.errore;
+        });
+      }; });
     }
     function svuota() { // solo se il carrello è ancora quello dell'ordine pagato
       var p = ls('pdPag'); if (!p || p.n !== d.numero) return;
       if (p.c === JSON.stringify(carrelloLocale()) && window.PDShop) window.PDShop.svuotaCarrello();
       try { localStorage.removeItem('pdPag'); localStorage.removeItem('pdCoContatto'); } catch (e) {}
     }
+    var bot = function (m, t, sec) { return '<button type="button" class="s-btn ' + (sec ? 's-btn-o' : 's-btn-p') + '" data-paga="' + m + '">' + t + '</button>'; };
     function leggi() {
       api('pagamento', d).then(function (r) {
         if (!r.ok) return mostra(PG.err, PG.errP, wa + chiudi);
-        var c = { ant: Math.round(r.importo * 100), tot: Math.round(r.totale * 100) }, kl = r.modo === 'klarna';
-        if (r.pag_stato === 'pagato' && kl) { svuota(); return mostra(KX.ok, klt('okP', c) + '</p><p class="pa-sub"><b>' + PG.ok1 + '</b> ' + PG.ok1s + '.<br>' + KX.okD, (S.utente ? '<a class="s-btn s-btn-p" href="' + ACC + '#ordini">' + T.segui + '</a>' : '') + chiudi, 1); }
-        if (r.pag_stato === 'pagato') { svuota(); return mostra(PG.ok, pgt('okP', c) + '</p><p class="pa-sub"><b>' + PG.ok1 + '</b> ' + PG.ok1s + '.<br><b>' + pgt('ok2', c) + '</b> ' + PG.ok2s + '.', (S.utente ? '<a class="s-btn s-btn-p" href="' + ACC + '#ordini">' + T.segui + '</a>' : '') + chiudi, 1); }
-        if (r.pag_stato === 'elaborazione') { svuota(); return mostra(PG.el, PG.elP, wa + chiudi); }
-        if (/^rimborsato/.test(r.pag_stato)) return mostra(PG.rim, PG.rimP, wa + chiudi);
+        var c = { ant: Math.round(r.importo * 100), tot: Math.round(r.totale * 100) }, st = saldo ? r.saldo_stato : r.pag_stato;
+        if (saldo && r.pag_stato !== 'pagato') { saldo = false; delete d.parte; st = r.pag_stato; } // prima l'anticipo
+        if (st === 'elaborazione') { if (!saldo) svuota(); return mostra(PG.el, PG.elP, wa + chiudi); }
+        if (/^rimborsato/.test(st)) return mostra(PG.rim, PG.rimP, wa + chiudi);
+        if (saldo) {
+          if (st === 'pagato' || c.ant >= c.tot) return mostra(st === 'pagato' ? PG.saOk : PG.okT, pgt('saOkP', c) + (r.klarna_saldo ? P2 + PG.okK : ''), segui + chiudi, 1);
+          if (come === 'saldo_ok' && giro++ < 2) return setTimeout(leggi, 2500);
+          if (!r.saldabile) return mostra(PG.saT, PG.chiuso, wa + chiudi);
+          return mostra(come === 'saldo_ok' ? PG.saKo : PG.saT, pgt('saP', c) + P2 + metodi('met', r.klarna_saldo), bot('saldo', pgt('saB', c)) + wa);
+        }
+        if (st === 'pagato' && c.ant >= c.tot) { svuota(); return mostra(PG.okT, pgt('okTP', c) + P2 + '<b>' + PG.ok1 + '</b> ' + (r.minimo >= r.totale ? PG.mis : PG.ok1s) + '.' + (r.klarna_ok ? P2 + PG.okK : ''), segui + chiudi, 1); }
+        if (st === 'pagato') { svuota(); return mostra(PG.ok, pgt('okP', c) + P2 + '<b>' + PG.ok1 + '</b> ' + PG.ok1s + '.<br><b>' + pgt('ok2', c) + '</b> ' + PG.ok2s + '.', segui + (r.saldabile && come !== 'ok' ? bot('saldo', pgt('saB', c), 1) : '') + chiudi, 1); }
         if (come === 'ok' && giro++ < 2) return setTimeout(leggi, 2500);
-        var ant = { ant: Math.round(c.tot * ((S.pag || {}).anticipo || 50) / 100) }, kOk = r.klarna_ok && klarnaSi(c.tot); ant.tot = c.tot;
-        mostra(kl ? KX.ko : PG.ko, kl ? KX.koP : PG.koP,
-          '<button type="button" class="s-btn s-btn-p" data-paga="anticipo">' + (kOk ? klt('b1', ant) : pgt('rip', ant)) + '</button>' + (kOk ? '<button type="button" class="s-btn s-btn-o" data-paga="klarna">' + klt('b2', ant) + '</button>' : '') + wa);
-        $$('[data-paga]', box).forEach(function (b) { b.onclick = function () { b.disabled = true; api('paga_ora', Object.assign({ modo: b.dataset.paga }, d)).then(function (x) { if (x.ok && x.url) { location.href = x.url; return; } b.disabled = false; if (x.ok) return leggi(); $('.pa-msg', box).textContent = x.errore; }); }; });
+        if (r.pagabile === false) return mostra(PG.po, PG.chiuso, wa + chiudi);
+        var min = r.minimo == null ? Math.round(c.tot * ((S.pag || {}).anticipo || 50) / 100) : Math.round(r.minimo * 100), m = { ant: min, tot: c.tot }, due = min < c.tot;
+        if (r.minimo == null && !r.klarna_ok) due = false; // server non ancora aggiornato
+        mostra(come === 'paga' || !st ? PG.po : PG.ko, (come === 'paga' || !st ? pgt('poP') : PG.koP) + P2 + metodi('met', r.klarna_ok || r.klarna_min),
+          due ? bot('anticipo', pgt(min > m.tot / 2 + 1 ? 'aM' : 'a', m)) + bot(r.minimo == null ? 'klarna' : 'tutto', pgt('t', m), 1) + wa : bot('anticipo', pgt('rip', m)) + wa);
       });
     }
     quandoPronto(leggi);
@@ -420,7 +458,7 @@
     window.pdEvento && window.pdEvento('checkout', o.righe.length + ' prodotti · ' + Math.round(o.tot || 0) + ' €');
     window.PDShop.chiudiCarrello && window.PDShop.chiudiCarrello();
     stileExtra();
-    var testa = function () { return '<h2>' + T.coT + '</h2><p class="pa-sub" style="margin:0">' + (pagDi(o) ? pgt('intro') + (pagDi(o).klarna ? KX.co : '') : T.coI) + '</p>' + riepilogoHTML(o); };
+    var testa = function () { return '<h2>' + T.coT + '</h2><p class="pa-sub" style="margin:0">' + (pagDi(o) ? pagIntro(pagDi(o)) : T.coI) + '</p>' + riepilogoHTML(o); };
     var box = apriFinestra('<div data-testa>' + testa() + '</div><div data-co></div>');
     var c = $('[data-co]', box);
     CO = o; if (M) M.dataset.co = '1';
@@ -453,7 +491,7 @@
     c.innerHTML = '<div class="pa-who"><span>' + T.hai + '</span><button type="button" class="pa-link" data-login>' + T.acc + '</button></div><div data-login-box hidden style="margin-top:14px"></div>'
       + '<form class="pa-f pa-step1" novalidate><h3>' + esc(TC.t1) + '</h3><p class="pa-sub">' + esc(TC.s1) + '</p>'
       + campo('nome', esc(TC.nome), { v: prima.nome, ac: 'name', req: 1, max: 160 })
-      + '<div class="pa-g">' + campo('email', 'Email', { type: 'email', v: prima.email, ac: 'email', req: 1 }) + campo('telefono', esc(TC.tel), { type: 'tel', v: prima.telefono, ac: 'tel', im: 'tel', req: 1, max: 40 }) + '</div>'
+      + '<div class="pa-g">' + campo('email', T.em, { type: 'email', v: prima.email, ac: 'email', req: 1 }) + campo('telefono', esc(TC.tel), { type: 'tel', v: prima.telefono, ac: 'tel', im: 'tel', req: 1, max: 40 }) + '</div>'
       + '<label class="pa-chk"><input type="checkbox" name="privacy" required> ' + TC.priv + '</label>'
       + '<input name="sito_web" class="pa-trap" tabindex="-1" autocomplete="off" aria-hidden="true">'
       + '<p class="pa-msg" role="alert"></p><button type="submit" class="s-btn s-btn-p">' + esc(TC.avanti) + '</button></form>';
@@ -502,8 +540,8 @@
   }
   function invioOrdine(f, c, d) {
     var pg = f.dataset.nopaga ? null : pagDi(CO); // CO = ordine aperto nella finestra
-    var kl = pg && pg.klarna && valori(f).pmodo === 'klarna';
-    if (pg) { d.paga = true; d.modo = kl ? 'klarna' : 'anticipo'; d.atteso = kl ? pg.tot : pg.ant; }
+    var tutto = pg && (valori(f).pmodo === 'tutto' || pg.ant >= pg.tot);
+    if (pg) { d.paga = true; d.modo = tutto ? (pg.nuovo ? 'tutto' : 'klarna') : 'anticipo'; d.atteso = tutto ? pg.tot : pg.ant; }
     attendi(f, true, T.invio);
     api('ordine', d).then(function (r) {
       if (r.ok && r.pag_url) { // ordine salvato: si va a pagare. Il carrello si svuota al ritorno, a pagamento riuscito
@@ -516,14 +554,13 @@
         location.href = r.pag_url; return;
       }
       attendi(f, false);
-      if (r.ok && !r.numero) r = { ok: false, errore: 'L\'ordine non è stato registrato. Riprovate, oppure inviatelo su WhatsApp dal carrello.' };
+      if (r.ok && !r.numero) r = { ok: false, errore: T.noreg };
       if (!r.ok && ['email', 'nome', 'cognome', 'telefono', 'privacy'].indexOf(r.campo) >= 0 && !$('[name="' + r.campo + '"]', f) && CO) { // accesso scaduto: il server non riconosce più il cliente
         S.utente = null; tokenSalva(''); aggiornaHeader();
         checkoutOspite(c, CO);
-        var m0 = $('.pa-msg', c); if (m0) m0.textContent = 'Il vostro accesso è scaduto: accedete di nuovo (link "Accedi" qui sopra) oppure inserite i vostri dati. Il carrello è salvato.';
+        var m0 = $('.pa-msg', c); if (m0) m0.textContent = T.scad;
         return;
       }
-      if (!r.ok && kl && LG !== 'it' && /^Klarna vale solo/.test(r.errore || '')) r.errore = klt('ks', pg); // Paese non servito da Klarna, detto nella lingua del cliente
       if (!r.ok) return erroreModulo(f, r);
       if (r.utente) applica(r, false);
       var mm = c.closest('.pa-m'); if (mm) mm.dataset.fatto = '1';
@@ -534,8 +571,8 @@
       var box = c.closest('.pa-m-c') || c;
       var nm = (d.nome || '').split(' ')[0];
       box.innerHTML = '<div class="pa-done"><div class="ic">' + IC.check + '</div><h2>' + T.ok1 + (nm ? ', ' + esc(nm) : '') + '!</h2><div class="num">' + T.ordN + ' ' + esc(r.numero) + '</div>'
-        + '<p class="pa-sub">' + T.okP + (r.account_creato ? '<br><b>Il vostro account è pronto:</b> confermate l\'email dal messaggio che vi abbiamo inviato.' : '') + (r.account_esistente ? '<br>Con questa email esiste già un account: accedete per ritrovare ordini, carrello e preferiti.' : '') + (r.pag_no ? '<br><b>' + (r.pag_no === 'paese' ? PG.npaese : PG.nerr) + '</b>' : '') + '</p>'
-        + '<ol class="pa-steps"><li><b>' + T.st1 + '</b><span>' + T.st1s + '</span></li>' + T.steps + '</ol>'
+        + '<p class="pa-sub">' + T.okP + (r.account_creato ? '<br>' + T.pronto : '') + (r.account_esistente ? '<br>' + T.esiste : '') + (r.pag_no ? '<br><b>' + (r.pag_no === 'paese' ? PG.npaese : PG.nerr) + '</b>' : '') + '</p>'
+        + '<ol class="pa-steps"><li><b>' + T.st1 + '</b><span>' + T.st1s + '</span></li>' + (d.righe.some(senzaPosa) ? '' : T.steps) + '</ol>'
         + '<p class="pa-g">' + T.dom + ' <a href="https://wa.me/393884706887" target="_blank" rel="noopener">WhatsApp</a> ' + T.o + ' <a href="tel:+393884706887">+39 388 470 6887</a>.</p>'
         + '<p class="pa-g">' + T.gar + '</p>'
         + '<div class="s-btns">' + (S.utente ? '<a class="s-btn s-btn-p" href="' + ACC + '#ordini">' + T.segui + '</a>' : '') + '<button type="button" class="s-btn s-btn-o" data-chiudi>' + T.cont + '</button></div></div>';
@@ -545,16 +582,18 @@
 
   /* ---------------- pagina "Il mio account" ---------------- */
   var PROD = null;
-  function prodotti() { return PROD ? Promise.resolve(PROD) : fetch('/shop/data/products.json').then(function (r) { return r.json(); }).then(function (j) { PROD = j.products || []; return PROD; }).catch(function () { return []; }); }
+  function prodotti() { return PROD ? Promise.resolve(PROD) : fetch('/shop/data/products.json').then(function (r) { return r.json(); }).then(function (j) { if (window.PDI && window.PDI.prod) j = window.PDI.prod(j) || j; PROD = j.products || []; return PROD; }).catch(function () { return []; }); }
   var VOCI = [['panoramica', 'Panoramica', IC.home], ['ordini', 'I miei ordini', IC.box], ['indirizzi', 'Indirizzi', IC.pin], ['preferiti', 'Preferiti', IC.heart], ['dati', 'Dati personali', IC.id], ['sicurezza', 'Password e privacy', IC.lock]];
   var APP = null;
   function paginaAccount() {
     APP = $('#pa-app'); if (!APP) return;
-    var q = new URLSearchParams(location.search);
-    if (q.get('verifica')) { APP.innerHTML = '<div class="pa-auth"><p class="pa-sub">Conferma in corso…</p></div>'; return api('verifica', { token: q.get('verifica') }).then(function (r) {
+    var q = new URLSearchParams(location.search), dove = '';
+    try { dove = localStorage.getItem('pdAccDove') || ''; } catch (e) {}
+    if ((q.get('verifica') || q.get('reset')) && SHOP === '/shop/' && /^\/[a-z]{2}\/[a-z-]+\/$/.test(dove)) return location.replace(dove + 'account/' + location.search);
+    if (q.get('verifica')) { APP.innerHTML = '<div class="pa-auth"><p class="pa-sub">' + A('Conferma in corso…') + '</p></div>'; return api('verifica', { token: q.get('verifica') }).then(function (r) {
       history.replaceState(null, '', ACC + '#panoramica');
       if (r.ok && S.utente) S.utente.verificato = true;
-      vista(r.ok ? 'Email confermata. Grazie!' : r.errore, !r.ok); }); }
+      vista(r.ok ? A('Email confermata. Grazie!') : r.errore, !r.ok); }); }
     if (q.get('reset')) return reimposta(q.get('reset'));
     quandoPronto(function () { vista(); });
     addEventListener('hashchange', function () { vista(); });
@@ -562,36 +601,36 @@
   function vista(avviso, errato) {
     var h = (location.hash || '').slice(1);
     if (!S.utente) {
-      if (S.offline) { APP.innerHTML = '<div class="pa-auth"><span class="pa-k">Il mio account</span><h1 class="pa-h1">Area clienti momentaneamente non raggiungibile</h1><p class="pa-sub">Riprovate tra qualche minuto. Intanto potete ordinare dal carrello via WhatsApp o email.</p><a class="s-btn s-btn-p" href="/shop/">Torna allo shop</a></div>'; return; }
+      if (S.offline) { APP.innerHTML = '<div class="pa-auth"><span class="pa-k">' + TA[2] + '</span><h1 class="pa-h1">' + A('Area clienti momentaneamente non raggiungibile') + '</h1><p class="pa-sub">' + A('Riprovate tra qualche minuto. Intanto potete ordinare dal carrello via WhatsApp o email.') + '</p><a class="s-btn s-btn-p" href="' + SHOP + '">' + A('Torna allo shop') + '</a></div>'; return; }
       return h === 'registrati' ? registrati() : h === 'recupera' ? (function () { accesso(); moduloRecupero($('.pa-card', APP), function () { location.hash = 'accedi'; accesso(); }); })() : accesso(avviso, errato);
     }
     if (!VOCI.some(function (v) { return v[0] === h; })) h = 'panoramica';
-    APP.innerHTML = '<div class="pa-dash"><nav class="pa-side" aria-label="Il mio account"><div class="pa-me"><b>' + esc(S.utente.nome + ' ' + S.utente.cognome) + '</b><small>' + esc(S.utente.email) + '</small></div>'
-      + VOCI.map(function (v) { return '<a class="pa-nav" href="#' + v[0] + '"' + (v[0] === h ? ' aria-current="page"' : '') + '>' + v[2] + v[1] + (v[0] === 'ordini' && S.n_ordini ? '<i>' + S.n_ordini + '</i>' : v[0] === 'preferiti' && preferitiLocali().length ? '<i>' + preferitiLocali().length + '</i>' : '') + '</a>'; }).join('')
-      + '<button type="button" class="pa-nav" data-esci>' + IC.out + 'Esci</button></nav><section class="pa-main" id="pa-main"></section></div>';
+    APP.innerHTML = '<div class="pa-dash"><nav class="pa-side" aria-label="' + TA[2] + '"><div class="pa-me"><b>' + esc(S.utente.nome + ' ' + S.utente.cognome) + '</b><small>' + esc(S.utente.email) + '</small></div>'
+      + VOCI.map(function (v) { return '<a class="pa-nav" href="#' + v[0] + '"' + (v[0] === h ? ' aria-current="page"' : '') + '>' + v[2] + A(v[1]) + (v[0] === 'ordini' && S.n_ordini ? '<i>' + S.n_ordini + '</i>' : v[0] === 'preferiti' && preferitiLocali().length ? '<i>' + preferitiLocali().length + '</i>' : '') + '</a>'; }).join('')
+      + '<button type="button" class="pa-nav" data-esci>' + IC.out + A('Esci') + '</button></nav><section class="pa-main" id="pa-main"></section></div>';
     $('[data-esci]', APP).onclick = esci;
     var main = $('#pa-main', APP);
     var banner = (avviso ? '<div class="pa-banner" style="' + (errato ? '' : 'background:#e9f6ee;border-color:#bfe2cb;color:#1e6b38') + '">' + esc(avviso) + '</div>' : '')
-      + (!S.utente.verificato ? '<div class="pa-banner"><span>Confermate la vostra email: vi abbiamo mandato un link a <b>' + esc(S.utente.email) + '</b>.</span><button type="button" class="pa-link" data-reinvia>Inviala di nuovo</button></div>' : '');
+      + (!S.utente.verificato ? '<div class="pa-banner"><span>' + A('Confermate la vostra email: vi abbiamo mandato un link a') + ' <b>' + esc(S.utente.email) + '</b>.</span><button type="button" class="pa-link" data-reinvia>' + A('Inviala di nuovo') + '</button></div>' : '');
     ({ panoramica: vPanoramica, ordini: vOrdini, indirizzi: vIndirizzi, preferiti: vPreferiti, dati: vDati, sicurezza: vSicurezza })[h](main, banner);
     var ri = $('[data-reinvia]', main);
-    if (ri) ri.onclick = function () { ri.disabled = true; api('reinvia_verifica').then(function (r) { ri.outerHTML = '<span>' + (r.ok ? 'Inviata ✓' : esc(r.errore)) + '</span>'; }); };
+    if (ri) ri.onclick = function () { ri.disabled = true; api('reinvia_verifica').then(function (r) { ri.outerHTML = '<span>' + (r.ok ? A('Inviata ✓') : esc(r.errore)) + '</span>'; }); };
     if (window.scrollY > 300) scrollTo({ top: 0 });
   }
   function accesso(avviso, errato) {
-    APP.innerHTML = '<div class="pa-auth"><span class="pa-k">Il mio account</span><h1 class="pa-h1">Bentornati</h1><p class="pa-sub">Accedete per ritrovare ordini, carrello, preferiti e indirizzi su ogni dispositivo.</p>'
+    APP.innerHTML = '<div class="pa-auth"><span class="pa-k">' + TA[2] + '</span><h1 class="pa-h1">' + A('Bentornati') + '</h1><p class="pa-sub">' + A('Accedete per ritrovare ordini, carrello, preferiti e indirizzi su ogni dispositivo.') + '</p>'
       + (avviso ? '<div class="pa-banner"' + (errato ? '' : ' style="background:#e9f6ee;border-color:#bfe2cb;color:#1e6b38"') + '>' + esc(avviso) + '</div>' : '')
-      + '<div class="pa-card"></div><p class="pa-alt">Non avete un account? <a class="pa-link" href="#registrati">Registratevi</a></p></div>';
+      + '<div class="pa-card"></div><p class="pa-alt">' + A('Non avete un account?') + ' <a class="pa-link" href="#registrati">' + A('Registratevi') + '</a></p></div>';
     moduloAccesso($('.pa-card', APP), function () { location.hash = 'panoramica'; vista(); });
   }
   function registrati() {
-    APP.innerHTML = '<div class="pa-auth wide"><span class="pa-k">Nuovo account</span><h1 class="pa-h1">Create il vostro account</h1><p class="pa-sub">Gratis, in un minuto.</p>'
-      + '<ul class="pa-perks"><li><b>Ordini in un clic</b>Dati e indirizzi già pronti</li><li><b>Su ogni dispositivo</b>Carrello e preferiti sempre con voi</li><li><b>Stato dell\'ordine</b>Seguite la produzione fino alla consegna</li></ul>'
-      + '<div class="pa-card"><form class="pa-f" novalidate>' + anagraficaHTML(null, true) + campo('password', 'Password (almeno 8 caratteri)', { type: 'password', ac: 'new-password' })
-      + '<label class="pa-chk"><input type="checkbox" name="newsletter"> Voglio la newsletter e il codice di benvenuto da ' + '10% sullo shop</label>'
-      + '<label class="pa-chk"><input type="checkbox" name="privacy" required> Ho letto l\'<a href="/privacy/" target="_blank">informativa privacy</a> e acconsento al trattamento dei miei dati per gestire l\'account.</label>'
-      + '<input name="sito_web" class="pa-trap" tabindex="-1" autocomplete="off" aria-hidden="true"><p class="pa-msg" role="alert"></p><button type="submit" class="s-btn s-btn-p">Crea il mio account</button></form></div>'
-      + '<p class="pa-alt">Avete già un account? <a class="pa-link" href="#accedi">Accedete</a></p></div>';
+    APP.innerHTML = '<div class="pa-auth wide"><span class="pa-k">' + A('Nuovo account') + '</span><h1 class="pa-h1">' + A('Create il vostro account') + '</h1><p class="pa-sub">' + A('Gratis, in un minuto.') + '</p>'
+      + '<ul class="pa-perks"><li><b>' + A('Ordini in un clic') + '</b>' + A('Dati e indirizzi già pronti') + '</li><li><b>' + A('Su ogni dispositivo') + '</b>' + A('Carrello e preferiti sempre con voi') + '</li><li><b>' + A('Stato dell\'ordine') + '</b>' + A('Seguite la produzione fino alla consegna') + '</li></ul>'
+      + '<div class="pa-card"><form class="pa-f" novalidate>' + anagraficaHTML(null, true) + campo('password', T.pw, { type: 'password', ac: 'new-password' })
+      + '<label class="pa-chk"><input type="checkbox" name="newsletter"> ' + A('Voglio la newsletter e il codice di benvenuto da 10% sullo shop') + '</label>'
+      + '<label class="pa-chk"><input type="checkbox" name="privacy" required> ' + A('Ho letto l\'<a href="/privacy/" target="_blank">informativa privacy</a> e acconsento al trattamento dei miei dati per gestire l\'account.') + '</label>'
+      + '<input name="sito_web" class="pa-trap" tabindex="-1" autocomplete="off" aria-hidden="true"><p class="pa-msg" role="alert"></p><button type="submit" class="s-btn s-btn-p">' + A('Crea il mio account') + '</button></form></div>'
+      + '<p class="pa-alt">' + T.hai + ' <a class="pa-link" href="#accedi">' + T.acc + '</a></p></div>';
     var f = $('form', APP); legaModulo(f);
     f.onsubmit = function (e) {
       e.preventDefault(); if (!controllaPrima(f)) return;
@@ -601,19 +640,19 @@
         applica(r, true);
         window.pdEvento && window.pdEvento('registrazione', 'nuovo account' + (v.zona ? ' · ' + v.zona : ''));
         if (v.newsletter) { var N = window.PDShop && window.PDShop.offerta ? window.PDShop.offerta() : null; if (N && N.code) ls('pdCode', N.code); }
-        location.hash = 'panoramica'; vista('Account creato. Benvenuti, ' + r.utente.nome + '!');
+        location.hash = 'panoramica'; vista(A('Account creato. Benvenuti!'));
       });
     };
   }
   function reimposta(token) {
-    APP.innerHTML = '<div class="pa-auth"><span class="pa-k">Nuova password</span><h1 class="pa-h1">Scegliete una nuova password</h1><div class="pa-card"><form class="pa-f" novalidate>'
-      + campo('password', 'Nuova password (almeno 8 caratteri)', { type: 'password', ac: 'new-password' }) + '<p class="pa-msg" role="alert"></p><button type="submit" class="s-btn s-btn-p">Salva e accedi</button></form></div></div>';
+    APP.innerHTML = '<div class="pa-auth"><span class="pa-k">' + A('Nuova password') + '</span><h1 class="pa-h1">' + A('Scegliete una nuova password') + '</h1><div class="pa-card"><form class="pa-f" novalidate>'
+      + campo('password', T.pw, { type: 'password', ac: 'new-password' }) + '<p class="pa-msg" role="alert"></p><button type="submit" class="s-btn s-btn-p">' + A('Salva e accedi') + '</button></form></div></div>';
     var f = $('form', APP); legaModulo(f);
     f.onsubmit = function (e) {
       e.preventDefault(); if (!controllaPrima(f)) return; attendi(f, true);
       api('reimposta', { token: token, password: valori(f).password }).then(function (r) {
         attendi(f, false); if (!r.ok) return erroreModulo(f, r);
-        applica(r, true); history.replaceState(null, '', ACC + '#panoramica'); S.pronto = true; vista('Password aggiornata.');
+        applica(r, true); history.replaceState(null, '', ACC + '#panoramica'); S.pronto = true; vista(A('Password aggiornata.'));
       });
     };
   }
@@ -621,66 +660,75 @@
 
   function vPanoramica(m, banner) {
     var nc = carrelloLocale().reduce(function (a, l) { return a + (l.qty || 1); }, 0);
-    m.innerHTML = banner + '<h2>Ciao ' + esc(S.utente.nome) + '</h2><p class="pa-sub">Cliente dal ' + dataIt(S.utente.creato) + '.</p>'
-      + '<div class="pa-tiles"><a class="pa-tile" href="#ordini"><b>' + S.n_ordini + '</b><span>' + (S.n_ordini === 1 ? 'Ordine' : 'Ordini') + '</span></a>'
-      + '<button type="button" class="pa-tile" data-cart><b>' + nc + '</b><span>Nel carrello</span></button><a class="pa-tile" href="#preferiti"><b>' + preferitiLocali().length + '</b><span>Preferiti</span></a></div><div data-ultimo></div>';
-    $('[data-cart]', m).onclick = function () { if (window.PDShop && window.PDShop.apriCarrello) window.PDShop.apriCarrello(); else location.href = '/shop/'; };
-    if (S.n_ordini) api('ordini').then(function (r) { if (r.ok && r.ordini.length) { var u = $('[data-ultimo]', m); if (u) { u.innerHTML = '<h3 class="pa-sec-t" style="margin:0 0 12px">Ultimo ordine</h3>'; u.appendChild(schedaOrdine(r.ordini[0], r.stati, false)); } } });
-    else $('[data-ultimo]', m).innerHTML = '<div class="pa-empty">Non avete ancora inviato richieste d\'ordine.<br><a class="s-btn s-btn-p" href="/shop/">Scopri lo shop</a></div>';
+    m.innerHTML = banner + '<h2>' + A('Ciao') + ' ' + esc(S.utente.nome) + '</h2><p class="pa-sub">' + A('Cliente dal') + ' ' + dataIt(S.utente.creato) + '.</p>'
+      + '<div class="pa-tiles"><a class="pa-tile" href="#ordini"><b>' + S.n_ordini + '</b><span>' + (S.n_ordini === 1 ? T.ordN : A('Ordini')) + '</span></a>'
+      + '<button type="button" class="pa-tile" data-cart><b>' + nc + '</b><span>' + A('Nel carrello') + '</span></button><a class="pa-tile" href="#preferiti"><b>' + preferitiLocali().length + '</b><span>' + A('Preferiti') + '</span></a></div><div data-ultimo></div>';
+    $('[data-cart]', m).onclick = function () { if (window.PDShop && window.PDShop.apriCarrello) window.PDShop.apriCarrello(); else location.href = SHOP; };
+    if (S.n_ordini) api('ordini').then(function (r) { if (r.ok && r.ordini.length) { var u = $('[data-ultimo]', m); if (u) { u.innerHTML = '<h3 class="pa-sec-t" style="margin:0 0 12px">' + A('Ultimo ordine') + '</h3>'; u.appendChild(schedaOrdine(r.ordini[0], r.stati, false)); } } });
+    else $('[data-ultimo]', m).innerHTML = '<div class="pa-empty">' + A('Non avete ancora inviato richieste d\'ordine.') + '<br><a class="s-btn s-btn-p" href="' + SHOP + '">' + A('Scopri lo shop') + '</a></div>';
+  }
+  function pagScheda(o) { // pagamento delle porte nella scheda dell'ordine, con il pulsante per pagare
+    if (!o.pag_stato && !o.pagabile) return '';
+    var tutto = +o.pag_importo >= +o.pag_totale, saldato = o.saldo_stato === 'pagato', p = function (t) { return '<p style="font-size:14px;margin:14px 0 0">' + t + '</p>'; };
+    var bt = function (k, t) { return '<div class="s-btns" style="margin-top:10px"><button type="button" class="s-btn s-btn-p" data-pg="' + k + '" style="height:42px">' + t + '</button></div>'; };
+    var nome = o.pag_stato === 'pagato' ? A(tutto || saldato ? 'Porte pagate per intero' : 'Anticipo pagato') : A({ elaborazione: 'Pagamento in elaborazione', rimborsato: 'Pagamento rimborsato', rimborsato_parte: 'Pagamento rimborsato in parte' }[o.pag_stato] || 'Porte non ancora pagate');
+    var testo = o.pag_stato === 'pagato' && !tutto ? (saldato ? EURC.format(o.pag_totale) + ' ' + A('(anticipo e saldo, IVA inclusa).') : EURC.format(o.pag_importo) + ' / ' + EURC.format(o.pag_totale) + ' ' + A('(IVA inclusa).') + ' ' + A('Saldo') + ': ' + EURC.format(o.saldo != null ? o.saldo : o.pag_totale - o.pag_importo) + ' ' + A(o.saldo_stato === 'elaborazione' ? '(in elaborazione).' : +o.pag_fuori ? '(già versato).' : '(a merce pronta).')) : EURC.format(o.pag_totale) + ' ' + A('(IVA inclusa).');
+    return p('<b>' + nome + ':</b> ' + testo + ' ' + PG.sped) + (o.pagabile ? bt('paga', +o.minimo < +o.pag_totale ? A('Paga anticipo o tutto') : PG.rip.replace('{x}', EURC.format(o.pag_totale))) : o.saldabile ? bt('saldo', PG.saB.replace('{y}', EURC.format(o.saldo))) : '');
   }
   function schedaOrdine(o, stati, aperto) {
     var d = document.createElement('details'); d.className = 'pa-ord'; d.open = !!aperto;
     var seq = ['ricevuto', 'confermato', 'produzione', 'spedito', 'consegnato'], pos = seq.indexOf(o.stato);
     var ind = o.indirizzo;
-    d.innerHTML = '<summary><div><b>' + esc(o.numero) + '</b><small>' + dataIt(o.creato, true) + ' · ' + (function (n) { return n + (n === 1 ? ' pezzo' : ' pezzi'); })(o.righe.reduce(function (a, l) { return a + l.qty; }, 0)) + '</small></div>'
-      + '<span class="pa-st ' + esc(o.stato) + '">' + esc(o.stato_nome || stati[o.stato] || o.stato) + '</span><span class="pa-tot">' + eur(o.totale) + '</span></summary>'
-      + '<div class="pa-ord-b">' + (o.stato !== 'annullato' ? '<div class="pa-steps">' + seq.map(function (s, i) { return '<span class="' + (i <= pos ? 'on' : '') + '">' + esc(stati[s]) + '</span>'; }).join('') + '</div>' : '')
-      + o.righe.map(function (l) { return '<div class="pa-line"><img src="' + esc(l.img || l.remote || '/pandoora_logo.webp') + '" alt="" loading="lazy" onerror="this.style.visibility=\'hidden\'"><div><b>' + l.qty + ' × ' + esc(l.name) + '</b><small>' + esc(l.sum) + (l.perc ? ' · −' + l.perc + '% ' + esc(l.why) : '') + (l.iva === 'escl' ? ' · IVA esclusa' : '') + '</small></div><b class="p">' + eur(l.gross - l.amount) + '</b></div>'; }).join('')
-      + '<div class="pa-sums"><span>Subtotale ' + eur(o.subtotale) + '</span>' + (+o.sconto ? '<span style="color:var(--ok)">Sconti −' + eur(o.sconto) + (o.codice ? ' (codice ' + esc(o.codice) + ')' : '') + '</span>' : '') + '<b>Totale indicativo ' + eur(o.totale) + '</b></div>'
-      + (o.pag_stato ? '<p style="font-size:14px;margin:14px 0 0"><b>' + (o.pag_modo === 'klarna' && o.pag_stato === 'pagato' ? 'Porte pagate per intero con Klarna' : { pagato: 'Anticipo pagato online', elaborazione: 'Anticipo in elaborazione', rimborsato: 'Anticipo rimborsato', rimborsato_parte: 'Anticipo rimborsato in parte' }[o.pag_stato] || 'Anticipo non ancora pagato') + ':</b> ' + eur(o.pag_importo) + ' su ' + eur(o.pag_totale) + ' (porte, IVA inclusa). Spedizione a parte.</p>' : '')
-      + (ind ? '<p style="font-size:14px;margin:14px 0 0"><b>Consegna:</b> ' + esc(ind.nome || '') + ', ' + indirizzoBreve(ind) + '</p>' : '')
-      + (o.note ? '<p style="font-size:14px;margin:6px 0 0;color:var(--ink2)"><b>Note:</b> ' + esc(o.note) + '</p>' : '')
-      + (o.storia && o.storia.length ? '<ul class="pa-hist">' + o.storia.map(function (s) { return '<li><time>' + dataIt(s.ts, true) + '</time><b>' + esc(stati[s.stato] || s.stato) + '</b>' + (s.nota ? ' — ' + esc(s.nota) : '') + '</li>'; }).join('') + '</ul>' : '')
-      + '<div class="s-btns" style="margin-top:14px"><button type="button" class="s-btn s-btn-o" data-riordina style="height:42px">Ordina di nuovo</button></div></div>';
+    d.innerHTML = '<summary><div><b>' + esc(o.numero) + '</b><small>' + dataIt(o.creato, true) + ' · ' + (function (n) { return n + ' ' + A(n === 1 ? 'pezzo' : 'pezzi'); })(o.righe.reduce(function (a, l) { return a + l.qty; }, 0)) + '</small></div>'
+      + '<span class="pa-st ' + esc(o.stato) + '">' + esc(A(o.stato_nome || stati[o.stato] || o.stato)) + '</span><span class="pa-tot">' + eur(o.totale) + '</span></summary>'
+      + '<div class="pa-ord-b">' + (o.stato !== 'annullato' ? '<div class="pa-steps">' + seq.map(function (s, i) { return '<span class="' + (i <= pos ? 'on' : '') + '">' + esc(A(stati[s])) + '</span>'; }).join('') + '</div>' : '')
+      + o.righe.map(function (l) { return '<div class="pa-line"><img src="' + esc(l.img || l.remote || '/pandoora_logo.webp') + '" alt="" loading="lazy" onerror="this.style.visibility=\'hidden\'"><div><b>' + l.qty + ' × ' + esc(l.name) + '</b><small>' + esc(l.sum) + (l.perc ? ' · −' + l.perc + '% ' + esc(l.why) : '') + (l.iva === 'escl' ? ' · ' + A('IVA esclusa') : '') + '</small></div><b class="p">' + eur(l.gross - l.amount) + '</b></div>'; }).join('')
+      + '<div class="pa-sums"><span>' + A('Subtotale') + ' ' + eur(o.subtotale) + '</span>' + (+o.sconto ? '<span style="color:var(--ok)">' + T.sconti + ' −' + eur(o.sconto) + (o.codice ? ' (' + esc(o.codice) + ')' : '') + '</span>' : '') + '<b>' + TC.tot + ' ' + eur(o.totale) + '</b></div>'
+      + pagScheda(o)
+      + (ind ? '<p style="font-size:14px;margin:14px 0 0"><b>' + T.consegna + ':</b> ' + esc(ind.nome || '') + ', ' + indirizzoBreve(ind) + '</p>' : '')
+      + (o.note ? '<p style="font-size:14px;margin:6px 0 0;color:var(--ink2)"><b>' + A('Note') + ':</b> ' + esc(o.note) + '</p>' : '')
+      + (o.storia && o.storia.length ? '<ul class="pa-hist">' + o.storia.map(function (s) { return '<li><time>' + dataIt(s.ts, true) + '</time><b>' + esc(A(stati[s.stato] || s.stato)) + '</b>' + (s.nota ? ' — ' + esc(s.nota) : '') + '</li>'; }).join('') + '</ul>' : '')
+      + '<div class="s-btns" style="margin-top:14px"><button type="button" class="s-btn s-btn-o" data-riordina style="height:42px">' + A('Ordina di nuovo') + '</button></div></div>';
+    $$('[data-pg]', d).forEach(function (b) { b.onclick = function () { finestraPagamento({ numero: o.numero, k: o.k, come: b.dataset.pg }); }; });
     $('[data-riordina]', d).onclick = function () {
       var car = carrelloLocale();
       o.righe.forEach(function (l) { var ex = car.find(function (x) { return x.key === l.key; }); if (ex) ex.qty = Math.min(99, ex.qty + l.qty); else car.push({ key: l.key, id: l.id, type: l.type, name: l.name, img: l.img, remote: l.remote, sum: l.sum, unit: l.unit, iva: l.iva, qty: l.qty, bundle: '', bdisc: 0, bname: '' }); });
       ls('pdShopCart2', car); cambiato('pdShopCart2'); shopReload();
-      this.textContent = 'Aggiunto al carrello ✓';
+      this.textContent = A('Aggiunto al carrello ✓');
       if (window.PDShop && window.PDShop.apriCarrello) window.PDShop.apriCarrello();
     };
     return d;
   }
   function vOrdini(m, banner) {
-    m.innerHTML = banner + '<h2>I miei ordini</h2><p class="pa-sub">Le richieste inviate dal carrello e il loro stato, aggiornato da noi passo per passo.</p><div data-l><p class="pa-sub">Caricamento…</p></div>';
+    m.innerHTML = banner + '<h2>' + A('I miei ordini') + '</h2><p class="pa-sub">' + A('Le richieste inviate dal carrello e il loro stato, aggiornato da noi passo per passo.') + '</p><div data-l><p class="pa-sub">' + A('Caricamento…') + '</p></div>';
     api('ordini').then(function (r) {
       var l = $('[data-l]', m); if (!l) return;
       if (!r.ok) { l.innerHTML = '<div class="pa-empty">' + esc(r.errore) + '</div>'; return; }
-      if (!r.ordini.length) { l.innerHTML = '<div class="pa-empty">Nessun ordine per ora.<br><a class="s-btn s-btn-p" href="/shop/">Vai allo shop</a></div>'; return; }
+      if (!r.ordini.length) { l.innerHTML = '<div class="pa-empty">' + A('Nessun ordine per ora.') + '<br><a class="s-btn s-btn-p" href="' + SHOP + '">' + A('Vai allo shop') + '</a></div>'; return; }
       l.innerHTML = ''; r.ordini.forEach(function (o, i) { l.appendChild(schedaOrdine(o, r.stati, i === 0)); });
     });
   }
   function vIndirizzi(m, banner) {
-    m.innerHTML = banner + '<h2>Indirizzi</h2><p class="pa-sub">Gli indirizzi di consegna che potete scegliere quando inviate un ordine.</p><div class="pa-addrs">'
+    m.innerHTML = banner + '<h2>' + A('Indirizzi') + '</h2><p class="pa-sub">' + A('Gli indirizzi di consegna che potete scegliere quando inviate un ordine.') + '</p><div class="pa-addrs">'
       + S.indirizzi.map(function (i) {
-        return '<div class="pa-addr' + (i.predefinito ? ' def' : '') + '"><span class="t">' + esc(i.etichetta || 'Indirizzo') + (i.predefinito ? ' · predefinito' : '') + '</span><b>' + esc(i.nome) + '</b>' + (i.azienda ? '<br>' + esc(i.azienda) : '')
+        return '<div class="pa-addr' + (i.predefinito ? ' def' : '') + '"><span class="t">' + esc(i.etichetta || A('Indirizzo')) + (i.predefinito ? ' · ' + A('predefinito') : '') + '</span><b>' + esc(i.nome) + '</b>' + (i.azienda ? '<br>' + esc(i.azienda) : '')
           + '<br>' + esc(i.via) + '<br>' + esc(i.cap + ' ' + i.citta) + (i.provincia ? ' (' + esc(i.provincia) + ')' : '') + '<br>' + esc(i.paese) + (i.telefono ? '<br>Tel. ' + esc(i.telefono) : '')
-          + '<div class="a"><button type="button" class="pa-link" data-mod="' + i.id + '">Modifica</button>' + (i.predefinito ? '' : '<button type="button" class="pa-link" data-def="' + i.id + '">Rendi predefinito</button>') + '<button type="button" class="pa-link" data-del="' + i.id + '">Elimina</button></div></div>';
-      }).join('') + '<button type="button" class="pa-add" data-mod="0">' + IC.plus + 'Aggiungi indirizzo</button></div>';
+          + '<div class="a"><button type="button" class="pa-link" data-mod="' + i.id + '">' + T.mod + '</button>' + (i.predefinito ? '' : '<button type="button" class="pa-link" data-def="' + i.id + '">' + A('Rendi predefinito') + '</button>') + '<button type="button" class="pa-link" data-del="' + i.id + '">' + A('Elimina') + '</button></div></div>';
+      }).join('') + '<button type="button" class="pa-add" data-mod="0">' + IC.plus + A('Aggiungi indirizzo') + '</button></div>';
     $$('[data-mod]', m).forEach(function (b) { b.onclick = function () { modificaIndirizzo(S.indirizzi.find(function (x) { return x.id === +b.dataset.mod; }) || null); }; });
     $$('[data-def]', m).forEach(function (b) { b.onclick = function () { var i = S.indirizzi.find(function (x) { return x.id === +b.dataset.def; }); api('indirizzo', Object.assign({}, i, { predefinito: true })).then(function (r) { if (r.ok) { S.indirizzi = r.indirizzi; vista(); } }); }; });
-    $$('[data-del]', m).forEach(function (b) { b.onclick = function () { if (!confirm('Eliminare questo indirizzo?')) return; api('indirizzo_elimina', { id: +b.dataset.del }).then(function (r) { if (r.ok) { S.indirizzi = r.indirizzi; vista(); } }); }; });
+    $$('[data-del]', m).forEach(function (b) { b.onclick = function () { if (!confirm(A('Eliminare questo indirizzo?'))) return; api('indirizzo_elimina', { id: +b.dataset.del }).then(function (r) { if (r.ok) { S.indirizzi = r.indirizzi; vista(); } }); }; });
   }
   function modificaIndirizzo(i) {
-    i = i || { paese: 'Italia', nome: S.utente.nome + ' ' + S.utente.cognome, telefono: S.utente.telefono };
-    var box = apriFinestra('<h2>' + (i.id ? 'Modifica indirizzo' : 'Nuovo indirizzo') + '</h2><form class="pa-f" novalidate style="margin-top:16px"><div class="pa-g">'
-      + campo('etichetta', 'Nome dell\'indirizzo', { v: i.etichetta, ph: 'es. Casa, Ufficio, Cantiere', max: 60 }) + campo('nome', 'Destinatario', { v: i.nome, req: 1, max: 120 })
-      + campo('azienda', 'Azienda (facoltativo)', { v: i.azienda, w: 1, max: 160 }) + campo('via', 'Via e numero civico', { v: i.via, w: 1, req: 1, ac: 'street-address' })
-      + campo('cap', 'CAP', { v: i.cap, req: 1, max: 12, im: 'numeric' }) + campo('citta', 'Città', { v: i.citta, req: 1, max: 120 })
-      + campo('provincia', 'Provincia', { v: i.provincia, max: 80, ph: 'es. TV' }) + campo('paese', 'Paese', { v: i.paese, max: 80 })
-      + campo('telefono', 'Telefono per la consegna', { v: i.telefono, type: 'tel', w: 1, max: 40 }) + campo('note', 'Note per il corriere', { v: i.note, type: 'textarea', w: 1, max: 600, ph: 'Piano, citofono, orari…' }) + '</div>'
-      + '<label class="pa-chk"><input type="checkbox" name="predefinito"' + (i.predefinito || !S.indirizzi.length ? ' checked' : '') + '> Indirizzo predefinito</label>'
-      + '<p class="pa-msg" role="alert"></p><button type="submit" class="s-btn s-btn-p">Salva indirizzo</button></form>');
+    i = i || { paese: T.paeseV, nome: S.utente.nome + ' ' + S.utente.cognome, telefono: S.utente.telefono };
+    var box = apriFinestra('<h2>' + (i.id ? A('Modifica indirizzo') : T.nuovo) + '</h2><form class="pa-f" novalidate style="margin-top:16px"><div class="pa-g">'
+      + campo('etichetta', A('Nome dell\'indirizzo'), { v: i.etichetta, ph: A('es. Casa, Ufficio, Cantiere'), max: 60 }) + campo('nome', A('Destinatario'), { v: i.nome, req: 1, max: 120 })
+      + campo('azienda', A('Azienda (facoltativo)'), { v: i.azienda, w: 1, max: 160 }) + campo('via', T.via, { v: i.via, w: 1, req: 1, ac: 'street-address' })
+      + campo('cap', T.cap, { v: i.cap, req: 1, max: 12, im: 'numeric' }) + campo('citta', T.citta, { v: i.citta, req: 1, max: 120 })
+      + campo('provincia', T.prov, { v: i.provincia, max: 80, ph: T.provPh }) + campo('paese', T.paese, { v: i.paese, max: 80 })
+      + campo('telefono', A('Telefono per la consegna'), { v: i.telefono, type: 'tel', w: 1, max: 40 }) + campo('note', A('Note per il corriere'), { v: i.note, type: 'textarea', w: 1, max: 600, ph: A('Piano, citofono, orari…') }) + '</div>'
+      + '<label class="pa-chk"><input type="checkbox" name="predefinito"' + (i.predefinito || !S.indirizzi.length ? ' checked' : '') + '> ' + A('Indirizzo predefinito') + '</label>'
+      + '<p class="pa-msg" role="alert"></p><button type="submit" class="s-btn s-btn-p">' + A('Salva indirizzo') + '</button></form>');
     var f = $('form', box); legaModulo(f);
     f.onsubmit = function (e) {
       e.preventDefault(); if (!controllaPrima(f)) return; attendi(f, true);
@@ -688,44 +736,44 @@
     };
   }
   function vPreferiti(m, banner) {
-    m.innerHTML = banner + '<h2>Preferiti</h2><p class="pa-sub">I prodotti che avete salvato con il cuore, su qualsiasi dispositivo.</p><div data-l></div>';
+    m.innerHTML = banner + '<h2>' + A('Preferiti') + '</h2><p class="pa-sub">' + A('I prodotti che avete salvato con il cuore, su qualsiasi dispositivo.') + '</p><div data-l></div>';
     prodotti().then(function (P) {
       var l = $('[data-l]', m); if (!l) return;
       var ids = preferitiLocali(), list = ids.map(function (id) { return P.find(function (p) { return p.id === id; }); }).filter(Boolean);
-      if (!list.length) { l.innerHTML = '<div class="pa-empty">Non avete ancora salvato prodotti. Toccate il cuore su una scheda per ritrovarla qui.<br><a class="s-btn s-btn-p" href="/shop/">Scopri lo shop</a></div>'; return; }
+      if (!list.length) { l.innerHTML = '<div class="pa-empty">' + A('Non avete ancora salvato prodotti. Toccate il cuore su una scheda per ritrovarla qui.') + '<br><a class="s-btn s-btn-p" href="' + SHOP + '">' + A('Scopri lo shop') + '</a></div>'; return; }
       l.innerHTML = '<div class="pa-favs">' + list.map(function (p) {
-        return '<a class="pa-fav" href="/shop/' + esc(p.cat) + '/' + esc(p.id) + '/">' + (p.img ? '<img src="' + esc(p.img) + '" alt="" loading="lazy">' : '<img src="/pandoora_logo.webp" alt="">') + '<b>' + esc(p.name) + '</b><small>' + esc(p.desc || '') + '</small><button type="button" data-tog="' + esc(p.id) + '" aria-label="Togli dai preferiti">' + IC.heart + '</button></a>';
+        return '<a class="pa-fav" href="' + esc(window.PDI && window.PDI.u && window.PDI.u[p.cat + '/' + p.id] || '/shop/' + p.cat + '/' + p.id + '/') + '">' + (p.img ? '<img src="' + esc(p.img) + '" alt="" loading="lazy">' : '<img src="/pandoora_logo.webp" alt="">') + '<b>' + esc(p.name) + '</b><small>' + esc(p.desc || '') + '</small><button type="button" data-tog="' + esc(p.id) + '" aria-label="' + A('Togli dai preferiti') + '">' + IC.heart + '</button></a>';
       }).join('') + '</div>';
       $$('[data-tog]', l).forEach(function (b) { b.onclick = function (e) { e.preventDefault(); ls('pdShopFav', preferitiLocali().filter(function (x) { return x !== b.dataset.tog; })); cambiato('pdShopFav'); shopReload(); vista(); }; });
     });
   }
   function vDati(m, banner) {
     var u = S.utente;
-    m.innerHTML = banner + '<h2>Dati personali</h2><p class="pa-sub">Li usiamo per i vostri ordini e, se siete un\'azienda, per la fattura.</p><div class="pa-card"><form class="pa-f" novalidate>' + anagraficaHTML(u, false)
-      + '<label class="pa-chk"><input type="checkbox" name="newsletter"' + (u.newsletter ? ' checked' : '') + '> Ricevo la newsletter con offerte e novità</label><p class="pa-msg" role="alert"></p><button type="submit" class="s-btn s-btn-p">Salva le modifiche</button></form></div>'
-      + '<div class="pa-sec"><h3>Email di accesso</h3><p class="pa-sub" style="margin:0 0 12px">Attuale: <b>' + esc(u.email) + '</b></p><form class="pa-f" novalidate data-email><div class="pa-g">' + campo('email', 'Nuova email', { type: 'email', req: 1 }) + campo('password', 'Password attuale', { type: 'password' }) + '</div><p class="pa-msg" role="alert"></p><button type="submit" class="s-btn s-btn-o" style="width:auto">Cambia email</button></form></div>';
+    m.innerHTML = banner + '<h2>' + A('Dati personali') + '</h2><p class="pa-sub">' + A('Li usiamo per i vostri ordini e, se siete un\'azienda, per la fattura.') + '</p><div class="pa-card"><form class="pa-f" novalidate>' + anagraficaHTML(u, false)
+      + '<label class="pa-chk"><input type="checkbox" name="newsletter"' + (u.newsletter ? ' checked' : '') + '> ' + T.nl + '</label><p class="pa-msg" role="alert"></p><button type="submit" class="s-btn s-btn-p">' + A('Salva le modifiche') + '</button></form></div>'
+      + '<div class="pa-sec"><h3>' + A('Email di accesso') + '</h3><p class="pa-sub" style="margin:0 0 12px">' + A('Attuale:') + ' <b>' + esc(u.email) + '</b></p><form class="pa-f" novalidate data-email><div class="pa-g">' + campo('email', A('Nuova email'), { type: 'email', req: 1 }) + campo('password', A('Password attuale'), { type: 'password' }) + '</div><p class="pa-msg" role="alert"></p><button type="submit" class="s-btn s-btn-o" style="width:auto">' + A('Cambia email') + '</button></form></div>';
     var f = $('form', m); legaModulo(f);
     f.onsubmit = function (e) {
       e.preventDefault(); if (!controllaPrima(f)) return; attendi(f, true);
-      api('profilo', valori(f)).then(function (r) { attendi(f, false); if (!r.ok) return erroreModulo(f, r); applica(r, false); var x = $('.pa-msg', f); x.className = 'pa-msg ok'; x.textContent = 'Salvato ✓'; });
+      api('profilo', valori(f)).then(function (r) { attendi(f, false); if (!r.ok) return erroreModulo(f, r); applica(r, false); var x = $('.pa-msg', f); x.className = 'pa-msg ok'; x.textContent = A('Salvato ✓'); });
     };
     var fe = $('[data-email]', m); legaModulo(fe);
     fe.onsubmit = function (e) {
       e.preventDefault(); if (!controllaPrima(fe)) return; attendi(fe, true);
-      api('email', valori(fe)).then(function (r) { attendi(fe, false); if (!r.ok) return erroreModulo(fe, r); applica(r, false); vista('Email aggiornata: confermatela dal link che vi abbiamo mandato.'); });
+      api('email', valori(fe)).then(function (r) { attendi(fe, false); if (!r.ok) return erroreModulo(fe, r); applica(r, false); vista(A('Email aggiornata: confermatela dal link che vi abbiamo mandato.')); });
     };
   }
   function vSicurezza(m, banner) {
-    m.innerHTML = banner + '<h2>Password e privacy</h2><p class="pa-sub">Cambiate la password, scaricate i vostri dati o eliminate l\'account.</p>'
-      + '<div class="pa-card"><form class="pa-f" novalidate data-pw><h3 style="margin:0;font:800 16px var(--body)">Cambia password</h3><div class="pa-g">' + campo('attuale', 'Password attuale', { type: 'password' }) + campo('nuova', 'Nuova password', { type: 'password', ac: 'new-password' }) + '</div>'
-      + '<p class="pa-msg" role="alert"></p><button type="submit" class="s-btn s-btn-p" style="width:auto">Aggiorna password</button></form></div>'
-      + '<div class="pa-sec"><h3>I miei dati</h3><p class="pa-sub" style="margin:0 0 12px">Scaricate in un file tutti i dati che conserviamo su di voi: profilo, indirizzi, preferiti, carrello, ordini.</p><button type="button" class="s-btn s-btn-o" data-exp style="height:44px">Scarica i miei dati</button></div>'
-      + '<div class="pa-danger"><h3>Elimina account</h3><p class="pa-sub" style="margin:0 0 12px">Cancelliamo profilo, indirizzi, preferiti e carrello. Le richieste d\'ordine già inviate restano nel nostro archivio per gli obblighi di legge.</p>'
-      + '<form class="pa-f" novalidate data-del><div class="pa-g">' + campo('password', 'Password per confermare', { type: 'password' }) + '</div><p class="pa-msg" role="alert"></p><button type="submit" class="pa-btn-d">Elimina definitivamente il mio account</button></form></div>';
+    m.innerHTML = banner + '<h2>' + A('Password e privacy') + '</h2><p class="pa-sub">' + A('Cambiate la password, scaricate i vostri dati o eliminate l\'account.') + '</p>'
+      + '<div class="pa-card"><form class="pa-f" novalidate data-pw><h3 style="margin:0;font:800 16px var(--body)">' + A('Cambia password') + '</h3><div class="pa-g">' + campo('attuale', A('Password attuale'), { type: 'password' }) + campo('nuova', A('Nuova password'), { type: 'password', ac: 'new-password' }) + '</div>'
+      + '<p class="pa-msg" role="alert"></p><button type="submit" class="s-btn s-btn-p" style="width:auto">' + A('Aggiorna password') + '</button></form></div>'
+      + '<div class="pa-sec"><h3>' + A('I miei dati') + '</h3><p class="pa-sub" style="margin:0 0 12px">' + A('Scaricate in un file tutti i dati che conserviamo su di voi: profilo, indirizzi, preferiti, carrello, ordini.') + '</p><button type="button" class="s-btn s-btn-o" data-exp style="height:44px">' + A('Scarica i miei dati') + '</button></div>'
+      + '<div class="pa-danger"><h3>' + A('Elimina account') + '</h3><p class="pa-sub" style="margin:0 0 12px">' + A('Cancelliamo profilo, indirizzi, preferiti e carrello. Le richieste d\'ordine già inviate restano nel nostro archivio per gli obblighi di legge.') + '</p>'
+      + '<form class="pa-f" novalidate data-del><div class="pa-g">' + campo('password', A('Password per confermare'), { type: 'password' }) + '</div><p class="pa-msg" role="alert"></p><button type="submit" class="pa-btn-d">' + A('Elimina definitivamente il mio account') + '</button></form></div>';
     var fp = $('[data-pw]', m); legaModulo(fp);
     fp.onsubmit = function (e) {
       e.preventDefault(); if (!controllaPrima(fp)) return; attendi(fp, true);
-      api('password', valori(fp)).then(function (r) { attendi(fp, false); if (!r.ok) return erroreModulo(fp, r); fp.reset(); var x = $('.pa-msg', fp); x.className = 'pa-msg ok'; x.textContent = 'Password aggiornata ✓ Siete stati scollegati dagli altri dispositivi.'; });
+      api('password', valori(fp)).then(function (r) { attendi(fp, false); if (!r.ok) return erroreModulo(fp, r); fp.reset(); var x = $('.pa-msg', fp); x.className = 'pa-msg ok'; x.textContent = A('Password aggiornata ✓ Siete stati scollegati dagli altri dispositivi.'); });
     };
     $('[data-exp]', m).onclick = function () {
       api('esporta').then(function (r) { var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(r, null, 2)], { type: 'application/json' })); a.download = 'i-miei-dati-pandoora.json'; document.body.appendChild(a); a.click(); a.remove(); });
@@ -733,9 +781,9 @@
     var fd = $('[data-del]', m); legaModulo(fd);
     fd.onsubmit = function (e) {
       e.preventDefault(); if (!controllaPrima(fd)) return;
-      if (!confirm('Eliminare definitivamente il vostro account? L\'operazione non si può annullare.')) return;
+      if (!confirm(A('Eliminare definitivamente il vostro account? L\'operazione non si può annullare.'))) return;
       attendi(fd, true);
-      api('elimina', valori(fd)).then(function (r) { attendi(fd, false); if (!r.ok) return erroreModulo(fd, r); S.utente = null; ls('pdShopCart2', []); ls('pdShopFav', []); shopReload(); aggiornaHeader(); APP.innerHTML = '<div class="pa-auth"><h1 class="pa-h1">Account eliminato</h1><p class="pa-sub">I vostri dati sono stati cancellati. Grazie per essere stati con noi.</p><a class="s-btn s-btn-p" href="/shop/">Torna allo shop</a></div>'; });
+      api('elimina', valori(fd)).then(function (r) { attendi(fd, false); if (!r.ok) return erroreModulo(fd, r); S.utente = null; ls('pdShopCart2', []); ls('pdShopFav', []); shopReload(); aggiornaHeader(); APP.innerHTML = '<div class="pa-auth"><h1 class="pa-h1">' + A('Account eliminato') + '</h1><p class="pa-sub">' + A('I vostri dati sono stati cancellati. Grazie per essere stati con noi.') + '</p><a class="s-btn s-btn-p" href="' + SHOP + '">' + A('Torna allo shop') + '</a></div>'; });
     };
   }
 
@@ -744,14 +792,14 @@
     cambiato: cambiato,
     checkout: checkout,
     carrello: carrelloPaga,
+    paga: modoPaga,
     utente: function () { return S.utente; },
     pronto: quandoPronto
   };
   function init() {
     aggiornaHeader();
     avvio();
-    if (document.body && document.body.dataset.page === 'account') paginaAccount();
-    ritornoPagamento();
+    quandoLingua(function () { if (document.body && document.body.dataset.page === 'account') paginaAccount(); ritornoPagamento(); });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();

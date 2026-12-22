@@ -268,6 +268,9 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://pandooragroup.it/de/tueren/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://pandooragroup.it/ro/usi-interioare/"/>
+    <xhtml:link rel="alternate" hreflang="ro-RO" href="https://pandooragroup.it/ro/usi-interioare/"/>
+    <xhtml:link rel="alternate" hreflang="ro-MD" href="https://pandooragroup.it/ro/usi-interioare/"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://pandooragroup.it/hu/belteri-ajtok/"/>
     <xhtml:link rel="alternate" hreflang="hu-HU" href="https://pandooragroup.it/hu/belteri-ajtok/"/>
     <xhtml:link rel="alternate" hreflang="bg" href="https://pandooragroup.it/bg/interiorni-vrati/"/>
@@ -286,9 +289,6 @@
     <xhtml:link rel="alternate" hreflang="lv-LV" href="https://pandooragroup.it/lv/ieksdurvis/"/>
     <xhtml:link rel="alternate" hreflang="et" href="https://pandooragroup.it/et/siseuksed/"/>
     <xhtml:link rel="alternate" hreflang="et-EE" href="https://pandooragroup.it/et/siseuksed/"/>
-    <xhtml:link rel="alternate" hreflang="ro" href="https://pandooragroup.it/ro/usi-interioare/"/>
-    <xhtml:link rel="alternate" hreflang="ro-RO" href="https://pandooragroup.it/ro/usi-interioare/"/>
-    <xhtml:link rel="alternate" hreflang="ro-MD" href="https://pandooragroup.it/ro/usi-interioare/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://pandooragroup.it/pl/drzwi-wewnetrzne/"/>
     <xhtml:link rel="alternate" hreflang="pl-PL" href="https://pandooragroup.it/pl/drzwi-wewnetrzne/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://pandooragroup.it/cs/interierove-dvere/"/>
@@ -302,6 +302,14 @@
     <xhtml:link rel="alternate" hreflang="nl-BE" href="https://pandooragroup.it/nl/binnendeuren-op-maat/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://pandooragroup.it/tr/lake-ic-kapi/"/>
     <xhtml:link rel="alternate" hreflang="tr-TR" href="https://pandooragroup.it/tr/lake-ic-kapi/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pandooragroup.it/pt/portas-por-medida/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://pandooragroup.it/pt/portas-por-medida/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://pandooragroup.it/el/esoterikes-portes/"/>
+    <xhtml:link rel="alternate" hreflang="el-CY" href="https://pandooragroup.it/el/esoterikes-portes/"/>
+    <xhtml:link rel="alternate" hreflang="en-CY" href="https://pandooragroup.it/en/interior-doors-cyprus/"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://pandooragroup.it/fr/portes/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://pandooragroup.it/fr/portes/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://pandooragroup.it/fr/portes/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte/"/>
   </url>
   <url>
@@ -309,9 +317,6 @@
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ro" href="https://pandooragroup.it/ro/usi-glisante/"/>
-    <xhtml:link rel="alternate" hreflang="ro-RO" href="https://pandooragroup.it/ro/usi-glisante/"/>
-    <xhtml:link rel="alternate" hreflang="ro-MD" href="https://pandooragroup.it/ro/usi-glisante/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-scorrevoli-interne/"/>
     <xhtml:link rel="alternate" hreflang="it-IT" href="https://pandooragroup.it/porte-scorrevoli-interne/"/>
     <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/klizna-vrata/"/>
@@ -336,6 +341,9 @@
     <xhtml:link rel="alternate" hreflang="tr-TR" href="https://pandooragroup.it/tr/surgulu-kapi/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://pandooragroup.it/pt/portas-de-correr/"/>
     <xhtml:link rel="alternate" hreflang="pt-PT" href="https://pandooragroup.it/pt/portas-de-correr/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://pandooragroup.it/ro/usi-glisante/"/>
+    <xhtml:link rel="alternate" hreflang="ro-RO" href="https://pandooragroup.it/ro/usi-glisante/"/>
+    <xhtml:link rel="alternate" hreflang="ro-MD" href="https://pandooragroup.it/ro/usi-glisante/"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://pandooragroup.it/hu/toloajtok/"/>
     <xhtml:link rel="alternate" hreflang="hu-HU" href="https://pandooragroup.it/hu/toloajtok/"/>
     <xhtml:link rel="alternate" hreflang="bg" href="https://pandooragroup.it/bg/plazgashti-vrati/"/>
@@ -354,6 +362,12 @@
     <xhtml:link rel="alternate" hreflang="lv-LV" href="https://pandooragroup.it/lv/bidamas-durvis/"/>
     <xhtml:link rel="alternate" hreflang="et" href="https://pandooragroup.it/et/lukanduksed/"/>
     <xhtml:link rel="alternate" hreflang="et-EE" href="https://pandooragroup.it/et/lukanduksed/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes-coulissantes-interieures/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-correderas-interior/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://pandooragroup.it/sr/klizna-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="sr-RS" href="https://pandooragroup.it/sr/klizna-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="sr-BA" href="https://pandooragroup.it/sr/klizna-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="sr-ME" href="https://pandooragroup.it/sr/klizna-vrata/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-scorrevoli-interne/"/>
   </url>
   <url>
@@ -361,10 +375,28 @@
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://pandooragroup.it/sv/dolda-dorrar-branddorrar/"/>
+    <xhtml:link rel="alternate" hreflang="sv-SE" href="https://pandooragroup.it/sv/dolda-dorrar-branddorrar/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://pandooragroup.it/bg/skriti-ognezashtitni-vrati/"/>
+    <xhtml:link rel="alternate" hreflang="bg-BG" href="https://pandooragroup.it/bg/skriti-ognezashtitni-vrati/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://pandooragroup.it/da/skjulte-doere-branddoere/"/>
+    <xhtml:link rel="alternate" hreflang="da-DK" href="https://pandooragroup.it/da/skjulte-doere-branddoere/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://pandooragroup.it/et/peituksed-tuletokkeuksed/"/>
+    <xhtml:link rel="alternate" hreflang="et-EE" href="https://pandooragroup.it/et/peituksed-tuletokkeuksed/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://pandooragroup.it/fi/piilo-ovet-palo-ovet/"/>
+    <xhtml:link rel="alternate" hreflang="fi-FI" href="https://pandooragroup.it/fi/piilo-ovet-palo-ovet/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://pandooragroup.it/hu/rejtett-tuzgatlo-ajtok/"/>
+    <xhtml:link rel="alternate" hreflang="hu-HU" href="https://pandooragroup.it/hu/rejtett-tuzgatlo-ajtok/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://pandooragroup.it/lt/pasleptos-priesgaisrines-durys/"/>
+    <xhtml:link rel="alternate" hreflang="lt-LT" href="https://pandooragroup.it/lt/pasleptos-priesgaisrines-durys/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://pandooragroup.it/lv/sleptas-durvis-ugunsdrosas/"/>
+    <xhtml:link rel="alternate" hreflang="lv-LV" href="https://pandooragroup.it/lv/sleptas-durvis-ugunsdrosas/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://pandooragroup.it/no/skjulte-dorer-branndorer/"/>
+    <xhtml:link rel="alternate" hreflang="nb-NO" href="https://pandooragroup.it/no/skjulte-dorer-branndorer/"/>
     <xhtml:link rel="alternate" hreflang="ro" href="https://pandooragroup.it/ro/usi-ascunse-antifoc/"/>
     <xhtml:link rel="alternate" hreflang="ro-RO" href="https://pandooragroup.it/ro/usi-ascunse-antifoc/"/>
     <xhtml:link rel="alternate" hreflang="ro-MD" href="https://pandooragroup.it/ro/usi-ascunse-antifoc/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/ro/usi-ascunse-antifoc/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/sv/dolda-dorrar-branddorrar/"/>
   </url>
   <url>
     <loc>https://pandooragroup.it/ro/vopsitorie-mobilier/</loc>
@@ -466,6 +498,9 @@
     <xhtml:link rel="alternate" hreflang="el" href="https://pandooragroup.it/el/i-etaireia/"/>
     <xhtml:link rel="alternate" hreflang="el-GR" href="https://pandooragroup.it/el/i-etaireia/"/>
     <xhtml:link rel="alternate" hreflang="el-CY" href="https://pandooragroup.it/el/i-etaireia/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://pandooragroup.it/ro/despre-noi/"/>
+    <xhtml:link rel="alternate" hreflang="ro-RO" href="https://pandooragroup.it/ro/despre-noi/"/>
+    <xhtml:link rel="alternate" hreflang="ro-MD" href="https://pandooragroup.it/ro/despre-noi/"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://pandooragroup.it/hu/rolunk/"/>
     <xhtml:link rel="alternate" hreflang="hu-HU" href="https://pandooragroup.it/hu/rolunk/"/>
     <xhtml:link rel="alternate" hreflang="bg" href="https://pandooragroup.it/bg/za-nas/"/>
@@ -484,9 +519,10 @@
     <xhtml:link rel="alternate" hreflang="lv-LV" href="https://pandooragroup.it/lv/par-mums/"/>
     <xhtml:link rel="alternate" hreflang="et" href="https://pandooragroup.it/et/meist/"/>
     <xhtml:link rel="alternate" hreflang="et-EE" href="https://pandooragroup.it/et/meist/"/>
-    <xhtml:link rel="alternate" hreflang="ro" href="https://pandooragroup.it/ro/despre-noi/"/>
-    <xhtml:link rel="alternate" hreflang="ro-RO" href="https://pandooragroup.it/ro/despre-noi/"/>
-    <xhtml:link rel="alternate" hreflang="ro-MD" href="https://pandooragroup.it/ro/despre-noi/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://pandooragroup.it/sr/o-nama/"/>
+    <xhtml:link rel="alternate" hreflang="sr-RS" href="https://pandooragroup.it/sr/o-nama/"/>
+    <xhtml:link rel="alternate" hreflang="sr-BA" href="https://pandooragroup.it/sr/o-nama/"/>
+    <xhtml:link rel="alternate" hreflang="sr-ME" href="https://pandooragroup.it/sr/o-nama/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/azienda/"/>
   </url>
   <url>
@@ -529,6 +565,9 @@
     <xhtml:link rel="alternate" hreflang="el" href="https://pandooragroup.it/el/epikoinonia/"/>
     <xhtml:link rel="alternate" hreflang="el-GR" href="https://pandooragroup.it/el/epikoinonia/"/>
     <xhtml:link rel="alternate" hreflang="el-CY" href="https://pandooragroup.it/el/epikoinonia/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://pandooragroup.it/ro/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ro-RO" href="https://pandooragroup.it/ro/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ro-MD" href="https://pandooragroup.it/ro/contact/"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://pandooragroup.it/hu/kapcsolat/"/>
     <xhtml:link rel="alternate" hreflang="hu-HU" href="https://pandooragroup.it/hu/kapcsolat/"/>
     <xhtml:link rel="alternate" hreflang="bg" href="https://pandooragroup.it/bg/kontakti/"/>
@@ -547,9 +586,12 @@
     <xhtml:link rel="alternate" hreflang="lv-LV" href="https://pandooragroup.it/lv/kontakti/"/>
     <xhtml:link rel="alternate" hreflang="et" href="https://pandooragroup.it/et/kontakt/"/>
     <xhtml:link rel="alternate" hreflang="et-EE" href="https://pandooragroup.it/et/kontakt/"/>
-    <xhtml:link rel="alternate" hreflang="ro" href="https://pandooragroup.it/ro/contact/"/>
-    <xhtml:link rel="alternate" hreflang="ro-RO" href="https://pandooragroup.it/ro/contact/"/>
-    <xhtml:link rel="alternate" hreflang="ro-MD" href="https://pandooragroup.it/ro/contact/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pandooragroup.it/pt/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://pandooragroup.it/pt/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://pandooragroup.it/sr/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="sr-RS" href="https://pandooragroup.it/sr/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="sr-BA" href="https://pandooragroup.it/sr/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="sr-ME" href="https://pandooragroup.it/sr/kontakt/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/contatti/"/>
   </url>
   <url>
@@ -4307,5 +4349,79 @@
     <xhtml:link rel="alternate" hreflang="lv" href="https://pandooragroup.it/lv/veikals/salokamas-durvis/"/>
     <xhtml:link rel="alternate" hreflang="et" href="https://pandooragroup.it/et/pood/volditavad-uksed/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/en/shop/bi-fold-doors/"/>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/ro/cum-se-masoara-golul-usii/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/medidas-puertas-interior/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/dimensions-portes-interieures/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/dimenzije-sobnih-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/misure-porte-interne/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://pandooragroup.it/sl/mere-notranjih-vrat/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://pandooragroup.it/sq/permasat-e-dyerve/"/>
+    <xhtml:link rel="alternate" hreflang="sq-AL" href="https://pandooragroup.it/sq/permasat-e-dyerve/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pandooragroup.it/en/measuring-door-openings/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pandooragroup.it/de/tueroeffnung-messen/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://pandooragroup.it/nl/deuropening-opmeten/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://pandooragroup.it/pl/jak-zmierzyc-otwor-drzwiowy/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://pandooragroup.it/cs/jak-zmerit-otvor-dveri/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://pandooragroup.it/sk/ako-zmerat-otvor-dveri/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pandooragroup.it/pt/como-medir-vao-porta/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://pandooragroup.it/ro/cum-se-masoara-golul-usii/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://pandooragroup.it/hu/ajtonyilas-merese/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://pandooragroup.it/bg/kak-se-meri-otvor-za-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://pandooragroup.it/el/metrisi-anoigmatos-portas/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://pandooragroup.it/da/maal-doeraabning/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://pandooragroup.it/no/male-dorapning/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://pandooragroup.it/sv/mata-dorroppning/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://pandooragroup.it/fi/oviaukon-mittaaminen/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://pandooragroup.it/et/ukseava-mootmine/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://pandooragroup.it/lv/ka-izmerit-durvju-aili/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://pandooragroup.it/lt/kaip-ismatuoti-duru-anga/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://pandooragroup.it/tr/kapi-boslugu-olcusu-alma/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://pandooragroup.it/sr/kako-izmeriti-otvor-za-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://pandooragroup.it/ar/measuring-door-openings/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://pandooragroup.it/zh/mendong-celiang/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/misure-porte-interne/"/>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/ro/parchet-stejar-spic/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pavimentazioni/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pandooragroup.it/en/parquet-flooring/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/parquet/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pandooragroup.it/de/parkett/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/parquet/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://pandooragroup.it/nl/eiken-parket-visgraat/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://pandooragroup.it/pl/parkiet-debowy-jodelka/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://pandooragroup.it/cs/dubove-parkety-rybi-kost/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://pandooragroup.it/sk/dubove-parkety-rybia-kost/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://pandooragroup.it/sl/hrastov-parket-ribja-kost/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/hrastov-parket-riblja-kost/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://pandooragroup.it/sr/hrastov-parket-riblja-kost/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://pandooragroup.it/sq/parket-lisi-kurriz-peshku/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://pandooragroup.it/el/dryino-parke-psarokokalo/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://pandooragroup.it/tr/mese-parke-balik-sirti/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pandooragroup.it/pt/parquet-carvalho-espinha/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://pandooragroup.it/ro/parchet-stejar-spic/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://pandooragroup.it/hu/tolgy-parketta-halszalka/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://pandooragroup.it/bg/dabov-parket-ribena-kost/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://pandooragroup.it/sv/ekparkett-fiskben/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://pandooragroup.it/da/egeparket-sildeben/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://pandooragroup.it/no/eikeparkett-fiskebein/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://pandooragroup.it/fi/tammiparketti-kalanruoto/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://pandooragroup.it/lt/azuolo-parketas-eglute/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://pandooragroup.it/lv/ozola-parkets-skujina/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://pandooragroup.it/et/tammeparkett-kalasaba/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://pandooragroup.it/ar/oak-parquet-flooring/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://pandooragroup.it/zh/xiangmu-diban/"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://pandooragroup.it/fr/parquet/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://pandooragroup.it/fr/parquet/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://pandooragroup.it/fr/parquet/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/pavimentazioni/"/>
   </url>
 </urlset>

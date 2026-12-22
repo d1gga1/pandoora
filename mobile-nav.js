@@ -18,14 +18,14 @@
     {h:'/azienda/', t:'Azienda', s:'Chi siamo, progetti e guide', sub:[['/azienda/','Chi siamo'],['/progetti/','Progetti'],['/falegnameria-veneto-friuli/','Dove lavoriamo'],['/guide/','Guide'],['/faq/','Domande frequenti']]},
     {h:'/contatti/', t:'Contatti', s:'Fontanelle (Treviso)'}
   ];
-  /* nav-i18n: menu nella lingua della pagina */
-  var NAV_I18N={"ar":{"links":[["/ar/","Home","Pan.door.a"],["/ar/shop/","Pandoora Shop","Online shop · made to measure"],["/ar/interior-doors-dubai/","Doors","26 models"]],"quote":"/en/request-a-quote/","q":"Request a quote","open":"Open menu","close":"Close menu","menu":"Navigation menu"},"bg":{"links":[["/bg/","Начало","Pan.door.a"],["/bg/magazin/","Pandoora Shop","Онлайн магазин · по поръчка"],["/bg/paneli-pchelna-pita/","Панели пчелна пита","Изложбени щандове"],["/bg/tseni-paneli/","Технически листове","Спецификации и цени"],["/bg/interiorni-vrati/","Врати","26 модела"],["/bg/boyadisvane-na-mebeli/","Боядисване","Лакиране и довършване"]],"quote":"/bg/kontakti/","q":"Поискайте оферта","open":"Отвори менюто","close":"Затвори менюто","menu":"Меню"},"cs":{"links":[["/cs/","Úvod","Pan.door.a"],["/cs/obchod/","Pandoora Shop","E-shop · na míru"],["/cs/vostinove-desky/","Voštinové desky","Výstavní stánky"],["/cs/ceny-vostinovych-desek/","Technické listy","Specifikace a ceník"],["/cs/interierove-dvere/","Dveře","26 modelů"],["/cs/lakovna-nabytku/","Lakování","Lakování a povrchová úprava"]],"quote":"/cs/nabidka/","q":"Poptat nabídku","open":"Otevřít menu","close":"Zavřít menu","menu":"Navigace"},"da":{"links":[["/da/","Forside","Pan.door.a"],["/da/butik/","Pandoora Shop","Webshop · efter mål"],["/da/honeycomb-plader/","Honeycomb-plader","Messestande"],["/da/priser-honeycomb-plader/","Datablade","Specifikationer og priser"],["/da/indvendige-doere/","Døre","26 modeller"],["/da/lakering-af-koekkenlaager/","Lakering","Lakering og overfladebehandling"]],"quote":"/da/kontakt/","q":"Få et tilbud","open":"Åbn menu","close":"Luk menu","menu":"Navigationsmenu"},"de":{"links":[["/de/","Startseite","Pan.door.a"],["/de/shop/","Pandoora Shop","Onlineshop · nach Maß"],["/de/wabenplatten/","Wabenplatten","Messebau"],["/de/wabenplatten-preisliste/","Datenblätter","Technik und Preisliste"],["/de/tueren/","Türen","26 Modelle"],["/de/parkett/","Bodenbeläge","Eichenparkett"],["/de/lackierung/","Lackierung","Lackieren und Beschichten"]],"quote":"/de/angebot-anfordern/","q":"Angebot anfordern","open":"Menü öffnen","close":"Menü schließen","menu":"Navigationsmenü"},"el":{"links":[["/el/","Αρχική","Pan.door.a"],["/el/katastima/","Pandoora Shop","Ηλεκτρονικό κατάστημα · κατά παραγγελία"],["/el/panel-gia-ektheseis/","Πάνελ κηρήθρας","Περίπτερα εκθέσεων"],["/el/esoterikes-portes/","Πόρτες","26 μοντέλα"],["/el/vafi-epiplon/","Βαφή","Λάκα και φινίρισμα"]],"quote":"/el/prosfora/","q":"Ζητήστε προσφορά","open":"Άνοιγμα μενού","close":"Κλείσιμο μενού","menu":"Μενού πλοήγησης"},"en":{"links":[["/en/","Home","Pan.door.a"],["/en/shop/","Pandoora Shop","Online shop · made to measure"],["/en/honeycomb-panels/","Honeycomb panels","Exhibition stands"],["/en/honeycomb-panel-price-list/","Data sheets","Specs and price list"],["/en/doors/","Doors","26 models"],["/en/parquet-flooring/","Flooring","Oak parquet"],["/en/wood-lacquering/","Lacquering","Lacquering and finishing"]],"quote":"/en/request-a-quote/","q":"Request a quote","open":"Open menu","close":"Close menu","menu":"Navigation menu"},"es":{"links":[["/es/","Inicio","Pan.door.a"],["/es/tienda/","Pandoora Shop","Tienda online · a medida"],["/es/paneles-alveolares/","Paneles alveolares","Stands feriales"],["/es/tarifa-paneles-alveolares/","Fichas técnicas","Especificaciones y tarifas"],["/es/puertas/","Puertas","26 modelos"],["/es/parquet/","Parquet","Parquet de roble"],["/es/lacado-madera/","Lacado","Lacado y acabado"]],"quote":"/es/presupuesto/","q":"Solicitar presupuesto","open":"Abrir menú","close":"Cerrar menú","menu":"Menú de navegación"},"et":{"links":[["/et/","Avaleht","Pan.door.a"],["/et/pood/","Pandoora Shop","E-pood · mõõdu järgi"],["/et/karg-paneelid/","Kärgpaneelid","Messiboksid"],["/et/kargpaneelide-hinnad/","Tehnilised andmed","Spetsifikatsioonid ja hinnad"],["/et/siseuksed/","Uksed","26 mudelit"],["/et/moobli-varvimine/","Värvimine","Lakkimine ja viimistlus"]],"quote":"/et/kontakt/","q":"Küsi pakkumist","open":"Ava menüü","close":"Sulge menüü","menu":"Navigeerimismenüü"},"fi":{"links":[["/fi/","Etusivu","Pan.door.a"],["/fi/kauppa/","Pandoora Shop","Verkkokauppa · mittatilauksena"],["/fi/puiset-kennolevyt/","Kennolevyt","Messuosastot"],["/fi/kennolevyjen-hinnasto/","Tekniset tiedot","Erittelyt ja hinnasto"],["/fi/valiovet/","Ovet","26 mallia"],["/fi/kalusteiden-maalaus/","Maalaus","Lakkaus ja viimeistely"]],"quote":"/fi/yhteystiedot/","q":"Pyydä tarjous","open":"Avaa valikko","close":"Sulje valikko","menu":"Navigointivalikko"},"fr":{"links":[["/fr/","Accueil","Pan.door.a"],["/fr/boutique/","Pandoora Shop","Boutique en ligne · sur mesure"],["/fr/panneaux-alveolaires/","Panneaux alvéolaires","Stands d’exposition"],["/fr/tarif-panneaux-alveolaires/","Fiches techniques","Spécifications et tarifs"],["/fr/portes/","Portes","26 modèles"],["/fr/parquet/","Parquet","Parquet en chêne"],["/fr/laquage-bois/","Laquage","Laquage et finition"]],"quote":"/fr/devis/","q":"Demander un devis","open":"Ouvrir le menu","close":"Fermer le menu","menu":"Menu de navigation"},"hr":{"links":[["/hr/","Početna","Pan.door.a"],["/hr/trgovina/","Pandoora Shop","Web trgovina · po mjeri"],["/hr/sacaste-ploce-za-standove/","Saćaste ploče","Sajamski štandovi"],["/hr/sobna-vrata-sa-stokom/","Vrata","26 modela"],["/hr/lakiranje-namjestaja/","Lakiranje","Lakiranje i završna obrada"]],"quote":"/hr/ponuda/","q":"Zatražite ponudu","open":"Otvori izbornik","close":"Zatvori izbornik","menu":"Izbornik"},"hu":{"links":[["/hu/","Főoldal","Pan.door.a"],["/hu/webaruhaz/","Pandoora Shop","Webáruház · méretre"],["/hu/mehsejt-panelek/","Méhsejt panelek","Kiállítási standok"],["/hu/mehsejt-panel-arak/","Műszaki lapok","Specifikációk és árak"],["/hu/belteri-ajtok/","Ajtók","26 modell"],["/hu/butor-fenyezes/","Fényezés","Lakkozás és felületkezelés"]],"quote":"/hu/kapcsolat/","q":"Árajánlatkérés","open":"Menü megnyitása","close":"Menü bezárása","menu":"Navigációs menü"},"lt":{"links":[["/lt/","Pradžia","Pan.door.a"],["/lt/parduotuve/","Pandoora Shop","Internetinė parduotuvė · pagal užsakymą"],["/lt/korines-plokstes/","Korinės plokštės","Parodų stendai"],["/lt/korines-plokstes-kainos/","Techniniai lapai","Specifikacijos ir kainos"],["/lt/vidaus-durys/","Durys","26 modeliai"],["/lt/baldu-dazymas/","Dažymas","Lakavimas ir apdaila"]],"quote":"/lt/kontaktai/","q":"Gauti pasiūlymą","open":"Atidaryti meniu","close":"Uždaryti meniu","menu":"Naršymo meniu"},"lv":{"links":[["/lv/","Sākums","Pan.door.a"],["/lv/veikals/","Pandoora Shop","Interneta veikals · pēc pasūtījuma"],["/lv/sunveida-paneli/","Šūnveida paneļi","Izstāžu stendi"],["/lv/sunveida-panelu-cenas/","Tehniskās lapas","Specifikācijas un cenas"],["/lv/ieksdurvis/","Durvis","26 modeļi"],["/lv/mebelu-krasosana/","Krāsošana","Lakošana un apdare"]],"quote":"/lv/kontakti/","q":"Pieprasīt piedāvājumu","open":"Atvērt izvēlni","close":"Aizvērt izvēlni","menu":"Navigācijas izvēlne"},"nl":{"links":[["/nl/","Home","Pan.door.a"],["/nl/winkel/","Pandoora Shop","Webwinkel · op maat"],["/nl/honingraatpanelen/","Honingraatpanelen","Beursstands"],["/nl/prijzen-honingraatpanelen/","Technische fiches","Specificaties en prijzen"],["/nl/binnendeuren-op-maat/","Deuren","26 modellen"],["/nl/spuiterij-meubels/","Lakwerk","Lakken en afwerking"]],"quote":"/nl/offerte/","q":"Offerte aanvragen","open":"Menu openen","close":"Menu sluiten","menu":"Navigatiemenu"},"no":{"links":[["/no/","Hjem","Pan.door.a"],["/no/butikk/","Pandoora Shop","Nettbutikk · på mål"],["/no/honeycomb-plater/","Honeycomb-plater","Messestander"],["/no/priser-honeycomb-plater/","Datablad","Spesifikasjoner og priser"],["/no/innerdorer/","Dører","26 modeller"],["/no/lakkering-av-kjokkenfronter/","Lakkering","Lakkering og overflatebehandling"]],"quote":"/no/kontakt/","q":"Be om tilbud","open":"Åpne meny","close":"Lukk meny","menu":"Navigasjonsmeny"},"pl":{"links":[["/pl/","Strona główna","Pan.door.a"],["/pl/sklep/","Pandoora Shop","Sklep online · na wymiar"],["/pl/plyty-komorkowe/","Płyty komórkowe","Stoiska targowe"],["/pl/ceny-plyt-komorkowych/","Karty techniczne","Specyfikacje i cennik"],["/pl/drzwi-wewnetrzne/","Drzwi","26 modeli"],["/pl/lakiernia-mebli/","Lakierowanie","Lakierowanie i wykończenie"]],"quote":"/pl/wycena/","q":"Poproś o wycenę","open":"Otwórz menu","close":"Zamknij menu","menu":"Menu nawigacji"},"pt":{"links":[["/pt/","Início","Pan.door.a"],["/pt/loja/","Pandoora Shop","Loja online · por medida"],["/pt/paineis-alveolares/","Painéis alveolares","Stands de feira"],["/pt/precos-paineis-alveolares/","Fichas técnicas","Especificações e preços"],["/pt/portas-por-medida/","Portas","26 modelos"],["/pt/lacagem-de-moveis/","Lacagem","Lacagem e acabamento"]],"quote":"/pt/orcamento/","q":"Pedir orçamento","open":"Abrir menu","close":"Fechar menu","menu":"Menu de navegação"},"ro":{"links":[["/ro/","Acasă","Pan.door.a"],["/ro/magazin/","Pandoora Shop","Magazin online · la comandă"],["/ro/panouri-fagure/","Panouri fagure","Standuri expoziționale"],["/ro/preturi-panouri-fagure/","Fișe tehnice","Specificații și prețuri"],["/ro/usi-interioare/","Uși","26 de modele"],["/ro/vopsitorie-mobilier/","Vopsitorie","Lăcuire și finisare"]],"quote":"/ro/contact/","q":"Cere o ofertă","open":"Deschide meniul","close":"Închide meniul","menu":"Meniu de navigare"},"sk":{"links":[["/sk/","Úvod","Pan.door.a"],["/sk/obchod/","Pandoora Shop","E-shop · na mieru"],["/sk/vostinove-panely/","Voštinové panely","Výstavné stánky"],["/sk/ceny-vostinovych-panelov/","Technické listy","Špecifikácie a cenník"],["/sk/interierove-dvere/","Dvere","26 modelov"],["/sk/lakovna-nabytku/","Lakovanie","Lakovanie a povrchová úprava"]],"quote":"/sk/cenova-ponuka/","q":"Vyžiadať ponuku","open":"Otvoriť menu","close":"Zavrieť menu","menu":"Navigácia"},"sl":{"links":[["/sl/","Domov","Pan.door.a"],["/sl/trgovina/","Pandoora Shop","Spletna trgovina · po meri"],["/sl/satovne-plosce/","Satovne plošče","Sejemski prostori"],["/sl/cene-satovnih-plosc/","Tehnični listi","Specifikacije in cenik"],["/sl/notranja-vrata/","Vrata","26 modelov"],["/sl/lakiranje-pohistva/","Lakiranje","Lakiranje in zaključna obdelava"]],"quote":"/sl/ponudba/","q":"Zahtevajte ponudbo","open":"Odpri meni","close":"Zapri meni","menu":"Meni"},"sq":{"links":[["/sq/","Kreu","Pan.door.a"],["/sq/dyqan/","Pandoora Shop","Dyqan online · me porosi"],["/sq/panele-per-stenda-panairi/","Panele huall mjalti","Stenda panairi"],["/sq/dyer-te-brendshme/","Dyer","26 modele"],["/sq/llakim-mobiljesh/","Llakim","Llakim dhe përfundim"]],"quote":"/sq/oferta/","q":"Kërkoni ofertë","open":"Hap menunë","close":"Mbyll menunë","menu":"Menuja"},"sr":{"links":[["/sr/","Početna","Pan.door.a"],["/sr/prodavnica/","Pandoora Shop","Online prodavnica · po meri"],["/sr/sacaste-ploce-za-standove/","Saćaste ploče","Sajamski štandovi"],["/sr/sobna-vrata-sa-stokom/","Vrata","26 modela"],["/sr/farbanje-namestaja/","Farbanje","Lakiranje i završna obrada"]],"quote":"/sr/ponuda/","q":"Zatražite ponudu","open":"Otvori meni","close":"Zatvori meni","menu":"Meni"},"sv":{"links":[["/sv/","Hem","Pan.door.a"],["/sv/butik/","Pandoora Shop","Webbutik · måttbeställt"],["/sv/bikakepaneler/","Bikakepaneler","Mässmontrar"],["/sv/priser-bikakepaneler/","Datablad","Specifikationer och priser"],["/sv/innerdorrar/","Dörrar","26 modeller"],["/sv/lackering-av-kokluckor/","Lackering","Lackering och ytbehandling"]],"quote":"/sv/kontakt/","q":"Begär offert","open":"Öppna menyn","close":"Stäng menyn","menu":"Navigeringsmeny"},"tr":{"links":[["/tr/","Ana sayfa","Pan.door.a"],["/tr/magaza/","Pandoora Shop","Online mağaza · ölçüye özel"],["/tr/petek-dolgulu-panel/","Petek paneller","Fuar standları"],["/tr/petek-panel-fiyat-listesi/","Teknik föyler","Özellikler ve fiyat listesi"],["/tr/lake-ic-kapi/","Kapılar","26 model"],["/tr/mobilya-boyama-lake/","Boyama","Lake ve yüzey işlem"]],"quote":"/tr/teklif-al/","q":"Teklif isteyin","open":"Menüyü aç","close":"Menüyü kapat","menu":"Gezinme menüsü"},"zh":{"links":[["/zh/","Home","Pan.door.a"],["/zh/shangdian/","Pandoora Shop","Online shop · made to measure"],["/zh/fengwoban/","Honeycomb panels","Exhibition stands"]],"quote":"/en/request-a-quote/","q":"Request a quote","open":"Open menu","close":"Close menu","menu":"Navigation menu"}};
-  var PD_LANG=(location.pathname.match(/^\/([a-z]{2})\//)||[])[1];
-  var T=(PD_LANG&&NAV_I18N[PD_LANG])||null;
-  var QUOTE_URL=T?T.quote:'/preventivo/', QUOTE_TXT=T?T.q:'Richiedi un preventivo',
-      OPEN_TXT=T?T.open:'Apri menu', CLOSE_TXT=T?T.close:'Chiudi menu', MENU_TXT=T?T.menu:'Menu di navigazione';
-  if(T){LINKS=T.links.map(function(r){return {h:r[0],t:r[1],s:r[2]};});}
-  /* /nav-i18n */
+  /* menu nella lingua della pagina: /assets/menu/<lingua>.js, scritto da _seo-tools/menu_telefono.py */
+  var PD_LANG=(location.pathname.match(/^\/([a-z]{2})\//)||[])[1], T=null;
+  var QUOTE_URL='/preventivo/', QUOTE_TXT='Richiedi un preventivo', OPEN_TXT='Apri menu', CLOSE_TXT='Chiudi menu', MENU_TXT='Menu di navigazione';
+  function lingua(){
+    T=(PD_LANG&&window.PD_NAV)||null; if(!T) return;
+    QUOTE_URL=T.quote; QUOTE_TXT=T.q; OPEN_TXT=T.open; CLOSE_TXT=T.close; MENU_TXT=T.menu;
+    LINKS=T.links.map(function(r){return {h:r[0],t:r[1],s:r[2],sub:r[3]};});
+  }
 
   var CSS = ''
   + '.pdm-burger{position:fixed;top:14px;right:14px;z-index:9997;width:48px;height:48px;border-radius:50%;'
@@ -54,11 +54,11 @@
   + '.pdm-panel{position:fixed;top:0;right:0;bottom:0;z-index:100001;width:min(92vw,400px);'
   + 'display:flex;flex-direction:column;background:#0d1524;color:#fff;'
   + 'border-left:1px solid rgba(255,255,255,.08);box-shadow:none;'
-  + 'transform:translateX(102%);transition:transform .38s cubic-bezier(.22,.61,.36,1);'
+  + 'transform:translateX(102%);visibility:hidden;transition:transform .38s cubic-bezier(.22,.61,.36,1),visibility 0s .38s;'
   + 'overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;'
-  + 'padding:max(14px,env(safe-area-inset-top)) 0 max(18px,env(safe-area-inset-bottom));'
+  + 'padding:max(14px,env(safe-area-inset-top)) 0 0;'
   + 'font-family:"Manrope",system-ui,-apple-system,Segoe UI,Arial,sans-serif}'
-  + 'body.pdm-open .pdm-panel{transform:translateX(0);box-shadow:-24px 0 60px rgba(0,0,0,.5)}'
+  + 'body.pdm-open .pdm-panel{transform:translateX(0);visibility:visible;transition-delay:0s;box-shadow:-24px 0 60px rgba(0,0,0,.5)}'
   + '.pdm-panel *{box-sizing:border-box;cursor:auto}'
 
   + '.pdm-head{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:6px 20px 10px}'
@@ -68,6 +68,11 @@
   + 'cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .25s}'
   + '.pdm-close:active{background:rgba(255,255,255,.16)}'
   + '.pdm-close svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round}'
+
+  + '.pdm-lang{margin-left:auto;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:100px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.05);color:#fff;font:700 14px/1 Manrope,system-ui,-apple-system,sans-serif;cursor:pointer;-webkit-tap-highlight-color:transparent}'
+  + '.pdm-lang[hidden]{display:none}.pdm-lang svg.pdm-cv{width:13px;height:13px;stroke:currentColor;fill:none;stroke-width:2.4;opacity:.7;transition:transform .2s}.pdm-lang[aria-expanded=true] svg.pdm-cv{transform:rotate(180deg)}'
+  + '.pdm-langs{display:grid;grid-template-columns:1fr 1fr;gap:0 4px;margin:0 12px 8px;padding:6px;border-radius:15px;background:rgba(255,255,255,.05)}.pdm-langs[hidden]{display:none}'
+  + '.pdm-lg{display:flex;align-items:center;gap:10px;min-height:44px;padding:8px 10px;border-radius:10px;color:rgba(255,255,255,.88);font-size:14px;font-weight:600;text-decoration:none}.pdm-lg.on,.pdm-lg:active{background:rgba(91,141,239,.18);color:#fff}'
 
   + '.pdm-list{list-style:none;margin:0;padding:4px 12px 6px}'
   + '.pdm-list li{margin:0}'
@@ -86,8 +91,9 @@
   + '.pdm-grp[open]>summary::after{transform:rotate(-135deg);margin-top:-2px}'
   + '.pdm-sub{display:block;padding:12px 14px 12px 28px;border-radius:11px;color:rgba(255,255,255,.86);font-size:15px;font-weight:600;text-decoration:none}'
   + '.pdm-sub.cur,.pdm-sub:active{background:rgba(91,141,239,.14);color:#fff}'
+  + 'html[dir=rtl] .pdm-grp>summary{padding-right:14px;padding-left:44px}html[dir=rtl] .pdm-grp>summary::after{right:auto;left:20px}html[dir=rtl] .pdm-sub{padding:12px 28px 12px 14px}'
   + '.pdm-sep{height:1px;margin:8px 26px;background:rgba(255,255,255,.09)}'
-  + '.pdm-foot{margin-top:auto;position:sticky;bottom:0;padding:14px 20px 10px;display:flex;'
+  + '.pdm-foot{margin-top:auto;position:sticky;bottom:0;padding:14px 20px calc(10px + max(18px,env(safe-area-inset-bottom)));display:flex;'
   + 'flex-direction:column;gap:9px;'
   + 'background:linear-gradient(180deg,rgba(13,21,36,0) 0%,#0d1524 26%,#0d1524 100%)}'
   + '.pdm-cta{display:flex;align-items:center;justify-content:center;gap:9px;min-height:48px;'
@@ -98,6 +104,9 @@
   + '.pdm-cta.red{background:#c0392b;color:#fff}'
   + '.pdm-cta.green{background:#25d366;color:#08240f}'
   + '.pdm-cta.ghost{background:rgba(255,255,255,.06);color:#fff;border:1px solid rgba(255,255,255,.16)}'
+  + '.pdm-tel{direction:ltr;unicode-bidi:isolate}'
+  /* telefoni bassi: WhatsApp e telefono sulla stessa riga, così il menu ha più spazio */
+  + '@media(max-height:740px){.pdm-foot{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding-bottom:max(12px,env(safe-area-inset-bottom))}.pdm-foot .red{grid-column:1/-1}.pdm-foot .pdm-mail{display:none}.pdm-foot .ghost{font-size:14px;gap:6px;white-space:nowrap}.pdm-foot .ghost svg{width:15px;height:15px;flex:0 0 15px}}'
   + '.pdm-mail{display:block;text-align:center;padding:6px 0 2px;font-size:12.5px;'
   + 'color:rgba(255,255,255,.5);text-decoration:none;word-break:break-all}'
 
@@ -114,7 +123,7 @@
     var here = location.pathname.toLowerCase();
 
     var scrim = el('div','pdm-scrim');
-    var panel = el('aside','pdm-panel');
+    var panel = el('div','pdm-panel');
     panel.setAttribute('role','dialog');
     panel.setAttribute('aria-modal','true');
     panel.setAttribute('aria-label',MENU_TXT);
@@ -123,10 +132,25 @@
     var logoSrc = logo ? logo.getAttribute('src') : '/pandoora_logo.webp';
 
     var head = el('div','pdm-head');
-    var lg = el('a'); lg.href=T?T.links[0][0]:'/'; lg.innerHTML='<img src="'+logoSrc+'" alt="Pan.door.a">';
+    var lg = el('a'); lg.href=T?'/'+PD_LANG+'/':'/'; lg.innerHTML='<img src="'+logoSrc+'" alt="Pan.door.a" width="51" height="34">';
     var cl = el('button','pdm-close','<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>');
     cl.type='button'; cl.setAttribute('aria-label',CLOSE_TXT);
-    head.appendChild(lg); head.appendChild(cl); panel.appendChild(head);
+    /* lingua anche dentro il menu: sul telefono il bottone fisso in basso si nasconde quando a schermo c'è un modulo */
+    var lb = el('button','pdm-lang'), lz = el('div','pdm-langs');
+    lb.type='button'; lb.hidden = lz.hidden = true; lb.setAttribute('aria-expanded','false'); lb.setAttribute('aria-controls','pdm-langs'); lz.id='pdm-langs';
+    function lingue(){
+      var w = document.querySelector('.pdlang'); if(!w || lz.firstChild) return;
+      lb.innerHTML = w.querySelector('.pdlang-cur').outerHTML + '<span>' + w.querySelector('.pdlang-code').textContent + '</span><svg class="pdm-cv" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
+      [].forEach.call(w.querySelectorAll('.pdlang-opt'), function(o){
+        var a = o.cloneNode(true), ck = a.querySelector('.pdlang-ck'); if(ck) a.removeChild(ck);
+        a.className = 'pdm-lg' + (o.classList.contains('on') ? ' on' : ''); a.removeAttribute('role');
+        if(o.classList.contains('on')){ a.setAttribute('aria-current','true'); lb.setAttribute('aria-label', (PD_LANG ? 'Language: ' : 'Lingua: ') + a.textContent); a.addEventListener('click', function(e){ e.preventDefault(); }); }
+        lz.appendChild(a);
+      });
+      lb.hidden = false;
+    }
+    lb.addEventListener('click', function(){ lz.hidden = !lz.hidden; lb.setAttribute('aria-expanded', String(!lz.hidden)); if(!lz.hidden) panel.scrollTop = 0; });
+    head.appendChild(lg); head.appendChild(lb); head.appendChild(cl); panel.appendChild(head); panel.appendChild(lz);
 
     var ul = el('ul','pdm-list');
     LINKS.forEach(function(l){
@@ -157,7 +181,7 @@
     + 'WhatsApp</a>'
     + '<a class="pdm-cta ghost" href="tel:'+PHONE+'">'
     + '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.8 19.8 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.8 19.8 0 012.12 4.2 2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0122 16.92z"/></svg>'
-    + PHONE_LABEL+'</a>'
+    + '<span class="pdm-tel">'+PHONE_LABEL+'</span></a>'
     + '<a class="pdm-mail" href="mailto:'+MAIL+'">'+MAIL+'</a>';
     panel.appendChild(foot);
 
@@ -175,7 +199,7 @@
 
     var lastFocus = null;
     function open(){
-      lastFocus = document.activeElement;
+      lastFocus = document.activeElement; lingue();
       document.body.classList.add('pdm-open');
       triggers.forEach(function(t){ t.setAttribute('aria-expanded','true'); });
       panel.setAttribute('tabindex','-1');
@@ -266,11 +290,13 @@
   /* pulsante Pandoora Shop in alto a destra */
   if(!document.querySelector('script[src="/shop-badge.js"]')){var ss=document.createElement('script');ss.src='/shop-badge.js';ss.defer=true;document.head.appendChild(ss);}
 
-  if(document.readyState === 'loading'){
-    document.addEventListener('DOMContentLoaded', build);
-  } else {
-    build();
+  function avvia(){
+    lingua();
+    if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', build); else build();
   }
+  if(PD_LANG && !window.PD_NAV){
+    var ms = document.createElement('script'); ms.src = '/assets/menu/' + PD_LANG + '.js'; ms.onload = ms.onerror = avvia; document.head.appendChild(ms);
+  } else avvia();
 })();
 
 /* pd-pin-save: pulsante "Salva su Pinterest" sulle foto delle gallerie (nessuno script esterno) */

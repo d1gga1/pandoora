@@ -146,15 +146,19 @@
     });
   }
   var PAGC = { in_attesa: 'ricevuto', elaborazione: 'spedito', pagato: 'consegnato', scaduto: 'produzione', fallito: 'produzione', rimborsato: 'annullato', rimborsato_parte: 'annullato' };
+  var pagTutto = function (o) { return +o.pag_totale > 0 && +o.pag_importo >= +o.pag_totale; };
+  var SALDO = { in_attesa: 'sta pagando online', elaborazione: 'in elaborazione in banca', pagato: 'pagato online', fallito: 'pagamento online non riuscito', rimborsato: 'rimborsato', rimborsato_parte: 'rimborsato in parte' };
   var pagBadge = function (o) {
     if (!o.pag_stato) return '<span class="muted">—</span>';
-    return '<span class="st st-' + PAGC[o.pag_stato] + '">' + (o.pag_stato === 'pagato' && o.pag_modo === 'klarna' ? 'Pagato tutto' : PAG[o.pag_stato]) + '</span><br><small>' + (o.pag_modo === 'klarna' ? 'Klarna · ' : '') + eur(/^rimborsato/.test(o.pag_stato) ? o.pag_rimborsato : o.pag_importo) + (o.pag_stato === 'pagato' && o.pag_modo !== 'klarna' ? ' · saldo ' + eur(o.pag_totale - o.pag_importo) : '') + '</small>';
+    var tutto = pagTutto(o), pg = o.pag_stato === 'pagato';
+    return '<span class="st st-' + PAGC[o.pag_stato] + '">' + (pg && (tutto || o.saldo_stato === 'pagato') ? 'Pagato tutto' : PAG[o.pag_stato]) + '</span><br><small>' + (o.pag_modo === 'klarna' ? 'Klarna · ' : '')
+      + eur(/^rimborsato/.test(o.pag_stato) ? o.pag_rimborsato : pg && o.saldo_stato === 'pagato' ? o.pag_totale : o.pag_importo) + (pg && !tutto && o.saldo_stato !== 'pagato' ? ' · saldo ' + eur(o.pag_totale - o.pag_importo) + (+o.pag_fuori ? ' ricevuto' : '') : '') + '</small>';
   };
   function riquadroPag(p) {
     var el = $('#o-pag'), c = p && p.conta || {}, k = function (a) { return a.reduce(function (s, x) { return s + (c[x] || 0); }, 0); };
     el.hidden = !p || (!p.attivo && !Object.keys(c).length); if (el.hidden) { FO.pag = ''; return; }
     var dc = p.da_completare || {};
-    el.innerHTML = '<h3>💳 Pagamenti online <span class="muted small">— porte: anticipo del 50%, o tutto con Klarna. IVA compresa</span></h3><div class="mini-kpi">'
+    el.innerHTML = '<h3>💳 Pagamenti online <span class="muted small">— porte con montaggio: anticipo del 50% o tutto; senza montaggio: tutto. IVA compresa</span></h3><div class="mini-kpi">'
       + [[eur(p.incassato), 'Incassati in 30 giorni · ' + NF.format(p.n) + (p.n === 1 ? ' pagamento' : ' pagamenti')], [eur(p.saldi), 'Saldi da chiedere, su ordini non ancora consegnati'], [NF.format(dc.n || 0), 'Pagamenti da completare · ' + eur(dc.v)], [eur(p.rimborsato), 'Rimborsati, su pagamenti di 30 giorni']].map(function (x) { return '<div><b>' + x[0] + '</b><span>' + x[1] + '</span></div>'; }).join('')
       + '</div><div class="seg">' + [['', 'Tutti gli ordini', ''], ['pagato', 'Pagati', k(['pagato'])], ['attesa', 'In attesa', k(['in_attesa', 'elaborazione'])], ['sospeso', 'Non completati', k(['scaduto', 'fallito'])], ['rimborsato', 'Rimborsati', k(['rimborsato', 'rimborsato_parte'])], ['senza', 'Senza pagamento online', '']]
         .map(function (x) { return '<button data-pg="' + x[0] + '"' + (FO.pag === x[0] ? ' class="on"' : '') + '>' + x[1] + (x[2] !== '' ? ' <i>' + x[2] + '</i>' : '') + '</button>'; }).join('') + '</div>';
@@ -182,6 +186,18 @@
     });
   }
   var PAG = { in_attesa: 'In attesa di pagamento', elaborazione: 'Pagamento in elaborazione', pagato: 'Anticipo pagato', scaduto: 'Non pagato', fallito: 'Pagamento non riuscito', rimborsato: 'Rimborsato', rimborsato_parte: 'Rimborsato in parte' };
+  function pagDettaglio(o) { // pagamento delle porte: online, più tardi dal link, o ricevuto fuori dal sito
+    if (!(+o.pag_totale > 0)) return '';
+    var tutto = pagTutto(o), rim = /^rimborsato/.test(o.pag_stato), pg = o.pag_stato === 'pagato', fuori = !!+o.pag_fuori, link = o.pag_link || o.saldo_link, saldo = !o.pag_link && !!o.saldo_link;
+    var stripe = function (x) { return x ? ' <a target="_blank" rel="noopener" href="https://dashboard.stripe.com/payments/' + encodeURIComponent(x) + '">Apri su Stripe</a>' : ''; };
+    var testo = !o.pag_stato ? (fuori ? 'Pagamento ricevuto fuori dal sito' : 'Non ha ancora pagato online') + '</b>' : (rim ? 'Pagamento rimborsato' : pg && tutto ? 'Pagato tutto' : PAG[o.pag_stato]) + (o.pag_modo === 'klarna' ? ' (Klarna)' : '') + ': ' + eur(o.pag_importo) + '</b>' + (o.pag_data ? (pg ? ' il ' : ' · pagato il ') + dt(o.pag_data, true) : '') + stripe(o.pag_intent);
+    var s = '<h3>Pagamento delle porte</h3><p><b' + (pg || fuori ? ' style="color:#1e8e4e"' : '') + '>' + testo + '<br>Totale porte con IVA 22%: ' + eur(o.pag_totale) + (+o.minimo < +o.pag_totale ? ' · minimo con l\'ordine: ' + eur(o.minimo) : ' · si paga tutto con l\'ordine') + (+o.pag_rimborsato ? '<br>Rimborsati: ' + eur(o.pag_rimborsato) : '')
+      + (pg && !tutto ? '<br>Saldo di ' + eur(o.saldo_da) + ': <b>' + (SALDO[o.saldo_stato] || (fuori ? 'ricevuto fuori dal sito' : 'da ricevere')) + '</b>' + (o.saldo_data ? ' il ' + dt(o.saldo_data, true) : '') + stripe(o.saldo_intent) + (+o.saldo_rimborsato ? ' · rimborsati ' + eur(o.saldo_rimborsato) : '') : '') + (rim ? '' : '<br>Spedizione da calcolare a parte.') + '</p>';
+    var msg = 'Buongiorno ' + (o.nome || '') + ', sono di Pan.door.a. ' + (saldo ? 'Per il saldo dell\'ordine ' + o.numero + ' (' + eur(o.saldo_da) + ') può pagare online da qui: ' : 'Per confermare l\'ordine ' + o.numero + ' può completare il pagamento da qui: ') + link;
+    var bot = (link ? '<button type="button" class="ghost" id="o-link">Copia link ' + (saldo ? 'per il saldo' : 'di pagamento') + '</button>' + (o.telefono ? '<a class="ghost" target="_blank" rel="noopener" href="' + wa(o.telefono) + '?text=' + encodeURIComponent(msg) + '">💬 Mandalo su WhatsApp</a>' : '') : '')
+      + (link || fuori ? '<button type="button" class="ghost" id="o-fuori">' + (fuori ? 'Riapri il pagamento online' : saldo ? 'Saldo ricevuto in altro modo' : 'Pagato in altro modo') + '</button>' : '');
+    return s + (bot ? '<div class="acts">' + bot + '<span class="muted small" id="o-fuori-msg"></span></div>' : '');
+  }
   function apriOrdine(id) { // id numerico, oppure numero d'ordine (PD-26-00001)
     var b = modal('<p class="muted">Caricamento…</p>');
     api('c_ordine', (/^PD-/.test(id) ? 'numero=' : 'id=') + encodeURIComponent(id)).then(function (r) {
@@ -195,15 +211,18 @@
         + '<div><h3>Consegna</h3><p>' + (i ? esc(i.nome || '') + (i.azienda ? '<br>' + esc(i.azienda) : '') + '<br>' + esc(i.via || '') + '<br>' + esc((i.cap || '') + ' ' + (i.citta || '')) + (i.provincia ? ' (' + esc(i.provincia) + ')' : '') + '<br>' + esc(i.paese || '') + (i.telefono ? '<br>Tel. ' + esc(i.telefono) : '') + (i.note ? '<br><i>' + esc(i.note) + '</i>' : '') : '<span class="muted">Non indicata</span>') + '</p></div></div>'
         + '<h3>Prodotti</h3><div class="lines">' + o.righe.map(function (l) { return '<div class="line">' + img(l.img && l.img.indexOf('data:') !== 0 ? l.img : l.remote || l.img) + '<div><b>' + l.qty + ' × ' + esc(l.name) + '</b><small>' + esc(l.sum) + (l.perc ? ' · −' + l.perc + '% ' + esc(l.why) : '') + (l.iva === 'escl' ? ' · IVA esclusa' : '') + ' · ' + eur(l.unit) + ' cad.</small></div><b>' + eur(l.gross - l.amount) + '</b></div>'; }).join('') + '</div>'
         + '<div class="tots"><span>Subtotale ' + eur(o.subtotale) + '</span>' + (+o.sconto ? '<span>Sconti −' + eur(o.sconto) + (o.codice ? ' (' + esc(o.codice) + ')' : '') + '</span>' : '') + '<b>Totale indicativo ' + eur(o.totale) + '</b></div>'
-        + (o.pag_stato ? '<h3>Pagamento online (solo porte)</h3><p><b' + (o.pag_stato === 'pagato' ? ' style="color:#1e8e4e"' : '') + '>' + (/^rimborsato/.test(o.pag_stato) ? 'Pagamento rimborsato' : o.pag_stato === 'pagato' && o.pag_modo === 'klarna' ? 'Pagato tutto con Klarna' : PAG[o.pag_stato] + (o.pag_modo === 'klarna' ? ' (Klarna)' : '')) + ': ' + eur(o.pag_importo) + '</b>' + (o.pag_data ? (o.pag_stato === 'pagato' ? ' il ' : ' · pagato il ') + dt(o.pag_data, true) : '') + '<br>Totale porte con IVA 22%: ' + eur(o.pag_totale) + (/^rimborsato/.test(o.pag_stato) ? '' : (o.pag_modo === 'klarna' ? '' : ' · saldo a merce pronta: ' + eur(o.pag_totale - o.pag_importo)) + '<br>Spedizione da calcolare a parte.') + (o.pag_intent ? ' <a target="_blank" rel="noopener" href="https://dashboard.stripe.com/payments/' + encodeURIComponent(o.pag_intent) + '">Apri su Stripe</a>' : '') + (+o.pag_rimborsato ? '<br>Rimborsati: ' + eur(o.pag_rimborsato) : '') + '</p>'
-          + (o.pag_link ? '<div class="acts"><button type="button" class="ghost" id="o-link">Copia link di pagamento</button>' + (o.telefono ? '<a class="ghost" target="_blank" rel="noopener" href="' + wa(o.telefono) + '?text=' + encodeURIComponent('Buongiorno ' + (o.nome || '') + ', sono di Pan.door.a. Per confermare l\'ordine ' + o.numero + ' può completare il pagamento da qui: ' + o.pag_link) + '">💬 Mandalo su WhatsApp</a>' : '') + '</div>' : '') : '')
+        + pagDettaglio(o)
         + (o.note ? '<h3>Note del cliente</h3><p class="quote">' + esc(o.note) + '</p>' : '')
         + '<h3>Storico</h3><ul class="hist">' + r.storia.map(function (s) { return '<li><span class="muted">' + dt(s.ts, true) + '</span> ' + badge(s.stato) + (s.chi === 'interno' ? ' <span class="muted">(nota interna)</span>' : '') + (s.nota ? '<br>' + esc(s.nota) : '') + '</li>'; }).join('') + '</ul>'
         + '<form class="card m-form" id="o-form"><h3>Aggiorna</h3><label>Stato <select name="stato">' + Object.keys(STATI).map(function (k) { return '<option value="' + k + '"' + (k === o.stato ? ' selected' : '') + '>' + esc(STATI[k]) + '</option>'; }).join('') + '</select></label>'
         + '<label>Messaggio per il cliente (facoltativo)<textarea name="nota" rows="2" placeholder="es. Consegna prevista per martedì 20 ottobre"></textarea></label>'
         + '<label class="chk"><input type="checkbox" name="avvisa" checked> Avvisa il cliente via email</label><label class="chk"><input type="checkbox" name="interna"> È una nota interna: il cliente non la vede</label>'
         + '<label>Note interne<textarea name="note_admin" rows="2">' + esc(o.note_admin || '') + '</textarea></label><div class="acts"><button class="btn" type="submit">Salva</button><span id="o-msg" class="muted small"></span></div></form>';
-      var lk = $('#o-link', b); if (lk) lk.onclick = function () { navigator.clipboard.writeText(o.pag_link).then(function () { lk.textContent = 'Copiato ✓'; }, function () { prompt('Copiate il link:', o.pag_link); }); };
+      var url = o.pag_link || o.saldo_link, lk = $('#o-link', b); if (lk) lk.onclick = function () { navigator.clipboard.writeText(url).then(function () { lk.textContent = 'Copiato ✓'; }, function () { prompt('Copiate il link:', url); }); };
+      var fu = $('#o-fuori', b); if (fu) fu.onclick = function () {
+        fu.disabled = true;
+        api('c_ordine_fuori', 'id=' + o.id, { si: !+o.pag_fuori }).then(function (x) { if (x.ok) { caricaOrdini(); apriOrdine(o.id); } else { fu.disabled = false; $('#o-fuori-msg', b).textContent = x.errore || 'Errore'; } });
+      };
       var cb = $('[data-cli]', b); if (cb) cb.onclick = function () { apriCliente(+cb.dataset.cli); };
       var f = $('#o-form', b), int = f.interna, av = f.avvisa;
       int.onchange = function () { if (int.checked) av.checked = false; av.disabled = int.checked; };

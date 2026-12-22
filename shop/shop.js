@@ -133,6 +133,7 @@
       :ve?'<b>'+esc(rl)+': trasporto e montaggio inclusi a soli +150 €.</b>'+(opl?' Prezzi'+opl+':':'')+(opx.onlyLacc?' Laccata '+eur.format(pLac):' Laminata '+eur.format(pLam)+', laccata '+eur.format(pLac))+(lom?' + IVA, rilievo misure e posa dei nostri posatori partner. Zona: province di Milano, Monza e Brianza, Lodi, Pavia, Bergamo, Brescia, Como, Lecco, Varese, Cremona, più Piacenza, Novara e Tortona.':' + IVA, rilievo misure e posa della nostra squadra. Oppure solo la consegna, compresa.')
       :'<b>Fuori da Veneto, FVG e Lombardia</b> spediamo in tutta Italia e all\'estero: il trasporto lo quotiamo nel preventivo, il montaggio è a cura vostra.';
     var box=$('#o-serv',fs);box.innerHTML=c.reg?ok.map(function(x){return '<button type="button" class="s-chip s-serv-c'+(x.badge?' hot':'')+'" data-v="'+x.id+'" aria-pressed="'+(x.id===c.serv)+'">'+(x.badge?'<span class="sv-b">'+esc(x.badge)+'</span>':'')+'<span class="sv-t">'+esc(x.label)+'</span><span class="sv-s">'+esc(x.sub)+'</span><em>'+(x.add?'+'+eur.format(x.add):esc(x.tag||'compreso'))+'</em></button>'}).join(''):'';
+    var ol=$('.s-pay ol',sc);if(ol){ol._s=ol._s||ol.innerHTML;var pk=!c.reg&&!c.serv?'misto':c.serv==='posa'?'':'tutto';ol.dataset.k=pk;ol.innerHTML=payLi(pk,ol._s)}
     var n=$('#o-serv-n',fs),sv=service(c.serv);n.textContent=sv?sv.note:'Prezzo senza trasporto e montaggio. Indicate la regione per vedere le opzioni di consegna.'}
   function servBind(sc,c,upd){var fs=sc.querySelector('.s-serv');if(!fs)return;fs.onclick=function(e){var b=e.target.closest&&e.target.closest('.s-chip');if(!b)return;if(b.dataset.reg){c.reg=b.dataset.reg;c.serv='';}else if(b.dataset.v)c.serv=b.dataset.v;upd()}}
   /* muro oltre tech.stipitiOver (200 mm): allargamento stipiti obbligatorio, aggiunto e tolto da solo */
@@ -646,8 +647,12 @@
   function codeApplied(){var N=OF().newsletter||{},c=store('pdCode');return N.code&&c===N.code&&codeLeft()>0?c:''}
   function TR(){return PR.trust||{}}
   function assureHTML(door){var T=TR();return '<ul class="s-assure">'+(door&&T.garanziaPorte?'<li>'+IC.check+'<span><b>Garanzia '+T.garanziaPorte+' anni</b>, '+T.garanziaFerramenta+' anni su cerniere e serratura AGB</span></li>':'')+'<li>'+IC.check+'<span><b>Risposta entro '+esc(T.risposta||'24 ore')+'</b></span></li>'+(T.porteMese?'<li>'+IC.check+'<span><b>Oltre '+T.porteMese+' porte al mese</b> escono dal nostro stabilimento</span></li>':'')+'</ul>'}
-  function payHTML(){var T=(TR().pagamento)||{anticipo:50,saldo:50,telefono:'+39 388 470 6887'},tel=T.telefono.replace(/\s/g,'');
-    return '<div class="s-pay"><b class="s-pay-t"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="2"/><path d="M2.5 10h19M6 15h4"/></svg>Modalità di pagamento</b><ol><li><i>'+T.anticipo+'%</i><span><b>Anticipo</b> alla conferma dell\'ordine</span></li><li><i class="m">✓</i><span><b>Rilievo misure</b> dopo l\'anticipo</span></li><li><i>'+T.saldo+'%</i><span><b>Saldo</b> quando la merce è pronta</span></li></ol><p>Dettagli sul prodotto o sul pagamento? <a href="https://wa.me/'+WA+'" target="_blank" rel="noopener">Scriveteci su WhatsApp</a> o chiamate il <a href="tel:'+tel+'">'+esc(T.telefono)+'</a>.</p></div>'}
+  function noPosa(l){return l.type==='door'&&!/"serv":"posa"/.test(l.key||'')}
+  /* porte senza montaggio: si paga tutto con l'ordine (22/12/2026). I testi, in tutte le lingue, sono in account.js (PMOD) */
+  function payLi(k,std){return k&&window.PDA&&window.PDA.paga?window.PDA.paga(k,std):std}
+  function payK(L){var a=L.some(noPosa),b=L.some(function(l){return l.type==='door'&&!noPosa(l)}),x=L.some(function(l){return l.type!=='door'});return !a?'':b?'misto':x?'altri':'tutto'}
+  function payHTML(k){var T=(TR().pagamento)||{anticipo:50,saldo:50,telefono:'+39 388 470 6887'},tel=T.telefono.replace(/\s/g,'');
+    return '<div class="s-pay"><b class="s-pay-t"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="2"/><path d="M2.5 10h19M6 15h4"/></svg>Modalità di pagamento</b><ol data-k="'+(k||'')+'">'+payLi(k,'<li><i>'+T.anticipo+'%</i><span><b>Anticipo</b> alla conferma dell\'ordine</span></li><li><i class="m">✓</i><span><b>Rilievo misure</b> dopo l\'anticipo</span></li><li><i>'+T.saldo+'%</i><span><b>Saldo</b> quando la merce è pronta</span></li>')+'</ol><p>Dettagli sul prodotto o sul pagamento? <a href="https://wa.me/'+WA+'" target="_blank" rel="noopener">Scriveteci su WhatsApp</a> o chiamate il <a href="tel:'+tel+'">'+esc(T.telefono)+'</a>.</p></div>'}
   function codeNote(tot){var N=OF().newsletter||{},c=codeApplied();if(!c||!tot)return '';return '<span class="s-pm-code">Con il vostro codice −'+N.perc+'%: <b>'+eur.format(Math.round(tot*(100-N.perc)/100))+'</b> · scade tra '+leftTxt(codeLeft())+'</span>'}
   function cartCalc(){
     var O=OF(),tiers=(O.doorQty||[]).slice().sort(function(a,b){return a.min-b.min}),N=O.newsletter||{},code=codeApplied();
@@ -701,7 +706,7 @@
           +nudge
           +(code?'<div class="s-code ok">'+IC.check+'<span>Codice <b>'+esc(code)+'</b> attivo: −'+N.perc+'% su ogni prodotto<small class="s-code-left">Scade tra '+leftTxt(codeLeft())+': ordinate entro allora per non perderlo</small></span><button type="button" id="s-code-rm" aria-label="Togli codice">'+IC.x+'</button></div>'
                :(codeExpired()?'<div class="s-code exp"><span>Il codice '+esc(N.code)+' è scaduto: valeva '+N.validDays+' giorni dall\'iscrizione.</span></div>':'')+'<form class="s-code" id="s-code-f"><input id="s-code-in" placeholder="Codice sconto" aria-label="Codice sconto" autocomplete="off"><button type="submit">Applica</button></form>'+(N.perc&&!nlDone()?'<button type="button" class="s-nl-mini" data-nl-open>Non avete un codice? <b>Iscrivetevi e risparmiate '+eur.format(Math.round(K.sub*N.perc/100))+'</b></button>':''))
-          +payHTML()+assureHTML(ex)+(window.PDA?'<button type="button" class="s-btn s-btn-p s-btn-cta" id="s-checkout">Invia l\'ordine<small>per il pagamento vi contatta un nostro gestore</small></button>':'')
+          +payHTML(payK(cart))+assureHTML(ex)+(window.PDA?'<button type="button" class="s-btn s-btn-p s-btn-cta" id="s-checkout">Invia l\'ordine<small>per il pagamento vi contatta un nostro gestore</small></button>':'')
           +'<a class="s-btn '+(window.PDA?'s-btn-o':'s-btn-p')+'" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(orderText())+'">Invia l\'ordine su WhatsApp</a>'
           +(window.pdRcTxt?'<button type="button" class="s-btn s-btn-o" data-rc>'+window.pdRcTxt+'</button>':'')
           +'<a class="s-btn s-btn-o" href="mailto:'+MAIL+'?subject='+encodeURIComponent('Ordine Pandoora Shop')+'&body='+encodeURIComponent(orderText())+'">Invia per email</a>'
@@ -1207,6 +1212,24 @@
       sl.appendChild(ss);if(fa)fa.parentNode.insertBefore(sl,fa);
       ss.onchange=function(e){state.sp=e.target.value;render()}}
     var fs=$('#s-f-fin');Object.keys(fins).sort().forEach(function(f){var o=document.createElement('option');o.value=f;o.textContent=f;fs.appendChild(o)});
+    /* griglia leggera (22/12/2026): all'apertura restano le schede già scritte nella pagina e ognuna diventa completa poco prima di entrare nello schermo; con i filtri si aggiungono 48 schede alla volta */
+    var osserva=null,OSS='IntersectionObserver' in window,byI={};mine.forEach(function(p){byI[p.id]=p});
+    function fatta(html,sub){var b=document.createElement('div');b.innerHTML=html;bindCards(b,sub);return [].slice.call(b.children)}
+    function dipingi(list,first){
+      if(osserva)osserva.disconnect();
+      if(!list.length){grid.innerHTML=emptyHTML(cat.name,CAT.icons[cat.icon]);bindCards(grid,state.sub);return}
+      var ferme=$$('.s-card',grid);
+      if(first&&OSS&&!state.sub&&ferme.length===list.length&&ferme.every(function(c){return byI[c.dataset.id]})){
+        osserva=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;osserva.unobserve(e.target);var n=fatta(card(byI[e.target.dataset.id],''),'')[0];if(n&&e.target.parentNode)e.target.parentNode.replaceChild(n,e.target)})},{rootMargin:'700px 0px'});
+        ferme.forEach(function(c){if(byI[c.dataset.id].soldOut)grid.appendChild(c)}); /* esauriti in fondo */
+        ferme.forEach(function(c){osserva.observe(c)});return;
+      }
+      var i=0;grid.innerHTML='';
+      function altre(){var ns=fatta(list.slice(i,i+48).map(function(p){return card(p,state.sub)}).join(''),state.sub);ns.forEach(function(n){grid.appendChild(n)});i+=48;
+        if(i<list.length){if(OSS)osserva.observe(ns[ns.length-12]);else altre()}return ns}
+      if(OSS)osserva=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){osserva.unobserve(e.target);altre()}})},{rootMargin:'1200px 0px'});
+      staggerIn(altre().slice(0,16));
+    }
     function render(first){
       $$('#s-subs .s-sub').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.sub===state.sub)});
       var list=mine.filter(function(p){
@@ -1227,9 +1250,7 @@
       list.sort(function(a,b){return (a.soldOut?1:0)-(b.soldOut?1:0)});
       tween(cnt.querySelector('b')||cnt,list.length,function(v){return v});
       cnt.lastChild.textContent=list.length===1?' prodotto':' prodotti';
-      grid.innerHTML=list.length?list.map(function(p){return card(p,state.sub)}).join(''):emptyHTML(cat.name,CAT.icons[cat.icon]);
-      bindCards(grid,state.sub);
-      staggerIn($$('.s-card',grid));
+      dipingi(list,first===true);
     }
     $$('#s-subs .s-sub').forEach(function(b){b.onclick=function(){state.sub=b.dataset.sub;history.replaceState(null,'',(state.sub?'#'+state.sub:location.pathname)+'');render();var t=$('.s-tools');if(t&&t.getBoundingClientRect().top<0)t.scrollIntoView({behavior:RM?'auto':'smooth'})}});
     $('#s-sort').onchange=function(e){state.sort=e.target.value;render()};
@@ -1450,6 +1471,7 @@
     $$('.pdp-comp-alt').forEach(function(b){b.onclick=function(){var big=b.parentNode.querySelector('img'),s=big.src,sm=b.querySelector('img');var o=big.dataset.orig;if(big.getAttribute('src')===o){big.src=b.dataset.swap;sm.src=o.replace('.webp','_min.webp')}else{big.src=o;sm.src=b.dataset.swap.replace('.webp','_min.webp')}}});
     var id=document.body.dataset.id,p=byId(id),hero=$('#pdp-cfg');
     /* lingue estere: la pagina è della porta base, l'apertura arriva dal codice prodotto della pagina o dall'indirizzo (#a-libro) */
+    if(p&&hero&&typeof PDI!=='undefined'){var b0=p.base||id;addEventListener('hashchange',function(){if(byId(b0+'-'+(location.hash||'').slice(1))){try{history.scrollRestoration='manual'}catch(e){}scrollTo(0,0);location.reload()}})} /* altra apertura dello stesso modello: la scheda si ricarica già impostata */
     if(p&&hero&&typeof PDI!=='undefined'&&!p.ap){var am=$('meta[property="product:retailer_item_id"]'),ac=am&&byId(am.content),ah=byId(id+'-'+(location.hash||'').slice(1)),ax=ac&&ac.ap?ac:ah&&ah.ap?ah:null;if(ax){if(ax===ah){window.PDAP=1;var t1=$('h1',root);if(t1)t1.textContent=ax.name}p=ax;id=ax.id;document.body.dataset.id=id}}
     if(!p||!hero)return;
     var h=(location.hash||'').slice(1),sub=['scorrevoli','filo-muro'].indexOf(h)>=0?h:'';

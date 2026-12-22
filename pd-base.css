@@ -483,8 +483,27 @@ html[data-pd="grazie"] .thx-b{font-size:calc(14px*var(--pds))}
   .section-label{text-align:center!important;justify-content:center!important;margin-left:auto!important;margin-right:auto!important}
   .closing-inner,.sec-head{margin-left:auto!important;margin-right:auto!important}
   main>section.pg-sec{max-width:860px;margin-left:auto!important;margin-right:auto!important;padding-left:24px;padding-right:24px;box-sizing:border-box}
+  /* pulsanti e collegamenti in fila con il testo, non più larghi della colonna (22/12/2026) */
+  .pg-sec:not(.pg-cta)>.pg-cta-row,#cta:not(.pg-cta)>.pg-related,#cta:not(.pg-cta)+.pg-related{max-width:800px;margin-left:auto;margin-right:auto}
+  .pg-sec:not(.pg-cta)>.pg-cta-row{justify-content:flex-start;gap:10px}
+  .pg-sec:not(.pg-cta)>.pg-cta-row .pg-btn{padding-left:19px;padding-right:19px}
 }
 main>section.pg-sec>details{border-bottom:1px solid rgba(128,128,128,.22);padding:14px 0}
 main>section.pg-sec>details>summary{cursor:pointer;font-weight:600;line-height:1.5}
 main>section.pg-sec>details>p{margin:10px 0 2px;line-height:1.7;opacity:.85}
 @media(max-width:899px){main>section.pg-sec{padding-left:20px;padding-right:20px}}
+
+/* ── intestazione: percorso di navigazione, logo e menu non si coprono (22/12/2026) ── */
+#back~.pd-crumb,nav#nav+.pd-crumb,html[data-pd="pannelli-tamburati-1"] .pd-crumb{position:absolute;top:70px;left:0;right:0;z-index:30;background:none;border:0;padding-top:8px;padding-bottom:8px}
+#back~.pd-crumb ol{width:fit-content;margin-left:0;padding:6px 14px;border-radius:100px;background:rgba(7,13,24,.62);color:rgba(255,255,255,.7)}
+#back~.pd-crumb a{color:rgba(255,255,255,.85)}
+nav#nav+.pd-crumb~main .hero{margin-top:46px}
+#logoTop{right:auto!important;left:50%!important;transform:translateX(-50%)!important}
+#logoTop img{opacity:1!important;filter:brightness(0) invert(1) drop-shadow(0 1px 5px rgba(0,0,0,.6))!important}
+@media(max-width:1080px){
+  #back,nav#nav .nav-back{display:none!important}
+  #logoTop{left:18px!important;right:auto!important;transform:none!important}
+  nav#nav .nav-logo{position:static!important;transform:none!important;margin-right:auto}
+  .topbar:not(:has(.burger)){padding-right:80px!important}
+  #back~.pd-crumb,nav#nav+.pd-crumb,html[data-pd="pannelli-tamburati-1"] .pd-crumb{top:64px;padding-left:18px;padding-right:18px}
+}

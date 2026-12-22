@@ -91,3 +91,14 @@
   if (D.readyState === 'loading') D.addEventListener('DOMContentLoaded', barra); else barra();
   setTimeout(waPieni, 2500);
 })();
+
+/* tabelle più larghe dello schermo: il bordo destro sfuma finché c'è altro da vedere, e si scorrono anche da tastiera */
+(function () {
+  function via() {
+    var T = document.querySelectorAll('.pg-tablewrap,.sb-tablewrap,.sp-tw'); if (!T.length) return;
+    function segna(t) { var largo = t.scrollWidth > t.clientWidth + 6, fine = Math.abs(t.scrollLeft) + t.clientWidth >= t.scrollWidth - 6; t.classList.toggle('pd-scorre', largo && !fine); if (largo && !t.hasAttribute('tabindex')) t.tabIndex = 0; }
+    var io = 'IntersectionObserver' in window ? new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { segna(e.target); io.unobserve(e.target); } }); }, { rootMargin: '300px' }) : null;
+    [].forEach.call(T, function (t) { if (io) io.observe(t); else segna(t); t.addEventListener('scroll', function () { segna(t); }, { passive: true }); });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', via); else via();
+})();

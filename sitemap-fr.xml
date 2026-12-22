@@ -133,6 +133,10 @@
     <xhtml:link rel="alternate" hreflang="lv-LV" href="https://pandooragroup.it/lv/par-mums/"/>
     <xhtml:link rel="alternate" hreflang="et" href="https://pandooragroup.it/et/meist/"/>
     <xhtml:link rel="alternate" hreflang="et-EE" href="https://pandooragroup.it/et/meist/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://pandooragroup.it/sr/o-nama/"/>
+    <xhtml:link rel="alternate" hreflang="sr-RS" href="https://pandooragroup.it/sr/o-nama/"/>
+    <xhtml:link rel="alternate" hreflang="sr-BA" href="https://pandooragroup.it/sr/o-nama/"/>
+    <xhtml:link rel="alternate" hreflang="sr-ME" href="https://pandooragroup.it/sr/o-nama/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/azienda/"/>
   </url>
   <url>
@@ -211,6 +215,12 @@
     <xhtml:link rel="alternate" hreflang="lv-LV" href="https://pandooragroup.it/lv/kontakti/"/>
     <xhtml:link rel="alternate" hreflang="et" href="https://pandooragroup.it/et/kontakt/"/>
     <xhtml:link rel="alternate" hreflang="et-EE" href="https://pandooragroup.it/et/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pandooragroup.it/pt/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://pandooragroup.it/pt/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://pandooragroup.it/sr/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="sr-RS" href="https://pandooragroup.it/sr/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="sr-BA" href="https://pandooragroup.it/sr/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="sr-ME" href="https://pandooragroup.it/sr/kontakt/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/contatti/"/>
   </url>
   <url>
@@ -388,11 +398,34 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pavimentazioni/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://pandooragroup.it/en/parquet-flooring/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/parquet/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pandooragroup.it/de/parkett/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/parquet/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://pandooragroup.it/nl/eiken-parket-visgraat/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://pandooragroup.it/pl/parkiet-debowy-jodelka/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://pandooragroup.it/cs/dubove-parkety-rybi-kost/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://pandooragroup.it/sk/dubove-parkety-rybia-kost/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://pandooragroup.it/sl/hrastov-parket-ribja-kost/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/hrastov-parket-riblja-kost/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://pandooragroup.it/sr/hrastov-parket-riblja-kost/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://pandooragroup.it/sq/parket-lisi-kurriz-peshku/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://pandooragroup.it/el/dryino-parke-psarokokalo/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://pandooragroup.it/tr/mese-parke-balik-sirti/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pandooragroup.it/pt/parquet-carvalho-espinha/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://pandooragroup.it/ro/parchet-stejar-spic/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://pandooragroup.it/hu/tolgy-parketta-halszalka/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://pandooragroup.it/bg/dabov-parket-ribena-kost/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://pandooragroup.it/sv/ekparkett-fiskben/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://pandooragroup.it/da/egeparket-sildeben/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://pandooragroup.it/no/eikeparkett-fiskebein/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://pandooragroup.it/fi/tammiparketti-kalanruoto/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://pandooragroup.it/lt/azuolo-parketas-eglute/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://pandooragroup.it/lv/ozola-parkets-skujina/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://pandooragroup.it/et/tammeparkett-kalasaba/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://pandooragroup.it/ar/oak-parquet-flooring/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://pandooragroup.it/zh/xiangmu-diban/"/>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://pandooragroup.it/fr/parquet/"/>
     <xhtml:link rel="alternate" hreflang="fr-BE" href="https://pandooragroup.it/fr/parquet/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://pandooragroup.it/fr/parquet/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://pandooragroup.it/de/parkett/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/parquet/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/pavimentazioni/"/>
     <image:image><image:loc>https://pandooragroup.it/parquet-photos/amb-rovere.webp</image:loc><image:title>Parquet en chêne à lames larges</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/parquet-photos/amb-lisca-pesce.webp</image:loc><image:title>Parquet en chêne posé à bâtons rompus</image:title></image:image>
@@ -418,9 +451,6 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://pandooragroup.it/en/doors/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes/"/>
-    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://pandooragroup.it/fr/portes/"/>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://pandooragroup.it/fr/portes/"/>
-    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://pandooragroup.it/fr/portes/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://pandooragroup.it/de/tueren/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas/"/>
     <xhtml:link rel="alternate" hreflang="ro" href="https://pandooragroup.it/ro/usi-interioare/"/>
@@ -457,6 +487,14 @@
     <xhtml:link rel="alternate" hreflang="nl-BE" href="https://pandooragroup.it/nl/binnendeuren-op-maat/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://pandooragroup.it/tr/lake-ic-kapi/"/>
     <xhtml:link rel="alternate" hreflang="tr-TR" href="https://pandooragroup.it/tr/lake-ic-kapi/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pandooragroup.it/pt/portas-por-medida/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://pandooragroup.it/pt/portas-por-medida/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://pandooragroup.it/el/esoterikes-portes/"/>
+    <xhtml:link rel="alternate" hreflang="el-CY" href="https://pandooragroup.it/el/esoterikes-portes/"/>
+    <xhtml:link rel="alternate" hreflang="en-CY" href="https://pandooragroup.it/en/interior-doors-cyprus/"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://pandooragroup.it/fr/portes/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://pandooragroup.it/fr/portes/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://pandooragroup.it/fr/portes/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte/"/>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-horizon-bianca-open-space.webp</image:loc><image:title>Porte intérieure, laquée RAL 9016 Blanc signalisation, modèle Horizon, dans un grand espace ouvert contemporain</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-villa-essential-y-grigio-seta.webp</image:loc><image:title>Porte intérieure, laquée RAL 7044 Gris soie, modèle Essential Y, dans le séjour d’une villa moderne</image:title></image:image>
@@ -523,6 +561,12 @@
     <xhtml:link rel="alternate" hreflang="el" href="https://pandooragroup.it/el/prosfora/"/>
     <xhtml:link rel="alternate" hreflang="el-GR" href="https://pandooragroup.it/el/prosfora/"/>
     <xhtml:link rel="alternate" hreflang="el-CY" href="https://pandooragroup.it/el/prosfora/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pandooragroup.it/pt/orcamento/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://pandooragroup.it/pt/orcamento/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://pandooragroup.it/sr/ponuda/"/>
+    <xhtml:link rel="alternate" hreflang="sr-RS" href="https://pandooragroup.it/sr/ponuda/"/>
+    <xhtml:link rel="alternate" hreflang="sr-BA" href="https://pandooragroup.it/sr/ponuda/"/>
+    <xhtml:link rel="alternate" hreflang="sr-ME" href="https://pandooragroup.it/sr/ponuda/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/preventivo/"/>
   </url>
   <url>
@@ -1017,6 +1061,7 @@
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pannelli-ignifughi-fiere/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://pandooragroup.it/en/exhibition-stand-fire-regulations/"/>
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://pandooragroup.it/en/exhibition-stand-fire-regulations/"/>
     <xhtml:link rel="alternate" hreflang="en-IE" href="https://pandooragroup.it/en/exhibition-stand-fire-regulations/"/>
@@ -1045,7 +1090,7 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pandooragroup.it/zh/zhantai-fanghuo-dengji/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/reaccion-al-fuego-stands/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://pandooragroup.it/es/reaccion-al-fuego-stands/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/en/exhibition-stand-fire-regulations/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/pannelli-ignifughi-fiere/"/>
   </url>
   <url>
     <loc>https://pandooragroup.it/fr/fournisseur-standistes/</loc>
@@ -1778,10 +1823,13 @@
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/porte-a-galandage/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-scorrevoli-interno-muro/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/porte-a-galandage/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-correderas-empotradas/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/fr/porte-a-galandage/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pandooragroup.it/de/schiebetuer-in-der-wand/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pandooragroup.it/en/pocket-doors/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://pandooragroup.it/es/puertas-correderas-empotradas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-scorrevoli-interno-muro/"/>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-scomparsa-palissandro-white-bagno-casa.webp</image:loc><image:title>Porte à galandage, stratifiée Palissandro White, dans un large couloir moderne</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-scomparsa-alba-bianco-perla-cabina.webp</image:loc><image:title>Porte à galandage, laquée RAL 1013 Blanc perlé, modèle Alba, dans une chambre moderne et spacieuse</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-scomparsa-laminato-bianco-bagno.webp</image:loc><image:title>Porte à galandage, stratifiée Blanc, dans le dégagement d’un appartement neuf</image:title></image:image>
@@ -1824,6 +1872,11 @@
     <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/skrivena-vrata/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-filo-muro/"/>
     <xhtml:link rel="alternate" hreflang="sl" href="https://pandooragroup.it/sl/skrita-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pandooragroup.it/de/flaechenbuendige-tueren/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pandooragroup.it/en/flush-doors/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://pandooragroup.it/nl/onzichtbare-deur/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://pandooragroup.it/sq/dyer-filo-muro/"/>
+    <xhtml:link rel="alternate" hreflang="sq-AL" href="https://pandooragroup.it/sq/dyer-filo-muro/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-filo-muro/"/>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-filo-muro-bianco-open-space.webp</image:loc><image:title>Porte affleurante sans chambranle, laquée RAL 9016 Blanc signalisation, dans un espace ouvert minimaliste</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-filo-muro-corridoio-sabbia.webp</image:loc><image:title>Porte affleurante sans chambranle, laquée RAL 1013 Blanc perlé, dans un large couloir moderne</image:title></image:image>
@@ -2018,6 +2071,30 @@
     <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/dimenzije-sobnih-vrata/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/misure-porte-interne/"/>
     <xhtml:link rel="alternate" hreflang="sl" href="https://pandooragroup.it/sl/mere-notranjih-vrat/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://pandooragroup.it/sq/permasat-e-dyerve/"/>
+    <xhtml:link rel="alternate" hreflang="sq-AL" href="https://pandooragroup.it/sq/permasat-e-dyerve/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pandooragroup.it/en/measuring-door-openings/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pandooragroup.it/de/tueroeffnung-messen/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://pandooragroup.it/nl/deuropening-opmeten/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://pandooragroup.it/pl/jak-zmierzyc-otwor-drzwiowy/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://pandooragroup.it/cs/jak-zmerit-otvor-dveri/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://pandooragroup.it/sk/ako-zmerat-otvor-dveri/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pandooragroup.it/pt/como-medir-vao-porta/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://pandooragroup.it/ro/cum-se-masoara-golul-usii/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://pandooragroup.it/hu/ajtonyilas-merese/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://pandooragroup.it/bg/kak-se-meri-otvor-za-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://pandooragroup.it/el/metrisi-anoigmatos-portas/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://pandooragroup.it/da/maal-doeraabning/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://pandooragroup.it/no/male-dorapning/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://pandooragroup.it/sv/mata-dorroppning/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://pandooragroup.it/fi/oviaukon-mittaaminen/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://pandooragroup.it/et/ukseava-mootmine/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://pandooragroup.it/lv/ka-izmerit-durvju-aili/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://pandooragroup.it/lt/kaip-ismatuoti-duru-anga/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://pandooragroup.it/tr/kapi-boslugu-olcusu-alma/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://pandooragroup.it/sr/kako-izmeriti-otvor-za-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://pandooragroup.it/ar/measuring-door-openings/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://pandooragroup.it/zh/mendong-celiang/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/misure-porte-interne/"/>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/misurare-vano-porta-interna.webp</image:loc><image:title>Mesure de la largeur de l’ouverture de porte au mètre ruban</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/disegno-tecnico-misure-porta.webp</image:loc><image:title>Plan coté d’une porte intérieure</image:title></image:image>
@@ -2178,9 +2255,57 @@
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-correderas-interior/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes-coulissantes-interieures/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-scorrevoli-interne/"/>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://pandooragroup.it/porte-scorrevoli-interne/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/klizna-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="hr-HR" href="https://pandooragroup.it/hr/klizna-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://pandooragroup.it/sq/dyer-rreshqitese/"/>
+    <xhtml:link rel="alternate" hreflang="sq-AL" href="https://pandooragroup.it/sq/dyer-rreshqitese/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://pandooragroup.it/el/syromenes-portes/"/>
+    <xhtml:link rel="alternate" hreflang="el-GR" href="https://pandooragroup.it/el/syromenes-portes/"/>
+    <xhtml:link rel="alternate" hreflang="el-CY" href="https://pandooragroup.it/el/syromenes-portes/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://pandooragroup.it/pl/drzwi-przesuwne/"/>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://pandooragroup.it/pl/drzwi-przesuwne/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://pandooragroup.it/cs/posuvne-dvere/"/>
+    <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://pandooragroup.it/cs/posuvne-dvere/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://pandooragroup.it/sk/posuvne-dvere/"/>
+    <xhtml:link rel="alternate" hreflang="sk-SK" href="https://pandooragroup.it/sk/posuvne-dvere/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://pandooragroup.it/sl/drsna-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="sl-SI" href="https://pandooragroup.it/sl/drsna-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://pandooragroup.it/nl/schuifdeuren-binnen/"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://pandooragroup.it/nl/schuifdeuren-binnen/"/>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://pandooragroup.it/nl/schuifdeuren-binnen/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://pandooragroup.it/tr/surgulu-kapi/"/>
+    <xhtml:link rel="alternate" hreflang="tr-TR" href="https://pandooragroup.it/tr/surgulu-kapi/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pandooragroup.it/pt/portas-de-correr/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://pandooragroup.it/pt/portas-de-correr/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://pandooragroup.it/ro/usi-glisante/"/>
+    <xhtml:link rel="alternate" hreflang="ro-RO" href="https://pandooragroup.it/ro/usi-glisante/"/>
+    <xhtml:link rel="alternate" hreflang="ro-MD" href="https://pandooragroup.it/ro/usi-glisante/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://pandooragroup.it/hu/toloajtok/"/>
+    <xhtml:link rel="alternate" hreflang="hu-HU" href="https://pandooragroup.it/hu/toloajtok/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://pandooragroup.it/bg/plazgashti-vrati/"/>
+    <xhtml:link rel="alternate" hreflang="bg-BG" href="https://pandooragroup.it/bg/plazgashti-vrati/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://pandooragroup.it/sv/skjutdorrar/"/>
+    <xhtml:link rel="alternate" hreflang="sv-SE" href="https://pandooragroup.it/sv/skjutdorrar/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://pandooragroup.it/da/skydedoere/"/>
+    <xhtml:link rel="alternate" hreflang="da-DK" href="https://pandooragroup.it/da/skydedoere/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://pandooragroup.it/no/skyvedorer/"/>
+    <xhtml:link rel="alternate" hreflang="nb-NO" href="https://pandooragroup.it/no/skyvedorer/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://pandooragroup.it/fi/liukuovet/"/>
+    <xhtml:link rel="alternate" hreflang="fi-FI" href="https://pandooragroup.it/fi/liukuovet/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://pandooragroup.it/lt/stumdomos-durys/"/>
+    <xhtml:link rel="alternate" hreflang="lt-LT" href="https://pandooragroup.it/lt/stumdomos-durys/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://pandooragroup.it/lv/bidamas-durvis/"/>
+    <xhtml:link rel="alternate" hreflang="lv-LV" href="https://pandooragroup.it/lv/bidamas-durvis/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://pandooragroup.it/et/lukanduksed/"/>
+    <xhtml:link rel="alternate" hreflang="et-EE" href="https://pandooragroup.it/et/lukanduksed/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes-coulissantes-interieures/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-correderas-interior/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://pandooragroup.it/sr/klizna-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="sr-RS" href="https://pandooragroup.it/sr/klizna-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="sr-BA" href="https://pandooragroup.it/sr/klizna-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="sr-ME" href="https://pandooragroup.it/sr/klizna-vrata/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-scorrevoli-interne/"/>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-mantovana-laminato-bianco-cucina-abitabile.webp</image:loc><image:title>Porte coulissante en applique avec bandeau, stratifiée Blanc, dans une cuisine ouverte moderne</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-magic-bianco-matrix-camera-letto.webp</image:loc><image:title>Porte coulissante Magic, stratifiée Bianco Matrix, dans une chambre moderne et spacieuse</image:title></image:image>
@@ -2245,6 +2370,10 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes-coupe-feu/"/>
     <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/protupozarna-vrata/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-tagliafuoco-rei/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://pandooragroup.it/pt/portas-corta-fogo/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://pandooragroup.it/pt/portas-corta-fogo/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://pandooragroup.it/sq/dyer-kunder-zjarrit/"/>
+    <xhtml:link rel="alternate" hreflang="sq-AL" href="https://pandooragroup.it/sq/dyer-kunder-zjarrit/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-tagliafuoco-rei/"/>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-tagliafuoco-rei-hotel.webp</image:loc><image:title>Porte coupe-feu laquée dans le couloir d’un hôtel</image:title></image:image>
   </url>
@@ -2723,9 +2852,11 @@
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-insonorizadas/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes-isophoniques/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-insonorizzate/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes-isophoniques/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-insonorizadas/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://pandooragroup.it/sq/dyer-me-izolim-akustik/"/>
+    <xhtml:link rel="alternate" hreflang="sq-AL" href="https://pandooragroup.it/sq/dyer-me-izolim-akustik/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-insonorizzate/"/>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-camera-liscia-blu-colomba.webp</image:loc><image:title>Porte intérieure, laquée RAL 5014 Bleu pigeon, dans une chambre aux rideaux épais</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-studio-medico-liscia-bianco.webp</image:loc><image:title>Porte intérieure, laquée RAL 9016 Blanc signalisation, dans la salle d’attente d’un cabinet professionnel</image:title></image:image>
@@ -2736,9 +2867,11 @@
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-fresadas/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes-moulurees-fraisees/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-pantografate/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes-moulurees-fraisees/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-fresadas/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://pandooragroup.it/sq/dyer-me-motive-cnc/"/>
+    <xhtml:link rel="alternate" hreflang="sq-AL" href="https://pandooragroup.it/sq/dyer-me-motive-cnc/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-pantografate/"/>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-living-arche-bianco.webp</image:loc><image:title>Porte intérieure, laquée RAL 9010 Blanc pur, modèle Archè, dans un grand séjour design</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-camera-trama-bianco.webp</image:loc><image:title>Porte intérieure, laquée RAL 9010 Blanc pur, modèle Trama, dans une chambre parentale moderne à haut plafond</image:title></image:image>
@@ -2816,6 +2949,8 @@
     <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/harmonika-vrata/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-a-libro-soffietto/"/>
     <xhtml:link rel="alternate" hreflang="sl" href="https://pandooragroup.it/sl/harmonika-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://pandooragroup.it/sq/dyer-palosese/"/>
+    <xhtml:link rel="alternate" hreflang="sq-AL" href="https://pandooragroup.it/sq/dyer-palosese/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-a-libro-soffietto/"/>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-libro-grigio-baltimora-ripostiglio.webp</image:loc><image:title>Porte pliante, stratifiée Grigio Baltimora, ouverte sur un cellier</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-libro-laminato-bianco-ripostiglio.webp</image:loc><image:title>Porte pliante, stratifiée Blanc, ouverte sur un cellier</image:title></image:image>
@@ -2877,6 +3012,10 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-prezzi/"/>
     <xhtml:link rel="alternate" hreflang="sl" href="https://pandooragroup.it/sl/cene-notranjih-vrat/"/>
     <xhtml:link rel="alternate" hreflang="sq" href="https://pandooragroup.it/sq/dyer-te-brendshme-cmime/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://pandooragroup.it/sr/cene-sobnih-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="sr-RS" href="https://pandooragroup.it/sr/cene-sobnih-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="sr-BA" href="https://pandooragroup.it/sr/cene-sobnih-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="sr-ME" href="https://pandooragroup.it/sr/cene-sobnih-vrata/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-interne-prezzi/"/>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-laminato-bianco-open-space.webp</image:loc><image:title>Porte intérieure, stratifiée Blanc, dans un espace ouvert avec table ronde</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-living-panto-1-bianco.webp</image:loc><image:title>Porte intérieure, laquée RAL 9010 Blanc pur, modèle Un panneau fraisé, dans un séjour avec parquet à bâtons rompus</image:title></image:image>
@@ -14461,7 +14600,7 @@
     <xhtml:link rel="alternate" hreflang="et" href="https://pandooragroup.it/et/pood/volditavad-uksed/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/en/shop/bi-fold-doors/"/>
   </url>
-  <url><loc>https://pandooragroup.it/fr/portes-interieures-klarna/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>
+  <url><loc>https://pandooragroup.it/fr/portes-interieures-klarna/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-klarna/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://pandooragroup.it/en/interior-doors-klarna/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://pandooragroup.it/de/innentueren-klarna/"/>

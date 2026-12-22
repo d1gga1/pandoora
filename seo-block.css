@@ -47,7 +47,7 @@
 .sb-light .sb-eyebrow{color:#c0392b}
 .sb-light h2,.sb-light h3,.sb-light strong{color:#1b2531}
 .sb-light strong{font-weight:700}
-.sb-light a{color:#2e6be6;text-decoration:none}
+.sb-light a{color:#1f5bd0;text-decoration:none}
 .sb-light p a{border-bottom:1px solid rgba(46,107,230,.28)}
 .sb-light p a:hover{color:#c0392b;border-color:#c0392b}
 .sb-light .sb-card{background:#fff;border-color:#e2e6ea;box-shadow:0 1px 2px rgba(20,26,34,.04),0 8px 26px rgba(20,26,34,.05)}
@@ -73,12 +73,12 @@
 /* ── Tabelle tecniche (scrollabili su mobile) ── */
 .sb-tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:22px 0 8px;border-radius:13px}
 .sb-table{width:100%;min-width:560px;border-collapse:collapse;font-size:14.2px;line-height:1.5}
-.sb-table caption{text-align:left;font-size:12.5px;font-weight:700;letter-spacing:.3px;padding:0 0 11px;opacity:.75}
+.sb-table caption{text-align:left;font-size:12.5px;font-weight:700;letter-spacing:.3px;padding:0 0 11px;opacity:.9}
 .sb-table th,.sb-table td{padding:11px 14px;text-align:left;border-bottom:1px solid;vertical-align:top}
 .sb-table thead th{font-size:11.5px;font-weight:800;letter-spacing:1.1px;text-transform:uppercase;white-space:nowrap}
 .sb-table tbody tr:last-child td{border-bottom:none}
 .sb-table td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
-.sb-tnote{font-size:13px;opacity:.72;margin:9px 0 0}
+.sb-tnote{font-size:13px;opacity:.9;margin:9px 0 0}
 
 .sb-light .sb-table{background:#fff}
 .sb-light .sb-table th,.sb-light .sb-table td{border-color:#e6eaee}
@@ -94,7 +94,7 @@
 /* ── Lista specifiche chiave/valore ── */
 .sb-specs{display:grid;grid-template-columns:repeat(auto-fit,minmax(232px,1fr));gap:0 30px;margin:20px 0 6px;padding:0;list-style:none}
 .sb-specs li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid;font-size:14.6px}
-.sb-specs .k{opacity:.72}
+.sb-specs .k{opacity:.92}
 .sb-specs .v{font-weight:700;text-align:right}
 .sb-light .sb-specs li{border-color:#e6eaee}
 .sb-light .sb-specs .v{color:#1b2531}

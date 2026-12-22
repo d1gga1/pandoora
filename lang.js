@@ -14,10 +14,10 @@
   .pdlang-fl svg{display:block;width:100%;height:100%}
   @keyframes pdlangpop{0%{transform:scale(1)}40%{transform:scale(1.13)}100%{transform:scale(1)}}
   .pdlang-btn.pop{animation:pdlangpop .45s}
-  .pdlang-menu{position:absolute;right:0;bottom:calc(100% + 12px);min-width:200px;max-height:70vh;overflow-y:auto;list-style:none;margin:0;padding:7px;background:#0e1626;border:1px solid rgba(255,255,255,.1);border-radius:15px;box-shadow:0 22px 55px rgba(0,0,0,.55);opacity:0;visibility:hidden;transform:translateY(10px) scale(.95);transform-origin:bottom right;transition:opacity .28s,transform .3s,visibility .3s}
+  .pdlang-menu{position:absolute;right:0;bottom:calc(100% + 12px);display:grid;grid-template-columns:1fr 1fr;gap:0 2px;width:min(364px,calc(100vw - 28px));max-height:min(660px,calc(100vh - 160px));overscroll-behavior:contain;overflow-y:auto;list-style:none;margin:0;padding:7px;background:#0e1626;border:1px solid rgba(255,255,255,.1);border-radius:15px;box-shadow:0 22px 55px rgba(0,0,0,.55);opacity:0;visibility:hidden;transform:translateY(10px) scale(.95);transform-origin:bottom right;transition:opacity .28s,transform .3s,visibility .3s}
   .pdlang.open .pdlang-menu{opacity:1;visibility:visible;transform:translateY(0) scale(1)}
   .pdlang-menu::after{content:"";position:absolute;bottom:-6px;right:24px;width:12px;height:12px;background:#0e1626;border-right:1px solid rgba(255,255,255,.1);border-bottom:1px solid rgba(255,255,255,.1);transform:rotate(45deg)}
-  .pdlang-opt{display:flex;align-items:center;gap:11px;padding:9px 11px;border-radius:10px;font-size:13px;font-weight:600;color:rgba(255,255,255,.82);cursor:pointer;opacity:0;transform:translateX(10px);transition:background .2s,color .2s}
+  .pdlang-opt{display:flex;align-items:center;gap:10px;padding:9px 10px;min-width:0;text-decoration:none;border-radius:10px;font-size:13px;font-weight:600;color:rgba(255,255,255,.82);cursor:pointer;opacity:0;transform:translateX(10px);transition:background .2s,color .2s}
   .pdlang.open .pdlang-opt{opacity:1;transform:translateX(0);transition:opacity .4s,transform .4s,background .2s,color .2s}
   .pdlang.open .pdlang-opt:nth-child(1){transition-delay:.04s}
   .pdlang.open .pdlang-opt:nth-child(2){transition-delay:.09s}
@@ -68,15 +68,15 @@
   const CK=`<svg class="pdlang-ck" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7"/></svg>`;
   const wrap=document.createElement('div'); wrap.className='pdlang';
   wrap.innerHTML=
-    `<button class="pdlang-btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Language">`+
+    `<button class="pdlang-btn" type="button" aria-haspopup="menu" aria-expanded="false" title="Language">`+
       `<span class="pdlang-globe">${GLOBE}</span>`+
       `<span class="pdlang-fl pdlang-cur">${FL.it}</span>`+
       `<span class="pdlang-code">IT</span>`+
       `<svg class="pdlang-chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>`+
     `</button>`+
-    `<ul class="pdlang-menu" role="listbox">`+
-      ['it','en','fr','de','es','pt','nl','pl','cs','sk','sl','hr','sr','sq','el','tr','ar','zh'].map(l=>`<li class="pdlang-opt" role="option" data-lang="${l}"><span class="pdlang-fl">${FL[l]}</span><span class="pdlang-nm">${NM[l]}</span>${CK}</li>`).join('')+
-    `</ul>`;
+    `<div class="pdlang-menu" role="menu">`+
+      Object.keys(NM).map(l=>`<a class="pdlang-opt" role="menuitem" data-lang="${l}" lang="${l}" hreflang="${l}"><span class="pdlang-fl">${FL[l]}</span><span class="pdlang-nm">${NM[l]}</span>${CK}</a>`).join('')+
+    `</div>`;
   document.body.appendChild(wrap);
   const btn=wrap.querySelector('.pdlang-btn'), menu=wrap.querySelector('.pdlang-menu');
   const curFlag=wrap.querySelector('.pdlang-cur'), curCode=wrap.querySelector('.pdlang-code');
@@ -265,7 +265,7 @@
   /* slug tradotti per hr / sq / el (pagine realmente esistenti) */
   const EXTRA = {
     hr: {'porte':'unutarnja-vrata','contatti':'kontakt','preventivo':'ponuda','azienda':'o-nama'},
-    pt: {'porte':'','contatti':'contacto','preventivo':'orcamento','azienda':''},
+    pt: {'porte':'portas-por-medida','contatti':'contacto','preventivo':'orcamento','azienda':''},
     sr: {'porte':'','contatti':'kontakt','preventivo':'ponuda','azienda':'o-nama'},
     sq: {'porte':'dyer-te-brendshme','contatti':'kontakt','preventivo':'oferta','azienda':'rreth-nesh','porte-filo-muro':'dyer-filo-muro','porte-laccate-ral':'dyer-te-llakuara-ral','porte-pantografate':'dyer-me-motive-cnc','porte-a-libro-soffietto':'dyer-palosese','porte-insonorizzate':'dyer-me-izolim-akustik','misure-porte-interne':'permasat-e-dyerve','porte-interne-prezzi':'dyer-te-brendshme-cmime','porte-scorrevoli-interne':'dyer-rreshqitese'},
     zh: {'pannelli-tamburati':'fengwoban','pannelli-tamburati-milano-fiera':'milan-zhanhui-zhantai'},
@@ -288,8 +288,13 @@
     if (!h) return null;
     try { return new URL(h, location.origin).pathname; } catch(e){ return h; }
   }
+  /* riga "Altre lingue" nel piè di pagina (la scrive _seo-tools/finitura.py) */
+  function fromFoot(lang){
+    const a = document.querySelector('.pf-lingue a[hreflang="' + lang + '"]');
+    return a && a.getAttribute('href');
+  }
   function urlFor(lang, page){
-    const hl = fromHreflang(lang);
+    const hl = fromHreflang(lang) || fromFoot(lang);
     if (hl) return hl;
     if (EXTRA[lang]) { const t = EXTRA[lang][page]; return t ? '/' + lang + '/' + t + '/' : '/' + lang + '/'; }
     const FULL = ['it','en','fr','de','es'];
@@ -313,7 +318,7 @@
     const l = o.dataset.lang;
     o.classList.toggle('on', l === cur.lang);
     const href = urlFor(l, cur.page);
-    o.setAttribute('data-href', href);
+    o.setAttribute('data-href', href); o.href = href;
     o.setAttribute('title', NM[l]);
     if (!PAGES.has(cur.page) && l !== cur.lang) o.setAttribute('data-home', '1');
   });
@@ -358,15 +363,15 @@
   opts.forEach(o => {
     const l = o.dataset.lang, href = o.getAttribute('data-href');
     o.addEventListener('pointerdown', () => { if (l !== cur.lang) prerender(href); }, {passive:true});
-    o.addEventListener('click', () => {
-      if (l === cur.lang) { close(); return; }
-      if (going) return; going = true;
+    o.addEventListener('click', e => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;   /* nuova scheda: fa il browser */
+      if (l === cur.lang) { e.preventDefault(); close(); return; }
+      if (going) { e.preventDefault(); return; } going = true;
       /* feedback immediato: bandiera e codice cambiano subito, il menu si chiude */
       opts.forEach(x => x.classList.toggle('on', x === o));
       curFlag.innerHTML = FL[l] || FL.it;
       curCode.textContent = CD[l] || l.toUpperCase();
       close();
-      location.href = href;
     });
   });
   /* tornando indietro dalla bfcache lo switcher deve mostrare di nuovo la lingua della pagina */

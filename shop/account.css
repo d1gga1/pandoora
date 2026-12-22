@@ -13,8 +13,8 @@
 .pa-f textarea{height:auto;min-height:92px;padding:12px 14px;resize:vertical}
 .pa-f input:focus,.pa-f select:focus,.pa-f textarea:focus{border-color:var(--ink);box-shadow:0 0 0 4px rgba(13,21,36,.07)}
 .pa-f .err{border-color:var(--red)!important;box-shadow:0 0 0 4px rgba(192,57,43,.1)!important}
-.pa-chk{display:block!important;position:relative;padding-left:30px;font:500 13.5px/1.45 var(--body)!important;color:var(--ink2)!important;cursor:pointer}
-.pa-chk input{position:absolute;left:0;top:0;width:19px;height:19px;margin:0;accent-color:var(--red)}
+.pa-chk{display:block!important;position:relative;padding-inline-start:30px;font:500 13.5px/1.45 var(--body)!important;color:var(--ink2)!important;cursor:pointer}
+.pa-chk input{position:absolute;inset-inline-start:0;top:0;width:19px;height:19px;margin:0;accent-color:var(--red)}
 .pa-chk a{color:var(--ink);font-weight:700}
 .pa-msg{margin:0;font:600 13.5px var(--body);color:var(--red);min-height:0}
 .pa-msg:empty{display:none}
@@ -23,11 +23,11 @@
 .pa-seg button{border:0;background:none;border-radius:100px;padding:8px 16px;font:700 13px var(--body);color:var(--ink2);cursor:pointer}
 .pa-seg button[aria-pressed=true]{background:#fff;color:var(--ink);box-shadow:0 2px 8px rgba(13,21,36,.1)}
 .pa-pw{position:relative}
-.pa-pw button{position:absolute;right:8px;top:50%;transform:translateY(-50%);border:0;background:none;font:700 12px var(--body);color:var(--mute);cursor:pointer;padding:6px}
+.pa-pw button{position:absolute;inset-inline-end:8px;top:50%;transform:translateY(-50%);border:0;background:none;font:700 12px var(--body);color:var(--mute);cursor:pointer;padding:6px}
 .pa-link{border:0;background:none;padding:0;font:700 13.5px var(--body);color:var(--ink);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 .pa-row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:space-between}
 .pa-f .s-btn{width:100%}
-.pa-trap{position:absolute!important;left:-9999px;width:1px;height:1px;opacity:0}
+.pa-trap{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;border:0!important;opacity:0;clip-path:inset(50%);pointer-events:none}
 
 /* ---------- pagina account ---------- */
 .pa-page{padding:40px 0 80px;min-height:60vh}
@@ -42,22 +42,22 @@
 .pa-perks li{background:var(--soft);border-radius:14px;padding:12px 14px;font:600 13px/1.35 var(--body);color:var(--ink2)}
 .pa-perks b{display:block;color:var(--ink);font-size:14px;margin-bottom:2px}
 
-.pa-dash{display:grid;grid-template-columns:250px 1fr;gap:32px;align-items:start}
+.pa-dash{display:grid;grid-template-columns:250px minmax(0,1fr);gap:32px;align-items:start}
 .pa-side{position:sticky;top:calc(var(--head-h,90px) + 20px);display:grid;gap:4px}
 .pa-me{padding:4px 12px 16px;border-bottom:1px solid var(--line);margin-bottom:8px}
 .pa-me b{display:block;font:500 22px/1.2 var(--display)}
 .pa-me small{color:var(--mute);word-break:break-all}
-.pa-nav{display:flex;align-items:center;gap:10px;border:0;background:none;text-align:left;padding:11px 12px;border-radius:12px;font:700 14.5px var(--body);color:var(--ink2);cursor:pointer;text-decoration:none}
+.pa-nav{display:flex;align-items:center;gap:10px;border:0;background:none;text-align:start;padding:11px 12px;border-radius:12px;font:700 14.5px var(--body);color:var(--ink2);cursor:pointer;text-decoration:none}
 .pa-nav svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
 .pa-nav:hover{background:var(--soft);color:var(--ink)}
 .pa-nav[aria-current=page]{background:var(--ink);color:#fff}
-.pa-nav i{margin-left:auto;font-style:normal;font-size:12px;background:var(--soft);color:var(--ink);border-radius:20px;padding:1px 8px}
+.pa-nav i{margin-inline-start:auto;font-style:normal;font-size:12px;background:var(--soft);color:var(--ink);border-radius:20px;padding:1px 8px}
 .pa-nav[aria-current=page] i{background:rgba(255,255,255,.18);color:#fff}
 .pa-main h2{font:500 30px/1.15 var(--display);margin:0 0 6px}
 .pa-main>p.pa-sub{margin-bottom:22px}
 .pa-banner{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:#fff7e6;border:1px solid #f1d9a6;border-radius:14px;padding:12px 16px;margin-bottom:20px;font-size:14px;color:#6b4e12}
 .pa-tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:26px}
-.pa-tile{background:var(--soft);border-radius:18px;padding:18px;text-decoration:none;color:var(--ink);border:0;text-align:left;cursor:pointer;font:inherit;transition:transform .3s var(--spring),background .2s}
+.pa-tile{background:var(--soft);border-radius:18px;padding:18px;text-decoration:none;color:var(--ink);border:0;text-align:start;cursor:pointer;font:inherit;transition:transform .3s var(--spring),background .2s}
 .pa-tile:hover{transform:translateY(-3px);background:var(--stone)}
 .pa-tile b{display:block;font:500 34px/1 var(--display);margin-bottom:6px}
 .pa-tile span{font:700 13px var(--body);color:var(--ink2)}
@@ -68,13 +68,13 @@
 .pa-ord summary::-webkit-details-marker{display:none}
 .pa-ord summary b{font:800 15px var(--body)}
 .pa-ord summary small{color:var(--mute);display:block;font-weight:600}
-.pa-ord .pa-tot{font:800 16px var(--body);text-align:right}
+.pa-ord .pa-tot{font:800 16px var(--body);text-align:end}
 .pa-st{display:inline-flex;align-items:center;gap:6px;font:800 11.5px var(--body);letter-spacing:.04em;text-transform:uppercase;padding:5px 10px;border-radius:20px;background:var(--soft);color:var(--ink2);white-space:nowrap}
 .pa-st::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
 .pa-st.ricevuto{background:#eef3fb;color:#2459a8}.pa-st.confermato{background:#eef7f0;color:#2f7a3d}.pa-st.produzione{background:#fff4e5;color:#a35a00}
 .pa-st.spedito{background:#f1eefb;color:#5b45b8}.pa-st.consegnato{background:#e9f6ee;color:#1e6b38}.pa-st.annullato{background:#f6eeee;color:#8e2b22}
 .pa-ord-b{padding:4px 18px 18px;border-top:1px solid var(--line)}
-.pa-line{display:grid;grid-template-columns:56px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.pa-line{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
 .pa-line img{width:56px;height:56px;object-fit:contain;background:var(--soft);border-radius:10px}
 .pa-line small{display:block;color:var(--mute);font-size:12.5px;line-height:1.35}
 .pa-line b.p{white-space:nowrap}
@@ -85,7 +85,7 @@
 .pa-steps span.on{color:var(--ink);border-color:var(--ink)}
 .pa-hist{margin:12px 0 0;padding:0;list-style:none;font-size:13px;color:var(--ink2)}
 .pa-hist li{padding:4px 0}
-.pa-hist time{color:var(--mute);margin-right:8px}
+.pa-hist time{color:var(--mute);margin-inline-end:8px}
 
 /* indirizzi */
 .pa-addrs{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
@@ -102,7 +102,7 @@
 .pa-fav img{aspect-ratio:1;object-fit:contain;width:100%;border-radius:12px;background:#fff}
 .pa-fav b{font:800 14px var(--body)}
 .pa-fav small{color:var(--mute);font-size:12.5px;line-height:1.35}
-.pa-fav button{position:absolute;top:18px;right:18px;width:32px;height:32px;border-radius:50%;border:0;background:#fff;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.12);display:flex;align-items:center;justify-content:center}
+.pa-fav button{position:absolute;top:18px;inset-inline-end:18px;width:32px;height:32px;border-radius:50%;border:0;background:#fff;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.12);display:flex;align-items:center;justify-content:center}
 .pa-fav button svg{width:16px;height:16px;stroke:var(--red);fill:var(--red)}
 .pa-empty{background:var(--soft);border-radius:18px;padding:30px;text-align:center;color:var(--ink2)}
 .pa-empty .s-btn{margin-top:14px}
@@ -117,7 +117,7 @@
 .pa-m-box{position:relative;background:#fff;border-radius:var(--r-lg);width:100%;max-width:640px;padding:30px;box-shadow:0 60px 120px -40px rgba(0,0,0,.6);transform:translateY(24px);transition:transform .45s var(--out)}
 .pa-m.show .pa-m-box{transform:none}
 .pa-m-box h2{font:500 30px/1.12 var(--display);margin:0 0 6px}
-.pa-x{position:absolute;right:14px;top:14px;width:40px;height:40px;border-radius:50%;border:0;background:var(--soft);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.pa-x{position:absolute;inset-inline-end:14px;top:14px;width:40px;height:40px;border-radius:50%;border:0;background:var(--soft);cursor:pointer;display:flex;align-items:center;justify-content:center}
 .pa-x svg{width:18px;height:18px;stroke:var(--ink);stroke-width:2;fill:none}
 .pa-sum{background:var(--soft);border-radius:16px;padding:14px 16px;margin:16px 0 20px;font-size:14px}
 .pa-sum ul{list-style:none;margin:0 0 10px;padding:0;display:grid;gap:6px}
@@ -137,7 +137,7 @@
 .pa-done .s-btns{justify-content:center;margin-top:16px}
 
 @media(max-width:900px){
-  .pa-dash{grid-template-columns:1fr;gap:18px}
+  .pa-dash{grid-template-columns:minmax(0,1fr);gap:18px}
   .pa-side{position:static;display:flex;overflow-x:auto;gap:6px;padding-bottom:4px;scrollbar-width:none}
   .pa-me{display:none}
   .pa-nav{white-space:nowrap;flex-shrink:0;padding:9px 14px;background:var(--soft)}
@@ -152,11 +152,13 @@
   .pa-ord summary .pa-st{grid-column:1/-1;justify-self:start}
   .pa-steps{gap:3px}.pa-steps span{font-size:9.5px;letter-spacing:-.01em}
 }
-/* 16/11/2026 conferma ordine */
-.pa-steps{list-style:none;counter-reset:st;margin:18px auto 6px;padding:0;max-width:440px;text-align:left;display:grid;gap:10px}
-.pa-steps li{counter-increment:st;display:grid;grid-template-columns:30px 1fr;column-gap:12px;align-items:start}
-.pa-steps li:before{content:counter(st);grid-row:span 2;width:28px;height:28px;border-radius:50%;background:#0d1524;color:#fff;font-weight:800;font-size:13px;display:grid;place-items:center}
-.pa-steps b{font-size:14.5px}
-.pa-steps span{font-size:13px;color:#5d6470}
+/* 16/11/2026 conferma ordine: i passi dopo l'ordine (ol), da non confondere con la barra di avanzamento della scheda ordine (div) */
+ol.pa-steps{list-style:none;counter-reset:st;margin:18px auto 6px;padding:0;max-width:440px;text-align:start;display:grid;gap:10px}
+ol.pa-steps li{counter-increment:st;display:grid;grid-template-columns:30px 1fr;column-gap:12px;align-items:start}
+ol.pa-steps li:before{content:counter(st);grid-row:span 2;width:28px;height:28px;border-radius:50%;background:#0d1524;color:#fff;font-weight:800;font-size:13px;display:grid;place-items:center}
+ol.pa-steps b{font-size:14.5px}
+ol.pa-steps span{overflow:visible;white-space:normal;text-align:start;border:0;padding:0;font:500 13px/1.45 var(--body);letter-spacing:0;color:#5d6470}
 p.pa-g{display:block;margin:12px auto 0;max-width:440px;font-size:13px;color:#14532d;background:#eef6ee;border-radius:10px;padding:8px 12px}
 .pa-g[hidden]{display:none}
+/* arabo: i numeri di telefono si leggono da sinistra a destra */
+html[dir=rtl] .pa-m a[href^="tel:"],html[dir=rtl] .pa-help a[href^="tel:"]{direction:ltr;unicode-bidi:isolate;white-space:nowrap}

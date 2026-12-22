@@ -73,7 +73,8 @@
     m.textContent = msg; m.hidden = !msg;
     if (msg) i.setAttribute('aria-invalid', 'true'); else i.removeAttribute('aria-invalid');
   }
-  function scritta(sel) { if (sel && sel.__et) { var c = ''; try { c = LIB ? '+' + LIB.getCountryCallingCode(sel.value) : sel.value; } catch (e) {} sel.__et.textContent = c + ' ▾'; } }
+  var PRE = { IT: 39, DE: 49, AT: 43, CH: 41, FR: 33, BE: 32, LU: 352, ES: 34, PT: 351, GB: 44, IE: 353, US: 1, NL: 31, PL: 48, CZ: 420, SK: 421, SI: 386, HR: 385, RS: 381, AL: 355, TR: 90, RO: 40, HU: 36, BG: 359, GR: 30, CY: 357, DK: 45, NO: 47, SE: 46, FI: 358, EE: 372, LV: 371, LT: 370, AE: 971, SA: 966, QA: 974, CN: 86, MT: 356 };
+  function scritta(sel) { if (sel && sel.__et) { var c = ''; try { c = LIB ? '+' + LIB.getCountryCallingCode(sel.value) : PRE[sel.value] ? '+' + PRE[sel.value] : sel.value; } catch (e) {} sel.__et.textContent = c + ' ▾'; } }
   function prefissi(sel) {
     if (!LIB || !sel || sel.options.length > 1) return;
     if (!PAESI) {
@@ -121,7 +122,15 @@
     s.onload = function () { LIB = window.libphonenumber || null; document.querySelectorAll(SEL).forEach(function (i) { if (i.__pdTel) { prefissi(i.__pdSel); adegua(i); } }); };
     document.head.appendChild(s);
   }
-  function scansiona() { var l = document.querySelectorAll(SEL); if (!l.length) return; carica(); l.forEach(prepara); }
+  /* le regole dei numeri di telefono (pesanti) arrivano al primo tocco, scorrimento o tasto: la pagina si apre più in fretta */
+  var attesa = 0;
+  function appena() {
+    if (attesa || window.__pdTelLib) return; attesa = 1;
+    var E = ['pointerdown', 'touchstart', 'keydown', 'scroll', 'focusin', 'mousemove'];
+    function via() { E.forEach(function (n) { removeEventListener(n, via, true); }); if (window.requestIdleCallback) requestIdleCallback(carica, { timeout: 1200 }); else setTimeout(carica, 200); }
+    E.forEach(function (n) { addEventListener(n, via, { capture: true, passive: true }); });
+  }
+  function scansiona() { var l = document.querySelectorAll(SEL); if (!l.length) return; appena(); l.forEach(prepara); }
 
   /* prima di tutti gli altri controlli: se il telefono non va, il modulo non parte */
   function blocca(e, area) {

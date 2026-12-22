@@ -4,7 +4,7 @@
   --red:#c0392b;--red-dark:#a12b1e;
   --green:#8bc34a;--green-dark:#79ac3f;
   --blue:#2e6be6;--blue-soft:#5b8def;--amber:#e0a83c;
-  --ink:#1a2028;--ink-soft:#4a525c;--muted:#8a929b;
+  --ink:#1a2028;--ink-soft:#4a525c;--muted:#646c76;
   --line:#e7e9ec;--bg:#fff;--bg-soft:#f6f7f8;
   --shadow:0 1px 2px rgba(20,26,34,.04),0 10px 34px rgba(20,26,34,.07);
   --shadow-lg:0 24px 70px rgba(20,26,34,.16);
@@ -339,3 +339,8 @@ body:has(.pdlang.open) .pf-wa,body:has(.pdlang.open) .pf-top-btn{opacity:0;trans
   .pg-table:has(tr > :nth-child(3)):not(:has(tr > :nth-child(4))) :is(th,td){white-space:normal;padding:11px 9px;overflow-wrap:break-word}
   .pg-table{font-size:14px}
 }
+
+/* telefono: prima colonna larga va a capo, così si vede subito più tabella */
+@media(max-width:700px){.pg-table td:first-child{white-space:normal;min-width:104px}.pg-table:has(tr > :nth-child(4)){min-width:540px}.pg-table:has(tr > :nth-child(5)){min-width:660px}}
+/* il colore dei link del testo non deve coprire quello dei bottoni */
+a.pg-btn-p,a.pg-btn-p:hover{color:#fff!important}

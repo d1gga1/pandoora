@@ -10,6 +10,8 @@
   var FINE=matchMedia('(hover:hover) and (pointer:fine)').matches;
   var g=gsap;g.registerPlugin(ScrollTrigger);
   html.classList.add('pdm');
+  /* lettere da animare una per una: l'arabo resta intero, altrimenti le lettere si staccano */
+  function lettere(t){return /[\u0600-\u06FF]/.test(t)?[t]:t.split('')}
   var $=function(s,r){return (r||d).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||d).querySelectorAll(s))};
 
   /* ---------- scorrimento morbido ---------- */
@@ -115,7 +117,7 @@
     var lxPin=$('.lx-pin',lx),doors=$$('.lx-door',lx),names=$$('.lx-n',lx),descs=$$('.lx-d',lx),bars=$$('.lx-prog li',lx),num=$('.lx-num',lx),chipsL=$$('.lx-chip',lx);
     var PRICES=[245,445,445],COL=[['rgba(168,138,99,.6)','#e2c793','rgba(200,170,110,.3)'],['rgba(91,141,239,.55)','#b9cdf7','rgba(120,170,255,.3)'],['rgba(200,170,110,.6)','#f0d59a','rgba(240,200,120,.35)']];
     var vert=matchMedia('(max-width:1000px)').matches;
-    names.forEach(function(n){var t=n.textContent;n.innerHTML=t.split('').map(function(c){return '<span class="ch">'+(c===' '?'&nbsp;':c)+'</span>'}).join('')});
+    names.forEach(function(n){var t=n.textContent;n.innerHTML=lettere(t).map(function(c){return '<span class="ch">'+(c===' '?'&nbsp;':c)+'</span>'}).join('')});
     g.set(doors.slice(1),{rotateY:-100,opacity:0});g.set(names.slice(1),{opacity:0});g.set(descs.slice(1),{opacity:0,y:20});
     var pr={v:PRICES[0]},cur=-1;
     function setLine(i){if(i===cur)return;cur=i;bars.forEach(function(b,k){b.classList.toggle('on',k===i)});
@@ -245,7 +247,7 @@
       if(ralN){g.fromTo([ralN,ralT],{y:8,opacity:0},{y:0,opacity:1,duration:.5,stagger:.05,ease:'power2.out'});ralN.textContent='RAL '+r[0];ralT.textContent=(RN&&RN[ri])||r[2]}},2600);
     // parola che cambia nel titolo
     var rot=$('.dj-rot .rot-w',dj),WORDS=(function(){try{return JSON.parse(rot.parentNode.getAttribute('data-words'))}catch(e){return null}})()||['fatta da noi.','al centimetro.','in tinta RAL.','dal 1987.'],wi=0;
-    function setWord(t){rot.innerHTML=t.split('').map(function(ch){return '<span class="ch">'+(ch===' '?'&nbsp;':ch)+'</span>'}).join('')}
+    function setWord(t){rot.innerHTML=lettere(t).map(function(ch){return '<span class="ch">'+(ch===' '?'&nbsp;':ch)+'</span>'}).join('')}
     if(rot){setWord(WORDS[0]);setInterval(function(){if(st.p>.05||d.hidden)return;var old=$$('.ch',rot);
       g.to(old,{yPercent:-110,opacity:0,rotateX:60,duration:.45,stagger:.018,ease:'power3.in',onComplete:function(){wi=(wi+1)%WORDS.length;setWord(WORDS[wi]);g.from($$('.ch',rot),{yPercent:110,opacity:0,rotateX:-60,duration:.6,stagger:.022,ease:'power3.out'})}})},3200)}
     // pulviscolo nella luce

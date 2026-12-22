@@ -8922,7 +8922,25 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
-  <url><loc>https://pandooragroup.it/porte-interne-klarna/</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url>
+    <loc>https://pandooragroup.it/telaio-porta-interna/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/tipi-di-porte-interne/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/porte-per-uffici/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url><loc>https://pandooragroup.it/porte-interne-klarna/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url>
     <loc>https://pandooragroup.it/en/</loc>
     <lastmod>2026-12-19</lastmod>
@@ -15061,7 +15079,13 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
-  <url><loc>https://pandooragroup.it/en/interior-doors-klarna/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url>
+    <loc>https://pandooragroup.it/en/measuring-door-openings/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url><loc>https://pandooragroup.it/en/interior-doors-klarna/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url>
     <loc>https://pandooragroup.it/de/</loc>
     <lastmod>2026-12-19</lastmod>
@@ -20982,7 +21006,13 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
-  <url><loc>https://pandooragroup.it/de/innentueren-klarna/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url>
+    <loc>https://pandooragroup.it/de/tueroeffnung-messen/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url><loc>https://pandooragroup.it/de/innentueren-klarna/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url>
     <loc>https://pandooragroup.it/es/</loc>
     <lastmod>2026-12-19</lastmod>
@@ -27536,7 +27566,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
-  <url><loc>https://pandooragroup.it/es/puertas-de-interior-klarna/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pandooragroup.it/es/puertas-de-interior-klarna/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url>
     <loc>https://pandooragroup.it/fr/</loc>
     <lastmod>2026-12-19</lastmod>
@@ -34229,7 +34259,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
-  <url><loc>https://pandooragroup.it/fr/portes-interieures-klarna/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pandooragroup.it/fr/portes-interieures-klarna/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url>
     <loc>https://pandooragroup.it/nl/beurswanden-huren-of-kopen/</loc>
     <lastmod>2026-12-19</lastmod>
@@ -35267,7 +35297,19 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
-  <url><loc>https://pandooragroup.it/nl/binnendeuren-klarna/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url>
+    <loc>https://pandooragroup.it/nl/deuropening-opmeten/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/nl/eiken-parket-visgraat/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url><loc>https://pandooragroup.it/nl/binnendeuren-klarna/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url>
     <loc>https://pandooragroup.it/pl/ceny-plyt-komorkowych/</loc>
     <lastmod>2026-12-19</lastmod>
@@ -36236,6 +36278,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://pandooragroup.it/pl/jak-zmierzyc-otwor-drzwiowy/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/pl/parkiet-debowy-jodelka/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://pandooragroup.it/cs/ceny-vostinovych-desek/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -37143,6 +37197,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://pandooragroup.it/cs/jak-zmerit-otvor-dveri/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/cs/dubove-parkety-rybi-kost/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://pandooragroup.it/sk/cenova-ponuka/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -38048,6 +38114,18 @@
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/sk/ako-zmerat-otvor-dveri/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/sk/dubove-parkety-rybia-kost/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://pandooragroup.it/sl/cene-satovnih-plosc/</loc>
@@ -39011,6 +39089,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://pandooragroup.it/sl/hrastov-parket-ribja-kost/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://pandooragroup.it/tr/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
@@ -39922,6 +40006,18 @@
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/tr/kapi-boslugu-olcusu-alma/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/tr/mese-parke-balik-sirti/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/</loc>
@@ -40933,6 +41029,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://pandooragroup.it/hr/hrastov-parket-riblja-kost/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://pandooragroup.it/sq/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -41913,6 +42015,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://pandooragroup.it/sq/parket-lisi-kurriz-peshku/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://pandooragroup.it/sr/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -42838,6 +42946,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://pandooragroup.it/sr/kako-izmeriti-otvor-za-vrata/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/sr/hrastov-parket-riblja-kost/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://pandooragroup.it/ar/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -43710,6 +43830,18 @@
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/ar/measuring-door-openings/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/ar/oak-parquet-flooring/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://pandooragroup.it/bg/</loc>
@@ -44607,6 +44739,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://pandooragroup.it/bg/kak-se-meri-otvor-za-vrata/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/bg/dabov-parket-ribena-kost/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://pandooragroup.it/da/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -45500,6 +45644,18 @@
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/da/maal-doeraabning/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/da/egeparket-sildeben/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://pandooragroup.it/el/</loc>
@@ -46418,7 +46574,19 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
-  <url><loc>https://pandooragroup.it/el/esoterikes-portes-klarna/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url>
+    <loc>https://pandooragroup.it/el/metrisi-anoigmatos-portas/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/el/dryino-parke-psarokokalo/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url><loc>https://pandooragroup.it/el/esoterikes-portes-klarna/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url>
     <loc>https://pandooragroup.it/et/</loc>
     <lastmod>2026-12-19</lastmod>
@@ -47315,6 +47483,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://pandooragroup.it/et/ukseava-mootmine/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/et/tammeparkett-kalasaba/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://pandooragroup.it/fi/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -48209,7 +48389,19 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
-  <url><loc>https://pandooragroup.it/fi/sisaovet-klarna/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url>
+    <loc>https://pandooragroup.it/fi/oviaukon-mittaaminen/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/fi/tammiparketti-kalanruoto/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url><loc>https://pandooragroup.it/fi/sisaovet-klarna/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url>
     <loc>https://pandooragroup.it/hu/</loc>
     <lastmod>2026-12-19</lastmod>
@@ -49104,6 +49296,18 @@
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/hu/ajtonyilas-merese/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/hu/tolgy-parketta-halszalka/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://pandooragroup.it/lt/</loc>
@@ -50001,6 +50205,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://pandooragroup.it/lt/kaip-ismatuoti-duru-anga/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/lt/azuolo-parketas-eglute/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://pandooragroup.it/lv/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -50894,6 +51110,18 @@
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/lv/ka-izmerit-durvju-aili/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/lv/ozola-parkets-skujina/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://pandooragroup.it/no/</loc>
@@ -51791,6 +52019,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://pandooragroup.it/no/male-dorapning/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/no/eikeparkett-fiskebein/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://pandooragroup.it/pt/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -52679,7 +52919,19 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
-  <url><loc>https://pandooragroup.it/pt/portas-interiores-klarna/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url>
+    <loc>https://pandooragroup.it/pt/como-medir-vao-porta/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/pt/parquet-carvalho-espinha/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url><loc>https://pandooragroup.it/pt/portas-interiores-klarna/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url>
     <loc>https://pandooragroup.it/ro/</loc>
     <lastmod>2026-12-19</lastmod>
@@ -53574,6 +53826,18 @@
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/ro/cum-se-masoara-golul-usii/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/ro/parchet-stejar-spic/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://pandooragroup.it/sv/</loc>
@@ -54471,6 +54735,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://pandooragroup.it/sv/mata-dorroppning/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/sv/ekparkett-fiskben/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://pandooragroup.it/zh/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -55344,5 +55620,17 @@
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/zh/mendong-celiang/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/zh/xiangmu-diban/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>

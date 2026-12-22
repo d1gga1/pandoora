@@ -29,7 +29,7 @@
   + '.pdshop-ic svg{width:17px;height:17px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transform-origin:50% 15%;animation:pdsSwing 4.2s ease-in-out infinite}'
   /* testo */
   + '.pdshop-tx{display:flex;flex-direction:column;justify-content:center;gap:3px;flex-shrink:0}'
-  + '.pdshop-k{font-family:"Fraunces",Georgia,serif;font-style:italic;font-weight:600;font-size:12.5px;letter-spacing:.2px;color:rgba(255,255,255,.66)}'
+  + '.pdshop-k{font-family:"Pandoora Corsivo",Georgia,serif;font-style:italic;font-weight:600;font-size:12.5px;letter-spacing:.2px;color:rgba(255,255,255,.66)}'
   + '.pdshop-b{font-weight:800;font-size:16px;letter-spacing:4px;margin-right:-4px;'
   + 'background:linear-gradient(100deg,#fff 0%,#fff 40%,#ffb4a8 50%,#fff 60%,#fff 100%);background-size:260% 100%;'
   + '-webkit-background-clip:text;background-clip:text;color:transparent;animation:pdsShine 4.2s linear infinite}'
@@ -63,10 +63,10 @@
     if(document.querySelector('.pdshop')) return;
     var st = document.createElement('style'); st.id = 'pdshop-css'; st.textContent = css; document.head.appendChild(st);
     var a = document.createElement('a');
-    a.className = 'pdshop'; a.href = URL; a.setAttribute('aria-label','Pandoora Shop, negozio online');
+    a.className = 'pdshop'; a.href = URL; 
     a.innerHTML = '<span class="pdshop-in">'
       + '<span class="pdshop-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg></span>'
-      + '<span class="pdshop-tx"><span class="pdshop-k">Pandoora</span><span class="pdshop-b">SHOP</span></span>'
+      + '<span class="pdshop-tx"><span class="pdshop-k">Pandoora</span> <span class="pdshop-b">SHOP</span></span>'
       + '<span class="pdshop-ar" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>'
       + '</span>'
       + '<span class="pdshop-new" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1l2.8 8.2L23 12l-8.2 2.8L12 23l-2.8-8.2L1 12l8.2-2.8z"/></svg>NEW</span>';

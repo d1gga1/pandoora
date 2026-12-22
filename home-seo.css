@@ -2,7 +2,7 @@
    Nessuna regola globale: l'hub a schermo intero di index.html resta intatto. */
 
 .home-seo{
-  --hs-ink:#141a22;--hs-soft:#4a525c;--hs-muted:#8a929b;
+  --hs-ink:#141a22;--hs-soft:#4a525c;--hs-muted:#646c76;
   --hs-line:#e4e7ea;--hs-bg:#f7f8fa;--hs-red:#c0392b;--hs-blue:#2e6be6;
   position:relative;z-index:120;
   background:var(--hs-bg);color:var(--hs-ink);

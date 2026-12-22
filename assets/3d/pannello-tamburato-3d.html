@@ -9,9 +9,7 @@
 <meta name="robots" content="noindex,follow">
 <link rel="canonical" href="https://pandooragroup.it/montaggio-pannelli-tamburati/">
 <link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600&display=swap" rel="stylesheet"></noscript>
+<noscript></noscript>
 <style>
 /* Visualizzatore 3D Pan.door.a — area 3D + pannello comandi (impilati su telefono). Tema chiaro come il sito. */
 :root{
@@ -77,6 +75,7 @@ body:not(.embed) .full{display:none}
 .seg button.sim:hover{background:#a12b1e}
 .seg button.sim[aria-pressed="true"]{background:#a12b1e;border-color:#a12b1e}
 </style>
+<link rel="stylesheet" href="/pd-font.css">
 </head>
 <body>
 <div class="app" id="app">
@@ -164,10 +163,7 @@ body:not(.embed) .full{display:none}
   </aside>
 </div>
 
-<script src="/assets/3d/vendor/three.min.js"></script>
-<script src="/assets/3d/vendor/OrbitControls.js"></script>
-<script src="/assets/3d/i18n.js"></script>
-<script>
+<script type="text/plain" id="avvio">
 (function(){
 const Q=new URLSearchParams(location.search);
 const LG=(Q.get('lang')||'it').toLowerCase();
@@ -564,6 +560,14 @@ const startMode={pannello:'montato',esploso:'esploso',sezione:'xx',sezioneyy:'yy
 if(startMode!=='montato')setMode(startMode);
 if(Q.get('evidenzia')==='1'){$('evidenzia').checked=true;$('evidenzia').onchange({target:$('evidenzia')})}
 loop();
+})();
+</script>
+<script>
+/* il modello si carica solo quando sta per entrare nello schermo: la pagina che lo contiene resta leggera */
+(function(){var L=["/assets/3d/vendor/three.min.js", "/assets/3d/vendor/OrbitControls.js", "/assets/3d/i18n.js"],fatto=0;
+  function via(){if(fatto)return;fatto=1;(function avanti(){var u=L.shift(),s=document.createElement("script");if(u){s.src=u;s.onload=avanti;document.body.appendChild(s)}else{s.textContent=document.getElementById("avvio").textContent;document.body.appendChild(s)}})()}
+  if(window.top===window||!("IntersectionObserver" in window))return via();
+  var io=new IntersectionObserver(function(es){if(es.some(function(e){return e.isIntersecting})){io.disconnect();via()}},{rootMargin:"250px"});io.observe(document.documentElement);
 })();
 </script>
 </body>

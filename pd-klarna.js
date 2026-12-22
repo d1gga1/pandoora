@@ -62,7 +62,7 @@
     }).catch(function () { slot.innerHTML = ''; });
   }
   /* el: contenitore · cent: importo IVA inclusa · subito: il cliente ha già scelto Klarna */
-  function riquadro(el, cent, subito) {
+  function riquadro(el, cent, subito, parte) {
     if (!conf || !el) return;
     if (cent > conf.max) { el.hidden = true; return; }
     el.hidden = false; el.classList.add('kl-box');
@@ -74,12 +74,12 @@
         $('button', el.__s).onclick = function () { el.__v = 1; monta(el.__s, el.__c); };
       }
     }
-    el.__c = cent; $('.kl-t span', el).textContent = TX[2].replace('{x}', eur(cent));
+    el.__c = cent; $('.kl-t span', el).textContent = parte ? eur(cent) : TX[2].replace('{x}', eur(cent));
     if (subito || el.__v) monta(el.__s, cent);
   }
 
   /* ---------- avvisi nelle pagine ---------- */
-  var LOGO = function (h) { return '<img class="kl-logo" src="/assets/klarna/klarna.svg" onerror="this.onerror=null;this.src=\'https://x.klarnacdn.net/payment-method/assets/badges/generic/klarna.svg\'" alt="Klarna" height="' + h + '" style="height:' + h + 'px;width:auto">'; };
+  var LOGO = function (h) { return '<img class="kl-logo" src="/assets/klarna/klarna.svg" onerror="this.onerror=null;this.src=\'https://x.klarnacdn.net/payment-method/assets/badges/generic/klarna.svg\'" alt="Klarna" width="' + Math.round(h * 2.378) + '" height="' + h + '" style="height:' + h + 'px;width:auto">'; };
   function stile() { // di norma è già nell'HTML (_seo-tools/klarna_pagine.py)
     if ($('link[href^="/pd-klarna.css"]')) return;
     var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = '/pd-klarna.css?v=4'; document.head.appendChild(l);
@@ -114,7 +114,7 @@
     var N = ['Apple Pay', 'Google Pay', 'Revolut Pay'];
     return '<span class="kl-m">' + N.map(function (n) { var g = n === 'Google Pay', y = g ? Math.round(h * 1.855) : h; return '<img class="kl-logo" src="/assets/pagamenti/' + n.toLowerCase().replace(' ', '-') + '.svg" onerror="this.outerHTML=\'<b>' + n + '</b>\'" alt="' + n + '" height="' + y + '" style="height:' + y + 'px;width:auto' + (g ? ';margin:-' + Math.round(h * .4275) + 'px -' + Math.round(h * .425) + 'px' : '') + '">'; }).join('') + '</span>';
   };
-  window.PDKlarna = { logo: LOGO, apple: MELA, riquadro: function (el, c, s) { conf ? riquadro(el, c, s) : attesa.push([el, c, s]); } };
+  window.PDKlarna = { logo: LOGO, apple: MELA, riquadro: function (el, c, s, p) { conf ? riquadro(el, c, s, p) : attesa.push([el, c, s, p]); } };
   leggi(function (k, p) {
     conf = k;
     if (k === undefined) return;
@@ -122,7 +122,7 @@
       [].forEach.call(document.querySelectorAll(p ? '.kl-k,.kl-li:not(.ap),.kl-chip a:not(.ap)' : '.kl-ban,.kl-li,.kl-chip'), function (x) { x.remove(); }); return;
     }
     stile();
-    attesa.forEach(function (a) { riquadro(a[0], a[1], a[2]); });
+    attesa.forEach(function (a) { riquadro(a[0], a[1], a[2], a[3]); });
     if (NO.test(P)) return;
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', pagina); else pagina();
   });

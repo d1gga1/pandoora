@@ -98,10 +98,10 @@ body.s-scrolled .s-head-row{min-height:62px}
 .s-hero{position:relative;padding-block:36px 26px}
 .s-hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:30px;align-items:stretch}
 .s-hero-copy{position:relative;display:flex;flex-direction:column;justify-content:center;padding:30px 0 30px}
-.s-hero-copy .s-kick{display:inline-flex;align-items:center;gap:10px;font:700 13px var(--body);color:var(--oak2);margin-bottom:18px}
+.s-hero-copy .s-kick{display:inline-flex;align-items:center;gap:10px;font:700 13px var(--body);color:#765426;margin-bottom:18px}
 .s-hero-copy .s-kick::before{content:"";width:28px;height:2px;background:var(--oak)}
 .s-hero h1{font:500 clamp(40px,5.6vw,82px)/.98 var(--display);letter-spacing:-.03em;margin:0 0 22px;font-variation-settings:"opsz" 144}
-.s-hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.s-hero h1 .ln{display:block;overflow:hidden;padding:.1em 0 .22em;margin:-.1em 0 -.16em}
 .s-hero h1 .ln>span{display:inline-block;will-change:transform}
 .s-hero-copy p{margin:0 0 30px;max-width:30em;color:var(--ink2);font-size:17px}
 .s-hero-facts{display:flex;gap:30px;margin-top:38px;flex-wrap:wrap}
@@ -230,7 +230,7 @@ body.s-scrolled .s-head-row{min-height:62px}
 .s-crumb span{margin:0 7px}
 .s-cat-head{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:end;margin-top:14px}
 .s-cat-head h1{font:500 clamp(40px,5.4vw,76px)/.96 var(--display);letter-spacing:-.035em;margin:0}
-.s-cat-head h1 .ln{display:block;overflow:hidden;padding-bottom:.05em}
+.s-cat-head h1 .ln{display:block;overflow:hidden;padding:.12em 0 .22em;margin:-.12em 0 -.17em}
 .s-cat-head h1 .ln>span{display:inline-block}
 .s-cat-head p{margin:14px 0 0;max-width:40em;color:var(--ink2)}
 .s-cat-note{max-width:300px;font-size:13.5px;color:var(--ink2);border-left:3px solid var(--oak);padding:4px 0 4px 14px}
@@ -573,10 +573,10 @@ html.pd-wipe .s-wipe span{opacity:1}
 .dj-copy{position:absolute;inset:0;z-index:4;display:flex;align-items:center;pointer-events:none}
 .dj-copy .s-wrap{width:100%}
 .dj-copy .s-wrap>*{pointer-events:auto;max-width:560px}
-.dj-copy .s-kick{display:inline-flex;align-items:center;gap:10px;font:700 13px var(--body);color:var(--oak2);margin-bottom:18px}
+.dj-copy .s-kick{display:inline-flex;align-items:center;gap:10px;font:700 13px var(--body);color:#765426;margin-bottom:18px}
 .dj-copy .s-kick::before{content:"";width:28px;height:2px;background:var(--oak)}
 .dj-copy h1{font:500 clamp(42px,5.8vw,92px)/.96 var(--display);letter-spacing:-.035em;margin:0 0 22px}
-.dj-copy h1 .ln,.dj-end h2 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.dj-copy h1 .ln,.dj-end h2 .ln{display:block;overflow:hidden;padding:.1em 0 .22em;margin:-.1em 0 -.16em}
 .dj-copy h1 .ln>span,.dj-end h2 .ln>span{display:inline-block;will-change:transform}
 .dj-copy p{margin:0 0 28px;color:var(--ink2);font-size:17px;max-width:30em}
 .dj-copy .s-hero-facts{margin-top:30px}
@@ -1106,7 +1106,7 @@ body:has(.pdp-bar.on:not(.off)) .s-nl-pill{bottom:84px}
 /* banda newsletter e pagina grazie */
 .nl-band{background:linear-gradient(120deg,#16213a,#0d1524);color:#fff;padding-block:56px;margin-top:60px}
 .nl-in{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px 48px;align-items:center}
-.nl-k{display:inline-block;font:800 12px var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--oak);margin-bottom:8px}
+.nl-k{display:inline-block;font:800 12px var(--body);letter-spacing:.12em;text-transform:uppercase;color:#7d5a28;margin-bottom:8px}
 .nl-band h2{font:500 clamp(28px,3vw,42px)/1.05 var(--display);letter-spacing:-.02em;margin:0 0 10px}
 .nl-band p{margin:0;color:rgba(255,255,255,.72);line-height:1.6}
 .nl-f{display:flex;gap:10px;background:rgba(255,255,255,.08);border-radius:100px;padding:6px}
@@ -1251,7 +1251,7 @@ a.s-add,.shop a.s-add{text-decoration:none;color:#fff}
 
 /* 16/11/2026 compreso nel prezzo + fuori misura */
 .s-incl{margin:14px 0 6px;padding:14px 16px;border:1px solid rgba(160,120,70,.28);background:#fbf7f0;border-radius:14px}
-.s-incl b{display:block;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--oak);margin-bottom:8px}
+.s-incl b{display:block;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#7d5a28;margin-bottom:8px}
 .s-incl ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px 14px}
 .s-incl li{display:flex;align-items:center;gap:7px;font-size:14px;font-weight:600;color:var(--ink2)}
 .s-incl svg{width:16px;height:16px;flex:none;fill:none;stroke:var(--oak);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
@@ -1528,3 +1528,19 @@ fieldset.s-opt[disabled] .s-chips,fieldset.s-opt[disabled] .s-dims{opacity:.45;p
 .s-pm-media:has(>.pdp-xphoto:not([hidden])[src*="/shop/img/porte/"]:not([src*="/aperture/"]))::after{content:"";position:absolute;z-index:5;right:18px;bottom:14px;width:clamp(72px,19%,110px);aspect-ratio:560/373;background:url(/pandoora_logo.webp) center/contain no-repeat;pointer-events:none}
 /* posto per "Accedi", che arriva dopo: la barra di ricerca non si muove */
 @media(min-width:1081px){.s-icons{min-width:264px;justify-content:flex-end}}
+.s-pay ol[data-k=tutto],.s-drawer-f .s-pay ol[data-k=tutto],.s-pay ol[data-k=altri],.s-drawer-f .s-pay ol[data-k=altri]{grid-template-columns:1fr 1fr}
+@media(max-width:480px){.s-pay ol[data-k=tutto],.s-drawer-f .s-pay ol[data-k=tutto],.s-pay ol[data-k=altri],.s-drawer-f .s-pay ol[data-k=altri]{grid-template-columns:1fr}}
+
+/* griglia leggera: le schede fuori schermo non pesano sul telefono */
+body[data-cat] #s-grid>.s-card{content-visibility:auto;contain-intrinsic-size:auto 430px}
+/* arabo: porta a sinistra, testo a destra; righe più alte perché le lettere scendono */
+html[dir=rtl] .dj-copy h1,html[dir=rtl] .dj-end h2,html[dir=rtl] .s-cat-head h1{line-height:1.22;letter-spacing:0}html[dir=rtl] .dj-copy h1 .ln,html[dir=rtl] .dj-end h2 .ln,html[dir=rtl] .s-cat-head h1 .ln{padding-bottom:.4em;margin-bottom:-.36em}
+@media(min-width:901px){html[dir=rtl] .s-dj{--hx:30%}}
+@media(min-width:821px){html[dir=rtl] body.shop .pf-wa{right:auto;left:12px}html[dir=rtl] .xm-tog{left:auto!important;right:18px}}
+html[dir=rtl] .s-btn svg{transform:scaleX(-1)}
+html[dir=rtl] body.shop a[href^="tel:"]:not([class]){direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+/* il bottone della neve non copre «Scegli la porta» all'apertura della home */
+html:not(.xm-scrolled):has(.s-dj) .xm-tog{opacity:0;pointer-events:none}
+body.shop .pd-skip{color:#fff}
+/* una foto sola: occupa tutto il riquadro; due foto: metà e metà */
+.pdp-real-ph:has(>span:only-child){grid-template-columns:1fr;grid-template-rows:1fr}.pdp-real-ph>span:only-child{grid-row:1!important}.pdp-real-ph:has(>span:first-child:nth-last-child(2)){grid-template-columns:1fr 1fr;grid-template-rows:1fr}.pdp-real-ph:has(>span:first-child:nth-last-child(2))>span{grid-row:1!important}
