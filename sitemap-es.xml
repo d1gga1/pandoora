@@ -2964,6 +2964,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-insonorizzate/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes-isophoniques/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-insonorizadas/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/zvucno-izolirana-vrata/"/>
     <xhtml:link rel="alternate" hreflang="sq" href="https://pandooragroup.it/sq/dyer-me-izolim-akustik/"/>
     <xhtml:link rel="alternate" hreflang="sq-AL" href="https://pandooragroup.it/sq/dyer-me-izolim-akustik/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-insonorizzate/"/>
@@ -3346,9 +3347,10 @@
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-rototraslantes/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes-pivotantes-coulissantes/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-rototraslanti/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes-pivotantes-coulissantes/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-rototraslantes/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/okretno-klizna-vrata/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-rototraslanti/"/>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-rototraslante-laminato-bianco-bagno.webp</image:loc><image:title>Puerta rototraslante, laminada Blanco, en un amplio distribuidor contemporáneo</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-rototraslante-grigio-baltimora-lavanderia.webp</image:loc><image:title>Puerta rototraslante, laminada Grigio Baltimora, abierta a un lavadero</image:title></image:image>
@@ -14360,6 +14362,58 @@
     <xhtml:link rel="alternate" hreflang="lv" href="https://pandooragroup.it/lv/veikals/salokamas-durvis/"/>
     <xhtml:link rel="alternate" hreflang="et" href="https://pandooragroup.it/et/pood/volditavad-uksed/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/en/shop/bi-fold-doors/"/>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/es/puerta-corredera-oculta/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/porte-coulissante-invisible/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puerta-corredera-oculta/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/skrivena-klizna-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/fr/porte-coulissante-invisible/"/>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/es/puertas-altas-suelo-a-techo/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-filo-soffitto/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/porte-toute-hauteur/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-altas-suelo-a-techo/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/visoka-sobna-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-filo-soffitto/"/>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/es/puertas-dobles-interior/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/double-porte-interieure/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-dobles-interior/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/dvokrilna-sobna-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/fr/double-porte-interieure/"/>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/es/fabricante-puertas-interior/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/fabbrica-porte-interne/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/fabricante-puertas-interior/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/fabbrica-porte-interne/"/>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/es/puertas-para-bano/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-per-bagno/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/porte-salle-de-bain/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-para-bano/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/vrata-za-kupaonicu/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://pandooragroup.it/sl/vrata-za-kopalnico/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-per-bagno/"/>
   </url>
   <url><loc>https://pandooragroup.it/es/puertas-de-interior-klarna/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-klarna/"/>

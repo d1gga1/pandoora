@@ -3160,6 +3160,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-rototraslanti/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes-pivotantes-coulissantes/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-rototraslantes/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/okretno-klizna-vrata/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-rototraslanti/"/>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-rototraslante-laminato-bianco-bagno.webp</image:loc><image:title>Porta interna rototraslante laminata Bianco, in un disimpegno</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-rototraslante-grigio-baltimora-lavanderia.webp</image:loc><image:title>Porta interna rototraslante laminata Grigio Baltimora, aperta su una lavanderia</image:title></image:image>
@@ -3187,6 +3188,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-insonorizzate/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes-isophoniques/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-insonorizadas/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/zvucno-izolirana-vrata/"/>
     <xhtml:link rel="alternate" hreflang="sq" href="https://pandooragroup.it/sq/dyer-me-izolim-akustik/"/>
     <xhtml:link rel="alternate" hreflang="sq-AL" href="https://pandooragroup.it/sq/dyer-me-izolim-akustik/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-insonorizzate/"/>
@@ -16804,6 +16806,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/fabbrica-porte-interne/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/fabricante-puertas-interior/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/fabbrica-porte-interne/"/>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/laccatura-anta-porta-cabina-verniciatura.webp</image:loc><image:title>Anta di porta interna in laccatura nella cabina di verniciatura Pan.door.a</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/ante-tamburate-magazzino.webp</image:loc><image:title>Ante tamburate pronte in magazzino prima della finitura</image:title></image:image>
@@ -16863,6 +16866,8 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-per-bagno/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/porte-salle-de-bain/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-para-bano/"/>
     <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/vrata-za-kupaonicu/"/>
     <xhtml:link rel="alternate" hreflang="sl" href="https://pandooragroup.it/sl/vrata-za-kopalnico/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-per-bagno/"/>
@@ -16924,6 +16929,9 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-filo-soffitto/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/porte-toute-hauteur/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-altas-suelo-a-techo/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/visoka-sobna-vrata/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-filo-soffitto/"/>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-filo-muro-tutta-altezza-design.webp</image:loc><image:title>Porta filo muro a tutta altezza dal pavimento al soffitto</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-tutta-altezza-antracite.webp</image:loc><image:title>Porta interna a tutta altezza antracite</image:title></image:image>

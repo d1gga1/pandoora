@@ -1,4 +1,4 @@
-/* PAN.DOOR.A — dashboard · scheda Competitor (20/12/2026; riquadro della rilevazione del 22/12/2026 in alto; divisa per paese dal 23/12/2026)
+/* PAN.DOOR.A — dashboard · scheda Competitor (20/12/2026; riquadro della rilevazione del 22/12/2026 in alto; divisa per paese dal 23/12/2026: Italia, Francia, Spagna, Croazia)
    Chi esce su Google nelle ricerche di pannelli tamburati e porte per interni, dove siamo noi, chi fa pubblicità
    e quanto ci costa non farla. I dati arrivano dalla funzione Supabase "pd" (azioni comp_stato, comp_aggiorna); le stime si calcolano qui. */
 (function () {
@@ -39,19 +39,19 @@
     '.cp-pos.c{background:rgba(57,135,229,.16);color:#8fbcf3}' +
     '#cp-an>.card{margin-bottom:14px}#cp-an .table-wrap{max-height:none}#cp-an th.num{text-align:right}.cp-pr{display:inline-block;font-size:11.5px;font-weight:800;border-radius:7px;padding:2px 8px;margin-right:6px;vertical-align:1px}.cp-pr.Alta{background:rgba(255,107,107,.16);color:#ff9b9b}.cp-pr.Media{background:rgba(255,197,61,.14);color:#ffd27a}.cp-pr.Bassa{background:rgba(57,135,229,.16);color:#8fbcf3}' +
     '.cp-az{border-top:1px solid var(--line-2);padding:12px 0}.cp-az:first-of-type{border-top:0}.cp-az h4{margin:0 0 4px;font-size:15px}.cp-az p{margin:6px 0 0;line-height:1.55;font-size:14px;color:var(--ink-2);max-width:105ch}.cp-az ul{margin:6px 0 0;padding-left:20px;font-size:13px;line-height:1.6}.cp-az code{font-size:12.5px;word-break:break-all}' +
-    '.cp-paesi{display:inline-flex;margin:0 0 12px}.cp-paesi button{font-size:14.5px;font-weight:700;padding:8px 16px}#cp-est>.card{margin-bottom:14px}#cp-est .table-wrap{max-height:none}#cp-est th.num{text-align:right}#cp-est .cp-lg{max-height:520px;overflow:auto}' +
+    '.cp-paesi{display:inline-flex;margin:0 0 12px}.cp-paesi button{font-size:14.5px;font-weight:700;padding:8px 16px}#cp-est>.card{margin-bottom:14px}#cp-est .table-wrap{max-height:none}#cp-est th.num{text-align:right}#cp-est .cp-lg{max-height:620px;overflow:auto}.cp-st.o{background:rgba(127,138,160,.18);color:#a9b3c6}#cp-est .cp-ric{max-height:420px;overflow:auto;margin-top:8px}#cp-est input[type=search]{background:var(--page);border:1px solid var(--line-2);border-radius:11px;padding:7px 11px;color:inherit;min-width:200px}#cp-paesi{flex-wrap:wrap}#cp-est>div>.card{margin-bottom:14px}#cp-pres .cols2>div,#cp-est .cols2>div{min-width:0}#cp-pres .rk .lb,#cp-est .rk .lb{min-width:0;white-space:normal}' +
     '.cp-seg{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 12px}' +
     '@media(max-width:700px){.cp-v{grid-template-columns:120px 1fr 84px}}';
   document.head.appendChild(css);
 
-  // paesi della scheda: l'Italia ha tutti i riquadri, gli altri quelli di mostraEstero(). Per aggiungerne uno: una voce qui e una in COMP_PAESI sul server
-  var PAESI = [['it', '🇮🇹 Italia'], ['fr', '🇫🇷 Francia']];
+  // paesi della scheda: l'Italia ha tutti i riquadri, gli altri quelli di mostraEstero(). Per aggiungerne uno: una voce qui e una in COMP_INV sul server
+  var PAESI = [['it', '🇮🇹 Italia'], ['fr', '🇫🇷 Francia'], ['es', '🇪🇸 Spagna'], ['hr', '🇭🇷 Croazia']];
   $('#tab-competitor').innerHTML =
     '<div class="seg cp-paesi" id="cp-paesi" role="group" aria-label="Paese">' + PAESI.map(function (x) { return '<button data-p="' + x[0] + '">' + x[1] + '</button>'; }).join('') + '</div>' +
     '<div class="cp-bar" id="cp-bar"><button class="cp-c" data-c="pannelli">Pannelli tamburati</button><button class="cp-c" data-c="porte">Porte per interni</button>' +
       '<select id="cp-zona" aria-label="Zona"><option value="it">Ricerche in tutta Italia</option><option value="vf">Solo Veneto e Friuli</option></select><span class="sp"></span>' +
       '<span id="cp-quando" class="small muted"></span><button id="cp-agg" class="btn">Rileggi Google adesso</button></div>' +
-    '<p id="cp-msg" class="small" role="status" style="margin:0 0 12px" hidden></p><div id="cp-it"><div id="cp-an"></div><div id="cp-pres"></div><div id="cp-quad"></div><div id="cp-corpo"></div></div><div id="cp-est" hidden></div>';
+    '<p id="cp-msg" class="small" role="status" style="margin:0 0 12px" hidden></p><div id="cp-it"><div id="cp-an"></div><div id="cp-pres"></div><div id="cp-quad"></div><div id="cp-corpo"></div></div><div id="cp-est" hidden><div id="cp-ep"></div><div id="cp-eq"></div><div id="cp-ei"></div><div id="cp-ea"></div></div>';
 
   var R = null, cat = 'pannelli', zona = 'it', aperta = '', ordVis = 'quota', tuttiVis = false;
   try { cat = localStorage.getItem('pdlive_comp') === 'porte' ? 'porte' : 'pannelli'; } catch (e) {}
@@ -129,44 +129,88 @@
     $$('#cp-paesi button').forEach(function (b) { b.classList.toggle('on', b.dataset.p === paese); b.setAttribute('aria-pressed', b.dataset.p === paese); });
     $$('#cp-bar .cp-c').forEach(function (b) { b.classList.toggle('on', b.dataset.c === cat); });
     $('#cp-it').hidden = est; $('#cp-est').hidden = !est; $('#cp-agg').style.display = est ? 'none' : ''; $('#cp-zona').style.display = est ? 'none' : '';
-    if (est) $('#cp-quando').textContent = E[paese] ? 'Google letto il ' + dg(E[paese].dati.giorno) : '';
+    if (est) $('#cp-quando').textContent = '';
   }
-  function caricaEstero(forza) {
-    var p = paese; if (!E[p]) $('#cp-est').innerHTML = '<div class="card empty">Carico i dati…</div>';
-    return api('comp_paese&paese=' + p + (forza ? '&forza=1' : '')).then(function (r) {
-      if (!r.ok) throw new Error(r.errore || 'Dati non disponibili.');
-      if (r.paese !== p) throw new Error('vecchia');
-      E[p] = r; if (paese === p) mostraEstero();
+  var P = null, PR = {};   // presenza del paese scelto, presenza di ogni paese
+  var nomeP = function () { return paese === 'it' ? 'Italia' : E[paese] ? E[paese].inventario.nome : ''; };
+  function svuotaEstero() { ['#cp-ep', '#cp-eq', '#cp-ei', '#cp-ea'].forEach(function (k) { $(k).innerHTML = ''; }); }
+  function caricaEstero(a, corpo) {
+    var p = paese; if (!E[p]) { svuotaEstero(); $('#cp-ep').innerHTML = '<div class="card empty">Carico i dati di Google… la prima volta ci vuole qualche secondo.</div>'; }
+    return api((a || 'comp_paese') + '&paese=' + p, !!a, corpo).then(function (r) {
+      if (!r.ok) throw new Error(r.errore === 'azione' || /non previsto/.test(r.errore || '') ? 'vecchia' : r.errore || 'Dati non disponibili.');
+      if (r.paese !== p || !r.inventario) throw new Error('vecchia');
+      E[p] = r; PR[p] = r.presenza; if (paese === p) mostraEstero();
     }).catch(function (e) {
       if (e.message === 'accesso' || paese !== p) return;
-      $('#cp-est').innerHTML = '<div class="card"><h3>Dati non ancora disponibili</h3><p class="cp-tx">' + (e.message === 'vecchia' ? 'Per vedere questo paese va aggiornata la funzione <b>pd</b> su Supabase: incollate il file <code>_supabase/2-edge-function-pd.ts</code> e premete Deploy.' : esc(e.message)) + '</p></div>';
+      if (E[p]) { mostraEstero(); msg(e.message, true); return; }
+      svuotaEstero(); $('#cp-ep').innerHTML = '<div class="card"><h3>Dati non ancora disponibili</h3><p class="cp-tx">' + (e.message === 'vecchia' ? 'Per vedere questo paese va aggiornata la funzione <b>pd</b> su Supabase: incollate il file <code>_supabase/2-edge-function-pd.ts</code> e premete Deploy.' : esc(e.message)) + '</p></div>';
     });
   }
-  function mostraEstero() {
-    barraPaese(); var X = E[paese]; if (!X) return;
-    var D = X.dati, t = D.tot[cat], g = X.google && X.google.cat && X.google.cat[cat], nome = (cat === 'porte' ? 'porte per interni' : 'pannelli tamburati') + ' · ' + D.nome, h = '';
-    var kpi = function (l) { return '<div class="mini-kpi cp-k">' + l.map(function (k) { return '<div><b>' + k[0] + '</b><span>' + k[1] + '</span><span class="muted" style="opacity:.75">' + k[2] + '</span></div>'; }).join('') + '</div>'; };
-    var pc = function (a) { return Math.round(a / t.n * 100) + '% delle ricerche'; }, noi = X.dominio;
-    var mossa = function (p) { return p ? '<span class="cp-pos ' + (p <= 3.5 ? 'a' : p <= 10.5 ? 'b' : 'c') + '">' + N1.format(p) + '</span>' : '<span class="muted">—</span>'; };
-    // 1. rilevazione
-    h += '<div class="card"><h3>Dove usciamo su Google' + (t.n ? ': rilevazione del ' + dg(D.giorno) : '') + ' <span class="muted" style="font-weight:400">· ' + esc(nome) + '</span></h3>';
-    if (t.n) h += '<p class="small muted" style="margin:4px 0 0">' + esc(D.fonte) + '</p>' + kpi([[n(t.n), 'ricerche lette', 'altre ' + n(t.da_leggere) + ' in lista'], [n(t.top3), 'nei primi tre', pc(t.top3)], [n(t.top10), 'in prima pagina', pc(t.top10)], [n(t.top20), 'nelle prime due pagine', t.solo1 ? 'per ' + n(t.solo1) + ' letta solo la prima' : pc(t.top20)], [n(t.ai), 'con la risposta AI', 'riassunto di Google sopra i risultati']]);
-    else h += '<p class="cp-tx">Le <b>' + n(t.da_leggere) + ' ricerche</b> di questa lista non sono ancora state lette su Google, quindi qui non ci sono ancora i concorrenti.' + (g && g.nric ? ' Sotto trovate i dati veri di Search Console: dove usciamo già.' : '') + '</p>';
+  var kpiE = function (l) { return '<div class="mini-kpi cp-k">' + l.map(function (k) { return '<div><b>' + k[0] + '</b><span>' + k[1] + '</span><span class="muted" style="opacity:.75">' + k[2] + '</span></div>'; }).join('') + '</div>'; };
+  var mossa = function (p) { return p ? '<span class="cp-pos ' + (p <= 3.5 ? 'a' : p <= 10.5 ? 'b' : 'c') + '">' + N1.format(p) + '</span>' : '<span class="muted">—</span>'; };
+  // il Pianificatore di Google dà quasi sempre una fascia, non un numero
+  var FASCE = { 50: '10–100', 500: '100–1.000', 5000: '1.000–10.000', 50000: '10.000–100.000' };
+  var volE = function (v) { return v == null ? '<span class="muted">fuori lista</span>' : !v ? '<span class="muted">non noto</span>' : FASCE[v] || n(v); };
+  var linkE = function (u) { return '<a target="_blank" rel="noopener" href="https://' + esc(E[paese].dominio + u) + '">' + esc(u) + '</a>'; };
+  function mostraEstero() { barraPaese(); if (!E[paese]) return; P = E[paese].presenza; mostraPres(); mostraTemiE(); mostraInv(); mostraAltro(); }
+
+  /* ---------- argomenti: come siamo messi e cosa fare ---------- */
+  function mostraTemiE() {
+    var I = E[paese].inventario, T = I.temi.filter(function (t) { return t.cat === cat; }), ord = { Alta: 0, Media: 1, Bassa: 2 };
+    T = T.slice().sort(function (a, b) { return ord[a.prio] - ord[b.prio] || b.vol - a.vol; });
+    var conta = function (f) { return T.filter(f).length; }, manca = T.filter(function (t) { return t.stato === 'Pagina mancante'; }), nuove = T.filter(function (t) { return t.nuova; });
+    var parole = I.parole.filter(function (w) { return I.temi[w.i].cat === cat; }), viste = parole.filter(function (w) { return w.viste; });
+    $('#cp-eq').innerHTML = '<div class="card"><h3>Argomenti: cosa migliorare, cosa manca <span class="muted" style="font-weight:400">· ' + (cat === 'porte' ? 'porte per interni' : 'pannelli tamburati') + ' · ' + esc(I.nome) + '</span></h3>' +
+      '<p class="small muted" style="margin:4px 0 0">' + (I.da ? 'Search Console dal ' + dg(I.da) + ' al ' + dg(I.a) + ', solo ' + esc(I.nome) + '. ' : '') + 'In alto quello che conviene fare prima. Cliccate una riga per i dettagli.</p>' +
+      kpiE([[n(T.length), 'argomenti', n(parole.length) + ' parole seguite'], [n(viste.length), 'parole in cui usciamo', n(viste.filter(function (w) { return w.pos <= 10.5; }).length) + ' in prima pagina'], [n(conta(function (t) { return t.stato === 'A un passo'; })), 'argomenti a un passo', 'tra il 4º e il 20º posto: rendono prima'], [n(manca.length), 'pagine mancanti', manca.length ? esc(manca.map(function (t) { return t.n; }).join(', ')) : 'ogni argomento ha la sua pagina'], [n(nuove.length), 'pagine nuove', nuove.length ? 'create il ' + dg(nuove[0].nuova) : '—']]) +
+      '<div class="table-wrap" style="margin-top:14px"><table class="tbl cp-tab"><thead><tr><th>Argomento</th><th>Come siamo messi</th><th>Priorità</th><th>Parola più cercata, al mese</th><th>Posizione media</th><th class="num">Volte visti</th><th class="num">Clic</th><th>Pagina giusta</th></tr></thead><tbody>' +
+      T.map(function (t) {
+        var k = 't:' + t.i, ap = aperte === k, W = I.parole.filter(function (w) { return w.i === t.i; });
+        var su = W.filter(function (w) { return w.viste; }).sort(function (a, b) { return b.viste - a.viste; }).slice(0, 10), no = W.filter(function (w) { return !w.viste; }).sort(function (a, b) { return (b.v || 0) - (a.v || 0); }).slice(0, 10);
+        return '<tr class="cp-r" data-e="' + k + '" tabindex="0" aria-expanded="' + ap + '"><td><b>' + esc(t.n) + '</b></td><td><span class="cp-st ' + t.col + '">' + esc(t.stato) + '</span></td><td><span class="cp-pr ' + t.prio + '" style="margin:0">' + t.prio + '</span></td><td>' + volE(t.vol) + '</td><td>' + mossa(t.pos) + '</td><td class="num">' + n(t.viste) + '</td><td class="num">' + n(t.clic) + '</td><td class="small" style="word-break:break-all">' + (t.pag ? linkE(t.pag) : '<span class="muted">nessuna</span>') + '</td></tr>' +
+          (ap ? '<tr><td colspan="8"><div class="cp-fare" style="white-space:normal;max-width:100ch;line-height:1.6;margin:0 0 10px"><b>Cosa fare</b><ul style="margin:4px 0 0;padding-left:20px">' + t.fare.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div><div class="cp-d">' +
+            '<div><b>Dove usciamo già</b><ol>' + (su.map(function (w) { return '<li>' + esc(w.q) + ' <span class="muted">' + N1.format(w.pos) + 'º · visti ' + n(w.viste) + '</span></li>'; }).join('') || '<li class="muted">da nessuna parte, per ora</li>') + '</ol></div>' +
+            '<div><b>Le più cercate dove non usciamo</b><ol>' + (no.map(function (w) { return '<li>' + esc(w.q) + ' <span class="muted">' + (w.v ? volE(w.v) : '') + '</span></li>'; }).join('') || '<li class="muted">nessuna</li>') + '</ol></div>' +
+            '<div><b>Nostre pagine che escono</b><ol>' + (t.pagine.map(function (p) { return '<li style="word-break:break-all">' + linkE(p.u) + ' <span class="muted">' + N1.format(p.pos) + 'º · visti ' + n(p.viste) + '</span></li>'; }).join('') || '<li class="muted">nessuna</li>') + '</ol></div></div></td></tr>' : '');
+      }).join('') + '</tbody></table></div></div>';
+  }
+
+  /* ---------- inventario delle parole ---------- */
+  var FILTRI = [['tutte', 'Tutte'], ['si', 'Usciamo'], ['vicine', 'Vicine (4º–20º)'], ['no', 'Non usciamo'], ['nuove', 'Trovate da Google']], filtroE = 'tutte', cercaE = '', limE = 60;
+  function mostraInv() {
+    var I = E[paese].inventario;
+    $('#cp-ei').innerHTML = '<div class="card"><div class="cp-h"><h3>Inventario delle parole ' + esc(I.lingua) + '</h3><span class="sp"></span><input type="search" id="cp-ec" aria-label="Cerca nell\'inventario" placeholder="Cerca una parola…" value="' + esc(cercaE) + '"></div>' +
+      '<p class="small muted" style="margin:0 0 10px">Parole del Pianificatore di Google Ads, controllate ogni ora con Search Console. «Non usciamo» = in 90 giorni Google non ci ha mostrato, o così poco che non lo dice.</p>' +
+      '<div class="seg small cp-seg" id="cp-ef">' + FILTRI.map(function (f) { return '<button data-f="' + f[0] + '">' + f[1] + '</button>'; }).join('') + '</div><div id="cp-er"></div></div>';
+    $('#cp-ec').oninput = function () { cercaE = this.value.trim().toLowerCase(); limE = 60; righeInv(); };
+    $$('#cp-ef button').forEach(function (b) { b.onclick = function () { filtroE = b.dataset.f; limE = 60; righeInv(); }; });
+    righeInv();
+  }
+  function righeInv() {
+    var I = E[paese].inventario, F = { tutte: function () { return true; }, si: function (w) { return w.viste; }, vicine: function (w) { return w.viste && w.pos > 3.5 && w.pos <= 20.5; }, no: function (w) { return !w.viste; }, nuove: function (w) { return w.nuova; } };
+    var piano = function (x) { return x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd'); }, c = piano(cercaE);
+    var L = I.parole.filter(function (w) { return I.temi[w.i].cat === cat && (!c || piano(w.q).indexOf(c) >= 0 || piano(I.temi[w.i].n).indexOf(c) >= 0); });
+    $$('#cp-ef button').forEach(function (b) { var k = b.dataset.f; b.classList.toggle('on', k === filtroE); b.setAttribute('aria-pressed', k === filtroE); b.textContent = FILTRI.filter(function (f) { return f[0] === k; })[0][1] + ' ' + n(L.filter(F[k]).length); });
+    var V = L.filter(F[filtroE]).sort(function (a, b) { return filtroE === 'tutte' || filtroE === 'no' ? (b.v || 0) - (a.v || 0) || b.viste - a.viste : b.viste - a.viste || (b.v || 0) - (a.v || 0); });
+    $('#cp-er').innerHTML = !V.length ? '<p class="muted small">Nessuna parola.</p>' : '<div class="table-wrap cp-lg"><table class="tbl cp-tab"><thead><tr><th>Parola</th><th>Argomento</th><th>Cercata al mese</th><th>Posizione, 90 giorni</th><th>Ultimi 3 giorni</th><th class="num">Volte visti</th><th class="num">Clic</th><th>Nostra pagina che esce</th></tr></thead><tbody>' +
+      V.slice(0, limE).map(function (w) { return '<tr><td><b>' + esc(w.q) + '</b></td><td class="small">' + esc(I.temi[w.i].n) + '</td><td>' + volE(w.v) + '</td><td>' + mossa(w.pos) + '</td><td>' + mossa(w.ora) + '</td><td class="num">' + n(w.viste) + '</td><td class="num">' + n(w.clic) + '</td><td class="small" style="word-break:break-all">' + (w.pag ? linkE(w.pag) : '<span class="muted">—</span>') + '</td></tr>'; }).join('') + '</tbody></table></div>' +
+      (V.length > limE ? '<button class="ghost" id="cp-em" style="margin-top:8px">Mostrane altre (' + n(V.length - limE) + ')</button>' : '');
+    var b = $('#cp-em'); if (b) b.onclick = function () { limE += 200; righeInv(); };
+  }
+
+  /* ---------- pagine viste e concorrenti letti su Google ---------- */
+  function mostraAltro() {
+    var X = E[paese], I = X.inventario, D = X.dati, noi = X.dominio, h = '';
+    if (I.pagine.length) h += '<div class="card"><h3>Le nostre pagine viste in ' + esc(I.nome) + '</h3><p class="small muted" style="margin:4px 0 10px">Tutte le pagine del sito, in 90 giorni, anche per ricerche che Google tiene nascoste.</p><div class="table-wrap cp-lg"><table class="tbl cp-tab"><thead><tr><th>Pagina</th><th>Posizione media</th><th class="num">Volte visti</th><th class="num">Clic</th></tr></thead><tbody>' + I.pagine.slice(0, 40).map(function (p) { return '<tr><td style="word-break:break-all">' + linkE(p.u) + '</td><td>' + mossa(p.pos) + '</td><td class="num">' + n(p.viste) + '</td><td class="num">' + n(p.clic) + '</td></tr>'; }).join('') + '</tbody></table></div></div>';
+    if (!D) { $('#cp-ea').innerHTML = h + '<div class="card"><h3>Concorrenti</h3><p class="cp-tx">Per ' + esc(I.nome) + ' non abbiamo ancora letto le pagine di Google, quindi qui i concorrenti mancano. Search Console dice solo dove siamo noi.</p></div>'; return; }
+    var t = D.tot[cat], pc = function (a) { return Math.round(a / t.n * 100) + '% delle ricerche'; };
+    h += '<div class="card"><h3>Concorrenti' + (t.n ? ': Google letto a mano il ' + dg(D.giorno) : '') + '</h3>';
+    if (t.n) h += '<p class="small muted" style="margin:4px 0 0">' + esc(D.fonte) + '</p>' + kpiE([[n(t.n), 'ricerche lette', 'altre ' + n(t.da_leggere) + ' in lista'], [n(t.top3), 'nei primi tre', pc(t.top3)], [n(t.top10), 'in prima pagina', pc(t.top10)], [n(t.top20), 'nelle prime due pagine', t.solo1 ? 'per ' + n(t.solo1) + ' letta solo la prima' : pc(t.top20)], [n(t.ai), 'con la risposta AI', 'riassunto di Google sopra i risultati']]);
+    else h += '<p class="cp-tx">Le <b>' + n(t.da_leggere) + ' ricerche</b> di questa lista non sono ancora state lette su Google: i concorrenti qui mancano.</p>';
     h += '</div>';
-    // 2. Search Console di quel paese
-    if (g) {
-      var vic = g.ricerche.filter(function (r) { return r.viste >= 3 && r.pos > 3.5 && r.pos <= 20; }).slice(0, 15), LR = tutteE ? g.ricerche : g.ricerche.slice(0, 25);
-      var riga = function (r) { return '<tr><td><b>' + esc(r.q) + '</b></td><td>' + mossa(r.pos) + '</td><td class="num">' + n(r.viste) + '</td><td class="num">' + n(r.clic) + '</td><td class="small" style="word-break:break-all">' + esc(r.pag) + (r.npag > 1 ? ' <span class="muted">e altre ' + (r.npag - 1) + '</span>' : '') + '</td></tr>'; };
-      var tt = function (l) { return '<div class="table-wrap cp-lg"><table class="tbl cp-tab"><thead><tr><th>Ricerca</th><th>Posizione media</th><th class="num">Volte visti</th><th class="num">Clic</th><th>Nostra pagina</th></tr></thead><tbody>' + l.map(riga).join('') + '</tbody></table></div>'; };
-      h += '<div class="card"><h3>La nostra presenza in ' + esc(D.nome) + ' (Search Console)</h3><p class="small muted" style="margin:4px 0 0">Dati di Google dal ' + dg(X.google.da) + ' al ' + dg(X.google.a) + ', solo ' + esc(D.nome) + ', senza chi cerca Pandoora. Google nasconde le ricerche fatte da pochissime persone.</p>' +
-        kpi([[n(g.viste), 'volte visti', 'in 90 giorni'], [n(g.clic), 'clic', g.viste ? N1.format(g.clic / g.viste * 100) + '% di chi ci vede' : '—'], [g.pos ? N1.format(g.pos) : '—', 'posizione media', 'più basso = meglio'], [n(g.nric), 'ricerche diverse', n(g.prima) + ' in prima pagina']]) + '</div>';
-      if (vic.length) h += '<div class="card"><h3>Le più vicine: da spingere per prime</h3><p class="small muted" style="margin:4px 0 10px">Ricerche in cui siamo già tra il quarto e il ventesimo posto.</p>' + tt(vic) + '</div>';
-      if (g.ricerche.length) h += '<div class="card"><h3>Tutte le ricerche in cui usciamo <span class="muted">(' + n(g.nric) + ')</span></h3>' + tt(LR) + (g.ricerche.length > LR.length ? '<button class="ghost" id="cp-et" style="margin-top:8px">Mostra tutte</button>' : '') + '</div>';
-      if (g.pagine.length) h += '<div class="card"><h3>Le nostre pagine viste in ' + esc(D.nome) + '</h3><div class="table-wrap cp-lg"><table class="tbl cp-tab"><thead><tr><th>Pagina</th><th>Posizione media</th><th class="num">Volte visti</th><th class="num">Clic</th></tr></thead><tbody>' + g.pagine.map(function (p) { return '<tr><td style="word-break:break-all"><a target="_blank" rel="noopener" href="https://' + esc(noi + p.u) + '">' + esc(p.u) + '</a></td><td>' + mossa(p.pos) + '</td><td class="num">' + n(p.viste) + '</td><td class="num">' + n(p.clic) + '</td></tr>'; }).join('') + '</tbody></table></div></div>';
-    } else h += '<div class="card"><h3>La nostra presenza in ' + esc(D.nome) + ' (Search Console)</h3><p class="muted">' + esc(X.avviso || 'Search Console non è collegata.') + '</p></div>';
-    // 3. argomenti, 4. pagine da fare
+    // argomenti letti a mano, pagine da fare
     var st = { 'Forti': 'a', 'In prima pagina': 'b', 'A un passo': 'c', 'Lontani': 'd' }, STC = { 'fatto': 'a', 'in parte': 'b', 'in attesa': 'c', 'da fare': 'd', 'da fare voi': 'd' };
-    if (D.temi[cat].length) h += '<div class="card"><h3>Argomento per argomento</h3><p class="small muted" style="margin:4px 0 10px">«Chi domina» = i siti più spesso nei primi tre.</p><div class="table-wrap"><table class="tbl cp-tab"><thead><tr><th>Argomento</th><th>Come siamo messi</th><th class="num">Ricerche</th><th class="num">Cercato al mese</th><th class="num">Primi 3</th><th class="num">Primi 10</th><th class="num">Primi 20</th><th>Chi domina</th><th>Nostre pagine che escono</th></tr></thead><tbody>' +
+    if (D.temi[cat].length) h += '<div class="card"><h3>Chi domina, argomento per argomento</h3><p class="small muted" style="margin:4px 0 10px">«Chi domina» = i siti più spesso nei primi tre.</p><div class="table-wrap"><table class="tbl cp-tab"><thead><tr><th>Argomento</th><th>Come siamo messi</th><th class="num">Ricerche</th><th class="num">Cercato al mese</th><th class="num">Primi 3</th><th class="num">Primi 10</th><th class="num">Primi 20</th><th>Chi domina</th><th>Nostre pagine che escono</th></tr></thead><tbody>' +
       D.temi[cat].map(function (x) { return '<tr><td><b>' + esc(x.n) + '</b></td><td><span class="cp-st ' + st[x.stato] + '">' + esc(x.stato) + '</span></td><td class="num">' + x.ric + '</td><td class="num">' + (x.vol ? n(x.vol) : '<span class="muted">—</span>') + '</td><td class="num">' + x.top3 + '</td><td class="num">' + x.top10 + '</td><td class="num">' + x.top20 + '</td><td class="small">' + x.leader.map(esc).join(', ') + '</td><td class="small" style="word-break:break-all">' + (x.pagine.map(esc).join(', ') || '<span class="muted">nessuna</span>') + '</td></tr>'; }).join('') + '</tbody></table></div></div>';
     var sta = function (x) { return x.stato ? '<p style="margin-top:8px"><span class="cp-st ' + (STC[x.stato] || 'c') + '">' + esc(x.stato.charAt(0).toUpperCase() + x.stato.slice(1)) + '</span> ' + esc(x.nota || '') + '</p>' : ''; };
     var rk = function (r) { return typeof r === 'string' ? esc(r) : esc(r[0]) + ' <span class="muted">' + (r[1] ? r[1] + 'º' : 'fuori') + (r[2] ? ' · ' + n(r[2]) + '/mese' : '') + '</span>'; };
@@ -175,11 +219,11 @@
     if (solo('creare').length) az += '<h3 style="margin-top:14px">Da creare</h3>' + solo('creare').map(function (x) { return '<div class="cp-az"><h4><span class="cp-pr ' + x.prio + '">' + x.prio + '</span>' + esc(x.titolo) + ' <code class="muted">' + esc(x.pag) + '</code></h4><ul>' + x.ricerche.map(function (r) { return '<li>' + rk(r) + '</li>'; }).join('') + '</ul><p>' + esc(x.perche) + '</p>' + sta(x) + '</div>'; }).join('');
     if (solo('non').length) az += '<h3 style="margin-top:14px">Da non inseguire</h3>' + solo('non').map(function (x) { return '<div class="cp-az"><h4>' + esc(x.ricerche) + '</h4><p>' + esc(x.perche) + '</p></div>'; }).join('');
     if (az) h += '<div class="card"><h3>Pagine e lavori</h3>' + az + '</div>';
-    // 5. ricerca per ricerca, 6. chi si vede di più
-    var P = D.parole.filter(function (p) { return p.cat === cat; });
-    if (P.length) {
+    // ricerca per ricerca, chi si vede di più
+    var LP = D.parole.filter(function (p) { return p.cat === cat; });
+    if (LP.length) {
       var con = {};
-      var righe = P.slice().sort(function (a, b) { return (b.vol || 0) - (a.vol || 0); }).map(function (p) {
+      var righe = LP.slice().sort(function (a, b) { return (b.vol || 0) - (a.vol || 0); }).map(function (p) {
         var o = p.o.split(' ').map(function (s) { var j = s.indexOf('/'); return { d: j < 0 ? s : s.slice(0, j), u: j < 0 ? '' : 'https://' + s }; }), ds = o.map(function (x) { return x.d; }), pos = ds.indexOf(noi) + 1, unici = ds.filter(function (d, i) { return ds.indexOf(d) === i; }), ap = aperte === p.k;
         unici.forEach(function (d) { var c = con[d] = con[d] || { d: d, n: 0, t3: 0 }, i = ds.indexOf(d); if (i < 10) c.n++; if (i < 3) c.t3++; });
         return '<tr class="cp-r" data-e="' + esc(p.k) + '" tabindex="0" aria-expanded="' + ap + '"><td><b>' + esc(p.k) + '</b></td><td class="num">' + (p.vol ? n(p.vol) : '<span class="muted">—</span>') + '</td><td><span class="cp-pos ' + (pos ? (pos <= 3 ? 'a' : pos <= 10 ? 'b' : 'c') : '') + '">' + (pos ? pos + 'º' : 'fuori') + '</span></td><td>' + unici.filter(function (d) { return d !== noi; }).slice(0, 3).map(esc).join(', ') + '</td></tr>' +
@@ -187,18 +231,17 @@
       }).join('');
       var chi = Object.keys(con).map(function (d) { return con[d]; }).filter(function (c) { return c.n; }).sort(function (a, b) { return b.n - a.n || b.t3 - a.t3; }).slice(0, 20), mx = chi.length ? chi[0].n : 1;
       h += '<div class="card"><h3>Ricerca per ricerca</h3><p class="small muted" style="margin:4px 0 10px">Cliccate una ricerca per vedere tutti i siti.</p><div class="table-wrap"><table class="tbl cp-tab"><thead><tr><th>Ricerca</th><th class="num">Al mese</th><th>Noi</th><th>Primi tre competitor</th></tr></thead><tbody>' + righe + '</tbody></table></div></div>' +
-        '<div class="card"><h3>Chi si vede di più</h3><p class="small muted" style="margin:4px 0 10px">In quante ricerche su ' + P.length + ' ogni sito è in prima pagina.</p>' + chi.map(function (c, i) { return '<div class="cp-v' + (c.d === noi ? ' noi' : '') + '"><span><em>' + (i + 1) + '</em> ' + esc(c.d) + '</span><i style="width:' + (c.n / mx * 100).toFixed(1) + '%"></i><b>' + c.n + '<small>' + c.t3 + ' nei primi 3</small></b></div>'; }).join('') + '</div>';
+        '<div class="card"><h3>Chi si vede di più</h3><p class="small muted" style="margin:4px 0 10px">In quante ricerche su ' + LP.length + ' ogni sito è in prima pagina.</p>' + chi.map(function (c, i) { return '<div class="cp-v' + (c.d === noi ? ' noi' : '') + '"><span><em>' + (i + 1) + '</em> ' + esc(c.d) + '</span><i style="width:' + (c.n / mx * 100).toFixed(1) + '%"></i><b>' + c.n + '<small>' + c.t3 + ' nei primi 3</small></b></div>'; }).join('') + '</div>';
     }
-    $('#cp-est').innerHTML = h;
-    var b = $('#cp-et'); if (b) b.onclick = function () { tutteE = true; mostraEstero(); };
+    $('#cp-ea').innerHTML = h;
   }
   function vaiPaese(p) {
-    paese = p; aperte = ''; tutteE = false; try { localStorage.setItem('pdlive_comp_paese', p); } catch (x) {}
+    paese = p; aperte = ''; limE = 60; cercaE = ''; cerca = ''; tutte = false; try { localStorage.setItem('pdlive_comp_paese', p); } catch (x) {}
     msg(''); barraPaese();
-    if (p === 'it') { if (R) { disegna(); mostraPres(); mostraQuad(); } } else if (E[p]) mostraEstero(); else caricaEstero();
+    svuotaEstero(); P = PR[p] || null; if (p === 'it') { if (R) { disegna(); mostraPres(); mostraQuad(); } } else { $('#cp-pres').innerHTML = ''; if (E[p]) mostraEstero(); else caricaEstero(); }
   }
   $('#cp-paesi').addEventListener('click', function (e) { var b = e.target.closest('[data-p]'); if (b && b.dataset.p !== paese) vaiPaese(b.dataset.p); });
-  function apriE(e) { var t = e.target.closest('[data-e]'); if (!t || e.target.closest('a')) return; aperte = aperte === t.dataset.e ? '' : t.dataset.e; mostraEstero(); var x = $$('#cp-est [data-e]').filter(function (y) { return y.dataset.e === t.dataset.e; })[0]; if (x) x.focus({ preventScroll: true }); }
+  function apriE(e) { var t = e.target.closest('[data-e]'); if (!t || e.target.closest('a')) return; aperte = aperte === t.dataset.e ? '' : t.dataset.e; mostraTemiE(); mostraAltro(); var x = $$('#cp-est [data-e]').filter(function (y) { return y.dataset.e === t.dataset.e; })[0]; if (x) x.focus({ preventScroll: true }); }
   $('#cp-est').addEventListener('click', apriE);
   $('#cp-est').addEventListener('keydown', function (e) { if ((e.key === 'Enter' || e.key === ' ') && e.target.dataset.e) { e.preventDefault(); apriE(e); } });
   barraPaese();
@@ -275,13 +318,13 @@
   }
 
   /* ---------- la nostra presenza, ora per ora (Search Console) ---------- */
-  var P = null, vista = 'ore', met = 'viste', graf = null, cerca = '', tutte = false, orologio = null;
+  P = null; var vista = 'ore', met = 'viste', graf = null, cerca = '', tutte = false, orologio = null;
   var dq = function (t) { return new Date(t * 1000).toLocaleString('it-IT', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }); };
   var NOMET = { viste: 'Visualizzazioni', clic: 'Clic', pos: 'Posizione media' };
   function somma(l) { var s = { clic: 0, viste: 0, pp: 0 }; l.forEach(function (x) { s.clic += x.clic; s.viste += x.viste; s.pp += (x.pos || 0) * x.viste; }); s.pos = s.viste ? s.pp / s.viste : null; return s; }
   function variaz(a, b, meglioBasso) { if (a == null || !b) return ''; var d = meglioBasso ? b - a : (a - b) / b * 100; if (Math.abs(d) < (meglioBasso ? .1 : 1)) return 'come prima'; return '<span class="' + (d > 0 ? 'cp-su' : 'cp-giu') + '">' + (d > 0 ? '▲ ' : '▼ ') + (meglioBasso ? N1.format(Math.abs(d)) + ' posizioni' : n(Math.abs(d)) + '%') + '</span>'; }
   function mostraPres() {
-    var box = $('#cp-pres'); if (!P) { box.innerHTML = ''; return; }
+    var box = $(paese === 'it' ? '#cp-pres' : '#cp-ep'); if (!P) { box.innerHTML = ''; return; }
     var D = P.dettaglio, testa = '<div class="cp-h"><h3>La nostra presenza su Google, ora per ora</h3>', stato = (P.acceso ? '<b style="color:var(--good)">Controllo acceso</b>, ogni ora' : '<b>Controllo spento</b>') + (P.quando ? ' · ultimo ' + dq(P.quando) : '');
     var comandi = '<span class="sp"></span><span class="small muted">' + stato + '</span><button class="ghost" id="cp-pa">' + (P.acceso ? 'Spegni' : 'Accendi') + '</button><button class="ghost" id="cp-pg">Controlla adesso</button></div>';
     var guasto = P.esito || P.avviso ? '<p class="small" style="color:var(--bad);margin:0 0 8px">' + esc(P.esito || P.avviso) + '</p>' : '';
@@ -295,7 +338,7 @@
     var su = mossi.filter(function (x) { return x.d >= .5; }).sort(function (a, b) { return b.d - a.d; }).slice(0, 8), giu = mossi.filter(function (x) { return x.d <= -.5; }).sort(function (a, b) { return a.d - b.d; }).slice(0, 8);
     var lista = function (l, v) { return l.length ? l.map(function (x) { return '<div class="rk nolink"><span class="lb">' + esc(x.r.q) + '<small>da ' + N1.format(x.r.t6.pos) + ' a ' + N1.format(x.r.t3.pos) + ' · ' + n(x.r.t3.viste) + ' visualizzazioni</small></span><b class="' + (x.d > 0 ? 'cp-su' : 'cp-giu') + '">' + (x.d > 0 ? '▲ ' : '▼ ') + N1.format(Math.abs(x.d)) + '</b></div>'; }).join('') : '<p class="muted small">' + v + '</p>'; };
     box.innerHTML = '<div class="card">' + testa + '<span class="cp-liv ' + liv[0] + '" style="margin:0">' + liv[1] + '</span>' + comandi + guasto +
-      '<p class="small muted" style="margin:0">Ultime 24 ore disponibili, fino al ' + dq(f) + ' (Google ha qualche ora di ritardo), contro la media dei 7 giorni prima. Solo Italia, senza chi cerca Pandoora.</p>' +
+      '<p class="small muted" style="margin:0">Ultime 24 ore disponibili, fino al ' + dq(f) + ' (Google ha qualche ora di ritardo), contro la media dei 7 giorni prima. Solo ' + nomeP() + ', senza chi cerca Pandoora.</p>' +
       '<div class="mini-kpi cp-k">' + [[n(h.viste), 'volte visti in 24 ore', variaz(h.viste, m.viste) || '—'], [n(h.clic), 'clic con parola nota', 'di solito ' + N1.format(m.clic) + ' al giorno; gli altri Google non li dice'], [h.pos ? N1.format(h.pos) : '—', 'posizione media', variaz(h.pos, m.pos, true) || '—'], [n(viste24.length), 'ricerche in cui siamo usciti', n(prima) + ' in prima pagina']].map(function (k) { return '<div><b>' + k[0] + '</b><span>' + k[1] + '</span><span class="muted">' + k[2] + '</span></div>'; }).join('') + '</div>' +
       '<div class="cp-h" style="margin:16px 0 8px"><div class="seg small" id="cp-vi">' + [['ore', 'Ora per ora'], ['giorni', 'Giorno per giorno']].map(function (x) { return '<button data-v="' + x[0] + '"' + (vista === x[0] ? ' class="on"' : '') + '>' + x[1] + '</button>'; }).join('') + '</div><div class="seg small" id="cp-me">' + Object.keys(NOMET).map(function (k) { return '<button data-m="' + k + '"' + (met === k ? ' class="on"' : '') + '>' + NOMET[k] + '</button>'; }).join('') + '</div></div>' +
       '<div class="chart-box" style="height:240px"><canvas id="cp-gr"></canvas></div>' +
@@ -351,19 +394,20 @@
         scales: { x: { ticks: { color: '#7f8aa0', maxTicksLimit: 10, maxRotation: 0 }, grid: { display: false } }, y: { reverse: pos, beginAtZero: !pos, suggestedMin: pos ? 1 : 0, title: { display: pos, text: 'in alto = meglio', color: '#7f8aa0' }, ticks: { color: '#7f8aa0', precision: pos ? 1 : 0 }, grid: { color: 'rgba(255,255,255,.06)' } } } } });
   }
   function agganci() {
-    $('#cp-pa').onclick = function () { this.disabled = true; caricaPres('comp_pos_auto', { acceso: !P.acceso }); };
-    $('#cp-pg').onclick = function () { this.disabled = true; this.textContent = 'Controllo…'; caricaPres('comp_pos_aggiorna', {}); };
+    var est = paese !== 'it', vai = function (a, c) { return est ? caricaEstero('comp_est_' + a, c) : caricaPres('comp_pos_' + a, c); };
+    $('#cp-pa').onclick = function () { this.disabled = true; vai('auto', { acceso: !P.acceso }); };
+    $('#cp-pg').onclick = function () { this.disabled = true; this.textContent = 'Controllo…'; vai('aggiorna', {}); };
     $$('#cp-vi button').forEach(function (b) { b.onclick = function () { vista = b.dataset.v; mostraPres(); }; });
     $$('#cp-me button').forEach(function (b) { b.onclick = function () { met = b.dataset.m; mostraPres(); }; });
     var c = $('#cp-ce'); if (c) c.oninput = function () { cerca = c.value.trim().toLowerCase(); tabRic(); };
   }
   function caricaPres(a, corpo) {
-    return api(a || 'comp_presenza', !!corpo, corpo).then(function (r) { if (!r.presenza) { if (!r.ok) throw new Error(r.errore === 'azione' ? '' : r.errore); throw new Error('Per il controllo ogni ora va aggiornata la funzione "pd" su Supabase.'); } P = r; mostraPres(); mostraQuad(); })
-      .catch(function (e) { if (e.message === 'accesso' || !e.message) return; if (P) mostraPres(); msg(e.message, true); });
+    return api(a || 'comp_presenza', !!corpo, corpo).then(function (r) { if (!r.presenza) { if (!r.ok) throw new Error(r.errore === 'azione' ? '' : r.errore); throw new Error('Per il controllo ogni ora va aggiornata la funzione "pd" su Supabase.'); } PR.it = r; if (paese === 'it') { P = r; mostraPres(); mostraQuad(); } })
+      .catch(function (e) { if (e.message === 'accesso' || !e.message || paese !== 'it') return; if (P) mostraPres(); msg(e.message, true); });
   }
 
   /* ---------- comandi ---------- */
-  $('#cp-bar').addEventListener('click', function (e) { var b = e.target.closest('.cp-c'); if (!b || paese === 'it' && !R) return; cat = b.dataset.c; aperta = ''; aperte = ''; try { localStorage.setItem('pdlive_comp', cat); } catch (x) {} tutte = false; tutteE = false; tema = ''; if (paese !== 'it') { mostraEstero(); return; } disegna(); mostraPres(); mostraQuad(); });
+  $('#cp-bar').addEventListener('click', function (e) { var b = e.target.closest('.cp-c'); if (!b || paese === 'it' && !R) return; cat = b.dataset.c; aperta = ''; aperte = ''; try { localStorage.setItem('pdlive_comp', cat); } catch (x) {} tutte = false; limE = 60; tema = ''; if (paese !== 'it') { mostraEstero(); return; } disegna(); mostraPres(); mostraQuad(); });
   $('#cp-zona').addEventListener('change', function (e) { zona = e.target.value; if (R) disegna(); });
   function apriRiga(e) { var t = e.target.closest('.cp-r'); if (!t || e.target.closest('a')) return; aperta = aperta === t.dataset.k ? '' : t.dataset.k; disegna(); var x = $$('#cp-corpo .cp-r').filter(function (y) { return y.dataset.k === t.dataset.k; })[0]; if (x) x.focus({ preventScroll: true }); }
   $('#cp-corpo').addEventListener('click', apriRiga);
@@ -380,7 +424,7 @@
   var lettoR = 0;
   function apri(t) { if (t === 'competitor' && paese !== 'it' && !E[paese]) caricaEstero();
     if (t === 'competitor' && R && Date.now() - lettoR > 1800000) { lettoR = Date.now(); carica('comp_stato').then(function () { caricaPres(); }); return; }   // 21/12/2026
-    if (t === 'competitor' && !R) { lettoR = Date.now(); msg('Carico i dati…'); carica('comp_stato').then(function () { caricaPres(); }); clearInterval(orologio); orologio = setInterval(function () { if (!document.hidden && $('#tab-competitor').classList.contains('on') && document.activeElement !== $('#cp-ce')) caricaPres(); }, 600000); } }
+    if (t === 'competitor' && !R) { lettoR = Date.now(); msg('Carico i dati…'); carica('comp_stato').then(function () { caricaPres(); }); clearInterval(orologio); orologio = setInterval(function () { if (!document.hidden && $('#tab-competitor').classList.contains('on') && document.activeElement !== $('#cp-ce') && document.activeElement !== $('#cp-ec')) { if (paese === 'it') caricaPres(); else caricaEstero(); } }, 600000); } }
   document.addEventListener('pd-tab', function (e) { apri(e.detail); });
   document.addEventListener('pd-paesi', function () { if (!R) return; R = null; if ($('#tab-competitor').classList.contains('on')) apri('competitor'); });   // filtro Paesi cambiato (21/12/2026)
   var att = $('.tabs button.on'); if (att) apri(att.dataset.tab);

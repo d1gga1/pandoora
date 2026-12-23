@@ -417,6 +417,8 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-per-bagno/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/porte-salle-de-bain/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-para-bano/"/>
     <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/vrata-za-kupaonicu/"/>
     <xhtml:link rel="alternate" hreflang="sl" href="https://pandooragroup.it/sl/vrata-za-kopalnico/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-per-bagno/"/>
@@ -4501,5 +4503,69 @@
     <xhtml:link rel="alternate" hreflang="fr-BE" href="https://pandooragroup.it/fr/parquet/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://pandooragroup.it/fr/parquet/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/pavimentazioni/"/>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/hr/skrivena-klizna-vrata/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/porte-coulissante-invisible/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puerta-corredera-oculta/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/skrivena-klizna-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/fr/porte-coulissante-invisible/"/>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/hr/visoka-sobna-vrata/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-filo-soffitto/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/porte-toute-hauteur/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-altas-suelo-a-techo/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/visoka-sobna-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-filo-soffitto/"/>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/hr/dvokrilna-sobna-vrata/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/double-porte-interieure/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-dobles-interior/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/dvokrilna-sobna-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/fr/double-porte-interieure/"/>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/hr/talijanska-sobna-vrata/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes-interieures-italiennes/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/talijanska-sobna-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/fr/portes-interieures-italiennes/"/>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/hr/zvucno-izolirana-vrata/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-insonorizzate/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes-isophoniques/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-insonorizadas/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/zvucno-izolirana-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://pandooragroup.it/sq/dyer-me-izolim-akustik/"/>
+    <xhtml:link rel="alternate" hreflang="sq-AL" href="https://pandooragroup.it/sq/dyer-me-izolim-akustik/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-insonorizzate/"/>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/hr/okretno-klizna-vrata/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-rototraslanti/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/portes-pivotantes-coulissantes/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-rototraslantes/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/okretno-klizna-vrata/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-rototraslanti/"/>
   </url>
 </urlset>
