@@ -16,10 +16,10 @@
   var nomePagina = function (p, t) { var x = (t || '').replace(/\s*[|·—–-]\s*Pan\.?door\.?a.*$/i, '').trim(); return x || p; };
   var AZ = { whatsapp: ['💬', 'WhatsApp'], telefono: ['📞', 'Telefono'], email: ['✉️', 'Email'], carrello: ['🛒', 'Carrello'], checkout: ['🧾', 'Apre l\'ordine'], ordine: ['✅', 'Ordine inviato'],
     registrazione: ['👤', 'Nuovo account'], iscrizione: ['📰', 'Newsletter'], preventivo: ['📐', 'Preventivo / contatti'], download: ['📄', 'Download'], esterno: ['↗', 'Link esterno'],
-    ricerca: ['🔎', 'Ricerca'], copia: ['📋', 'Ha copiato'], preferito: ['♥', 'Preferito'], aiuto: ['🛟', 'Aiuto proposto'],
+    ricerca: ['🔎', 'Ricerca'], copia: ['📋', 'Ha copiato'], preferito: ['♥', 'Preferito'], ricerca_vuota: ['🕳', 'Cerca e non trova'], voce: ['💡', 'Ci dice'], rabbia: ['😤', 'Clic ripetuti'], vuoto: ['👻', 'Clic a vuoto'], guasto: ['🛠', 'Errore nella pagina'], velocita: ['⏱', 'Velocità'], visto: ['👀', 'Ha visto'], uscita: ['🚪', 'Lascia il sito a'], aiuto: ['🛟', 'Aiuto proposto'],
     consenso: ['🍪', 'Cookie'], clic: ['👆', 'Clic'], scelta: ['🎛', 'Scelta'], sezione: ['👁', 'Ha letto'], modulo: ['📝', 'Modulo'], carrello_tolto: ['➖', 'Tolto dal carrello'], posizione: ['📍', 'Posizione GPS'],
     paga_avvio: ['💳', 'Va a pagare'], paga_ok: ['💶', 'Ha pagato'], paga_attesa: ['⏳', 'Pagamento in elaborazione'], paga_indietro: ['↩️', 'Torna indietro senza pagare'], paga_no: ['✋', 'Ordina senza pagare online'], paga_scaduto: ['⌛', 'Pagamento non completato'], paga_fallito: ['❌', 'Pagamento non riuscito'], paga_rimborso: ['💸', 'Rimborso'] };
-  var DETT = { clic: 1, scelta: 1, sezione: 1 }; // dettagli fini: nascondibili nella cronologia
+  var DETT = { clic: 1, scelta: 1, sezione: 1, visto: 1, uscita: 1 }; // dettagli fini: nascondibili nella cronologia
   var azIc = function (t) { return (AZ[t] || ['•'])[0]; }, azNm = function (t) { return (AZ[t] || ['', t])[1]; };
   var PAL = [['#4f8cff', '#b07cff'], ['#ff7a45', '#e5483a'], ['#22c493', '#4f8cff'], ['#ffc53d', '#ff7a45'], ['#b07cff', '#ff5ab4'], ['#2dd4ff', '#4f8cff']];
   var colori = function (s) { var h = 0; s = String(s || ''); for (var i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0; return PAL[h % PAL.length]; };
@@ -52,7 +52,7 @@
       + '<div class="grow"><input type="search" id="p-q" placeholder="Cerca nome, email, telefono, città, provider o codice Rif. WhatsApp…"></div>'
       + '<select id="p-prod" aria-label="Prodotto visto"><option value="">Tutti i prodotti</option><option value="porte">🚪 Ha visto porte</option><option value="pannelli">🧱 Ha visto pannelli tamburati</option><option value="gres">◻️ Ha visto gres</option><option value="lavabi">🚰 Ha visto lavabi</option></select>'
       + '<select id="p-noti"><option value="">Tutti i visitatori</option><option value="1">★ Solo contatti noti</option><option value="0">Solo anonimi</option></select>'
-      + '<select id="p-az"><option value="">Qualsiasi azione</option>' + ['whatsapp', 'telefono', 'email', 'carrello', 'carrello_tolto', 'preferito', 'checkout', 'modulo', 'scelta', 'aiuto', 'ordine', 'paga_avvio', 'paga_ok', 'paga_indietro', 'paga_no', 'paga_scaduto', 'preventivo', 'ricerca', 'copia', 'iscrizione', 'registrazione', 'download'].map(function (k) { return '<option value="' + k + '">' + azIc(k) + ' Ha fatto: ' + azNm(k) + '</option>'; }).join('') + '</select>'
+      + '<select id="p-az"><option value="">Qualsiasi azione</option>' + ['whatsapp', 'telefono', 'email', 'carrello', 'carrello_tolto', 'preferito', 'checkout', 'modulo', 'scelta', 'rabbia', 'vuoto', 'guasto', 'ricerca_vuota', 'voce', 'aiuto', 'ordine', 'paga_avvio', 'paga_ok', 'paga_indietro', 'paga_no', 'paga_scaduto', 'preventivo', 'ricerca', 'copia', 'iscrizione', 'registrazione', 'download'].map(function (k) { return '<option value="' + k + '">' + azIc(k) + ' Ha fatto: ' + azNm(k) + '</option>'; }).join('') + '</select>'
       + '<select id="p-min"><option value="">Qualsiasi n. visite</option><option value="2">Tornati almeno 2 volte</option><option value="3">Almeno 3 visite</option><option value="5">Almeno 5 visite</option><option value="10">Almeno 10 visite</option></select>'
       + '<select id="p-ord"><option value="recenti">Ordina: più recenti</option><option value="visite">Ordina: più visite</option><option value="pagine">Ordina: più pagine viste</option><option value="tempo">Ordina: più tempo sul sito</option><option value="azioni">Ordina: più azioni</option></select>'
       + '<button class="ghost" id="p-csv">Scarica CSV</button>'
@@ -120,7 +120,7 @@
     b.innerHTML = '<div class="skel" style="height:90px"></div><div class="skel" style="margin-top:12px"></div><div class="skel" style="margin-top:12px;height:300px"></div>';
     api('a=persona&id=' + encodeURIComponent(pid)).then(function (r) {
       if (!r.ok) { b.innerHTML = '<p class="muted">Profilo non trovato.</p>'; return; }
-      var p = r.persona, S = r.sessioni || [], PG = r.pagine || [], A = r.azioni || [], cl = r.cliente, ultima = S[0] || {};
+      var p = r.persona, S = r.sessioni || [], PG = r.pagine || [], A = (r.azioni || []).filter(function (x) { return x.tipo !== 'velocita'; }), cl = r.cliente, ultima = S[0] || {};
       var totPag = S.reduce(function (s, x) { return s + (+x.pagine || 0); }, 0), totT = S.reduce(function (s, x) { return s + ((+x.ultimo || 0) - (+x.inizio || 0)); }, 0);
       var prima = S[S.length - 1] || {}, f = FONTI[p.fonte];
       var nm = p.nome || (cl ? (cl.nome + ' ' + cl.cognome) : '') || '';
@@ -131,7 +131,7 @@
         + (function () { var m = null; A.some(function (x) { m = /Rif\. ([A-Z0-9]{4,8})/.exec(x.dettaglio || ''); return m; }); return m ? '<div class="muted small" style="margin-top:4px">Codice nei suoi messaggi WhatsApp: <b>Rif. ' + esc(m[1]) + '</b></div>' : ''; })()
         + '<div class="pp-act">' + (tl ? '<a class="wa" target="_blank" rel="noopener" href="' + wa(tl) + '">💬 WhatsApp</a><a href="tel:' + esc(tel(tl)) + '">📞 Chiama</a>' : '') + (em ? '<a class="ml" href="mailto:' + esc(em) + '">✉️ Email</a>' : '') + '</div></div></div>';
       var conta = function (tp) { return A.filter(function (x) { return x.tipo === tp; }).length; };
-      var nDett = conta('clic') + conta('scelta') + conta('sezione') + conta('modulo') + conta('carrello_tolto');
+      var nDett = conta('clic') + conta('scelta') + conta('sezione') + conta('modulo') + conta('carrello_tolto') + conta('rabbia') + conta('vuoto') + conta('guasto') + conta('visto') + conta('uscita');
       var tiles = [['Visite', n(S.length)], ['Pagine viste', n(totPag)], ['Tempo sul sito', dur(totT)], ['Azioni', n(A.length - nDett)], ['Clic', n(conta('clic'))], ['Prodotti guardati', n((r.prodotti || []).length)],
         ['Prima visita', data(prima.inizio)], ['Ultima visita', fa(ultima.ultimo)], ['Arrivato la prima volta da', prima.sorgente || 'Diretto']];
       h += '<div class="pp-grid">' + tiles.map(function (t) { return '<div class="kpi"><span>' + t[0] + '</span><b style="font-size:' + (String(t[1]).length > 9 ? '17px' : '24px') + '">' + esc(t[1]) + '</b></div>'; }).join('') + '</div>';
@@ -151,7 +151,9 @@
         if (mod.length) h += '<div class="pp-sec"><h3>📝 Moduli</h3><div class="tl">' + mod.map(function (x) { var d0 = x.dettaglio || '', ic = /^Lasciato/.test(d0) ? '⚠️' : /^Errore/.test(d0) ? '❌' : /^Inviato/.test(d0) ? '✅' : '✏️'; return '<div class="tl-it az"><time>' + data(x.ts, 1) + '</time><span>' + ic + ' ' + esc(d0) + ' <small>' + esc(nomePagina(x.percorso, x.titolo)) + '</small></span></div>'; }).join('') + '</div></div>';
         h += lista('📷 Foto e video guardati', grp('clic', function (x) { return /^(Foto|Video)/.test(x.dettaglio || ''); }), 15);
         h += lista('👆 Cosa clicca di più', grp('clic', function (x) { return !/^(Foto|Video)/.test(x.dettaglio || ''); }), 20);
+        h += lista('🚧 Dove ha avuto difficoltà', ['rabbia', 'vuoto', 'guasto'].reduce(function (o, t) { return o.concat(grp(t).map(function (x) { return { k: azNm(t) + ': ' + x.k, n: x.n, ult: x.ult }; })); }, []).sort(function (a, b) { return b.n - a.n; }), 15);
         h += lista('👁 Sezioni che ha letto', grp('sezione'), 20);
+        h += lista('🚪 Dove ha lasciato il sito', grp('uscita'), 10);
       }
       var ric = A.filter(function (x) { return x.tipo === 'ricerca'; });
       if (ric.length) h += '<div class="pp-sec"><h3>🔎 Cosa ha cercato</h3><div class="split">' + ric.map(function (x) { return '<span class="chip">' + esc(x.dettaglio) + ' <b style="color:var(--muted);font-weight:400">' + data(x.ts) + '</b></span>'; }).join('') + '</div></div>';

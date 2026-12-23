@@ -33,6 +33,31 @@
     try { sessionStorage.setItem('pdRcOk', '1'); } catch (e) {}
     D.documentElement.classList.add('rc-inviato');
     if (window.pandooraPreventivoInviato) window.pandooraPreventivoInviato();
+    dopo(d, n);
+  }
+  /* dopo il numero: due domande facoltative, un tocco e via. Il numero è già arrivato: chi non risponde non perde niente (23/12/2026) */
+  var DUE = {
+    it: ['Facoltativo: così ti chiamiamo già preparati', 'Quando preferisci?', ['Mattina', 'Pomeriggio', 'Va bene sempre'], 'Quante te ne servono?', ['1', '2–5', '6 o più'], 'Vuoi aggiungere altro?', 'Misure, città, colore…', 'Invia', 'Grazie, abbiamo tutto. A presto!'],
+    en: ['Optional: so we can prepare before we call', 'When suits you best?', ['Morning', 'Afternoon', 'Any time'], 'How many do you need?', ['1', '2–5', '6 or more'], 'Anything to add?', 'Sizes, city, colour…', 'Send', 'Thank you, we have everything. Speak soon!'],
+    de: ['Freiwillig: So können wir uns vorbereiten', 'Wann passt es Ihnen?', ['Vormittags', 'Nachmittags', 'Jederzeit'], 'Wie viele brauchen Sie?', ['1', '2–5', '6 oder mehr'], 'Möchten Sie etwas ergänzen?', 'Maße, Ort, Farbe…', 'Senden', 'Danke, wir haben alles. Bis bald!'],
+    fr: ['Facultatif : pour préparer notre appel', 'Quand préférez-vous ?', ['Matin', 'Après-midi', 'Peu importe'], 'Combien vous en faut-il ?', ['1', '2–5', '6 ou plus'], 'Autre chose à préciser ?', 'Dimensions, ville, couleur…', 'Envoyer', 'Merci, nous avons tout. À bientôt !'],
+    es: ['Opcional: así te llamamos ya preparados', '¿Cuándo prefieres?', ['Mañana', 'Tarde', 'A cualquier hora'], '¿Cuántas necesitas?', ['1', '2–5', '6 o más'], '¿Quieres añadir algo?', 'Medidas, ciudad, color…', 'Enviar', 'Gracias, lo tenemos todo. ¡Hasta pronto!'],
+    hr: ['Neobavezno: da se pripremimo prije poziva', 'Kada vam odgovara?', ['Ujutro', 'Poslijepodne', 'Bilo kada'], 'Koliko komada trebate?', ['1', '2–5', '6 ili više'], 'Želite li nešto dodati?', 'Mjere, grad, boja…', 'Pošalji', 'Hvala, imamo sve. Javljamo se uskoro!']
+  }[LG];
+  function dopo(box, n) {
+    if (!DUE) return; var g = D.createElement('form'), scelte = {}; g.className = 'rc-due'; g.setAttribute('aria-label', DUE[0]);
+    var gruppo = function (k, t, l) { return '<fieldset><legend>' + esc(t) + '</legend>' + l.map(function (x, i) { return '<button type="button" data-g="' + k + '" data-i="' + i + '" aria-pressed="false">' + esc(x) + '</button>'; }).join('') + '</fieldset>'; };
+    g.innerHTML = '<p class="rc-dt">' + esc(DUE[0]) + '</p>' + gruppo('q', DUE[1], DUE[2]) + gruppo('n', DUE[3], DUE[4]) + '<label>' + esc(DUE[5]) + '<input type="text" name="nota" maxlength="200" autocomplete="off" placeholder="' + esc(DUE[6]) + '"></label><button type="submit" class="rc-b">' + esc(DUE[7]) + '</button>';
+    box.parentNode.insertBefore(g, box.nextSibling);
+    g.addEventListener('click', function (e) { var b = e.target.closest('[data-g]'); if (!b) return; var k = b.dataset.g, su = b.getAttribute('aria-pressed') === 'true'; [].forEach.call(g.querySelectorAll('[data-g=' + k + ']'), function (x) { x.setAttribute('aria-pressed', 'false'); }); if (su) delete scelte[k]; else { b.setAttribute('aria-pressed', 'true'); scelte[k] = +b.dataset.i; } });
+    g.addEventListener('submit', function (e) {
+      e.preventDefault(); e.stopPropagation(); var no = g.querySelector('[name=nota]').value.trim(); if (scelte.q == null && scelte.n == null && !no) { g.remove(); return; }
+      var o = { _subject: 'DETTAGLI PER CHI È DA RICHIAMARE: ' + n + ' (' + LG.toUpperCase() + ')', Telefono: n, _lingua: LG, _pagina: P };
+      if (scelte.q != null) o['Quando chiamare'] = ['Mattina', 'Pomeriggio', 'Va bene sempre'][scelte.q]; if (scelte.n != null) o['Quante'] = ['1', '2–5', '6 o più'][scelte.n]; if (no) o.Note = no; if (window.pdVisitatore) o._pdv = window.pdVisitatore() || '';
+      g.querySelector('[type=submit]').disabled = true;
+      var fine = function () { g.innerHTML = '<p class="rc-dt" role="status">' + esc(DUE[8]) + '</p>'; };
+      fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(o) }).then(function (r) { if (!r.ok) throw 0; fine(); }).catch(function () { g.querySelector('[type=submit]').disabled = false; });
+    });
   }
   function invia(f) {
     var i = f.querySelector('input[type=tel]'), b = f.querySelector('[type=submit]'), er = f.querySelector('.rc-er'), n = i.value.trim();

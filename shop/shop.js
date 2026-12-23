@@ -1032,6 +1032,7 @@
       /* cose che cercano e che non sono in catalogo: si porta alla pagina giusta (area privata, ricerche interne) */
       var alt=/pannel|tambur|stand|fier/.test(q)?['/pannelli-tamburati/','Pannelli tamburati su misura','da 23,80 € + IVA, anche un pezzo solo']:/ingress|blindat|portoncin|estern/.test(q)?['/porte-blindate/',"Porta d'ingresso blindata",'con pannello interno uguale alle porte di casa']:/posa|montag/.test(q)?['/montaggio-porte-interne/','Montaggio delle porte','Veneto, Friuli Venezia Giulia e Lombardia']:null;
       if(alt){if(!res.length)box.innerHTML='';box.insertAdjacentHTML('afterbegin','<a href="'+alt[0]+'"><span style="grid-column:1/3"><b>'+alt[1]+'</b><small>'+alt[2]+'</small></span><em>→</em></a>')}
+      clearTimeout(run.v);if(!res.length&&!alt&&q.length>2)run.v=setTimeout(function(){if(window.pdEvento)window.pdEvento('ricerca_vuota',i.value.trim().slice(0,80))},1800);   /* area privata, scheda Centro: cosa cercano e non trovano */
       cur=-1;f.classList.add('open');
       $$('[data-s]',box).forEach(function(a){a.onclick=function(e){e.preventDefault();f.classList.remove('open');openProduct(a.dataset.s)}});
     }

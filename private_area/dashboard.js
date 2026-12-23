@@ -31,7 +31,7 @@
   }
   var AZ = { whatsapp: ['💬', 'WhatsApp'], telefono: ['📞', 'Telefono'], email: ['✉️', 'Email'], carrello: ['🛒', 'Carrello'], checkout: ['🧾', 'Apre l\'ordine'], aiuto: ['🛟', 'Aiuto proposto'],
     ordine: ['✅', 'Ordine inviato'], registrazione: ['👤', 'Nuovo account'], iscrizione: ['📰', 'Newsletter'], preventivo: ['📐', 'Preventivo / contatti'], download: ['📄', 'Download PDF'], esterno: ['↗', 'Link esterno'],
-    ricerca: ['🔎', 'Ricerca'], posizione: ['📍', 'Posizione GPS'], copia: ['📋', 'Ha copiato'], preferito: ['♥', 'Preferito'],
+    ricerca: ['🔎', 'Ricerca'], posizione: ['📍', 'Posizione GPS'], copia: ['📋', 'Ha copiato'], preferito: ['♥', 'Preferito'], ricerca_vuota: ['🕳', 'Cerca e non trova'], voce: ['💡', 'Ci dice'], rabbia: ['😤', 'Clic ripetuti'], vuoto: ['👻', 'Clic a vuoto'], guasto: ['🛠', 'Errore nella pagina'], velocita: ['⏱', 'Velocità'], visto: ['👀', 'Ha visto'], uscita: ['🚪', 'Lascia il sito a'],
     consenso: ['🍪', 'Cookie'], clic: ['👆', 'Clic'], scelta: ['🎛', 'Scelta nel configuratore'], sezione: ['👁', 'Sezione letta'], modulo: ['📝', 'Modulo'], carrello_tolto: ['➖', 'Tolto dal carrello'],
     paga_avvio: ['💳', 'Va a pagare'], paga_ok: ['💶', 'Ha pagato'], paga_attesa: ['⏳', 'Pagamento in elaborazione'], paga_indietro: ['↩️', 'Torna indietro senza pagare'], paga_no: ['✋', 'Ordina senza pagare online'], paga_scaduto: ['⌛', 'Pagamento non completato'], paga_fallito: ['❌', 'Pagamento non riuscito'], paga_rimborso: ['💸', 'Rimborso'] };
   var azNome = function (t) { return (AZ[t] || ['•', t])[1]; };
@@ -481,7 +481,7 @@
       classifica($('#t-pag'), [['checkout', 'Visite che aprono l\'ordine', ck], ['paga_avvio', 'Ordini arrivati alla pagina di pagamento', av], ['paga_ok', 'Ordini pagati', ok]].map(function (x) { return { k: x[0], lb: azIc(x[0]) + ' ' + esc(x[1]), n: x[2] }; }), function (r) { setFiltro('azione', r.k); }, { html: 1 });
       classifica($('#t-pag-no'), ['paga_no', 'paga_indietro', 'paga_scaduto', 'paga_fallito', 'paga_attesa', 'paga_rimborso'].filter(function (k) { return ps[k]; }).map(function (k) { return { k: k, lb: azIc(k) + ' ' + esc(azNome(k)), n: ps[k] }; }), null, { html: 1 });
     }
-    classifica($('#t-azioni'), (d.azioni || []).map(function (r) { return { k: r.k, lb: azIc(r.k) + ' ' + esc(azNome(r.k)), sub: n(r.u) + ' visitatori', n: r.n }; }), null, { html: 1 });
+    classifica($('#t-azioni'), (d.azioni || []).filter(function (r) { return r.k !== 'velocita' && r.k !== 'visto' && r.k !== 'uscita'; }).map(function (r) { return { k: r.k, lb: azIc(r.k) + ' ' + esc(azNome(r.k)), sub: n(r.u) + ' visitatori', n: r.n }; }), null, { html: 1 });
     classifica($('#t-wa'), (d.whatsapp_pagine || []).map(function (r) { return { k: r.k, lb: nomePagina(r.k, r.titolo), sub: r.k, n: r.n }; }), function (r) { setFiltro('pagina', r.k); });
     classifica($('#t-regioni'), (d.regioni || []).map(function (r) { return { k: r.k, lb: (r.k ? flag(r.cc) + ' ' + r.k : 'Sconosciuta'), n: r.n }; }), function (r) { if (r.k) setFiltro('regione', r.k); });
     classifica($('#t-isp'), (d.isp || []).map(function (r) { return { k: r.k, lb: r.k || 'Sconosciuto', n: r.n }; }), function (r) { if (r.k) setFiltro('isp', r.k); });

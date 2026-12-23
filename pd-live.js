@@ -1,5 +1,5 @@
 /* Pan.door.a — statistiche visite del sito (solo per uso interno).
-   Per tutti: conteggi anonimi. Solo per chi accetta il banner cookie: clic, sezioni lette, scelte, moduli (vedi "statistiche dettagliate").
+   Per tutti: conteggi anonimi. Solo per chi accetta il banner cookie: clic, sezioni lette, scelte, moduli, difficoltà incontrate (vedi "statistiche dettagliate").
    Conta pagine viste e visitatori di ritorno con un codice casuale salvato nel browser.
    La posizione precisa viene letta solo se il visitatore clicca "Usa la mia posizione" in un modulo. Per escludere il proprio browser: ?pdlive=no */
 (function () {
@@ -11,6 +11,8 @@
   try { if (!/^\/(shop|private_area)(\/|$)/.test(location.pathname) && /^it/i.test(document.documentElement.lang || '')) { var pdsc = document.createElement('script'); pdsc.src = '/pd-sconto.js?v=2'; pdsc.defer = true; (document.head || document.documentElement).appendChild(pdsc); } } catch (e) {}
   // Klarna per le porte per interni: riquadri e avvisi (compaiono solo se Klarna è acceso, vedi pd-klarna.js)
   try { if (/^\/(shop|en\/shop|de\/shop|fr\/boutique|es\/tienda|nl\/winkel|pt\/loja|fi\/kauppa|el\/katastima)\//.test(location.pathname) || document.querySelector('link[href^="/pd-klarna.css"]')) { var pdkl = document.createElement('script'); pdkl.src = '/pd-klarna.js?v=5'; (document.head || document.documentElement).appendChild(pdkl); } } catch (e) {}
+  /* domanda facoltativa in fondo alle pagine di porte e pannelli: "Hai trovato quello che cercavi?" */
+  try { if (!/^\/(shop|private_area)(\/|$)/.test(location.pathname) && /port|puert|vrat|pannell|tambur|panneau|panel|ploc|stand|tuer|wabenplatten|door/i.test(location.pathname)) { var pdvo = document.createElement('script'); pdvo.src = '/pd-voce.js?v=1'; pdvo.defer = true; (document.head || document.documentElement).appendChild(pdvo); } } catch (e) {}
   var URL_ = window.PD_LIVE_URL || 'https://nvfbnwioyqifmftrpnbx.supabase.co/functions/v1/pd/s';
   var LS = null; try { LS = window.localStorage; LS.setItem('pd_t', '1'); LS.removeItem('pd_t'); } catch (e) { LS = null; }
   var get = function (k) { try { return LS ? LS.getItem(k) : null; } catch (e) { return null; } };
@@ -298,6 +300,7 @@
   };
   var campoModulo = function (el) {
     if (!el || !/^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName) || /^(hidden|submit|button)$/i.test(el.type || '')) return null;
+    if (el.closest && el.closest('.rc-due,.pd-voce')) return null;   // domande facoltative: non sono moduli da finire
     if (eRicerca(el) || /trap/.test(el.className || '') || el.name === 'sito_web') return null;
     return el.form || (el.closest && el.closest('form'));
   };
@@ -312,7 +315,7 @@
     if (v) m.campi[k] = 1; else delete m.campi[k];
   }, true);
   window.addEventListener('submit', function (e) {   // 11/12/2026: su window, prima del controllo del telefono, così si vedono anche gli invii bloccati
-    var f = e.target; if (!f || f.tagName !== 'FORM' || !consenso()) return;
+    var f = e.target; if (!f || f.tagName !== 'FORM' || !consenso() || /rc-due/.test(f.className)) return;
     if (f.querySelector('input[type=search]') && !f.querySelector('input[type=email],input[type=tel]')) return;
     var m = statoModulo(f), nc = Object.keys(m.campi).length;
     m.inviato = true;
@@ -357,6 +360,55 @@
   setInterval(function () { osservaSezioni(); abbandoni(false); }, 10000);
   document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden') abbandoni(true); });
   addEventListener('pagehide', function () { abbandoni(true); });
+
+  /* ───────── dove le persone si bloccano (23/12/2026): sempre SOLO con il consenso ─────────
+     clic ripetuti sullo stesso punto, clic su cose che non fanno niente, errori, pagine lente, riquadri visti, sezione in cui si lascia il sito */
+  var colpi = [], giaDetto = {}, linkInterno = 0, unaVolta = function (tipo, x) { var k = tipo + '|' + percorso() + '|' + x; if (giaDetto[k]) return; giaDetto[k] = 1; dett(tipo, x); };
+  var ATTIVI = 'a[href],button,input,select,textarea,label,summary,video,iframe,[role=button],[role=tab],[role=link],[role=menuitem],[onclick],[contenteditable]';
+  document.addEventListener('click', function (e) {
+    var el = e.target; if (!el || !el.closest || !consenso() || el.closest('[aria-label="Cookie"]')) return;
+    var a = el.closest('a[href]'), t = ora(); if (a) { try { if (new URL(a.href, location.href).hostname.replace(/^www\./, '') === location.hostname.replace(/^www\./, '')) linkInterno = t; } catch (x) {} }
+    if (campoPrivato(el)) return;
+    var attivo = el.closest(ATTIVI), nome = pulito(testoDi(attivo || el), 60) || (attivo || el).tagName.toLowerCase();
+    colpi = colpi.filter(function (c) { return t - c.t < 1300 && Math.abs(c.x - e.clientX) < 30 && Math.abs(c.y - e.clientY) < 30; }); colpi.push({ t: t, x: e.clientX, y: e.clientY });
+    // più e meno, frecce delle foto: lì cliccare più volte è normale
+    if (colpi.length >= 4 && !/^[+\-−–‹›<>←→]?$/.test(nome) && !el.closest('[class*="qt"],[class*="quant"],[class*="prev"],[class*="next"],[class*="arrow"],[class*="slid"],[class*="carous"]')) { unaVolta('rabbia', '«' + nome + '»'); colpi = []; }
+    if (attivo || e.detail > 1 || String(getSelection && getSelection() || '').length) return;
+    var pare = /^(IMG|PICTURE|FIGURE|SVG)$/i.test(el.tagName); try { pare = pare || getComputedStyle(el).cursor === 'pointer'; } catch (x) {}
+    if (!pare || !window.MutationObserver) return;
+    var mosso = false, u = location.href, y = scrollY, mo = new MutationObserver(function (l) { if (l.some(function (m) { return m.type !== 'attributes' || m.oldValue !== m.target.getAttribute(m.attributeName); })) mosso = true; }); mo.observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeOldValue: true });
+    setTimeout(function () { mo.disconnect(); if (!mosso && location.href === u && Math.abs(scrollY - y) < 5 && document.visibilityState === 'visible') unaVolta('vuoto', (el.tagName === 'IMG' ? 'Foto ' : '') + '«' + nome + '»'); }, 800);
+  }, true);
+  var nErr = 0;
+  addEventListener('error', function (e) {
+    try {
+      if (nErr >= 5) return; var el = e.target;
+      if (el && el.tagName === 'IMG') { var u = String(el.currentSrc || el.src || ''); if (u.indexOf(location.hostname) > 0) { nErr++; unaVolta('guasto', 'Foto che non si carica: ' + new URL(u).pathname); } return; }
+      if (e.message && String(e.filename || '').indexOf(location.hostname) > 0) { nErr++; unaVolta('guasto', pulito(e.message, 110) + ' · ' + new URL(e.filename).pathname + ':' + (e.lineno || 0)); }
+    } catch (x) {}
+  }, true);
+  /* velocità vista dalle persone: quando compare la parte principale (l), quanto aspettano dopo un clic (i), quanto la pagina si sposta da sola (c) */
+  var vel = { l: 0, i: 0, c: 0 }, velPagina = percorso(), velFatto = false;
+  try { new PerformanceObserver(function (l) { l.getEntries().forEach(function (x) { vel.l = Math.round(x.startTime); }); }).observe({ type: 'largest-contentful-paint', buffered: true }); } catch (e) {}
+  try { new PerformanceObserver(function (l) { l.getEntries().forEach(function (x) { if (!x.hadRecentInput) vel.c += x.value; }); }).observe({ type: 'layout-shift', buffered: true }); } catch (e) {}
+  try { new PerformanceObserver(function (l) { l.getEntries().forEach(function (x) { if (x.interactionId && x.duration > vel.i) vel.i = Math.round(x.duration); }); }).observe({ type: 'event', durationThreshold: 100, buffered: true }); } catch (e) {}
+  var mandaVel = function () { if (velFatto || !vel.l || percorso() !== velPagina || !consenso()) return; velFatto = true; dett('velocita', 'l=' + vel.l + ' i=' + vel.i + ' c=' + Math.round(vel.c * 100)); };
+  /* riquadri per lasciare i dati: visti davvero (almeno un secondo)? */
+  var RIQ = [['.rc-card', 'riquadro "Ti chiamiamo noi"'], ['.rc-bar', 'barra "Ti chiamiamo noi"'], ['#qForm', 'modulo preventivo'], ['.pd-voce', 'domanda "Hai trovato?"']], ioR = null;
+  var osservaRiq = function () {
+    if (!window.IntersectionObserver || !consenso()) return;
+    ioR = ioR || new IntersectionObserver(function (es) { es.forEach(function (x) { var el = x.target; if (x.isIntersecting) el.__pdR = setTimeout(function () { unaVolta('visto', el.__pdNome); }, 1000); else clearTimeout(el.__pdR); }); }, { threshold: 0.5 });
+    RIQ.forEach(function (q) { [].forEach.call(document.querySelectorAll(q[0]), function (el) { if (!el.__pdNome) { el.__pdNome = q[1]; ioR.observe(el); } }); });
+  };
+  setTimeout(osservaRiq, 1500); setInterval(osservaRiq, 10000);
+  /* da quale sezione si lascia il sito */
+  var uscito = false, uscita = function () {
+    if (uscito || !consenso() || ora() - linkInterno < 4000) return; uscito = true;
+    var hs = document.querySelectorAll('main h2, h2'), u = ''; for (var i = 0; i < hs.length; i++) { var b = hs[i].getBoundingClientRect(); if (b.width && b.top < innerHeight * .8 && !hs[i].closest('[aria-label="Cookie"],[role=dialog]')) u = hs[i].textContent; }
+    dett('uscita', pulito(u, 90) || 'inizio pagina');
+  };
+  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden') mandaVel(); });
+  addEventListener('pagehide', function () { mandaVel(); uscita(); });
 
   /* posizione precisa (GPS / Wi-Fi del dispositivo), SOLO se il visitatore clicca
      "Usa la mia posizione" nei moduli con CAP/Città: compila i campi e la registra nelle statistiche. */

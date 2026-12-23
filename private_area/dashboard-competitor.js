@@ -39,7 +39,7 @@
     '.cp-pos.c{background:rgba(57,135,229,.16);color:#8fbcf3}' +
     '#cp-an>.card{margin-bottom:14px}#cp-an .table-wrap{max-height:none}#cp-an th.num{text-align:right}.cp-pr{display:inline-block;font-size:11.5px;font-weight:800;border-radius:7px;padding:2px 8px;margin-right:6px;vertical-align:1px}.cp-pr.Alta{background:rgba(255,107,107,.16);color:#ff9b9b}.cp-pr.Media{background:rgba(255,197,61,.14);color:#ffd27a}.cp-pr.Bassa{background:rgba(57,135,229,.16);color:#8fbcf3}' +
     '.cp-az{border-top:1px solid var(--line-2);padding:12px 0}.cp-az:first-of-type{border-top:0}.cp-az h4{margin:0 0 4px;font-size:15px}.cp-az p{margin:6px 0 0;line-height:1.55;font-size:14px;color:var(--ink-2);max-width:105ch}.cp-az ul{margin:6px 0 0;padding-left:20px;font-size:13px;line-height:1.6}.cp-az code{font-size:12.5px;word-break:break-all}' +
-    '.cp-paesi{display:inline-flex;margin:0 0 12px}.cp-paesi button{font-size:14.5px;font-weight:700;padding:8px 16px}#cp-est>.card{margin-bottom:14px}#cp-est .table-wrap{max-height:none}#cp-est th.num{text-align:right}#cp-est .cp-lg{max-height:620px;overflow:auto}.cp-st.o{background:rgba(127,138,160,.18);color:#a9b3c6}#cp-est .cp-ric{max-height:420px;overflow:auto;margin-top:8px}#cp-est input[type=search]{background:var(--page);border:1px solid var(--line-2);border-radius:11px;padding:7px 11px;color:inherit;min-width:200px}#cp-paesi{flex-wrap:wrap}#cp-est>div>.card{margin-bottom:14px}#cp-pres .cols2>div,#cp-est .cols2>div{min-width:0}#cp-pres .rk .lb,#cp-est .rk .lb{min-width:0;white-space:normal}' +
+    '.cp-paesi{display:inline-flex;margin:0 0 12px}.cp-paesi button{font-size:14.5px;font-weight:700;padding:8px 16px}#cp-est>.card{margin-bottom:14px}#cp-est .table-wrap{max-height:none}#cp-est th.num{text-align:right}#cp-est .cp-lg{max-height:620px;overflow:auto}.cp-st.o{background:rgba(127,138,160,.18);color:#a9b3c6}#cp-est .cp-ric{max-height:420px;overflow:auto;margin-top:8px}#cp-est input[type=search]{background:var(--page);border:1px solid var(--line-2);border-radius:11px;padding:7px 11px;color:inherit;min-width:200px}#cp-idee>.card{margin-bottom:14px}#cp-idee .table-wrap{max-height:none;margin-top:10px}#cp-idee th.num{text-align:right}#cp-idee h4 a{word-break:break-all}.cp-ib{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.cp-id .cp-fare{white-space:normal;max-width:105ch;line-height:1.6}#cp-paesi{flex-wrap:wrap}#cp-est>div>.card{margin-bottom:14px}#cp-pres .cols2>div,#cp-est .cols2>div{min-width:0}#cp-pres .rk .lb,#cp-est .rk .lb{min-width:0;white-space:normal}' +
     '.cp-seg{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 12px}' +
     '@media(max-width:700px){.cp-v{grid-template-columns:120px 1fr 84px}}';
   document.head.appendChild(css);
@@ -51,7 +51,7 @@
     '<div class="cp-bar" id="cp-bar"><button class="cp-c" data-c="pannelli">Pannelli tamburati</button><button class="cp-c" data-c="porte">Porte per interni</button>' +
       '<select id="cp-zona" aria-label="Zona"><option value="it">Ricerche in tutta Italia</option><option value="vf">Solo Veneto e Friuli</option></select><span class="sp"></span>' +
       '<span id="cp-quando" class="small muted"></span><button id="cp-agg" class="btn">Rileggi Google adesso</button></div>' +
-    '<p id="cp-msg" class="small" role="status" style="margin:0 0 12px" hidden></p><div id="cp-it"><div id="cp-an"></div><div id="cp-pres"></div><div id="cp-quad"></div><div id="cp-corpo"></div></div><div id="cp-est" hidden><div id="cp-ep"></div><div id="cp-eq"></div><div id="cp-ei"></div><div id="cp-ea"></div></div>';
+    '<p id="cp-msg" class="small" role="status" style="margin:0 0 12px" hidden></p><div id="cp-idee"></div><div id="cp-it"><div id="cp-an"></div><div id="cp-pres"></div><div id="cp-quad"></div><div id="cp-corpo"></div></div><div id="cp-est" hidden><div id="cp-ep"></div><div id="cp-eq"></div><div id="cp-ei"></div><div id="cp-ea"></div></div>';
 
   var R = null, cat = 'pannelli', zona = 'it', aperta = '', ordVis = 'quota', tuttiVis = false;
   try { cat = localStorage.getItem('pdlive_comp') === 'porte' ? 'porte' : 'pannelli'; } catch (e) {}
@@ -237,7 +237,7 @@
   }
   function vaiPaese(p) {
     paese = p; aperte = ''; limE = 60; cercaE = ''; cerca = ''; tutte = false; try { localStorage.setItem('pdlive_comp_paese', p); } catch (x) {}
-    msg(''); barraPaese();
+    msg(''); barraPaese(); idN = 6; idAperta = ''; if (ID[p]) mostraIdee(); else caricaIdee();
     svuotaEstero(); P = PR[p] || null; if (p === 'it') { if (R) { disegna(); mostraPres(); mostraQuad(); } } else { $('#cp-pres').innerHTML = ''; if (E[p]) mostraEstero(); else caricaEstero(); }
   }
   $('#cp-paesi').addEventListener('click', function (e) { var b = e.target.closest('[data-p]'); if (b && b.dataset.p !== paese) vaiPaese(b.dataset.p); });
@@ -406,8 +406,77 @@
       .catch(function (e) { if (e.message === 'accesso' || !e.message || paese !== 'it') return; if (P) mostraPres(); msg(e.message, true); });
   }
 
+  /* ---------- idee: cosa migliorare e quali pagine creare (tutti i paesi) ---------- */
+  var ID = {}, idF = 'tutte', idN = 6, idAperta = '';
+  var IDTIPI = { crea: ['Pagina nuova', 'a'], migliora: ['Da migliorare', 'c'], titolo: ['Titolo da cambiare', 'b'] };
+  var IDFILTRI = [['tutte', 'Tutte'], ['crea', 'Pagine da creare'], ['migliora', 'Pagine da migliorare'], ['titolo', 'Titoli da cambiare'], ['fatte', 'Fatte'], ['no', 'Scartate']];
+  var idG = function (t) { return new Date(t * 1000).toLocaleDateString('it-IT', { day: '2-digit', month: '2-digit', year: 'numeric' }); };
+  var idFascia = function (v) { return !v ? '' : { 50: '10–100', 500: '100–1.000', 5000: '1.000–10.000', 50000: '10.000–100.000' }[v] || n(v); };
+  function caricaIdee(a, corpo) {
+    var p = paese; if (!ID[p]) $('#cp-idee').innerHTML = '<div class="card empty">Preparo le idee…</div>';
+    return api((a || 'comp_idee') + '&paese=' + p, !!a, corpo).then(function (r) {
+      if (!r.ok || !r.idee) throw new Error(r.ok || r.errore === 'azione' || /non previst/.test(r.errore || '') ? 'vecchia' : r.errore || 'Dati non disponibili.');
+      ID[p] = r; if (paese === p) mostraIdee();
+    }).catch(function (e) {
+      if (e.message === 'accesso' || paese !== p) return;
+      if (ID[p]) { mostraIdee(); msg(e.message, true); return; }
+      $('#cp-idee').innerHTML = '<div class="card"><h3>Idee: cosa fare adesso</h3><p class="cp-tx">' + (e.message === 'vecchia' ? 'Per vedere le idee va aggiornata la funzione <b>pd</b> su Supabase: incollate il file <code>_supabase/2-edge-function-pd.ts</code> e premete Deploy.' : esc(e.message)) + '</p></div>';
+    });
+  }
+  var idParole = function (x) { return x.parole.map(function (w) { return w.q + ' (' + [w.v ? idFascia(w.v) + ' ricerche al mese' : '', w.pos ? 'siamo ' + N1.format(w.pos) + 'º' : 'non usciamo'].filter(Boolean).join(', ') + ')'; }); };
+  function testoIdea(x, d) {
+    return (x.tipo === 'crea' ? 'CREA LA PAGINA ' + x.url + ' per "' + x.nome + '"' : x.tipo === 'titolo' ? 'CAMBIA TITOLO E DESCRIZIONE di ' + x.u : 'MIGLIORA LA PAGINA ' + x.u) +
+      '\nPerché: ' + x.perche + '\nRicerche: ' + idParole(x).join('; ') + '\nCosa fare: ' + x.fare.join(' ') + (x.tipo === 'crea' ? '\nPrima controlla che sia un prodotto che facciamo davvero.' : '');
+  }
+  function copiaIdee(l, b) {
+    var t = 'Lavoro sul sito pandooragroup.it, cartella pandoora_site. Paese: ' + PAESI.filter(function (x) { return x[0] === paese; })[0][1].replace(/^\S+ /, '') + ', testi nella lingua del paese. Idee prese da Competitor il ' + new Date().toLocaleDateString('it-IT') + ':\n\n' + l.map(function (x, i) { return (i + 1) + '. ' + testoIdea(x); }).join('\n\n') + '\n\nUsa solo prodotti, prezzi e tempi già presenti sul sito.';
+    var ok = function () { var v = b.textContent; b.textContent = 'Copiato'; setTimeout(function () { b.textContent = v; }, 1800); };
+    var male = function () { var a = document.createElement('textarea'); a.value = t; document.body.appendChild(a); a.select(); try { document.execCommand('copy'); ok(); } catch (e) { msg('Non riesco a copiare: provate con un altro browser.', true); } a.remove(); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(ok, male); else male();
+  }
+  function mostraIdee() {
+    var X = ID[paese]; if (!X) return; var L = X.lista.filter(function (x) { return x.cat === cat; }), set7 = Date.now() / 1000 - 7 * 86400, ap = L.filter(function (x) { return x.stato === 'aperta'; });
+    // prima quelle da fare subito, in fondo le pagine appena cambiate che Google sta ancora provando
+    var oggi = new Date().toISOString().slice(0, 10), ferma = function (x) { return x.attesa && x.attesa > oggi; };
+    ap.sort(function (a, b) { return (ferma(a) ? 1 : 0) - (ferma(b) ? 1 : 0) || b.punti - a.punti; });
+    var primoGiro = !L.some(function (x) { return x.visto <= set7; });   // il primo giorno sono tutte nuove: inutile scriverlo
+    var F = { tutte: ap, crea: ap.filter(function (x) { return x.tipo === 'crea'; }), migliora: ap.filter(function (x) { return x.tipo === 'migliora'; }), titolo: ap.filter(function (x) { return x.tipo === 'titolo'; }), fatte: L.filter(function (x) { return x.stato === 'fatta'; }).sort(function (a, b) { return b.quando - a.quando; }), no: L.filter(function (x) { return x.stato === 'no'; }) };
+    if (idF === 'tutte') {   // si alternano: una pagina da migliorare, una da creare
+      var q = { m: ap.filter(function (x) { return x.tipo !== 'crea' && !ferma(x); }), c: F.crea.slice() }, mix = []; while (q.m.length || q.c.length) { if (q.m.length) mix.push(q.m.shift()); if (q.c.length) mix.push(q.c.shift()); }
+      F.tutte = mix.concat(ap.filter(ferma));
+    }
+    var V = F[idF], link = function (u) { return '<a target="_blank" rel="noopener" href="https://' + esc(X.dominio + u) + '">' + esc(u) + '</a>'; };
+    var com = function (o) { return o && o.viste ? N1.format(o.pos) + 'º, visti ' + n(o.viste) + ' volte in 10 giorni' : 'non uscivamo'; };
+    $('#cp-idee').innerHTML = '<div class="card"><div class="cp-h"><h3>Idee: cosa fare adesso</h3><span class="sp"></span><span class="small muted">' + (X.quando ? 'aggiornate il ' + dq(X.quando) : '') + '</span><button class="ghost" id="cp-ir">Cerca idee nuove</button>' + (F.tutte.length ? '<button class="btn" id="cp-i5">Copia le prime 5 per Claude</button>' : '') + '</div>' +
+      (X.esito ? '<p class="small" style="color:var(--bad);margin:0 0 8px">' + esc(X.esito) + '</p>' : '') +
+      '<p class="small muted" style="margin:0 0 10px">Ricerche dove siamo lontani o non usciamo, confrontate con le nostre pagine. La lista si rifà da sola ogni 12 ore. ' + (X.bing.esito ? 'Parole nuove da Bing ferme: ' + esc(X.bing.esito) + '.' : 'Parole nuove trovate con Bing: ' + n(X.bing.parole) + (X.bing.nuove ? ', ' + n(X.bing.nuove) + ' negli ultimi 7 giorni' : '') + '.') + '</p>' +
+      '<div class="seg small cp-seg" id="cp-if">' + IDFILTRI.map(function (f) { return '<button data-f="' + f[0] + '" aria-pressed="' + (idF === f[0]) + '"' + (idF === f[0] ? ' class="on"' : '') + '>' + f[1] + ' ' + n(F[f[0]].length) + '</button>'; }).join('') + '</div>' +
+      (V.length ? V.slice(0, idN).map(function (x) {
+        var t = IDTIPI[x.tipo], aperto = idAperta === x.k;
+        return '<div class="cp-az cp-id" data-k="' + esc(x.k) + '"><h4><span class="cp-st ' + t[1] + '">' + t[0] + '</span> ' + (x.tipo === 'crea' ? esc(x.nome) : link(x.u)) +
+          (x.stato === 'aperta' && x.visto > set7 && !primoGiro ? ' <span class="cp-pr Media" style="margin:0 0 0 6px">Nuova</span>' : '') + (x.giro > 1 && x.stato === 'aperta' ? ' <span class="cp-pr Alta" style="margin:0 0 0 6px">Già provata, non basta</span>' : '') + (ferma(x) ? ' <span class="cp-st o">Aspettate il ' + dg(x.attesa) + '</span>' : '') + '</h4>' +
+          '<p>' + esc(x.perche) + '</p>' +
+          (x.stato === 'fatta' ? '<p><b>Fatta il ' + idG(x.quando) + '.</b> ' + (x.prima ? 'Prima: ' + com(x.prima) + '. ' : '') + (x.adesso ? 'Adesso: ' + com(x.adesso).replace('non uscivamo', 'non usciamo ancora') + '.' : 'Il risultato si vede dal prossimo giro.') + '</p>' : '') +
+          '<p class="small muted">' + n(x.n) + (x.n === 1 ? ' ricerca' : ' ricerche') + (x.vol ? ' · la più cercata: ' + idFascia(x.vol) + ' al mese' : '') + ' · ' + (x.pos ? 'posizione media ' + N1.format(x.pos) : 'non usciamo') + '</p>' +
+          '<div class="cp-ib"><button class="ghost" data-a="apri" aria-expanded="' + aperto + '">' + (aperto ? 'Chiudi' : 'Cosa fare') + '</button>' +
+          (x.stato === 'aperta' ? '<button class="ghost" data-a="fatta">Fatto</button><button class="ghost" data-a="no">' + (x.tipo === 'crea' ? 'Non la facciamo' : 'Non ci interessa') + '</button>' : '<button class="ghost" data-a="aperta">Rimetti nella lista</button>') + '<button class="ghost" data-a="copia">Copia per Claude</button></div>' +
+          (aperto ? '<div class="cp-fare"><b>Cosa fare</b><ul>' + x.fare.map(function (z) { return '<li>' + esc(z) + '</li>'; }).join('') + (x.tipo === 'crea' ? '<li>Prima controllate che sia un prodotto che fate davvero.</li>' : '') + '</ul></div><div class="table-wrap"><table class="tbl"><thead><tr><th>Ricerca</th><th>Cercata al mese</th><th>Posizione</th><th class="num">Volte visti</th><th>Pagina che esce adesso</th></tr></thead><tbody>' +
+            x.parole.map(function (w) { return '<tr><td><b>' + esc(w.q) + '</b></td><td>' + (w.v ? idFascia(w.v) : w.b ? '<span class="muted">trovata su Bing</span>' : '<span class="muted">non noto</span>') + '</td><td>' + mossa(w.pos) + '</td><td class="num">' + n(w.viste) + '</td><td class="small" style="word-break:break-all">' + (w.pag ? link(w.pag) : '<span class="muted">—</span>') + '</td></tr>'; }).join('') + '</tbody></table></div>' : '') + '</div>';
+      }).join('') + (V.length > idN ? '<button class="ghost" id="cp-im" style="margin-top:8px">Mostrane altre (' + n(V.length - idN) + ')</button>' : '') : '<p class="muted small">' + (idF === 'fatte' ? 'Quando finite un lavoro premete «Fatto»: qui vedrete se siamo saliti.' : idF === 'no' ? 'Niente di scartato.' : 'Nessuna idea in questo gruppo.') + '</p>') + '</div>';
+    $('#cp-ir').onclick = function () { this.disabled = true; this.textContent = 'Cerco…'; caricaIdee('comp_idee_rifai', {}); };
+    var c5 = $('#cp-i5'), cinque = F.tutte.filter(function (x) { return !ferma(x); }).slice(0, 5); if (c5) c5.onclick = function () { copiaIdee(cinque.length ? cinque : F.tutte.slice(0, 5), c5); };
+    var m = $('#cp-im'); if (m) m.onclick = function () { idN += 12; mostraIdee(); };
+    $$('#cp-if button').forEach(function (b) { b.onclick = function () { idF = b.dataset.f; idN = 6; idAperta = ''; mostraIdee(); }; });
+  }
+  $('#cp-idee').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-a]'), r = e.target.closest('[data-k]'); if (!b || !r) return; var k = r.dataset.k, x = ID[paese].lista.filter(function (y) { return y.k === k; })[0], a = b.dataset.a; if (!x) return;
+    if (a === 'apri') { idAperta = idAperta === k ? '' : k; mostraIdee(); var z = $$('#cp-idee [data-k]').filter(function (y) { return y.dataset.k === k; })[0]; if (z) z.querySelector('[data-a=apri]').focus({ preventScroll: true }); return; }
+    if (a === 'copia') { copiaIdee([x], b); return; }
+    b.disabled = true; caricaIdee('comp_idee_stato', { chiave: k, stato: a });
+  });
+
   /* ---------- comandi ---------- */
-  $('#cp-bar').addEventListener('click', function (e) { var b = e.target.closest('.cp-c'); if (!b || paese === 'it' && !R) return; cat = b.dataset.c; aperta = ''; aperte = ''; try { localStorage.setItem('pdlive_comp', cat); } catch (x) {} tutte = false; limE = 60; tema = ''; if (paese !== 'it') { mostraEstero(); return; } disegna(); mostraPres(); mostraQuad(); });
+  $('#cp-bar').addEventListener('click', function (e) { var b = e.target.closest('.cp-c'); if (!b || paese === 'it' && !R) return; cat = b.dataset.c; aperta = ''; aperte = ''; idN = 6; idAperta = ''; mostraIdee(); try { localStorage.setItem('pdlive_comp', cat); } catch (x) {} tutte = false; limE = 60; tema = ''; if (paese !== 'it') { mostraEstero(); return; } disegna(); mostraPres(); mostraQuad(); });
   $('#cp-zona').addEventListener('change', function (e) { zona = e.target.value; if (R) disegna(); });
   function apriRiga(e) { var t = e.target.closest('.cp-r'); if (!t || e.target.closest('a')) return; aperta = aperta === t.dataset.k ? '' : t.dataset.k; disegna(); var x = $$('#cp-corpo .cp-r').filter(function (y) { return y.dataset.k === t.dataset.k; })[0]; if (x) x.focus({ preventScroll: true }); }
   $('#cp-corpo').addEventListener('click', apriRiga);
@@ -422,7 +491,7 @@
   $('#cp-agg').addEventListener('click', function () { var b = this; b.disabled = true; b.textContent = 'Leggo Google…'; carica('comp_aggiorna', true).then(function () { b.textContent = 'Rileggi Google adesso'; b.disabled = !(R && R.chiave); }); });
   $('#cp-agg').disabled = true;
   var lettoR = 0;
-  function apri(t) { if (t === 'competitor' && paese !== 'it' && !E[paese]) caricaEstero();
+  function apri(t) { if (t === 'competitor' && !ID[paese]) caricaIdee(); if (t === 'competitor' && paese !== 'it' && !E[paese]) caricaEstero();
     if (t === 'competitor' && R && Date.now() - lettoR > 1800000) { lettoR = Date.now(); carica('comp_stato').then(function () { caricaPres(); }); return; }   // 21/12/2026
     if (t === 'competitor' && !R) { lettoR = Date.now(); msg('Carico i dati…'); carica('comp_stato').then(function () { caricaPres(); }); clearInterval(orologio); orologio = setInterval(function () { if (!document.hidden && $('#tab-competitor').classList.contains('on') && document.activeElement !== $('#cp-ce') && document.activeElement !== $('#cp-ec')) { if (paese === 'it') caricaPres(); else caricaEstero(); } }, 600000); } }
   document.addEventListener('pd-tab', function (e) { apri(e.detail); });
