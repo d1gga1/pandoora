@@ -14389,10 +14389,11 @@
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-a-due-ante/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/double-porte-interieure/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-dobles-interior/"/>
     <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/dvokrilna-sobna-vrata/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/fr/double-porte-interieure/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-a-due-ante/"/>
   </url>
   <url>
     <loc>https://pandooragroup.it/es/fabricante-puertas-interior/</loc>
@@ -14414,6 +14415,24 @@
     <xhtml:link rel="alternate" hreflang="hr" href="https://pandooragroup.it/hr/vrata-za-kupaonicu/"/>
     <xhtml:link rel="alternate" hreflang="sl" href="https://pandooragroup.it/sl/vrata-za-kopalnico/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-per-bagno/"/>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/es/paneles-divisorios/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/cloison-de-separation-bois/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/paneles-divisorios/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/fr/cloison-de-separation-bois/"/>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/es/puertas-de-madera-maciza/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-legno-massello/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/puertas-de-madera-maciza/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/porte-legno-massello/"/>
   </url>
   <url><loc>https://pandooragroup.it/es/puertas-de-interior-klarna/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-klarna/"/>

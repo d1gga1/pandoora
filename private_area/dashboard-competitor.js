@@ -409,7 +409,7 @@
   /* ---------- idee: cosa migliorare e quali pagine creare (tutti i paesi) ---------- */
   var ID = {}, idF = 'tutte', idN = 6, idAperta = '';
   var IDTIPI = { crea: ['Pagina nuova', 'a'], migliora: ['Da migliorare', 'c'], titolo: ['Titolo da cambiare', 'b'] };
-  var IDFILTRI = [['tutte', 'Tutte'], ['crea', 'Pagine da creare'], ['migliora', 'Pagine da migliorare'], ['titolo', 'Titoli da cambiare'], ['fatte', 'Fatte'], ['no', 'Scartate']];
+  var IDFILTRI = [['tutte', 'Tutte'], ['crea', 'Pagine da creare'], ['migliora', 'Pagine da migliorare'], ['titolo', 'Titoli da cambiare'], ['attesa', 'In attesa di Google'], ['fatte', 'Fatte'], ['no', 'Scartate']];
   var idG = function (t) { return new Date(t * 1000).toLocaleDateString('it-IT', { day: '2-digit', month: '2-digit', year: 'numeric' }); };
   var idFascia = function (v) { return !v ? '' : { 50: '10–100', 500: '100–1.000', 5000: '1.000–10.000', 50000: '10.000–100.000' }[v] || n(v); };
   function caricaIdee(a, corpo) {
@@ -435,36 +435,36 @@
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(ok, male); else male();
   }
   function mostraIdee() {
-    var X = ID[paese]; if (!X) return; var L = X.lista.filter(function (x) { return x.cat === cat; }), set7 = Date.now() / 1000 - 7 * 86400, ap = L.filter(function (x) { return x.stato === 'aperta'; });
-    // prima quelle da fare subito, in fondo le pagine appena cambiate che Google sta ancora provando
+    var X = ID[paese]; if (!X) return; var L = X.lista.filter(function (x) { return x.cat === cat; }), set7 = Date.now() / 1000 - 7 * 86400, aperte = L.filter(function (x) { return x.stato === 'aperta'; });
+    // da fare subito da una parte, pagine appena cambiate (Google le sta ancora provando) dall'altra
     var oggi = new Date().toISOString().slice(0, 10), ferma = function (x) { return x.attesa && x.attesa > oggi; };
-    ap.sort(function (a, b) { return (ferma(a) ? 1 : 0) - (ferma(b) ? 1 : 0) || b.punti - a.punti; });
+    var ap = aperte.filter(function (x) { return !ferma(x); }).sort(function (a, b) { return b.punti - a.punti; });
     var primoGiro = !L.some(function (x) { return x.visto <= set7; });   // il primo giorno sono tutte nuove: inutile scriverlo
-    var F = { tutte: ap, crea: ap.filter(function (x) { return x.tipo === 'crea'; }), migliora: ap.filter(function (x) { return x.tipo === 'migliora'; }), titolo: ap.filter(function (x) { return x.tipo === 'titolo'; }), fatte: L.filter(function (x) { return x.stato === 'fatta'; }).sort(function (a, b) { return b.quando - a.quando; }), no: L.filter(function (x) { return x.stato === 'no'; }) };
+    var F = { tutte: ap, attesa: aperte.filter(ferma).sort(function (a, b) { return a.attesa < b.attesa ? -1 : a.attesa > b.attesa ? 1 : b.punti - a.punti; }), crea: ap.filter(function (x) { return x.tipo === 'crea'; }), migliora: ap.filter(function (x) { return x.tipo === 'migliora'; }), titolo: ap.filter(function (x) { return x.tipo === 'titolo'; }), fatte: L.filter(function (x) { return x.stato === 'fatta'; }).sort(function (a, b) { return b.quando - a.quando; }), no: L.filter(function (x) { return x.stato === 'no'; }) };
     if (idF === 'tutte') {   // si alternano: una pagina da migliorare, una da creare
-      var q = { m: ap.filter(function (x) { return x.tipo !== 'crea' && !ferma(x); }), c: F.crea.slice() }, mix = []; while (q.m.length || q.c.length) { if (q.m.length) mix.push(q.m.shift()); if (q.c.length) mix.push(q.c.shift()); }
-      F.tutte = mix.concat(ap.filter(ferma));
+      var q = { m: ap.filter(function (x) { return x.tipo !== 'crea'; }), c: F.crea.slice() }, mix = []; while (q.m.length || q.c.length) { if (q.m.length) mix.push(q.m.shift()); if (q.c.length) mix.push(q.c.shift()); }
+      F.tutte = mix;
     }
     var V = F[idF], link = function (u) { return '<a target="_blank" rel="noopener" href="https://' + esc(X.dominio + u) + '">' + esc(u) + '</a>'; };
     var com = function (o) { return o && o.viste ? N1.format(o.pos) + 'º, visti ' + n(o.viste) + ' volte in 10 giorni' : 'non uscivamo'; };
-    $('#cp-idee').innerHTML = '<div class="card"><div class="cp-h"><h3>Idee: cosa fare adesso</h3><span class="sp"></span><span class="small muted">' + (X.quando ? 'aggiornate il ' + dq(X.quando) : '') + '</span><button class="ghost" id="cp-ir">Cerca idee nuove</button>' + (F.tutte.length ? '<button class="btn" id="cp-i5">Copia le prime 5 per Claude</button>' : '') + '</div>' +
+    $('#cp-idee').innerHTML = '<div class="card"><div class="cp-h"><h3>Idee: cosa fare adesso</h3><span class="sp"></span><span class="small muted">' + (X.quando ? 'aggiornate il ' + dq(X.quando) : '') + '</span><button class="ghost" id="cp-ir">Cerca idee nuove</button>' + (F.tutte.length > 5 ? '<button class="ghost" id="cp-i5">Copia le prime 5</button>' : '') + (F.tutte.length ? '<button class="btn" id="cp-i9">Copia tutte per Claude (' + n(F.tutte.length) + ')</button>' : '') + '</div>' +
       (X.esito ? '<p class="small" style="color:var(--bad);margin:0 0 8px">' + esc(X.esito) + '</p>' : '') +
-      '<p class="small muted" style="margin:0 0 10px">Ricerche dove siamo lontani o non usciamo, confrontate con le nostre pagine. La lista si rifà da sola ogni 12 ore. ' + (X.bing.esito ? 'Parole nuove da Bing ferme: ' + esc(X.bing.esito) + '.' : 'Parole nuove trovate con Bing: ' + n(X.bing.parole) + (X.bing.nuove ? ', ' + n(X.bing.nuove) + ' negli ultimi 7 giorni' : '') + '.') + '</p>' +
+      '<p class="small muted" style="margin:0 0 10px">Ricerche dove siamo lontani o non usciamo, confrontate con le nostre pagine. La lista si rifà da sola ogni 12 ore: quando una pagina viene cambiata la sua idea passa in «Fatte», e torna qui dopo 28 giorni se non è bastato. ' + (X.bing.esito ? 'Parole nuove da Bing ferme: ' + esc(X.bing.esito) + '.' : 'Parole nuove trovate con Bing: ' + n(X.bing.parole) + (X.bing.nuove ? ', ' + n(X.bing.nuove) + ' negli ultimi 7 giorni' : '') + '.') + '</p>' +
       '<div class="seg small cp-seg" id="cp-if">' + IDFILTRI.map(function (f) { return '<button data-f="' + f[0] + '" aria-pressed="' + (idF === f[0]) + '"' + (idF === f[0] ? ' class="on"' : '') + '>' + f[1] + ' ' + n(F[f[0]].length) + '</button>'; }).join('') + '</div>' +
       (V.length ? V.slice(0, idN).map(function (x) {
         var t = IDTIPI[x.tipo], aperto = idAperta === x.k;
         return '<div class="cp-az cp-id" data-k="' + esc(x.k) + '"><h4><span class="cp-st ' + t[1] + '">' + t[0] + '</span> ' + (x.tipo === 'crea' ? esc(x.nome) : link(x.u)) +
           (x.stato === 'aperta' && x.visto > set7 && !primoGiro ? ' <span class="cp-pr Media" style="margin:0 0 0 6px">Nuova</span>' : '') + (x.giro > 1 && x.stato === 'aperta' ? ' <span class="cp-pr Alta" style="margin:0 0 0 6px">Già provata, non basta</span>' : '') + (ferma(x) ? ' <span class="cp-st o">Aspettate il ' + dg(x.attesa) + '</span>' : '') + '</h4>' +
-          '<p>' + esc(x.perche) + '</p>' +
+          '<p>' + (x.stato === 'no' && x.motivo ? '<b>' + esc(x.motivo) + '</b> ' : '') + esc(x.perche) + '</p>' +
           (x.stato === 'fatta' ? '<p><b>Fatta il ' + idG(x.quando) + '.</b> ' + (x.prima ? 'Prima: ' + com(x.prima) + '. ' : '') + (x.adesso ? 'Adesso: ' + com(x.adesso).replace('non uscivamo', 'non usciamo ancora') + '.' : 'Il risultato si vede dal prossimo giro.') + '</p>' : '') +
           '<p class="small muted">' + n(x.n) + (x.n === 1 ? ' ricerca' : ' ricerche') + (x.vol ? ' · la più cercata: ' + idFascia(x.vol) + ' al mese' : '') + ' · ' + (x.pos ? 'posizione media ' + N1.format(x.pos) : 'non usciamo') + '</p>' +
           '<div class="cp-ib"><button class="ghost" data-a="apri" aria-expanded="' + aperto + '">' + (aperto ? 'Chiudi' : 'Cosa fare') + '</button>' +
           (x.stato === 'aperta' ? '<button class="ghost" data-a="fatta">Fatto</button><button class="ghost" data-a="no">' + (x.tipo === 'crea' ? 'Non la facciamo' : 'Non ci interessa') + '</button>' : '<button class="ghost" data-a="aperta">Rimetti nella lista</button>') + '<button class="ghost" data-a="copia">Copia per Claude</button></div>' +
           (aperto ? '<div class="cp-fare"><b>Cosa fare</b><ul>' + x.fare.map(function (z) { return '<li>' + esc(z) + '</li>'; }).join('') + (x.tipo === 'crea' ? '<li>Prima controllate che sia un prodotto che fate davvero.</li>' : '') + '</ul></div><div class="table-wrap"><table class="tbl"><thead><tr><th>Ricerca</th><th>Cercata al mese</th><th>Posizione</th><th class="num">Volte visti</th><th>Pagina che esce adesso</th></tr></thead><tbody>' +
             x.parole.map(function (w) { return '<tr><td><b>' + esc(w.q) + '</b></td><td>' + (w.v ? idFascia(w.v) : w.b ? '<span class="muted">trovata su Bing</span>' : '<span class="muted">non noto</span>') + '</td><td>' + mossa(w.pos) + '</td><td class="num">' + n(w.viste) + '</td><td class="small" style="word-break:break-all">' + (w.pag ? link(w.pag) : '<span class="muted">—</span>') + '</td></tr>'; }).join('') + '</tbody></table></div>' : '') + '</div>';
-      }).join('') + (V.length > idN ? '<button class="ghost" id="cp-im" style="margin-top:8px">Mostrane altre (' + n(V.length - idN) + ')</button>' : '') : '<p class="muted small">' + (idF === 'fatte' ? 'Quando finite un lavoro premete «Fatto»: qui vedrete se siamo saliti.' : idF === 'no' ? 'Niente di scartato.' : 'Nessuna idea in questo gruppo.') + '</p>') + '</div>';
+      }).join('') + (V.length > idN ? '<button class="ghost" id="cp-im" style="margin-top:8px">Mostrane altre (' + n(V.length - idN) + ')</button>' : '') : '<p class="muted small">' + (idF === 'fatte' ? 'Quando finite un lavoro premete «Fatto»: qui vedrete se siamo saliti.' : idF === 'no' ? 'Niente di scartato.' : idF === 'attesa' ? 'Nessuna pagina in attesa.' : idF === 'tutte' ? 'Avete fatto tutto. Le prossime idee arrivano da sole quando escono ricerche nuove o quando una pagina non è salita.' : 'Nessuna idea in questo gruppo.') + '</p>') + '</div>';
     $('#cp-ir').onclick = function () { this.disabled = true; this.textContent = 'Cerco…'; caricaIdee('comp_idee_rifai', {}); };
-    var c5 = $('#cp-i5'), cinque = F.tutte.filter(function (x) { return !ferma(x); }).slice(0, 5); if (c5) c5.onclick = function () { copiaIdee(cinque.length ? cinque : F.tutte.slice(0, 5), c5); };
+    var c5 = $('#cp-i5'), c9 = $('#cp-i9'); if (c5) c5.onclick = function () { copiaIdee(F.tutte.slice(0, 5), c5); }; if (c9) c9.onclick = function () { copiaIdee(F.tutte, c9); };
     var m = $('#cp-im'); if (m) m.onclick = function () { idN += 12; mostraIdee(); };
     $$('#cp-if button').forEach(function (b) { b.onclick = function () { idF = b.dataset.f; idN = 6; idAperta = ''; mostraIdee(); }; });
   }
