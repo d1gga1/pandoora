@@ -48,19 +48,22 @@
     });
   }
   // filtro "Paesi": i paesi esclusi spariscono da Live e Storico (statistiche comprese) e finiscono in una tabella a parte.
-  // Di standard sono esclusi Cina, Stati Uniti, Canada, Arabia Saudita, Singapore, Ecuador, Malaysia e Taiwan; la scelta resta salvata in questo browser.
-  var ESCL_STD = ['CN', 'US', 'CA', 'SA', 'SG', 'EC', 'MY', 'TW'];
-  var ESCL = store.get('escludi', ESCL_STD);
+  // Di standard sono esclusi tutti i paesi di America, Africa e Asia (24/12/2026; prima erano 8). La scelta resta salvata in questo browser.
+  // Turchia, Russia e Cipro stanno a cavallo tra due continenti: qui contano come Europa, quindi restano nelle statistiche.
+  // Lo stesso elenco sta in CEN_ESCL (_seo-tools/centro/centro.ts e _supabase/2-edge-function-pd.ts): se si cambia qui, va cambiato anche lì.
+  var CONTINENTI = {
+    America: 'US CA MX GL BM PM BZ CR SV GT HN NI PA AR BO BR CL CO EC FK GF GY PE PY SR UY VE AI AG AW BS BB BQ VG KY CU CW DM DO GD GP HT JM MQ MS PR BL KN LC MF VC SX TT TC VI'.split(' '),
+    Africa: 'DZ EG LY MA SD TN EH BI KM DJ ER ET KE MG MW MU YT MZ RE RW SC SO SS TZ UG ZM ZW AO CM CF TD CG CD GQ GA ST BW SZ LS NA ZA BJ BF CV CI GM GH GN GW LR ML MR NE NG SH SN SL TG'.split(' '),
+    Asia: 'CN SA SG MY TW HK MO JP KP KR MN BN KH ID LA MM PH TH TL VN AF BD BT IN IR MV NP PK LK KZ KG TJ TM UZ AM AZ BH GE IQ IL JO KW LB OM PS QA SY AE YE'.split(' ')
+  };
+  var ESCL_STD = CONTINENTI.America.concat(CONTINENTI.Africa, CONTINENTI.Asia);
+  window.PD_ESCL_STD = ESCL_STD.slice();   // lo usano anche le schede Persone, Ottimizzazione e Competitor
+  var ESCL = store.get('escludi', null);
   if (!Array.isArray(ESCL)) ESCL = ESCL_STD.slice();
-  // 13/12/2026: Arabia Saudita, Singapore ed Ecuador aggiunti una volta anche alla scelta già salvata nel browser
-  if (!store.get('escludi_v2', false)) {
-    ['SA', 'SG', 'EC'].forEach(function (c) { if (ESCL.indexOf(c) < 0) ESCL.push(c); });
-    store.set('escludi', ESCL); store.set('escludi_v2', true);
-  }
-  // 17/12/2026: aggiunti allo stesso modo Malaysia e Taiwan
-  if (!store.get('escludi_v3', false)) {
-    ['MY', 'TW'].forEach(function (c) { if (ESCL.indexOf(c) < 0) ESCL.push(c); });
-    store.set('escludi', ESCL); store.set('escludi_v3', true);
+  // 24/12/2026: i tre continenti aggiunti una volta anche alla scelta già salvata nel browser
+  if (!store.get('escludi_v4', false)) {
+    ESCL_STD.forEach(function (c) { if (ESCL.indexOf(c) < 0) ESCL.push(c); });
+    store.set('escludi', ESCL); store.set('escludi_v4', true);
   }
   // le visite da 0 secondi (quasi sempre bot) non si contano: zero=no le toglie dai calcoli del server, zeroSec dagli elenchi
   var zeroSec = function (x) { return x.inizio != null && x.ultimo != null && +x.ultimo <= +x.inizio; };
@@ -68,6 +71,19 @@
   var esclQ = function () { return '&zero=no' + (ESCL.length ? '&escludi=' + ESCL.join(',') : ''); };
   var NOMI_PAESI = null; try { NOMI_PAESI = new Intl.DisplayNames(['it'], { type: 'region' }); } catch (e) {}
   var nomePaese = function (cc, def) { try { return (NOMI_PAESI && NOMI_PAESI.of(cc)) || def || cc; } catch (e) { return def || cc; } };
+  // elenco degli esclusi in parole: i continenti interi con il loro nome, gli altri paesi uno per uno
+  function testoEscl() {
+    var resto = ESCL.slice(), parti = [];
+    Object.keys(CONTINENTI).forEach(function (k) {
+      var dentro = CONTINENTI[k].filter(function (c) { return ESCL.indexOf(c) < 0; });   // paesi del continente rimessi nel conto
+      if (dentro.length > 5) return;
+      parti.push(k + (dentro.length ? ' (tranne ' + dentro.map(function (c) { return nomePaese(c); }).join(', ') + ')' : ''));
+      resto = resto.filter(function (c) { return CONTINENTI[k].indexOf(c) < 0; });
+    });
+    if (resto.length > 8) parti.push((parti.length ? 'altri ' : '') + resto.length + ' paesi');
+    else resto.forEach(function (c) { parti.push(flag(c) + ' ' + nomePaese(c)); });
+    return parti.join(', ');
+  }
   function nomePagina(path, titolo) {
     var t = (titolo || '').replace(/\s*[|·—–-]\s*Pan\.?door\.?a.*$/i, '').trim();
     return t || path;
@@ -307,7 +323,7 @@
   var btnPaesi = $('#btn-paesi');
   function etichettaPaesi() {
     btnPaesi.innerHTML = '🌍 Paesi' + (ESCL.length ? ' <b class="esc-n">' + ESCL.length + ' esclusi</b>' : ' · tutti');
-    btnPaesi.title = ESCL.length ? 'Esclusi: ' + ESCL.map(function (c) { return nomePaese(c); }).join(', ') : 'Tutti i paesi inclusi';
+    btnPaesi.title = ESCL.length ? 'Esclusi: ' + testoEscl() : 'Tutti i paesi inclusi';
   }
   etichettaPaesi();
   var ricarica = null;
@@ -318,7 +334,7 @@
   }
   btnPaesi.addEventListener('click', function () {
     apriModal('<h2>Paesi</h2><p class="small muted">Togliete la spunta ai paesi da non contare: spariscono da Live, statistiche, grafici e tabelle. Le loro visite restano consultabili nella tabella a parte sotto «Ultime visite».</p>' +
-      '<div class="pf-bar"><input type="search" id="pf-q" placeholder="Cerca un paese…"><button class="ghost" id="pf-tutti">Tutti</button><button class="ghost" id="pf-nessuno">Nessuno</button><button class="ghost" id="pf-std">Standard (senza 🇨🇳 🇺🇸 🇨🇦)</button></div>' +
+      '<div class="pf-bar"><input type="search" id="pf-q" placeholder="Cerca un paese…"><button class="ghost" id="pf-tutti">Tutti</button><button class="ghost" id="pf-nessuno">Nessuno</button><button class="ghost" id="pf-std">Standard (senza America, Africa e Asia)</button></div>' +
       '<div id="pf-lista" class="pf-lista"><p class="muted small">Carico i paesi…</p></div>');
     var elenco = [];
     var disegna = function () {
@@ -568,7 +584,7 @@
     tabellaVisite($('#t-ultime'), d.ultime.filter(function (x) { return !isCina(x) && !zeroSec(x); }), 'Nessuna visita in questo periodo');
     if ($('#t-ultime-cn')) {
       $('#card-esclusi').hidden = !ESCL.length;
-      $('#tit-esclusi').textContent = ESCL.length <= 8 ? ESCL.map(function (c) { return flag(c) + ' ' + nomePaese(c); }).join(', ') : ESCL.length + ' paesi';
+      $('#tit-esclusi').textContent = testoEscl();
       tabellaVisite($('#t-ultime-cn'), ultimeCn, 'Nessuna visita dai paesi esclusi in questo periodo');
       $('#n-ultime-cn').textContent = '(' + ultimeCn.length + ')';
     }
