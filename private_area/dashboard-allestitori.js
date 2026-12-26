@@ -1,6 +1,6 @@
 /* PAN.DOOR.A — dashboard · scheda Allestitori (26/12/2026)
    Chi costruisce stand fieristici in tutta Italia e in tutta Europa: mappa, cosa fanno, telefono, sito, bandi vinti.
-   La ricerca di ogni ora la fa la funzione Supabase "pd" (azioni alle, alle_giro, alle_uno, alle_salva, alle_auto): qui si mostra soltanto. Fatta come le schede Trasportatori e Montatori. Città e coordinate: luoghi.json (GeoNames).
+   La ricerca di ogni ora la fa la funzione Supabase "pd" (azioni alle, alle_giro, alle_uno, alle_salva, alle_auto): qui si mostra soltanto. Fatta come le schede Trasportatori e Montatori, più l'elenco di chi è stato trovato in ogni giro. Città e coordinate: luoghi.json (GeoNames).
    Usa le classi cp-* definite in dashboard-competitor.js. */
 (function () {
   'use strict';
@@ -41,14 +41,15 @@
     '.al-cl{display:grid;place-items:center;border-radius:50%;background:rgba(79,140,255,.88);border:2px solid rgba(255,255,255,.75);color:#fff;font-weight:750;font-size:12.5px;font-variant-numeric:tabular-nums}.al-cl.g{background:rgba(176,124,255,.92)}.al-qui{width:18px;height:18px;border-radius:50%;background:#ffc53d;border:3px solid #05080f;box-shadow:0 0 0 3px #ffc53d}' +
     '.al-m{display:grid;gap:12px}.al-m label{display:grid;gap:5px;font-size:12.5px;color:var(--ink-2)}.al-m .due{display:grid;grid-template-columns:1fr 1fr;gap:12px}.al-t{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:6px 18px}.al-t div{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13.5px}.al-t .seg button{padding:5px 10px}' +
     '.al-o{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:4px 26px}.al-o p{margin:3px 0 0;font-size:13.5px;line-height:1.5;color:var(--ink-2)}.al-o div{padding:10px 0;border-top:1px solid var(--line-2)}' +
+    '.al-gi{border-top:1px solid var(--line-2);padding:12px 0}.al-gi:first-of-type{border-top:0;padding-top:4px}.al-gi h4{margin:0 0 8px;font-size:14px;font-weight:650;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}.al-gi h4 time{color:var(--ink-2);font-weight:500;font-variant-numeric:tabular-nums}.al-gi.vuoto h4{margin:0;color:var(--ink-2);font-weight:500}.al-chi{display:flex;gap:7px;flex-wrap:wrap}.al-chi button{background:rgba(34,196,147,.1);border:1px solid rgba(34,196,147,.32);color:var(--ink);border-radius:11px;padding:8px 12px;cursor:pointer;font-size:13.5px;text-align:left;line-height:1.3}.al-chi button:hover{background:rgba(34,196,147,.2)}.al-chi button small{color:var(--ink-2);margin-left:6px;font-size:12.5px}.al-chi button.altri{background:none;border-color:var(--line-2);color:var(--ink-2)}#al-griglia{scroll-margin-top:130px}' +
     '@media(max-width:1100px){.al-g{grid-template-columns:minmax(0,1fr)}.al-g .map-card,.al-g .map{min-height:min(60vh,460px)}.al-box{max-height:none}}@media(max-width:700px){.al-f>label{flex:1 1 130px}.al-f>label.al-citta{max-width:none;flex-basis:100%}.al-g .map-legend{bottom:30px}.al-m .due{grid-template-columns:1fr}.al-g .map,.al-g .map-card{min-height:52vh}.al-c button{padding:10px 14px}}';
   document.head.appendChild(css);
 
   var D = null, luogo = store.get('luogo', null) || SEDE, filtri = {}, raggio = '0', paese = '', tipo = '', anche = false, quanti = 40, aperto = 0, dett = {}, corsa = false, LU = null, mappa = null, strato = null, puntoQui = null, rend = null;
   sec.innerHTML = '<p id="al-msg" class="small" role="status" style="margin:0 0 12px" hidden></p><div id="al"><div class="card" id="al-testa"><div class="empty">Apro gli allestitori…</div></div>' +
-    '<div class="card" id="al-cerca" hidden><h3>Dove li cercate</h3><div class="al-f"><label class="al-citta">Città<input id="al-q" type="search" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="al-sug" placeholder="Per esempio Bologna o Lipsia"><div class="al-sug" id="al-sug" role="listbox" hidden></div></label>' +
+    '<div class="card" id="al-giri" hidden></div><div class="card" id="al-cerca" hidden><h3>Dove li cercate</h3><div class="al-f"><label class="al-citta">Città<input id="al-q" type="search" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="al-sug" placeholder="Per esempio Bologna o Lipsia"><div class="al-sug" id="al-sug" role="listbox" hidden></div></label>' +
       '<label>Quanto lontano<select id="al-km"><option value="0">Qualsiasi distanza</option><option value="50">Entro 50 km</option><option value="100">Entro 100 km</option><option value="200">Entro 200 km</option><option value="500">Entro 500 km</option></select></label>' +
-      '<label>Paese<select id="al-cc"></select></label><label>Chi<select id="al-ti"><option value="">Tutti</option><option value="sicuri">Solo quelli verificati</option><option value="tel">Solo con il telefono</option><option value="sito">Solo con il sito</option><option value="bandi">Solo chi ha vinto bandi</option><option value="pref">Solo i miei preferiti</option><option value="nuovi">Solo i nuovi di 7 giorni</option></select></label></div>' +
+      '<label>Paese<select id="al-cc"></select></label><label>Chi<select id="al-ti"><option value="">Tutti</option><option value="sicuri">Solo quelli verificati</option><option value="tel">Solo con il telefono</option><option value="sito">Solo con il sito</option><option value="bandi">Solo chi ha vinto bandi</option><option value="pref">Solo i miei preferiti</option><option value="giro">Solo quelli dell\'ultimo giro</option><option value="nuovi">Solo i nuovi di 7 giorni</option></select></label></div>' +
       '<div class="al-c" id="al-chip" role="group" aria-label="Cosa fa">' + COSE.filter(function (c) { return ['eventi', 'grafica'].indexOf(c[0]) < 0; }).map(function (c) { return '<button data-c="' + c[0] + '" aria-pressed="false">' + c[1] + '</button>'; }).join('') + '</div><div class="al-l" id="al-link"></div></div>' +
     '<div class="al-g" id="al-griglia" hidden><div class="card map-card"><div id="map-alle" class="map"></div><div class="map-legend"><span class="sw" style="background:#4f8cff"></span>Allestitori <span class="sw" style="background:#ff7a45"></span>Da verificare <span class="sw" style="background:#ffd27a"></span>Preferiti <span class="sw" style="background:#22c493"></span>Nuovi</div></div>' +
       '<div class="card al-lista"><div class="cp-h"><h3 id="al-quanti" aria-live="polite"></h3><span class="sp"></span><button class="ghost" id="al-nuovo">Aggiungi a mano</button></div><div class="al-box" id="al-box"></div></div></div><div id="al-sotto"></div></div>';
@@ -64,7 +65,7 @@
   function carica(a, corpo) {
     return api(a || 'alle', corpo, qs()).then(function (r) {
       if (!r.ok || !r.allestitori) throw new Error(!r.errore || r.errore === 'azione' || r.ok ? 'vecchia' : r.errore);
-      var primo = !D; D = r; dett = {}; mostra(); if (r.avviso) msg(r.avviso, true); else if (r.trovati) msg(r.trovati.nuovi ? 'Trovati ' + n(r.trovati.nuovi) + ' allestitori nuovi.' : 'Nessuno di nuovo, per ora. ' + r.trovati.testo + '.');
+      var primo = !D; D = r; dett = {}; mostra(); if (r.avviso) msg(r.avviso, true); else if (r.trovati) msg(r.trovati.nuovi ? (r.trovati.nuovi === 1 ? 'Trovato un allestitore nuovo: è qui sotto.' : 'Trovati ' + n(r.trovati.nuovi) + ' allestitori nuovi: sono qui sotto.') : 'Nessuno di nuovo, per ora. ' + r.trovati.testo + '.');
       if (primo && !r.diario.length) giro({});   // prima volta: si parte subito, senza aspettare l'ora
     }).catch(function (e) {
       if (e.message === 'accesso') return;
@@ -75,10 +76,12 @@
   function giro(corpo) { if (corsa) return; corsa = true; testa(); links(); return carica('alle_giro', corpo).then(function () { corsa = false; if (D) { testa(); links(); } }); }
 
   /* ---------- filtri ---------- */
-  var nuovo = function (x) { return x.cr > D.dal; };   // nei primi due giorni è tutto nuovo: lo segna il server dopo
+  var trovato = function (x) { return x.fo !== 'ricerca' && x.fo !== 'mano'; };
+  var nelGiro = function (x) { var g = D.giri[0]; return !!g && trovato(x) && x.cr >= g.da && x.cr <= g.t; };
+  var nuovo = function (x) { return trovato(x) && x.cr > D.dal || nelGiro(x); };   // nei primi due giorni è tutto nuovo: si segna solo l'ultimo giro
   function base(x) {   // tutto tranne le caratteristiche
     if (x.t === 'online' || x.x || x.a == null) return false; if (paese && x.c !== paese) return false; if (+raggio && x.km > +raggio) return false;
-    return !tipo || (tipo === 'tel' ? !!(x.tel || x.wa) : tipo === 'sito' ? !!x.s : tipo === 'sicuri' ? !x.du : tipo === 'bandi' ? !!x.f.bandi : tipo === 'pref' ? x.pf : nuovo(x));
+    return !tipo || (tipo === 'tel' ? !!(x.tel || x.wa) : tipo === 'sito' ? !!x.s : tipo === 'sicuri' ? !x.du : tipo === 'bandi' ? !!x.f.bandi : tipo === 'pref' ? x.pf : tipo === 'giro' ? nelGiro(x) : nuovo(x));
   }
   // 2 = ha tutto quello che serve, 1 = qualcosa non lo dice, 0 = almeno una cosa non ce l'ha
   function risponde(x) { var v = 2, K = Object.keys(filtri); for (var i = 0; i < K.length; i++) { var y = x.f[K[i]]; if (y === 0) return 0; if (y == null) v = 1; } return v; }
@@ -94,10 +97,33 @@
     var z = D.zone, tot = D.paesi.reduce(function (a, p) { return a + p[1]; }, 0);
     $('#al-testa').innerHTML = '<div class="cp-h"><h3>Allestitori</h3><span class="sp"></span><span class="small muted" id="al-timer"></span><button class="ghost" id="al-auto">' + (D.acceso ? 'Ferma la ricerca di ogni ora' : 'Accendi la ricerca di ogni ora') + '</button><button class="btn" id="al-ora"' + (corsa ? ' disabled' : '') + '>' + (corsa ? 'Cerco… ci vuole un minuto' : 'Cerca adesso') + '</button></div>' +
       '<p class="al-p">' + (D.acceso ? 'Chi costruisce stand per le fiere, in tutta Italia e in tutta Europa. Ogni ora si leggono i bandi europei e i registri delle imprese, si guarda un altro pezzo di mappa partendo da qui e si aprono i loro siti per capire cosa fanno.' : 'La ricerca automatica è ferma: trovate quello che c\'era all\'ultimo giro.') + '</p>' +
-      '<div class="al-n"><span><b>' + n(tot) + '</b> allestitori, ' + n((D.paesi.filter(function (p) { return p[0] === 'IT'; })[0] || [0, 0])[1]) + ' in Italia</span>' + (D.dal > D.adesso ? '<span>Prima raccolta in corso, dura un paio di giorni</span>' : '<span><b>' + n(D.nuovi7) + '</b> nuovi in 7 giorni</span>') + '<span><b>' + n(D.letti) + '</b> ' + (D.letti === 1 ? 'sito letto' : 'siti letti') + '</span><span><b>' + n(z[0]) + '</b> ' + (z[0] === 1 ? 'zona guardata' : 'zone guardate') + (z[1] ? ' su ' + n(z[1]) : '') + '</span>' + (D.attesa ? '<span><b>' + n(D.attesa) + '</b> da confermare, ancora nascosti</span>' : '') + '</div>';
+      '<div class="al-n"><span><b>' + n(tot) + '</b> allestitori, ' + n((D.paesi.filter(function (p) { return p[0] === 'IT'; })[0] || [0, 0])[1]) + ' in Italia</span>' + '<span><b>' + n(D.trovatiDa) + '</b> trovati dalla ricerca</span>' + (D.dal > D.adesso ? '' : '<span><b>' + n(D.nuovi7) + '</b> nuovi in 7 giorni</span>') + '<span><b>' + n(D.letti) + '</b> ' + (D.letti === 1 ? 'sito letto' : 'siti letti') + '</span><span><b>' + n(z[0]) + '</b> ' + (z[0] === 1 ? 'zona guardata' : 'zone guardate') + (z[1] ? ' su ' + n(z[1]) : '') + '</span>' + (D.attesa ? '<span><b>' + n(D.attesa) + '</b> nascosti finché il loro sito non dice che fanno stand</span>' : '') + '</div>';
     timer(); $('#al-ora').onclick = function () { msg(''); giro({}); }; $('#al-auto').onclick = function () { this.disabled = true; carica('alle_auto', { acceso: !D.acceso }); };
   }
   function timer() { var t = $('#al-timer'); if (t && D) t.textContent = D.acceso ? 'prossima ricerca ' + prossima() : ''; }
+
+  /* ---------- chi è stato trovato, giro per giro ---------- */
+  var interi = {};   // giri aperti con «altri»
+  function quandoGiro(t) { var d = new Date(t * 1000), g = function (x) { return x.toDateString(); }, o = d.toLocaleTimeString('it-IT', { hour: '2-digit', minute: '2-digit' }), ieri = new Date(); ieri.setDate(ieri.getDate() - 1); return (g(d) === g(new Date()) ? 'Oggi' : g(d) === g(ieri) ? 'Ieri' : d.toLocaleDateString('it-IT', { day: '2-digit', month: '2-digit' })) + ' alle ' + o; }
+  function dalle(a, b) { if (!a || a === b) return quandoGiro(b); var x = quandoGiro(a).split(' alle '), y = quandoGiro(b).split(' alle '); return x[0] === y[0] ? x[0] + ' dalle ' + x[1] + ' alle ' + y[1] : 'Da ' + quandoGiro(a).toLowerCase() + ' a ' + quandoGiro(b).toLowerCase(); }
+  function unGiro(g, primo) {
+    if (!g.n) return '<div class="al-gi vuoto"><h4><time>' + dalle(g.fino, g.t) + '</time>Nessuno di nuovo' + (g.quanti > 1 ? ' in ' + g.quanti + ' giri' : '') + '</h4></div>';
+    var max = interi[g.t] ? 80 : primo ? 24 : 10, V = g.chi.slice(0, max);
+    return '<div class="al-gi"><h4><time>' + quandoGiro(g.t) + '</time>' + n(g.n) + (g.n === 1 ? ' nuovo' : ' nuovi') + '</h4><div class="al-chi">' + V.map(function (c) { return '<button data-vai="' + c[0] + '" data-m="' + c[4] + '">' + esc(c[1]) + '<small>' + esc(c[2]) + (c[3] && c[3] !== 'IT' ? ' ' + bandiera(c[3]) : '') + '</small></button>'; }).join('') + (g.n > V.length ? (V.length < g.chi.length ? '<button class="altri" data-altri="' + g.t + '">Altri ' + n(g.n - V.length) + '</button>' : '<span class="small muted" style="align-self:center">e altri ' + n(g.n - V.length) + ' in elenco</span>') : '') + '</div></div>';
+  }
+  function giri() {
+    var G = [], el = $('#al-giri'), aperti = $('#al-giri details'), ap = aperti && aperti.open; el.hidden = !D.giri.length; if (!D.giri.length) return;
+    D.giri.forEach(function (g) { var u = G[G.length - 1]; if (!g.n && u && !u.n) { u.fino = g.t; u.quanti++; } else G.push({ t: g.t, n: g.n, chi: g.chi, fino: g.t, quanti: 1 }); });   // i giri vuoti di fila stanno su una riga
+    el.innerHTML = '<h3>Trovati di nuovo, giro per giro</h3>' + G.slice(0, 3).map(function (g, i) { return unGiro(g, !i); }).join('') + (G.length > 3 ? '<details' + (ap ? ' open' : '') + '><summary class="small" style="margin-top:6px">Giri di prima</summary>' + G.slice(3).map(function (g) { return unGiro(g); }).join('') + '</details>' : '');
+  }
+  // dal nome alla sua scheda: via i filtri, mappa su di lui
+  function mostraUno(i, riprova) {
+    var x = D.lista.filter(function (y) { return y.i === i; })[0];
+    if (!x && !riprova && (paese || !luogo.sede)) { paese = ''; luogo = SEDE; store.set('luogo', null); $('#al-q').value = ''; carica().then(function () { mostraUno(i, true); }); return; }
+    if (!x || x.x) { msg('Non lo trovo più nell\'elenco: forse è stato tolto. Ricaricate la pagina.', true); return; }
+    filtri = {}; tipo = ''; raggio = '0'; $('#al-ti').value = ''; $('#al-km').value = '0'; $$('#al-chip button').forEach(function (b) { b.setAttribute('aria-pressed', 'false'); }); if (paese && x.c !== paese) paese = '';
+    msg(''); aperto = 0; lista(); mappa.setView([x.a, x.o], 11, { animate: false }); $('#al-griglia').scrollIntoView({ block: 'start' }); apri(i, true);
+  }
 
   /* ---------- ricerca: città, pulsanti, collegamenti ---------- */
   function links() {
@@ -204,14 +230,15 @@
   function sotto() {
     var O = D.lista.filter(function (x) { return x.t === 'online' && !x.x; }).sort(function (a, b) { return a.i - b.i; }), T = D.lista.filter(function (x) { return x.x; }), w = D.web;
     $('#al-sotto').innerHTML = '<div class="card"><h3>Altri posti dove cercarli</h3><div class="al-o">' + O.map(function (x) { return '<div><a target="_blank" rel="noopener noreferrer" href="' + esc(x.s) + '"><b>' + esc(x.n) + '</b> ↗</a><p>' + esc(x.d) + '</p></div>'; }).join('') + '</div></div>' +
-      '<div class="card"><h3>Prima di scrivere a tutti</h3><p class="al-p">Meglio una telefonata o una mail scritta per quella ditta. La stessa pubblicità mandata per email a tanti, in Italia, richiede il consenso di chi la riceve, anche quando è un\'azienda. «Da verificare» vuol dire che il nome fa pensare a un allestitore ma il sito non l\'ha ancora confermato.</p></div>' +
+      '<div class="card"><h3>Prima di scrivere a tutti</h3><p class="al-p">Meglio una telefonata o una mail scritta per quella ditta. La stessa pubblicità mandata per email a tanti, in Italia, richiede il consenso di chi la riceve, anche quando è un\'azienda. </p></div>' +
+      '<div class="card"><h3>Come scegliamo chi mostrare</h3><p class="al-p">Chi si chiama solo «Allestimenti» potrebbe allestire furgoni o ambulanze: resta nascosto finché il suo sito non dice che fa stand, e se parla di veicoli lo scartiamo. «Da verificare» vuol dire che il nome fa pensare a uno stand ma il sito non l\'ha ancora confermato. Se ne trovate uno sbagliato, apritelo e premete «Toglilo dalla mappa»: non torna più.</p></div>' +
       '<div class="card"><h3>Cosa ha fatto da solo</h3>' + (D.diario.length ? '<ul class="ce-d">' + D.diario.slice(0, 6).map(vd).join('') + '</ul>' + (D.diario.length > 6 ? '<details><summary class="small" style="margin-top:8px">Le ultime ' + n(D.diario.length) + ' ricerche</summary><ul class="ce-d">' + D.diario.slice(6).map(vd).join('') + '</ul></details>' : '') : '<p class="muted small">La prima ricerca parte adesso.</p>') +
       '<p class="small muted" style="margin:12px 0 0;line-height:1.55">' + (w.chiave ? 'Google: ' + n(w.oggi) + (w.oggi === 1 ? ' ricerca fatta' : ' ricerche fatte') + ' oggi, al massimo ' + n(w.giorno) + ' al giorno, e solo se ne restano per le altre schede.' : 'Su Google non si cerca ancora da soli: serve la chiave SERPAPI_KEY nei segreti di Supabase. Le altre ricerche funzionano già.') + ' Fonti: bandi europei © Unione europea (TED), registro LEI (GLEIF), registro francese delle imprese (Licence Ouverte), © OpenStreetMap, siti delle ditte. Città: GeoNames.</p>' + (T.length ? '<details style="margin-top:10px"><summary class="small">Tolti dalla mappa (' + n(T.length) + ')</summary><p class="small" style="line-height:2">' + T.slice(0, 200).map(function (x) { return esc(x.n) + ' <button class="link" data-rimetti="' + x.i + '">Rimetti</button>'; }).join(' · ') + '</p></details>' : '') + '</div>';
   }
   var vd = function (x) { return '<li><time>' + quando(x.t) + '</time><span>' + esc(x.testo.charAt(0).toUpperCase() + x.testo.slice(1)) + '</span></li>'; };
 
   function mostra() {
-    var prima = $('#al-griglia').hidden; $('#al-cerca').hidden = $('#al-griglia').hidden = false; testa(); links(); if (!$('#al-q').value && !luogo.sede) $('#al-q').value = luogo.nome;
+    var prima = $('#al-griglia').hidden; $('#al-cerca').hidden = $('#al-griglia').hidden = false; testa(); giri(); links(); if (!$('#al-q').value && !luogo.sede) $('#al-q').value = luogo.nome;
     $('#al-cc').innerHTML = '<option value="">Tutti i paesi</option>' + D.paesi.filter(function (p) { return p[0]; }).map(function (p) { return '<option value="' + p[0] + '"' + (paese === p[0] ? ' selected' : '') + '>' + esc(nomePaese(p[0])) + ' (' + n(p[1]) + ')</option>'; }).join('');
     faiMappa(); if (prima) { mappa.invalidateSize(); vai(); } lista(); sotto();
   }
@@ -225,6 +252,8 @@
   $('#al-chip').onclick = function (e) { var b = e.target.closest('[data-c]'); if (!b) return; var k = b.dataset.c, su = !filtri[k]; if (su) filtri[k] = 1; else delete filtri[k]; b.setAttribute('aria-pressed', String(su)); quanti = 40; lista(); inquadra(); };
   $('#al-nuovo').onclick = function () { modulo(null); };
   sec.addEventListener('click', function (e) {
+    var va = e.target.closest('[data-vai]'), al = e.target.closest('[data-altri]'); if (al) { interi[al.dataset.altri] = 1; giri(); return; }
+    if (va) { if (va.dataset.m === '0') msg('«' + va.firstChild.textContent + '» non è ancora sulla mappa: ci vuole qualche giro per trovare l\'indirizzo.'); else mostraUno(+va.dataset.vai); return; }
     var ri = e.target.closest('[data-rimetti]'); if (ri) { ri.disabled = true; api('alle_salva', { id: +ri.dataset.rimetti, stato: 'attivo' }).then(function () { carica(); }); return; }
     var b = e.target.closest('[data-a]'), r = e.target.closest('.al-r'); if (!b || !r || !D) return; var i = +r.dataset.i, x = D.lista.filter(function (y) { return y.i === i; })[0]; if (!x) return;
     var salva = function (c, fatto) { c.id = i; api('alle_salva', c).then(function (j) { if (!j.ok) throw new Error(j.errore || 'Non salvato.'); fatto(); }).catch(function (y) { if (y.message !== 'accesso') msg(y.message === 'Failed to fetch' ? 'Il server non ha risposto. Riprovate.' : y.message, true); }); };
