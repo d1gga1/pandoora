@@ -15,6 +15,8 @@
 #pag-oggi div:first-child{grid-column:1/-1}#pag-oggi{grid-template-columns:1fr 1fr}.pg-eur div b{font-size:19px!important}
 #o-pag .mini-kpi{grid-template-columns:repeat(auto-fit,minmax(170px,1fr));margin:10px 0 12px}
 .steps small i{font-style:normal;color:var(--s3)}
+/* 16 schede: su schermi medi restano su una riga e, se non bastano, si scorre */
+@media(min-width:701px){.top .tabs{max-width:100%;overflow-x:auto;scrollbar-width:thin;scrollbar-color:var(--line-2) transparent}.top .tabs button{flex:none;white-space:nowrap;padding:8px 10px;font-size:13.5px}}
 </style>
 </head><body>
 <!-- accesso: la password si imposta in Supabase → Edge Functions → Secrets → ADMIN_PASSWORD -->
@@ -43,6 +45,7 @@
     <button role="tab" data-tab="prezzi">Price war</button>
     <button role="tab" data-tab="trasportatori">Trasportatori</button>
     <button role="tab" data-tab="montatori">Montatori</button>
+    <button role="tab" data-tab="allestitori">Allestitori</button>
     <button role="tab" data-tab="studi">Studi</button>
   </nav>
   <div class="top-r">
@@ -209,6 +212,8 @@
   <section id="tab-trasportatori" class="tab"></section>
   <!-- ================= MONTATORI (dashboard-montatori.js): chi posa piastrelle e monta porte interne, ricerca di ogni ora ================= -->
   <section id="tab-montatori" class="tab"></section>
+  <!-- ================= ALLESTITORI (dashboard-allestitori.js): chi costruisce stand in Italia e in Europa, ricerca di ogni ora ================= -->
+  <section id="tab-allestitori" class="tab"></section>
   <!-- ================= STUDI (dashboard-studi.js): archivio delle analisi, i dati stanno nel database ================= -->
   <section id="tab-studi" class="tab"></section>
 </main>
@@ -249,7 +254,7 @@
     return;
   }
   $('pd-login').remove(); $('pd-app').style.display = '';
-  ['js/leaflet.js', 'js/chart.umd.js', 'dashboard.js?v=21', 'dashboard-clienti.js?v=9', 'dashboard-persone.js?v=8', 'dashboard-bing.js?v=6', 'dashboard-google.js?v=4', 'dashboard-ottimizzazione.js?v=5', 'dashboard-competitor.js?v=14', 'dashboard-prezzi.js?v=2', 'dashboard-centro.js?v=1', 'dashboard-trasportatori.js?v=1', 'dashboard-montatori.js?v=2', 'dashboard-studi.js?v=1', 'dashboard-motion.js?v=2'].forEach(function (s) {
+  ['js/leaflet.js', 'js/chart.umd.js', 'dashboard.js?v=21', 'dashboard-clienti.js?v=9', 'dashboard-persone.js?v=8', 'dashboard-bing.js?v=6', 'dashboard-google.js?v=4', 'dashboard-ottimizzazione.js?v=5', 'dashboard-competitor.js?v=14', 'dashboard-prezzi.js?v=2', 'dashboard-centro.js?v=1', 'dashboard-trasportatori.js?v=1', 'dashboard-montatori.js?v=2', 'dashboard-allestitori.js?v=1', 'dashboard-studi.js?v=1', 'dashboard-motion.js?v=2'].forEach(function (s) {
     var e = d.createElement('script'); e.src = s; e.async = false; d.body.appendChild(e);
   });
 })();
