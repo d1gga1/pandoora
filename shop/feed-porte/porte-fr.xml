@@ -735,6 +735,44 @@
 <g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Cuvette encastrée, à confirmer à la commande</g:attribute_value></g:product_detail>
 </item>
 <item>
+<g:id>porta-arrow</g:id>
+<title>Porte intérieure battante sur mesure, laquée rainurée toutes teintes RAL – Porte Arrow</title>
+<description>Porte Arrow: motif à chevrons sur toute la hauteur. Ouverture : battante. Finition : laquée rainurée toutes teintes RAL. Compris dans le prix : vantail de 44 mm, huisserie en bois, chambranles en contreplaqué, 3 paumelles invisibles AGB, serrure magnétique AGB et poignée standard. Sur mesure au centimètre : largeur sans supplément et hauteur au même prix jusqu'à 2200 mm de vantail ; dimensions standard 60, 70, 80 et 90 × 210 cm. Fabriquée en Italie dans l'usine Pandoora de Fontanelle (Trévise), livrée emballée avec quincaillerie et notice de pose.</description>
+<link>https://pandooragroup.it/fr/boutique/portes-interieures/porte-arrow/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-arrow.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/arrow.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-arrow</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:color>Blanc</g:color>
+<g:material>Bois laqué</g:material>
+<g:product_highlight>Fabriquée en Italie (Fontanelle, Trévise)</g:product_highlight>
+<g:product_highlight>Sur mesure au centimètre sans supplément</g:product_highlight>
+<g:product_highlight>3 paumelles invisibles AGB et serrure magnétique</g:product_highlight>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panneau de porte</g:attribute_name><g:attribute_value>Parements en HDF hydrofuge de 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Huisserie</g:attribute_name><g:attribute_value>Bois lamellé</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Chambranle</g:attribute_name><g:attribute_value>Contreplaqué 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Revêtement</g:attribute_name><g:attribute_value>Laqué RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Paumelles</g:attribute_name><g:attribute_value>3 paumelles invisibles AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Serrure</g:attribute_name><g:attribute_value>Magnétique AGB avec clé et gâche, finition chrome satiné</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Standard, comprise dans le prix</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Joint</g:attribute_name><g:attribute_value>PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ouverture</g:attribute_name><g:attribute_value>Battante / Coulissante / Pivotante-coulissante</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Largeur standard</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (battante et coulissante)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Hauteur standard</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Épaisseur du vantail</g:attribute_name><g:attribute_value>44 mm, âme alvéolaire</g:attribute_value></g:product_detail>
+</item>
+<item>
 <g:id>porta-aurea</g:id>
 <title>Porte intérieure battante sur mesure, laquée rainurée toutes teintes RAL – Porte Aurea</title>
 <description>Porte Aurea: proportions du nombre d'or. Ouverture : battante. Finition : laquée rainurée toutes teintes RAL. Compris dans le prix : vantail de 44 mm, huisserie en bois, chambranles en contreplaqué, 3 paumelles invisibles AGB, serrure magnétique AGB et poignée standard. Sur mesure au centimètre : largeur sans supplément et hauteur au même prix jusqu'à 2200 mm de vantail ; dimensions standard 60, 70, 80 et 90 × 210 cm. Fabriquée en Italie dans l'usine Pandoora de Fontanelle (Trévise), livrée emballée avec quincaillerie et notice de pose.</description>
@@ -1099,6 +1137,44 @@
 <g:product_detail><g:attribute_name>Ouverture</g:attribute_name><g:attribute_value>Coulissante en applique, système Magic</g:attribute_value></g:product_detail>
 <g:product_detail><g:attribute_name>Rail</g:attribute_name><g:attribute_value>Caché derrière le vantail</g:attribute_value></g:product_detail>
 <g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Cuvette encastrée, à confirmer à la commande</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-beat</g:id>
+<title>Porte intérieure battante sur mesure, laquée rainurée toutes teintes RAL – Porte Beat</title>
+<description>Porte Beat: lignes verticales de longueurs différentes. Ouverture : battante. Finition : laquée rainurée toutes teintes RAL. Compris dans le prix : vantail de 44 mm, huisserie en bois, chambranles en contreplaqué, 3 paumelles invisibles AGB, serrure magnétique AGB et poignée standard. Sur mesure au centimètre : largeur sans supplément et hauteur au même prix jusqu'à 2200 mm de vantail ; dimensions standard 60, 70, 80 et 90 × 210 cm. Fabriquée en Italie dans l'usine Pandoora de Fontanelle (Trévise), livrée emballée avec quincaillerie et notice de pose.</description>
+<link>https://pandooragroup.it/fr/boutique/portes-interieures/porte-beat/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-beat.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/beat.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-beat</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:color>Blanc</g:color>
+<g:material>Bois laqué</g:material>
+<g:product_highlight>Fabriquée en Italie (Fontanelle, Trévise)</g:product_highlight>
+<g:product_highlight>Sur mesure au centimètre sans supplément</g:product_highlight>
+<g:product_highlight>3 paumelles invisibles AGB et serrure magnétique</g:product_highlight>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panneau de porte</g:attribute_name><g:attribute_value>Parements en HDF hydrofuge de 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Huisserie</g:attribute_name><g:attribute_value>Bois lamellé</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Chambranle</g:attribute_name><g:attribute_value>Contreplaqué 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Revêtement</g:attribute_name><g:attribute_value>Laqué RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Paumelles</g:attribute_name><g:attribute_value>3 paumelles invisibles AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Serrure</g:attribute_name><g:attribute_value>Magnétique AGB avec clé et gâche, finition chrome satiné</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Standard, comprise dans le prix</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Joint</g:attribute_name><g:attribute_value>PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ouverture</g:attribute_name><g:attribute_value>Battante / Coulissante / Pivotante-coulissante</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Largeur standard</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (battante et coulissante)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Hauteur standard</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Épaisseur du vantail</g:attribute_name><g:attribute_value>44 mm, âme alvéolaire</g:attribute_value></g:product_detail>
 </item>
 <item>
 <g:id>porta-bianco</g:id>
@@ -1467,6 +1543,44 @@
 <g:product_detail><g:attribute_name>Ouverture</g:attribute_name><g:attribute_value>Coulissante en applique, système Magic</g:attribute_value></g:product_detail>
 <g:product_detail><g:attribute_name>Rail</g:attribute_name><g:attribute_value>Caché derrière le vantail</g:attribute_value></g:product_detail>
 <g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Cuvette encastrée, à confirmer à la commande</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-bloom</g:id>
+<title>Porte intérieure battante sur mesure, laquée rainurée toutes teintes RAL – Porte Bloom</title>
+<description>Porte Bloom: cercles entrelacés formant des fleurs. Ouverture : battante. Finition : laquée rainurée toutes teintes RAL. Compris dans le prix : vantail de 44 mm, huisserie en bois, chambranles en contreplaqué, 3 paumelles invisibles AGB, serrure magnétique AGB et poignée standard. Sur mesure au centimètre : largeur sans supplément et hauteur au même prix jusqu'à 2200 mm de vantail ; dimensions standard 60, 70, 80 et 90 × 210 cm. Fabriquée en Italie dans l'usine Pandoora de Fontanelle (Trévise), livrée emballée avec quincaillerie et notice de pose.</description>
+<link>https://pandooragroup.it/fr/boutique/portes-interieures/porte-bloom/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-bloom.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/bloom.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-bloom</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:color>Blanc</g:color>
+<g:material>Bois laqué</g:material>
+<g:product_highlight>Fabriquée en Italie (Fontanelle, Trévise)</g:product_highlight>
+<g:product_highlight>Sur mesure au centimètre sans supplément</g:product_highlight>
+<g:product_highlight>3 paumelles invisibles AGB et serrure magnétique</g:product_highlight>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panneau de porte</g:attribute_name><g:attribute_value>Parements en HDF hydrofuge de 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Huisserie</g:attribute_name><g:attribute_value>Bois lamellé</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Chambranle</g:attribute_name><g:attribute_value>Contreplaqué 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Revêtement</g:attribute_name><g:attribute_value>Laqué RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Paumelles</g:attribute_name><g:attribute_value>3 paumelles invisibles AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Serrure</g:attribute_name><g:attribute_value>Magnétique AGB avec clé et gâche, finition chrome satiné</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Standard, comprise dans le prix</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Joint</g:attribute_name><g:attribute_value>PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ouverture</g:attribute_name><g:attribute_value>Battante / Coulissante / Pivotante-coulissante</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Largeur standard</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (battante et coulissante)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Hauteur standard</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Épaisseur du vantail</g:attribute_name><g:attribute_value>44 mm, âme alvéolaire</g:attribute_value></g:product_detail>
 </item>
 <item>
 <g:id>porta-diagona</g:id>
@@ -2384,6 +2498,44 @@
 <g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Cuvette encastrée, à confirmer à la commande</g:attribute_value></g:product_detail>
 </item>
 <item>
+<g:id>porta-drop</g:id>
+<title>Porte intérieure battante sur mesure, laquée rainurée toutes teintes RAL – Porte Drop</title>
+<description>Porte Drop: trois contours de goutte concentriques. Ouverture : battante. Finition : laquée rainurée toutes teintes RAL. Compris dans le prix : vantail de 44 mm, huisserie en bois, chambranles en contreplaqué, 3 paumelles invisibles AGB, serrure magnétique AGB et poignée standard. Sur mesure au centimètre : largeur sans supplément et hauteur au même prix jusqu'à 2200 mm de vantail ; dimensions standard 60, 70, 80 et 90 × 210 cm. Fabriquée en Italie dans l'usine Pandoora de Fontanelle (Trévise), livrée emballée avec quincaillerie et notice de pose.</description>
+<link>https://pandooragroup.it/fr/boutique/portes-interieures/porte-drop/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-drop.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/drop.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-drop</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:color>Blanc</g:color>
+<g:material>Bois laqué</g:material>
+<g:product_highlight>Fabriquée en Italie (Fontanelle, Trévise)</g:product_highlight>
+<g:product_highlight>Sur mesure au centimètre sans supplément</g:product_highlight>
+<g:product_highlight>3 paumelles invisibles AGB et serrure magnétique</g:product_highlight>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panneau de porte</g:attribute_name><g:attribute_value>Parements en HDF hydrofuge de 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Huisserie</g:attribute_name><g:attribute_value>Bois lamellé</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Chambranle</g:attribute_name><g:attribute_value>Contreplaqué 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Revêtement</g:attribute_name><g:attribute_value>Laqué RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Paumelles</g:attribute_name><g:attribute_value>3 paumelles invisibles AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Serrure</g:attribute_name><g:attribute_value>Magnétique AGB avec clé et gâche, finition chrome satiné</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Standard, comprise dans le prix</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Joint</g:attribute_name><g:attribute_value>PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ouverture</g:attribute_name><g:attribute_value>Battante / Coulissante / Pivotante-coulissante</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Largeur standard</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (battante et coulissante)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Hauteur standard</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Épaisseur du vantail</g:attribute_name><g:attribute_value>44 mm, âme alvéolaire</g:attribute_value></g:product_detail>
+</item>
+<item>
 <g:id>porta-ellis</g:id>
 <title>Porte intérieure battante sur mesure, laquée rainurée toutes teintes RAL – Porte Ellis</title>
 <description>Porte Ellis: grand ovale fraisé sur toute la hauteur. Ouverture : battante. Finition : laquée rainurée toutes teintes RAL. Compris dans le prix : vantail de 44 mm, huisserie en bois, chambranles en contreplaqué, 3 paumelles invisibles AGB, serrure magnétique AGB et poignée standard. Sur mesure au centimètre : largeur sans supplément et hauteur au même prix jusqu'à 2200 mm de vantail ; dimensions standard 60, 70, 80 et 90 × 210 cm. Fabriquée en Italie dans l'usine Pandoora de Fontanelle (Trévise), livrée emballée avec quincaillerie et notice de pose.</description>
@@ -2750,6 +2902,44 @@
 <g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Cuvette encastrée, à confirmer à la commande</g:attribute_value></g:product_detail>
 </item>
 <item>
+<g:id>porta-fade</g:id>
+<title>Porte intérieure battante sur mesure, laquée rainurée toutes teintes RAL – Porte Fade</title>
+<description>Porte Fade: lignes horizontales de plus en plus serrées vers le bas. Ouverture : battante. Finition : laquée rainurée toutes teintes RAL. Compris dans le prix : vantail de 44 mm, huisserie en bois, chambranles en contreplaqué, 3 paumelles invisibles AGB, serrure magnétique AGB et poignée standard. Sur mesure au centimètre : largeur sans supplément et hauteur au même prix jusqu'à 2200 mm de vantail ; dimensions standard 60, 70, 80 et 90 × 210 cm. Fabriquée en Italie dans l'usine Pandoora de Fontanelle (Trévise), livrée emballée avec quincaillerie et notice de pose.</description>
+<link>https://pandooragroup.it/fr/boutique/portes-interieures/porte-fade/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-fade.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/fade.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-fade</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:color>Blanc</g:color>
+<g:material>Bois laqué</g:material>
+<g:product_highlight>Fabriquée en Italie (Fontanelle, Trévise)</g:product_highlight>
+<g:product_highlight>Sur mesure au centimètre sans supplément</g:product_highlight>
+<g:product_highlight>3 paumelles invisibles AGB et serrure magnétique</g:product_highlight>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panneau de porte</g:attribute_name><g:attribute_value>Parements en HDF hydrofuge de 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Huisserie</g:attribute_name><g:attribute_value>Bois lamellé</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Chambranle</g:attribute_name><g:attribute_value>Contreplaqué 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Revêtement</g:attribute_name><g:attribute_value>Laqué RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Paumelles</g:attribute_name><g:attribute_value>3 paumelles invisibles AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Serrure</g:attribute_name><g:attribute_value>Magnétique AGB avec clé et gâche, finition chrome satiné</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Standard, comprise dans le prix</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Joint</g:attribute_name><g:attribute_value>PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ouverture</g:attribute_name><g:attribute_value>Battante / Coulissante / Pivotante-coulissante</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Largeur standard</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (battante et coulissante)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Hauteur standard</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Épaisseur du vantail</g:attribute_name><g:attribute_value>44 mm, âme alvéolaire</g:attribute_value></g:product_detail>
+</item>
+<item>
 <g:id>porta-filo-muro</g:id>
 <title>Porte intérieure affleurante sur mesure, laquée toutes teintes RAL – Porte affleurante</title>
 <description>Porte affleurante: vantail affleurant au mur, huisserie cachée dans le mur. Ouverture : affleurante. Finition : laquée toutes teintes RAL. Compris dans le prix : vantail de 44 mm, huisserie en bois, chambranles en contreplaqué, 3 paumelles invisibles AGB, serrure magnétique AGB et poignée standard. Sur mesure au centimètre : largeur sans supplément et hauteur au même prix jusqu'à 2200 mm de vantail ; dimensions standard 60, 70, 80 et 90 × 210 cm. Fabriquée en Italie dans l'usine Pandoora de Fontanelle (Trévise), livrée emballée avec quincaillerie et notice de pose.</description>
@@ -2783,6 +2973,82 @@
 <g:product_detail><g:attribute_name>Joint</g:attribute_name><g:attribute_value>PVC</g:attribute_value></g:product_detail>
 <g:product_detail><g:attribute_name>Ouverture</g:attribute_name><g:attribute_value>Battante</g:attribute_value></g:product_detail>
 <g:product_detail><g:attribute_name>Largeur standard</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Hauteur standard</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Épaisseur du vantail</g:attribute_name><g:attribute_value>44 mm, âme alvéolaire</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-flow</g:id>
+<title>Porte intérieure battante sur mesure, laquée rainurée toutes teintes RAL – Porte Flow</title>
+<description>Porte Flow: six lignes ondulées sur toute la hauteur. Ouverture : battante. Finition : laquée rainurée toutes teintes RAL. Compris dans le prix : vantail de 44 mm, huisserie en bois, chambranles en contreplaqué, 3 paumelles invisibles AGB, serrure magnétique AGB et poignée standard. Sur mesure au centimètre : largeur sans supplément et hauteur au même prix jusqu'à 2200 mm de vantail ; dimensions standard 60, 70, 80 et 90 × 210 cm. Fabriquée en Italie dans l'usine Pandoora de Fontanelle (Trévise), livrée emballée avec quincaillerie et notice de pose.</description>
+<link>https://pandooragroup.it/fr/boutique/portes-interieures/porte-flow/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-flow.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/flow.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-flow</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:color>Blanc</g:color>
+<g:material>Bois laqué</g:material>
+<g:product_highlight>Fabriquée en Italie (Fontanelle, Trévise)</g:product_highlight>
+<g:product_highlight>Sur mesure au centimètre sans supplément</g:product_highlight>
+<g:product_highlight>3 paumelles invisibles AGB et serrure magnétique</g:product_highlight>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panneau de porte</g:attribute_name><g:attribute_value>Parements en HDF hydrofuge de 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Huisserie</g:attribute_name><g:attribute_value>Bois lamellé</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Chambranle</g:attribute_name><g:attribute_value>Contreplaqué 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Revêtement</g:attribute_name><g:attribute_value>Laqué RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Paumelles</g:attribute_name><g:attribute_value>3 paumelles invisibles AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Serrure</g:attribute_name><g:attribute_value>Magnétique AGB avec clé et gâche, finition chrome satiné</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Standard, comprise dans le prix</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Joint</g:attribute_name><g:attribute_value>PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ouverture</g:attribute_name><g:attribute_value>Battante / Coulissante / Pivotante-coulissante</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Largeur standard</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (battante et coulissante)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Hauteur standard</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Épaisseur du vantail</g:attribute_name><g:attribute_value>44 mm, âme alvéolaire</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-focus</g:id>
+<title>Porte intérieure battante sur mesure, laquée rainurée toutes teintes RAL – Porte Focus</title>
+<description>Porte Focus: trois cadres rectangulaires concentriques. Ouverture : battante. Finition : laquée rainurée toutes teintes RAL. Compris dans le prix : vantail de 44 mm, huisserie en bois, chambranles en contreplaqué, 3 paumelles invisibles AGB, serrure magnétique AGB et poignée standard. Sur mesure au centimètre : largeur sans supplément et hauteur au même prix jusqu'à 2200 mm de vantail ; dimensions standard 60, 70, 80 et 90 × 210 cm. Fabriquée en Italie dans l'usine Pandoora de Fontanelle (Trévise), livrée emballée avec quincaillerie et notice de pose.</description>
+<link>https://pandooragroup.it/fr/boutique/portes-interieures/porte-focus/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-focus.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/focus.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-focus</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:color>Blanc</g:color>
+<g:material>Bois laqué</g:material>
+<g:product_highlight>Fabriquée en Italie (Fontanelle, Trévise)</g:product_highlight>
+<g:product_highlight>Sur mesure au centimètre sans supplément</g:product_highlight>
+<g:product_highlight>3 paumelles invisibles AGB et serrure magnétique</g:product_highlight>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panneau de porte</g:attribute_name><g:attribute_value>Parements en HDF hydrofuge de 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Huisserie</g:attribute_name><g:attribute_value>Bois lamellé</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Chambranle</g:attribute_name><g:attribute_value>Contreplaqué 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Revêtement</g:attribute_name><g:attribute_value>Laqué RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Paumelles</g:attribute_name><g:attribute_value>3 paumelles invisibles AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Serrure</g:attribute_name><g:attribute_value>Magnétique AGB avec clé et gâche, finition chrome satiné</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Standard, comprise dans le prix</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Joint</g:attribute_name><g:attribute_value>PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ouverture</g:attribute_name><g:attribute_value>Battante / Coulissante / Pivotante-coulissante</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Largeur standard</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (battante et coulissante)</g:attribute_value></g:product_detail>
 <g:product_detail><g:attribute_name>Hauteur standard</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
 <g:product_detail><g:attribute_name>Épaisseur du vantail</g:attribute_name><g:attribute_value>44 mm, âme alvéolaire</g:attribute_value></g:product_detail>
 </item>
@@ -2969,6 +3235,82 @@
 <g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Cuvette encastrée, à confirmer à la commande</g:attribute_value></g:product_detail>
 </item>
 <item>
+<g:id>porta-helix</g:id>
+<title>Porte intérieure battante sur mesure, laquée rainurée toutes teintes RAL – Porte Helix</title>
+<description>Porte Helix: double ligne qui se croise en spirale. Ouverture : battante. Finition : laquée rainurée toutes teintes RAL. Compris dans le prix : vantail de 44 mm, huisserie en bois, chambranles en contreplaqué, 3 paumelles invisibles AGB, serrure magnétique AGB et poignée standard. Sur mesure au centimètre : largeur sans supplément et hauteur au même prix jusqu'à 2200 mm de vantail ; dimensions standard 60, 70, 80 et 90 × 210 cm. Fabriquée en Italie dans l'usine Pandoora de Fontanelle (Trévise), livrée emballée avec quincaillerie et notice de pose.</description>
+<link>https://pandooragroup.it/fr/boutique/portes-interieures/porte-helix/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-helix.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/helix.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-helix</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:color>Blanc</g:color>
+<g:material>Bois laqué</g:material>
+<g:product_highlight>Fabriquée en Italie (Fontanelle, Trévise)</g:product_highlight>
+<g:product_highlight>Sur mesure au centimètre sans supplément</g:product_highlight>
+<g:product_highlight>3 paumelles invisibles AGB et serrure magnétique</g:product_highlight>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panneau de porte</g:attribute_name><g:attribute_value>Parements en HDF hydrofuge de 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Huisserie</g:attribute_name><g:attribute_value>Bois lamellé</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Chambranle</g:attribute_name><g:attribute_value>Contreplaqué 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Revêtement</g:attribute_name><g:attribute_value>Laqué RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Paumelles</g:attribute_name><g:attribute_value>3 paumelles invisibles AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Serrure</g:attribute_name><g:attribute_value>Magnétique AGB avec clé et gâche, finition chrome satiné</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Standard, comprise dans le prix</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Joint</g:attribute_name><g:attribute_value>PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ouverture</g:attribute_name><g:attribute_value>Battante / Coulissante / Pivotante-coulissante</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Largeur standard</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (battante et coulissante)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Hauteur standard</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Épaisseur du vantail</g:attribute_name><g:attribute_value>44 mm, âme alvéolaire</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-hexa</g:id>
+<title>Porte intérieure battante sur mesure, laquée rainurée toutes teintes RAL – Porte Hexa</title>
+<description>Porte Hexa: hexagones descendant en diagonale. Ouverture : battante. Finition : laquée rainurée toutes teintes RAL. Compris dans le prix : vantail de 44 mm, huisserie en bois, chambranles en contreplaqué, 3 paumelles invisibles AGB, serrure magnétique AGB et poignée standard. Sur mesure au centimètre : largeur sans supplément et hauteur au même prix jusqu'à 2200 mm de vantail ; dimensions standard 60, 70, 80 et 90 × 210 cm. Fabriquée en Italie dans l'usine Pandoora de Fontanelle (Trévise), livrée emballée avec quincaillerie et notice de pose.</description>
+<link>https://pandooragroup.it/fr/boutique/portes-interieures/porte-hexa/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-hexa.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/hexa.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-hexa</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:color>Blanc</g:color>
+<g:material>Bois laqué</g:material>
+<g:product_highlight>Fabriquée en Italie (Fontanelle, Trévise)</g:product_highlight>
+<g:product_highlight>Sur mesure au centimètre sans supplément</g:product_highlight>
+<g:product_highlight>3 paumelles invisibles AGB et serrure magnétique</g:product_highlight>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panneau de porte</g:attribute_name><g:attribute_value>Parements en HDF hydrofuge de 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Huisserie</g:attribute_name><g:attribute_value>Bois lamellé</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Chambranle</g:attribute_name><g:attribute_value>Contreplaqué 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Revêtement</g:attribute_name><g:attribute_value>Laqué RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Paumelles</g:attribute_name><g:attribute_value>3 paumelles invisibles AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Serrure</g:attribute_name><g:attribute_value>Magnétique AGB avec clé et gâche, finition chrome satiné</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Standard, comprise dans le prix</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Joint</g:attribute_name><g:attribute_value>PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ouverture</g:attribute_name><g:attribute_value>Battante / Coulissante / Pivotante-coulissante</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Largeur standard</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (battante et coulissante)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Hauteur standard</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Épaisseur du vantail</g:attribute_name><g:attribute_value>44 mm, âme alvéolaire</g:attribute_value></g:product_detail>
+</item>
+<item>
 <g:id>porta-horizon</g:id>
 <title>Porte intérieure battante sur mesure, laquée rainurée toutes teintes RAL – Porte Horizon</title>
 <description>Porte Horizon: lignes horizontales parallèles sur toute la largeur. Ouverture : battante. Finition : laquée rainurée toutes teintes RAL. Compris dans le prix : vantail de 44 mm, huisserie en bois, chambranles en contreplaqué, 3 paumelles invisibles AGB, serrure magnétique AGB et poignée standard. Sur mesure au centimètre : largeur sans supplément et hauteur au même prix jusqu'à 2200 mm de vantail ; dimensions standard 60, 70, 80 et 90 × 210 cm. Fabriquée en Italie dans l'usine Pandoora de Fontanelle (Trévise), livrée emballée avec quincaillerie et notice de pose.</description>
@@ -3152,6 +3494,234 @@
 <g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Cuvette encastrée, à confirmer à la commande</g:attribute_value></g:product_detail>
 </item>
 <item>
+<g:id>porta-jungle</g:id>
+<title>Porte intérieure battante sur mesure, laquée rainurée toutes teintes RAL – Porte Jungle</title>
+<description>Porte Jungle: grande feuille avec ses nervures. Ouverture : battante. Finition : laquée rainurée toutes teintes RAL. Compris dans le prix : vantail de 44 mm, huisserie en bois, chambranles en contreplaqué, 3 paumelles invisibles AGB, serrure magnétique AGB et poignée standard. Sur mesure au centimètre : largeur sans supplément et hauteur au même prix jusqu'à 2200 mm de vantail ; dimensions standard 60, 70, 80 et 90 × 210 cm. Fabriquée en Italie dans l'usine Pandoora de Fontanelle (Trévise), livrée emballée avec quincaillerie et notice de pose.</description>
+<link>https://pandooragroup.it/fr/boutique/portes-interieures/porte-jungle/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-jungle.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/jungle.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-jungle</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:color>Blanc</g:color>
+<g:material>Bois laqué</g:material>
+<g:product_highlight>Fabriquée en Italie (Fontanelle, Trévise)</g:product_highlight>
+<g:product_highlight>Sur mesure au centimètre sans supplément</g:product_highlight>
+<g:product_highlight>3 paumelles invisibles AGB et serrure magnétique</g:product_highlight>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panneau de porte</g:attribute_name><g:attribute_value>Parements en HDF hydrofuge de 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Huisserie</g:attribute_name><g:attribute_value>Bois lamellé</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Chambranle</g:attribute_name><g:attribute_value>Contreplaqué 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Revêtement</g:attribute_name><g:attribute_value>Laqué RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Paumelles</g:attribute_name><g:attribute_value>3 paumelles invisibles AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Serrure</g:attribute_name><g:attribute_value>Magnétique AGB avec clé et gâche, finition chrome satiné</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Standard, comprise dans le prix</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Joint</g:attribute_name><g:attribute_value>PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ouverture</g:attribute_name><g:attribute_value>Battante / Coulissante / Pivotante-coulissante</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Largeur standard</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (battante et coulissante)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Hauteur standard</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Épaisseur du vantail</g:attribute_name><g:attribute_value>44 mm, âme alvéolaire</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-kode</g:id>
+<title>Porte intérieure battante sur mesure, laquée rainurée toutes teintes RAL – Porte Kode</title>
+<description>Porte Kode: faisceau de sept lignes verticales sur un côté. Ouverture : battante. Finition : laquée rainurée toutes teintes RAL. Compris dans le prix : vantail de 44 mm, huisserie en bois, chambranles en contreplaqué, 3 paumelles invisibles AGB, serrure magnétique AGB et poignée standard. Sur mesure au centimètre : largeur sans supplément et hauteur au même prix jusqu'à 2200 mm de vantail ; dimensions standard 60, 70, 80 et 90 × 210 cm. Fabriquée en Italie dans l'usine Pandoora de Fontanelle (Trévise), livrée emballée avec quincaillerie et notice de pose.</description>
+<link>https://pandooragroup.it/fr/boutique/portes-interieures/porte-kode/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-kode.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/kode.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-kode</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:color>Blanc</g:color>
+<g:material>Bois laqué</g:material>
+<g:product_highlight>Fabriquée en Italie (Fontanelle, Trévise)</g:product_highlight>
+<g:product_highlight>Sur mesure au centimètre sans supplément</g:product_highlight>
+<g:product_highlight>3 paumelles invisibles AGB et serrure magnétique</g:product_highlight>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panneau de porte</g:attribute_name><g:attribute_value>Parements en HDF hydrofuge de 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Huisserie</g:attribute_name><g:attribute_value>Bois lamellé</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Chambranle</g:attribute_name><g:attribute_value>Contreplaqué 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Revêtement</g:attribute_name><g:attribute_value>Laqué RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Paumelles</g:attribute_name><g:attribute_value>3 paumelles invisibles AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Serrure</g:attribute_name><g:attribute_value>Magnétique AGB avec clé et gâche, finition chrome satiné</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Standard, comprise dans le prix</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Joint</g:attribute_name><g:attribute_value>PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ouverture</g:attribute_name><g:attribute_value>Battante / Coulissante / Pivotante-coulissante</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Largeur standard</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (battante et coulissante)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Hauteur standard</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Épaisseur du vantail</g:attribute_name><g:attribute_value>44 mm, âme alvéolaire</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-koi</g:id>
+<title>Porte intérieure battante sur mesure, laquée rainurée toutes teintes RAL – Porte Koi</title>
+<description>Porte Koi: écailles arrondies en rangs superposés. Ouverture : battante. Finition : laquée rainurée toutes teintes RAL. Compris dans le prix : vantail de 44 mm, huisserie en bois, chambranles en contreplaqué, 3 paumelles invisibles AGB, serrure magnétique AGB et poignée standard. Sur mesure au centimètre : largeur sans supplément et hauteur au même prix jusqu'à 2200 mm de vantail ; dimensions standard 60, 70, 80 et 90 × 210 cm. Fabriquée en Italie dans l'usine Pandoora de Fontanelle (Trévise), livrée emballée avec quincaillerie et notice de pose.</description>
+<link>https://pandooragroup.it/fr/boutique/portes-interieures/porte-koi/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-koi.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/koi.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-koi</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:color>Blanc</g:color>
+<g:material>Bois laqué</g:material>
+<g:product_highlight>Fabriquée en Italie (Fontanelle, Trévise)</g:product_highlight>
+<g:product_highlight>Sur mesure au centimètre sans supplément</g:product_highlight>
+<g:product_highlight>3 paumelles invisibles AGB et serrure magnétique</g:product_highlight>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panneau de porte</g:attribute_name><g:attribute_value>Parements en HDF hydrofuge de 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Huisserie</g:attribute_name><g:attribute_value>Bois lamellé</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Chambranle</g:attribute_name><g:attribute_value>Contreplaqué 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Revêtement</g:attribute_name><g:attribute_value>Laqué RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Paumelles</g:attribute_name><g:attribute_value>3 paumelles invisibles AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Serrure</g:attribute_name><g:attribute_value>Magnétique AGB avec clé et gâche, finition chrome satiné</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Standard, comprise dans le prix</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Joint</g:attribute_name><g:attribute_value>PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ouverture</g:attribute_name><g:attribute_value>Battante / Coulissante / Pivotante-coulissante</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Largeur standard</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (battante et coulissante)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Hauteur standard</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Épaisseur du vantail</g:attribute_name><g:attribute_value>44 mm, âme alvéolaire</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-kyoto</g:id>
+<title>Porte intérieure battante sur mesure, laquée rainurée toutes teintes RAL – Porte Kyoto</title>
+<description>Porte Kyoto: lames décalées comme des cannes de bambou. Ouverture : battante. Finition : laquée rainurée toutes teintes RAL. Compris dans le prix : vantail de 44 mm, huisserie en bois, chambranles en contreplaqué, 3 paumelles invisibles AGB, serrure magnétique AGB et poignée standard. Sur mesure au centimètre : largeur sans supplément et hauteur au même prix jusqu'à 2200 mm de vantail ; dimensions standard 60, 70, 80 et 90 × 210 cm. Fabriquée en Italie dans l'usine Pandoora de Fontanelle (Trévise), livrée emballée avec quincaillerie et notice de pose.</description>
+<link>https://pandooragroup.it/fr/boutique/portes-interieures/porte-kyoto/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-kyoto.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/kyoto.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-kyoto</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:color>Blanc</g:color>
+<g:material>Bois laqué</g:material>
+<g:product_highlight>Fabriquée en Italie (Fontanelle, Trévise)</g:product_highlight>
+<g:product_highlight>Sur mesure au centimètre sans supplément</g:product_highlight>
+<g:product_highlight>3 paumelles invisibles AGB et serrure magnétique</g:product_highlight>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panneau de porte</g:attribute_name><g:attribute_value>Parements en HDF hydrofuge de 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Huisserie</g:attribute_name><g:attribute_value>Bois lamellé</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Chambranle</g:attribute_name><g:attribute_value>Contreplaqué 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Revêtement</g:attribute_name><g:attribute_value>Laqué RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Paumelles</g:attribute_name><g:attribute_value>3 paumelles invisibles AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Serrure</g:attribute_name><g:attribute_value>Magnétique AGB avec clé et gâche, finition chrome satiné</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Standard, comprise dans le prix</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Joint</g:attribute_name><g:attribute_value>PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ouverture</g:attribute_name><g:attribute_value>Battante / Coulissante / Pivotante-coulissante</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Largeur standard</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (battante et coulissante)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Hauteur standard</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Épaisseur du vantail</g:attribute_name><g:attribute_value>44 mm, âme alvéolaire</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-loft</g:id>
+<title>Porte intérieure battante sur mesure, laquée rainurée toutes teintes RAL – Porte Loft</title>
+<description>Porte Loft: panneaux asymétriques de tailles différentes. Ouverture : battante. Finition : laquée rainurée toutes teintes RAL. Compris dans le prix : vantail de 44 mm, huisserie en bois, chambranles en contreplaqué, 3 paumelles invisibles AGB, serrure magnétique AGB et poignée standard. Sur mesure au centimètre : largeur sans supplément et hauteur au même prix jusqu'à 2200 mm de vantail ; dimensions standard 60, 70, 80 et 90 × 210 cm. Fabriquée en Italie dans l'usine Pandoora de Fontanelle (Trévise), livrée emballée avec quincaillerie et notice de pose.</description>
+<link>https://pandooragroup.it/fr/boutique/portes-interieures/porte-loft/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-loft.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/loft.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-loft</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:color>Blanc</g:color>
+<g:material>Bois laqué</g:material>
+<g:product_highlight>Fabriquée en Italie (Fontanelle, Trévise)</g:product_highlight>
+<g:product_highlight>Sur mesure au centimètre sans supplément</g:product_highlight>
+<g:product_highlight>3 paumelles invisibles AGB et serrure magnétique</g:product_highlight>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panneau de porte</g:attribute_name><g:attribute_value>Parements en HDF hydrofuge de 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Huisserie</g:attribute_name><g:attribute_value>Bois lamellé</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Chambranle</g:attribute_name><g:attribute_value>Contreplaqué 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Revêtement</g:attribute_name><g:attribute_value>Laqué RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Paumelles</g:attribute_name><g:attribute_value>3 paumelles invisibles AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Serrure</g:attribute_name><g:attribute_value>Magnétique AGB avec clé et gâche, finition chrome satiné</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Standard, comprise dans le prix</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Joint</g:attribute_name><g:attribute_value>PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ouverture</g:attribute_name><g:attribute_value>Battante / Coulissante / Pivotante-coulissante</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Largeur standard</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (battante et coulissante)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Hauteur standard</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Épaisseur du vantail</g:attribute_name><g:attribute_value>44 mm, âme alvéolaire</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-manhattan</g:id>
+<title>Porte intérieure battante sur mesure, laquée rainurée toutes teintes RAL – Porte Manhattan</title>
+<description>Porte Manhattan: grille régulière de carreaux. Ouverture : battante. Finition : laquée rainurée toutes teintes RAL. Compris dans le prix : vantail de 44 mm, huisserie en bois, chambranles en contreplaqué, 3 paumelles invisibles AGB, serrure magnétique AGB et poignée standard. Sur mesure au centimètre : largeur sans supplément et hauteur au même prix jusqu'à 2200 mm de vantail ; dimensions standard 60, 70, 80 et 90 × 210 cm. Fabriquée en Italie dans l'usine Pandoora de Fontanelle (Trévise), livrée emballée avec quincaillerie et notice de pose.</description>
+<link>https://pandooragroup.it/fr/boutique/portes-interieures/porte-manhattan/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-manhattan.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/manhattan.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-manhattan</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:color>Blanc</g:color>
+<g:material>Bois laqué</g:material>
+<g:product_highlight>Fabriquée en Italie (Fontanelle, Trévise)</g:product_highlight>
+<g:product_highlight>Sur mesure au centimètre sans supplément</g:product_highlight>
+<g:product_highlight>3 paumelles invisibles AGB et serrure magnétique</g:product_highlight>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panneau de porte</g:attribute_name><g:attribute_value>Parements en HDF hydrofuge de 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Huisserie</g:attribute_name><g:attribute_value>Bois lamellé</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Chambranle</g:attribute_name><g:attribute_value>Contreplaqué 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Revêtement</g:attribute_name><g:attribute_value>Laqué RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Paumelles</g:attribute_name><g:attribute_value>3 paumelles invisibles AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Serrure</g:attribute_name><g:attribute_value>Magnétique AGB avec clé et gâche, finition chrome satiné</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Standard, comprise dans le prix</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Joint</g:attribute_name><g:attribute_value>PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ouverture</g:attribute_name><g:attribute_value>Battante / Coulissante / Pivotante-coulissante</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Largeur standard</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (battante et coulissante)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Hauteur standard</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Épaisseur du vantail</g:attribute_name><g:attribute_value>44 mm, âme alvéolaire</g:attribute_value></g:product_detail>
+</item>
+<item>
 <g:id>porta-morph</g:id>
 <title>Porte intérieure battante sur mesure, laquée rainurée toutes teintes RAL – Porte Morph</title>
 <description>Porte Morph: formes douces qui se transforment. Ouverture : battante. Finition : laquée rainurée toutes teintes RAL. Compris dans le prix : vantail de 44 mm, huisserie en bois, chambranles en contreplaqué, 3 paumelles invisibles AGB, serrure magnétique AGB et poignée standard. Sur mesure au centimètre : largeur sans supplément et hauteur au même prix jusqu'à 2200 mm de vantail ; dimensions standard 60, 70, 80 et 90 × 210 cm. Fabriquée en Italie dans l'usine Pandoora de Fontanelle (Trévise), livrée emballée avec quincaillerie et notice de pose.</description>
@@ -3333,6 +3903,82 @@
 <g:product_detail><g:attribute_name>Ouverture</g:attribute_name><g:attribute_value>Coulissante en applique, système Magic</g:attribute_value></g:product_detail>
 <g:product_detail><g:attribute_name>Rail</g:attribute_name><g:attribute_value>Caché derrière le vantail</g:attribute_value></g:product_detail>
 <g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Cuvette encastrée, à confirmer à la commande</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-namib</g:id>
+<title>Porte intérieure battante sur mesure, laquée rainurée toutes teintes RAL – Porte Namib</title>
+<description>Porte Namib: courbes douces comme des dunes de sable. Ouverture : battante. Finition : laquée rainurée toutes teintes RAL. Compris dans le prix : vantail de 44 mm, huisserie en bois, chambranles en contreplaqué, 3 paumelles invisibles AGB, serrure magnétique AGB et poignée standard. Sur mesure au centimètre : largeur sans supplément et hauteur au même prix jusqu'à 2200 mm de vantail ; dimensions standard 60, 70, 80 et 90 × 210 cm. Fabriquée en Italie dans l'usine Pandoora de Fontanelle (Trévise), livrée emballée avec quincaillerie et notice de pose.</description>
+<link>https://pandooragroup.it/fr/boutique/portes-interieures/porte-namib/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-namib.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/namib.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-namib</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:color>Blanc</g:color>
+<g:material>Bois laqué</g:material>
+<g:product_highlight>Fabriquée en Italie (Fontanelle, Trévise)</g:product_highlight>
+<g:product_highlight>Sur mesure au centimètre sans supplément</g:product_highlight>
+<g:product_highlight>3 paumelles invisibles AGB et serrure magnétique</g:product_highlight>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panneau de porte</g:attribute_name><g:attribute_value>Parements en HDF hydrofuge de 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Huisserie</g:attribute_name><g:attribute_value>Bois lamellé</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Chambranle</g:attribute_name><g:attribute_value>Contreplaqué 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Revêtement</g:attribute_name><g:attribute_value>Laqué RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Paumelles</g:attribute_name><g:attribute_value>3 paumelles invisibles AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Serrure</g:attribute_name><g:attribute_value>Magnétique AGB avec clé et gâche, finition chrome satiné</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Standard, comprise dans le prix</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Joint</g:attribute_name><g:attribute_value>PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ouverture</g:attribute_name><g:attribute_value>Battante / Coulissante / Pivotante-coulissante</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Largeur standard</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (battante et coulissante)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Hauteur standard</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Épaisseur du vantail</g:attribute_name><g:attribute_value>44 mm, âme alvéolaire</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-nexus</g:id>
+<title>Porte intérieure battante sur mesure, laquée rainurée toutes teintes RAL – Porte Nexus</title>
+<description>Porte Nexus: diagonales croisées formant des losanges. Ouverture : battante. Finition : laquée rainurée toutes teintes RAL. Compris dans le prix : vantail de 44 mm, huisserie en bois, chambranles en contreplaqué, 3 paumelles invisibles AGB, serrure magnétique AGB et poignée standard. Sur mesure au centimètre : largeur sans supplément et hauteur au même prix jusqu'à 2200 mm de vantail ; dimensions standard 60, 70, 80 et 90 × 210 cm. Fabriquée en Italie dans l'usine Pandoora de Fontanelle (Trévise), livrée emballée avec quincaillerie et notice de pose.</description>
+<link>https://pandooragroup.it/fr/boutique/portes-interieures/porte-nexus/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-nexus.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/nexus.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-nexus</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:color>Blanc</g:color>
+<g:material>Bois laqué</g:material>
+<g:product_highlight>Fabriquée en Italie (Fontanelle, Trévise)</g:product_highlight>
+<g:product_highlight>Sur mesure au centimètre sans supplément</g:product_highlight>
+<g:product_highlight>3 paumelles invisibles AGB et serrure magnétique</g:product_highlight>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panneau de porte</g:attribute_name><g:attribute_value>Parements en HDF hydrofuge de 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Huisserie</g:attribute_name><g:attribute_value>Bois lamellé</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Chambranle</g:attribute_name><g:attribute_value>Contreplaqué 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Revêtement</g:attribute_name><g:attribute_value>Laqué RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Paumelles</g:attribute_name><g:attribute_value>3 paumelles invisibles AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Serrure</g:attribute_name><g:attribute_value>Magnétique AGB avec clé et gâche, finition chrome satiné</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Standard, comprise dans le prix</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Joint</g:attribute_name><g:attribute_value>PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ouverture</g:attribute_name><g:attribute_value>Battante / Coulissante / Pivotante-coulissante</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Largeur standard</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (battante et coulissante)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Hauteur standard</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Épaisseur du vantail</g:attribute_name><g:attribute_value>44 mm, âme alvéolaire</g:attribute_value></g:product_detail>
 </item>
 <item>
 <g:id>porta-palissandro-white</g:id>
@@ -4066,6 +4712,386 @@
 <g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Cuvette encastrée, à confirmer à la commande</g:attribute_value></g:product_detail>
 </item>
 <item>
+<g:id>porta-portal</g:id>
+<title>Porte intérieure battante sur mesure, laquée rainurée toutes teintes RAL – Porte Portal</title>
+<description>Porte Portal: trois arcs concentriques jusqu'au sol. Ouverture : battante. Finition : laquée rainurée toutes teintes RAL. Compris dans le prix : vantail de 44 mm, huisserie en bois, chambranles en contreplaqué, 3 paumelles invisibles AGB, serrure magnétique AGB et poignée standard. Sur mesure au centimètre : largeur sans supplément et hauteur au même prix jusqu'à 2200 mm de vantail ; dimensions standard 60, 70, 80 et 90 × 210 cm. Fabriquée en Italie dans l'usine Pandoora de Fontanelle (Trévise), livrée emballée avec quincaillerie et notice de pose.</description>
+<link>https://pandooragroup.it/fr/boutique/portes-interieures/porte-portal/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-portal.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/portal.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-portal</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:color>Blanc</g:color>
+<g:material>Bois laqué</g:material>
+<g:product_highlight>Fabriquée en Italie (Fontanelle, Trévise)</g:product_highlight>
+<g:product_highlight>Sur mesure au centimètre sans supplément</g:product_highlight>
+<g:product_highlight>3 paumelles invisibles AGB et serrure magnétique</g:product_highlight>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panneau de porte</g:attribute_name><g:attribute_value>Parements en HDF hydrofuge de 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Huisserie</g:attribute_name><g:attribute_value>Bois lamellé</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Chambranle</g:attribute_name><g:attribute_value>Contreplaqué 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Revêtement</g:attribute_name><g:attribute_value>Laqué RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Paumelles</g:attribute_name><g:attribute_value>3 paumelles invisibles AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Serrure</g:attribute_name><g:attribute_value>Magnétique AGB avec clé et gâche, finition chrome satiné</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Standard, comprise dans le prix</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Joint</g:attribute_name><g:attribute_value>PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ouverture</g:attribute_name><g:attribute_value>Battante / Coulissante / Pivotante-coulissante</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Largeur standard</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (battante et coulissante)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Hauteur standard</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Épaisseur du vantail</g:attribute_name><g:attribute_value>44 mm, âme alvéolaire</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-prisma</g:id>
+<title>Porte intérieure battante sur mesure, laquée rainurée toutes teintes RAL – Porte Prisma</title>
+<description>Porte Prisma: triangles irréguliers, effet facetté. Ouverture : battante. Finition : laquée rainurée toutes teintes RAL. Compris dans le prix : vantail de 44 mm, huisserie en bois, chambranles en contreplaqué, 3 paumelles invisibles AGB, serrure magnétique AGB et poignée standard. Sur mesure au centimètre : largeur sans supplément et hauteur au même prix jusqu'à 2200 mm de vantail ; dimensions standard 60, 70, 80 et 90 × 210 cm. Fabriquée en Italie dans l'usine Pandoora de Fontanelle (Trévise), livrée emballée avec quincaillerie et notice de pose.</description>
+<link>https://pandooragroup.it/fr/boutique/portes-interieures/porte-prisma/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-prisma.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/prisma.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-prisma</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:color>Blanc</g:color>
+<g:material>Bois laqué</g:material>
+<g:product_highlight>Fabriquée en Italie (Fontanelle, Trévise)</g:product_highlight>
+<g:product_highlight>Sur mesure au centimètre sans supplément</g:product_highlight>
+<g:product_highlight>3 paumelles invisibles AGB et serrure magnétique</g:product_highlight>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panneau de porte</g:attribute_name><g:attribute_value>Parements en HDF hydrofuge de 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Huisserie</g:attribute_name><g:attribute_value>Bois lamellé</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Chambranle</g:attribute_name><g:attribute_value>Contreplaqué 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Revêtement</g:attribute_name><g:attribute_value>Laqué RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Paumelles</g:attribute_name><g:attribute_value>3 paumelles invisibles AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Serrure</g:attribute_name><g:attribute_value>Magnétique AGB avec clé et gâche, finition chrome satiné</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Standard, comprise dans le prix</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Joint</g:attribute_name><g:attribute_value>PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ouverture</g:attribute_name><g:attribute_value>Battante / Coulissante / Pivotante-coulissante</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Largeur standard</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (battante et coulissante)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Hauteur standard</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Épaisseur du vantail</g:attribute_name><g:attribute_value>44 mm, âme alvéolaire</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-royale</g:id>
+<title>Porte intérieure battante sur mesure, laquée rainurée toutes teintes RAL – Porte Royale</title>
+<description>Porte Royale: double cadre aux angles arrondis. Ouverture : battante. Finition : laquée rainurée toutes teintes RAL. Compris dans le prix : vantail de 44 mm, huisserie en bois, chambranles en contreplaqué, 3 paumelles invisibles AGB, serrure magnétique AGB et poignée standard. Sur mesure au centimètre : largeur sans supplément et hauteur au même prix jusqu'à 2200 mm de vantail ; dimensions standard 60, 70, 80 et 90 × 210 cm. Fabriquée en Italie dans l'usine Pandoora de Fontanelle (Trévise), livrée emballée avec quincaillerie et notice de pose.</description>
+<link>https://pandooragroup.it/fr/boutique/portes-interieures/porte-royale/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-royale.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/royale.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-royale</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:color>Blanc</g:color>
+<g:material>Bois laqué</g:material>
+<g:product_highlight>Fabriquée en Italie (Fontanelle, Trévise)</g:product_highlight>
+<g:product_highlight>Sur mesure au centimètre sans supplément</g:product_highlight>
+<g:product_highlight>3 paumelles invisibles AGB et serrure magnétique</g:product_highlight>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panneau de porte</g:attribute_name><g:attribute_value>Parements en HDF hydrofuge de 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Huisserie</g:attribute_name><g:attribute_value>Bois lamellé</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Chambranle</g:attribute_name><g:attribute_value>Contreplaqué 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Revêtement</g:attribute_name><g:attribute_value>Laqué RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Paumelles</g:attribute_name><g:attribute_value>3 paumelles invisibles AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Serrure</g:attribute_name><g:attribute_value>Magnétique AGB avec clé et gâche, finition chrome satiné</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Standard, comprise dans le prix</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Joint</g:attribute_name><g:attribute_value>PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ouverture</g:attribute_name><g:attribute_value>Battante / Coulissante / Pivotante-coulissante</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Largeur standard</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (battante et coulissante)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Hauteur standard</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Épaisseur du vantail</g:attribute_name><g:attribute_value>44 mm, âme alvéolaire</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-seven</g:id>
+<title>Porte intérieure battante sur mesure, laquée rainurée toutes teintes RAL – Porte Seven</title>
+<description>Porte Seven: sept lignes verticales sur toute la hauteur. Ouverture : battante. Finition : laquée rainurée toutes teintes RAL. Compris dans le prix : vantail de 44 mm, huisserie en bois, chambranles en contreplaqué, 3 paumelles invisibles AGB, serrure magnétique AGB et poignée standard. Sur mesure au centimètre : largeur sans supplément et hauteur au même prix jusqu'à 2200 mm de vantail ; dimensions standard 60, 70, 80 et 90 × 210 cm. Fabriquée en Italie dans l'usine Pandoora de Fontanelle (Trévise), livrée emballée avec quincaillerie et notice de pose.</description>
+<link>https://pandooragroup.it/fr/boutique/portes-interieures/porte-seven/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-seven.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/seven.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-seven</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:color>Blanc</g:color>
+<g:material>Bois laqué</g:material>
+<g:product_highlight>Fabriquée en Italie (Fontanelle, Trévise)</g:product_highlight>
+<g:product_highlight>Sur mesure au centimètre sans supplément</g:product_highlight>
+<g:product_highlight>3 paumelles invisibles AGB et serrure magnétique</g:product_highlight>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panneau de porte</g:attribute_name><g:attribute_value>Parements en HDF hydrofuge de 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Huisserie</g:attribute_name><g:attribute_value>Bois lamellé</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Chambranle</g:attribute_name><g:attribute_value>Contreplaqué 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Revêtement</g:attribute_name><g:attribute_value>Laqué RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Paumelles</g:attribute_name><g:attribute_value>3 paumelles invisibles AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Serrure</g:attribute_name><g:attribute_value>Magnétique AGB avec clé et gâche, finition chrome satiné</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Standard, comprise dans le prix</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Joint</g:attribute_name><g:attribute_value>PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ouverture</g:attribute_name><g:attribute_value>Battante / Coulissante / Pivotante-coulissante</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Largeur standard</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (battante et coulissante)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Hauteur standard</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Épaisseur du vantail</g:attribute_name><g:attribute_value>44 mm, âme alvéolaire</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-skala</g:id>
+<title>Porte intérieure battante sur mesure, laquée rainurée toutes teintes RAL – Porte Skala</title>
+<description>Porte Skala: trois lignes en escalier sur la diagonale. Ouverture : battante. Finition : laquée rainurée toutes teintes RAL. Compris dans le prix : vantail de 44 mm, huisserie en bois, chambranles en contreplaqué, 3 paumelles invisibles AGB, serrure magnétique AGB et poignée standard. Sur mesure au centimètre : largeur sans supplément et hauteur au même prix jusqu'à 2200 mm de vantail ; dimensions standard 60, 70, 80 et 90 × 210 cm. Fabriquée en Italie dans l'usine Pandoora de Fontanelle (Trévise), livrée emballée avec quincaillerie et notice de pose.</description>
+<link>https://pandooragroup.it/fr/boutique/portes-interieures/porte-skala/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-skala.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/skala.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-skala</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:color>Blanc</g:color>
+<g:material>Bois laqué</g:material>
+<g:product_highlight>Fabriquée en Italie (Fontanelle, Trévise)</g:product_highlight>
+<g:product_highlight>Sur mesure au centimètre sans supplément</g:product_highlight>
+<g:product_highlight>3 paumelles invisibles AGB et serrure magnétique</g:product_highlight>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panneau de porte</g:attribute_name><g:attribute_value>Parements en HDF hydrofuge de 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Huisserie</g:attribute_name><g:attribute_value>Bois lamellé</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Chambranle</g:attribute_name><g:attribute_value>Contreplaqué 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Revêtement</g:attribute_name><g:attribute_value>Laqué RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Paumelles</g:attribute_name><g:attribute_value>3 paumelles invisibles AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Serrure</g:attribute_name><g:attribute_value>Magnétique AGB avec clé et gâche, finition chrome satiné</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Standard, comprise dans le prix</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Joint</g:attribute_name><g:attribute_value>PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ouverture</g:attribute_name><g:attribute_value>Battante / Coulissante / Pivotante-coulissante</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Largeur standard</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (battante et coulissante)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Hauteur standard</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Épaisseur du vantail</g:attribute_name><g:attribute_value>44 mm, âme alvéolaire</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-solar</g:id>
+<title>Porte intérieure battante sur mesure, laquée rainurée toutes teintes RAL – Porte Solar</title>
+<description>Porte Solar: lignes en rayons depuis un angle. Ouverture : battante. Finition : laquée rainurée toutes teintes RAL. Compris dans le prix : vantail de 44 mm, huisserie en bois, chambranles en contreplaqué, 3 paumelles invisibles AGB, serrure magnétique AGB et poignée standard. Sur mesure au centimètre : largeur sans supplément et hauteur au même prix jusqu'à 2200 mm de vantail ; dimensions standard 60, 70, 80 et 90 × 210 cm. Fabriquée en Italie dans l'usine Pandoora de Fontanelle (Trévise), livrée emballée avec quincaillerie et notice de pose.</description>
+<link>https://pandooragroup.it/fr/boutique/portes-interieures/porte-solar/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-solar.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/solar.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-solar</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:color>Blanc</g:color>
+<g:material>Bois laqué</g:material>
+<g:product_highlight>Fabriquée en Italie (Fontanelle, Trévise)</g:product_highlight>
+<g:product_highlight>Sur mesure au centimètre sans supplément</g:product_highlight>
+<g:product_highlight>3 paumelles invisibles AGB et serrure magnétique</g:product_highlight>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panneau de porte</g:attribute_name><g:attribute_value>Parements en HDF hydrofuge de 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Huisserie</g:attribute_name><g:attribute_value>Bois lamellé</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Chambranle</g:attribute_name><g:attribute_value>Contreplaqué 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Revêtement</g:attribute_name><g:attribute_value>Laqué RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Paumelles</g:attribute_name><g:attribute_value>3 paumelles invisibles AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Serrure</g:attribute_name><g:attribute_value>Magnétique AGB avec clé et gâche, finition chrome satiné</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Standard, comprise dans le prix</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Joint</g:attribute_name><g:attribute_value>PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ouverture</g:attribute_name><g:attribute_value>Battante / Coulissante / Pivotante-coulissante</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Largeur standard</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (battante et coulissante)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Hauteur standard</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Épaisseur du vantail</g:attribute_name><g:attribute_value>44 mm, âme alvéolaire</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-sonar</g:id>
+<title>Porte intérieure battante sur mesure, laquée rainurée toutes teintes RAL – Porte Sonar</title>
+<description>Porte Sonar: cercles concentriques partant de la poignée. Ouverture : battante. Finition : laquée rainurée toutes teintes RAL. Compris dans le prix : vantail de 44 mm, huisserie en bois, chambranles en contreplaqué, 3 paumelles invisibles AGB, serrure magnétique AGB et poignée standard. Sur mesure au centimètre : largeur sans supplément et hauteur au même prix jusqu'à 2200 mm de vantail ; dimensions standard 60, 70, 80 et 90 × 210 cm. Fabriquée en Italie dans l'usine Pandoora de Fontanelle (Trévise), livrée emballée avec quincaillerie et notice de pose.</description>
+<link>https://pandooragroup.it/fr/boutique/portes-interieures/porte-sonar/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-sonar.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/sonar.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-sonar</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:color>Blanc</g:color>
+<g:material>Bois laqué</g:material>
+<g:product_highlight>Fabriquée en Italie (Fontanelle, Trévise)</g:product_highlight>
+<g:product_highlight>Sur mesure au centimètre sans supplément</g:product_highlight>
+<g:product_highlight>3 paumelles invisibles AGB et serrure magnétique</g:product_highlight>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panneau de porte</g:attribute_name><g:attribute_value>Parements en HDF hydrofuge de 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Huisserie</g:attribute_name><g:attribute_value>Bois lamellé</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Chambranle</g:attribute_name><g:attribute_value>Contreplaqué 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Revêtement</g:attribute_name><g:attribute_value>Laqué RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Paumelles</g:attribute_name><g:attribute_value>3 paumelles invisibles AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Serrure</g:attribute_name><g:attribute_value>Magnétique AGB avec clé et gâche, finition chrome satiné</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Standard, comprise dans le prix</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Joint</g:attribute_name><g:attribute_value>PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ouverture</g:attribute_name><g:attribute_value>Battante / Coulissante / Pivotante-coulissante</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Largeur standard</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (battante et coulissante)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Hauteur standard</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Épaisseur du vantail</g:attribute_name><g:attribute_value>44 mm, âme alvéolaire</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-sparta</g:id>
+<title>Porte intérieure battante sur mesure, laquée rainurée toutes teintes RAL – Porte Sparta</title>
+<description>Porte Sparta: cadre fin avec grecque aux angles. Ouverture : battante. Finition : laquée rainurée toutes teintes RAL. Compris dans le prix : vantail de 44 mm, huisserie en bois, chambranles en contreplaqué, 3 paumelles invisibles AGB, serrure magnétique AGB et poignée standard. Sur mesure au centimètre : largeur sans supplément et hauteur au même prix jusqu'à 2200 mm de vantail ; dimensions standard 60, 70, 80 et 90 × 210 cm. Fabriquée en Italie dans l'usine Pandoora de Fontanelle (Trévise), livrée emballée avec quincaillerie et notice de pose.</description>
+<link>https://pandooragroup.it/fr/boutique/portes-interieures/porte-sparta/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-sparta.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/sparta.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-sparta</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:color>Blanc</g:color>
+<g:material>Bois laqué</g:material>
+<g:product_highlight>Fabriquée en Italie (Fontanelle, Trévise)</g:product_highlight>
+<g:product_highlight>Sur mesure au centimètre sans supplément</g:product_highlight>
+<g:product_highlight>3 paumelles invisibles AGB et serrure magnétique</g:product_highlight>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panneau de porte</g:attribute_name><g:attribute_value>Parements en HDF hydrofuge de 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Huisserie</g:attribute_name><g:attribute_value>Bois lamellé</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Chambranle</g:attribute_name><g:attribute_value>Contreplaqué 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Revêtement</g:attribute_name><g:attribute_value>Laqué RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Paumelles</g:attribute_name><g:attribute_value>3 paumelles invisibles AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Serrure</g:attribute_name><g:attribute_value>Magnétique AGB avec clé et gâche, finition chrome satiné</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Standard, comprise dans le prix</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Joint</g:attribute_name><g:attribute_value>PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ouverture</g:attribute_name><g:attribute_value>Battante / Coulissante / Pivotante-coulissante</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Largeur standard</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (battante et coulissante)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Hauteur standard</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Épaisseur du vantail</g:attribute_name><g:attribute_value>44 mm, âme alvéolaire</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-swing</g:id>
+<title>Porte intérieure battante sur mesure, laquée rainurée toutes teintes RAL – Porte Swing</title>
+<description>Porte Swing: quatre grandes courbes parallèles. Ouverture : battante. Finition : laquée rainurée toutes teintes RAL. Compris dans le prix : vantail de 44 mm, huisserie en bois, chambranles en contreplaqué, 3 paumelles invisibles AGB, serrure magnétique AGB et poignée standard. Sur mesure au centimètre : largeur sans supplément et hauteur au même prix jusqu'à 2200 mm de vantail ; dimensions standard 60, 70, 80 et 90 × 210 cm. Fabriquée en Italie dans l'usine Pandoora de Fontanelle (Trévise), livrée emballée avec quincaillerie et notice de pose.</description>
+<link>https://pandooragroup.it/fr/boutique/portes-interieures/porte-swing/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-swing.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/swing.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-swing</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:color>Blanc</g:color>
+<g:material>Bois laqué</g:material>
+<g:product_highlight>Fabriquée en Italie (Fontanelle, Trévise)</g:product_highlight>
+<g:product_highlight>Sur mesure au centimètre sans supplément</g:product_highlight>
+<g:product_highlight>3 paumelles invisibles AGB et serrure magnétique</g:product_highlight>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panneau de porte</g:attribute_name><g:attribute_value>Parements en HDF hydrofuge de 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Huisserie</g:attribute_name><g:attribute_value>Bois lamellé</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Chambranle</g:attribute_name><g:attribute_value>Contreplaqué 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Revêtement</g:attribute_name><g:attribute_value>Laqué RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Paumelles</g:attribute_name><g:attribute_value>3 paumelles invisibles AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Serrure</g:attribute_name><g:attribute_value>Magnétique AGB avec clé et gâche, finition chrome satiné</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Standard, comprise dans le prix</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Joint</g:attribute_name><g:attribute_value>PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ouverture</g:attribute_name><g:attribute_value>Battante / Coulissante / Pivotante-coulissante</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Largeur standard</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (battante et coulissante)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Hauteur standard</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Épaisseur du vantail</g:attribute_name><g:attribute_value>44 mm, âme alvéolaire</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-tatami</g:id>
+<title>Porte intérieure battante sur mesure, laquée rainurée toutes teintes RAL – Porte Tatami</title>
+<description>Porte Tatami: tressage de lignes horizontales et verticales. Ouverture : battante. Finition : laquée rainurée toutes teintes RAL. Compris dans le prix : vantail de 44 mm, huisserie en bois, chambranles en contreplaqué, 3 paumelles invisibles AGB, serrure magnétique AGB et poignée standard. Sur mesure au centimètre : largeur sans supplément et hauteur au même prix jusqu'à 2200 mm de vantail ; dimensions standard 60, 70, 80 et 90 × 210 cm. Fabriquée en Italie dans l'usine Pandoora de Fontanelle (Trévise), livrée emballée avec quincaillerie et notice de pose.</description>
+<link>https://pandooragroup.it/fr/boutique/portes-interieures/porte-tatami/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-tatami.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/tatami.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-tatami</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:color>Blanc</g:color>
+<g:material>Bois laqué</g:material>
+<g:product_highlight>Fabriquée en Italie (Fontanelle, Trévise)</g:product_highlight>
+<g:product_highlight>Sur mesure au centimètre sans supplément</g:product_highlight>
+<g:product_highlight>3 paumelles invisibles AGB et serrure magnétique</g:product_highlight>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panneau de porte</g:attribute_name><g:attribute_value>Parements en HDF hydrofuge de 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Huisserie</g:attribute_name><g:attribute_value>Bois lamellé</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Chambranle</g:attribute_name><g:attribute_value>Contreplaqué 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Revêtement</g:attribute_name><g:attribute_value>Laqué RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Paumelles</g:attribute_name><g:attribute_value>3 paumelles invisibles AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Serrure</g:attribute_name><g:attribute_value>Magnétique AGB avec clé et gâche, finition chrome satiné</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Standard, comprise dans le prix</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Joint</g:attribute_name><g:attribute_value>PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ouverture</g:attribute_name><g:attribute_value>Battante / Coulissante / Pivotante-coulissante</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Largeur standard</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (battante et coulissante)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Hauteur standard</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Épaisseur du vantail</g:attribute_name><g:attribute_value>44 mm, âme alvéolaire</g:attribute_value></g:product_detail>
+</item>
+<item>
 <g:id>porta-tilt</g:id>
 <title>Porte intérieure battante sur mesure, laquée rainurée toutes teintes RAL – Porte Tilt</title>
 <description>Porte Tilt: lignes inclinées en mouvement. Ouverture : battante. Finition : laquée rainurée toutes teintes RAL. Compris dans le prix : vantail de 44 mm, huisserie en bois, chambranles en contreplaqué, 3 paumelles invisibles AGB, serrure magnétique AGB et poignée standard. Sur mesure au centimètre : largeur sans supplément et hauteur au même prix jusqu'à 2200 mm de vantail ; dimensions standard 60, 70, 80 et 90 × 210 cm. Fabriquée en Italie dans l'usine Pandoora de Fontanelle (Trévise), livrée emballée avec quincaillerie et notice de pose.</description>
@@ -4430,6 +5456,120 @@
 <g:product_detail><g:attribute_name>Ouverture</g:attribute_name><g:attribute_value>Coulissante en applique, système Magic</g:attribute_value></g:product_detail>
 <g:product_detail><g:attribute_name>Rail</g:attribute_name><g:attribute_value>Caché derrière le vantail</g:attribute_value></g:product_detail>
 <g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Cuvette encastrée, à confirmer à la commande</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-twin</g:id>
+<title>Porte intérieure battante sur mesure, laquée rainurée toutes teintes RAL – Porte Twin</title>
+<description>Porte Twin: deux arcs jumeaux côte à côte. Ouverture : battante. Finition : laquée rainurée toutes teintes RAL. Compris dans le prix : vantail de 44 mm, huisserie en bois, chambranles en contreplaqué, 3 paumelles invisibles AGB, serrure magnétique AGB et poignée standard. Sur mesure au centimètre : largeur sans supplément et hauteur au même prix jusqu'à 2200 mm de vantail ; dimensions standard 60, 70, 80 et 90 × 210 cm. Fabriquée en Italie dans l'usine Pandoora de Fontanelle (Trévise), livrée emballée avec quincaillerie et notice de pose.</description>
+<link>https://pandooragroup.it/fr/boutique/portes-interieures/porte-twin/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-twin.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/twin.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-twin</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:color>Blanc</g:color>
+<g:material>Bois laqué</g:material>
+<g:product_highlight>Fabriquée en Italie (Fontanelle, Trévise)</g:product_highlight>
+<g:product_highlight>Sur mesure au centimètre sans supplément</g:product_highlight>
+<g:product_highlight>3 paumelles invisibles AGB et serrure magnétique</g:product_highlight>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panneau de porte</g:attribute_name><g:attribute_value>Parements en HDF hydrofuge de 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Huisserie</g:attribute_name><g:attribute_value>Bois lamellé</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Chambranle</g:attribute_name><g:attribute_value>Contreplaqué 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Revêtement</g:attribute_name><g:attribute_value>Laqué RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Paumelles</g:attribute_name><g:attribute_value>3 paumelles invisibles AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Serrure</g:attribute_name><g:attribute_value>Magnétique AGB avec clé et gâche, finition chrome satiné</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Standard, comprise dans le prix</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Joint</g:attribute_name><g:attribute_value>PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ouverture</g:attribute_name><g:attribute_value>Battante / Coulissante / Pivotante-coulissante</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Largeur standard</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (battante et coulissante)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Hauteur standard</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Épaisseur du vantail</g:attribute_name><g:attribute_value>44 mm, âme alvéolaire</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-vertigo</g:id>
+<title>Porte intérieure battante sur mesure, laquée rainurée toutes teintes RAL – Porte Vertigo</title>
+<description>Porte Vertigo: quatre losanges concentriques. Ouverture : battante. Finition : laquée rainurée toutes teintes RAL. Compris dans le prix : vantail de 44 mm, huisserie en bois, chambranles en contreplaqué, 3 paumelles invisibles AGB, serrure magnétique AGB et poignée standard. Sur mesure au centimètre : largeur sans supplément et hauteur au même prix jusqu'à 2200 mm de vantail ; dimensions standard 60, 70, 80 et 90 × 210 cm. Fabriquée en Italie dans l'usine Pandoora de Fontanelle (Trévise), livrée emballée avec quincaillerie et notice de pose.</description>
+<link>https://pandooragroup.it/fr/boutique/portes-interieures/porte-vertigo/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-vertigo.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/vertigo.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-vertigo</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:color>Blanc</g:color>
+<g:material>Bois laqué</g:material>
+<g:product_highlight>Fabriquée en Italie (Fontanelle, Trévise)</g:product_highlight>
+<g:product_highlight>Sur mesure au centimètre sans supplément</g:product_highlight>
+<g:product_highlight>3 paumelles invisibles AGB et serrure magnétique</g:product_highlight>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panneau de porte</g:attribute_name><g:attribute_value>Parements en HDF hydrofuge de 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Huisserie</g:attribute_name><g:attribute_value>Bois lamellé</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Chambranle</g:attribute_name><g:attribute_value>Contreplaqué 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Revêtement</g:attribute_name><g:attribute_value>Laqué RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Paumelles</g:attribute_name><g:attribute_value>3 paumelles invisibles AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Serrure</g:attribute_name><g:attribute_value>Magnétique AGB avec clé et gâche, finition chrome satiné</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Standard, comprise dans le prix</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Joint</g:attribute_name><g:attribute_value>PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ouverture</g:attribute_name><g:attribute_value>Battante / Coulissante / Pivotante-coulissante</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Largeur standard</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (battante et coulissante)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Hauteur standard</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Épaisseur du vantail</g:attribute_name><g:attribute_value>44 mm, âme alvéolaire</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-zenit</g:id>
+<title>Porte intérieure battante sur mesure, laquée rainurée toutes teintes RAL – Porte Zenit</title>
+<description>Porte Zenit: cinq lignes brisées en pointe. Ouverture : battante. Finition : laquée rainurée toutes teintes RAL. Compris dans le prix : vantail de 44 mm, huisserie en bois, chambranles en contreplaqué, 3 paumelles invisibles AGB, serrure magnétique AGB et poignée standard. Sur mesure au centimètre : largeur sans supplément et hauteur au même prix jusqu'à 2200 mm de vantail ; dimensions standard 60, 70, 80 et 90 × 210 cm. Fabriquée en Italie dans l'usine Pandoora de Fontanelle (Trévise), livrée emballée avec quincaillerie et notice de pose.</description>
+<link>https://pandooragroup.it/fr/boutique/portes-interieures/porte-zenit/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-zenit.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/zenit.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-zenit</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:color>Blanc</g:color>
+<g:material>Bois laqué</g:material>
+<g:product_highlight>Fabriquée en Italie (Fontanelle, Trévise)</g:product_highlight>
+<g:product_highlight>Sur mesure au centimètre sans supplément</g:product_highlight>
+<g:product_highlight>3 paumelles invisibles AGB et serrure magnétique</g:product_highlight>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panneau de porte</g:attribute_name><g:attribute_value>Parements en HDF hydrofuge de 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Huisserie</g:attribute_name><g:attribute_value>Bois lamellé</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Chambranle</g:attribute_name><g:attribute_value>Contreplaqué 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Revêtement</g:attribute_name><g:attribute_value>Laqué RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Paumelles</g:attribute_name><g:attribute_value>3 paumelles invisibles AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Serrure</g:attribute_name><g:attribute_value>Magnétique AGB avec clé et gâche, finition chrome satiné</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Poignée</g:attribute_name><g:attribute_value>Standard, comprise dans le prix</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Joint</g:attribute_name><g:attribute_value>PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ouverture</g:attribute_name><g:attribute_value>Battante / Coulissante / Pivotante-coulissante</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Largeur standard</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (battante et coulissante)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Hauteur standard</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Épaisseur du vantail</g:attribute_name><g:attribute_value>44 mm, âme alvéolaire</g:attribute_value></g:product_detail>
 </item>
 <item>
 <g:id>porta-zig-zag</g:id>

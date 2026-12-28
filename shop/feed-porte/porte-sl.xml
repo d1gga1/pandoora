@@ -615,6 +615,39 @@
 <g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Vgradna školjka</g:attribute_value></g:product_detail>
 </item>
 <item>
+<g:id>porta-arrow</g:id>
+<title>Vrata Arrow</title>
+<description>Vrata Arrow: vzorec ribje kosti po celotni višini. Od 445 € + DDV, izdelana po meri v Italiji, dostava v Slovenijo. Izdelano v Fontanelle (TV).</description>
+<link>https://pandooragroup.it/sl/trgovina/notranja-vrata/vrata-arrow/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-arrow.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/arrow.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-arrow</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panel vrat</g:attribute_name><g:attribute_value>Obloge iz HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Podboj</g:attribute_name><g:attribute_value>Iz lepljenega lesa</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obroba</g:attribute_name><g:attribute_value>Iz vezane plošče 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obloga</g:attribute_name><g:attribute_value>Lakirano RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tečaji</g:attribute_name><g:attribute_value>3 skriti tečaji AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ključavnica</g:attribute_name><g:attribute_value>Magnetna AGB s ključem in protikosom, površina mat krom</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Standardna, vključena v ceno</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tesnilo</g:attribute_name><g:attribute_value>Iz PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Odpiranje</g:attribute_name><g:attribute_value>Krilna / Drsna / Vrtljivo-drsna</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna širina</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (krilna in drsna)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna višina</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Debelina krila</g:attribute_name><g:attribute_value>44 mm, satovno jedro</g:attribute_value></g:product_detail>
+</item>
+<item>
 <g:id>porta-aurea</g:id>
 <title>Vrata Aurea</title>
 <description>Vrata Aurea: razmerja zlatega reza. Od 445 € + DDV, izdelana po meri v Italiji, dostava v Slovenijo. Izdelano v Fontanelle (TV).</description>
@@ -919,6 +952,39 @@
 <g:product_detail><g:attribute_name>Odpiranje</g:attribute_name><g:attribute_value>Drsna pred steno, sistem Magic</g:attribute_value></g:product_detail>
 <g:product_detail><g:attribute_name>Vodilo</g:attribute_name><g:attribute_value>Skrito za krilom</g:attribute_value></g:product_detail>
 <g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Vgradna školjka</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-beat</g:id>
+<title>Vrata Beat</title>
+<description>Vrata Beat: navpične linije različnih dolžin. Od 445 € + DDV, izdelana po meri v Italiji, dostava v Slovenijo. Izdelano v Fontanelle (TV).</description>
+<link>https://pandooragroup.it/sl/trgovina/notranja-vrata/vrata-beat/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-beat.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/beat.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-beat</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panel vrat</g:attribute_name><g:attribute_value>Obloge iz HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Podboj</g:attribute_name><g:attribute_value>Iz lepljenega lesa</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obroba</g:attribute_name><g:attribute_value>Iz vezane plošče 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obloga</g:attribute_name><g:attribute_value>Lakirano RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tečaji</g:attribute_name><g:attribute_value>3 skriti tečaji AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ključavnica</g:attribute_name><g:attribute_value>Magnetna AGB s ključem in protikosom, površina mat krom</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Standardna, vključena v ceno</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tesnilo</g:attribute_name><g:attribute_value>Iz PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Odpiranje</g:attribute_name><g:attribute_value>Krilna / Drsna / Vrtljivo-drsna</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna širina</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (krilna in drsna)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna višina</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Debelina krila</g:attribute_name><g:attribute_value>44 mm, satovno jedro</g:attribute_value></g:product_detail>
 </item>
 <item>
 <g:id>porta-bianco</g:id>
@@ -1227,6 +1293,39 @@
 <g:product_detail><g:attribute_name>Odpiranje</g:attribute_name><g:attribute_value>Drsna pred steno, sistem Magic</g:attribute_value></g:product_detail>
 <g:product_detail><g:attribute_name>Vodilo</g:attribute_name><g:attribute_value>Skrito za krilom</g:attribute_value></g:product_detail>
 <g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Vgradna školjka</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-bloom</g:id>
+<title>Vrata Bloom</title>
+<description>Vrata Bloom: prepleteni krogi, ki tvorijo cvetove. Od 445 € + DDV, izdelana po meri v Italiji, dostava v Slovenijo. Izdelano v Fontanelle (TV).</description>
+<link>https://pandooragroup.it/sl/trgovina/notranja-vrata/vrata-bloom/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-bloom.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/bloom.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-bloom</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panel vrat</g:attribute_name><g:attribute_value>Obloge iz HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Podboj</g:attribute_name><g:attribute_value>Iz lepljenega lesa</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obroba</g:attribute_name><g:attribute_value>Iz vezane plošče 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obloga</g:attribute_name><g:attribute_value>Lakirano RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tečaji</g:attribute_name><g:attribute_value>3 skriti tečaji AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ključavnica</g:attribute_name><g:attribute_value>Magnetna AGB s ključem in protikosom, površina mat krom</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Standardna, vključena v ceno</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tesnilo</g:attribute_name><g:attribute_value>Iz PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Odpiranje</g:attribute_name><g:attribute_value>Krilna / Drsna / Vrtljivo-drsna</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna širina</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (krilna in drsna)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna višina</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Debelina krila</g:attribute_name><g:attribute_value>44 mm, satovno jedro</g:attribute_value></g:product_detail>
 </item>
 <item>
 <g:id>porta-diagona</g:id>
@@ -1994,6 +2093,39 @@
 <g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Vgradna školjka</g:attribute_value></g:product_detail>
 </item>
 <item>
+<g:id>porta-drop</g:id>
+<title>Vrata Drop</title>
+<description>Vrata Drop: tri koncentrične konture kapljice. Od 445 € + DDV, izdelana po meri v Italiji, dostava v Slovenijo. Izdelano v Fontanelle (TV).</description>
+<link>https://pandooragroup.it/sl/trgovina/notranja-vrata/vrata-drop/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-drop.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/drop.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-drop</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panel vrat</g:attribute_name><g:attribute_value>Obloge iz HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Podboj</g:attribute_name><g:attribute_value>Iz lepljenega lesa</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obroba</g:attribute_name><g:attribute_value>Iz vezane plošče 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obloga</g:attribute_name><g:attribute_value>Lakirano RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tečaji</g:attribute_name><g:attribute_value>3 skriti tečaji AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ključavnica</g:attribute_name><g:attribute_value>Magnetna AGB s ključem in protikosom, površina mat krom</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Standardna, vključena v ceno</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tesnilo</g:attribute_name><g:attribute_value>Iz PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Odpiranje</g:attribute_name><g:attribute_value>Krilna / Drsna / Vrtljivo-drsna</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna širina</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (krilna in drsna)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna višina</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Debelina krila</g:attribute_name><g:attribute_value>44 mm, satovno jedro</g:attribute_value></g:product_detail>
+</item>
+<item>
 <g:id>porta-ellis</g:id>
 <title>Vrata Ellis</title>
 <description>Vrata Ellis: velik rezkan oval po celotni višini. Od 445 € + DDV, izdelana po meri v Italiji, dostava v Slovenijo. Izdelano v Fontanelle (TV).</description>
@@ -2300,6 +2432,39 @@
 <g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Vgradna školjka</g:attribute_value></g:product_detail>
 </item>
 <item>
+<g:id>porta-fade</g:id>
+<title>Vrata Fade</title>
+<description>Vrata Fade: vodoravne linije, ki se proti tlom zgoščajo. Od 445 € + DDV, izdelana po meri v Italiji, dostava v Slovenijo. Izdelano v Fontanelle (TV).</description>
+<link>https://pandooragroup.it/sl/trgovina/notranja-vrata/vrata-fade/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-fade.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/fade.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-fade</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panel vrat</g:attribute_name><g:attribute_value>Obloge iz HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Podboj</g:attribute_name><g:attribute_value>Iz lepljenega lesa</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obroba</g:attribute_name><g:attribute_value>Iz vezane plošče 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obloga</g:attribute_name><g:attribute_value>Lakirano RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tečaji</g:attribute_name><g:attribute_value>3 skriti tečaji AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ključavnica</g:attribute_name><g:attribute_value>Magnetna AGB s ključem in protikosom, površina mat krom</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Standardna, vključena v ceno</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tesnilo</g:attribute_name><g:attribute_value>Iz PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Odpiranje</g:attribute_name><g:attribute_value>Krilna / Drsna / Vrtljivo-drsna</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna širina</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (krilna in drsna)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna višina</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Debelina krila</g:attribute_name><g:attribute_value>44 mm, satovno jedro</g:attribute_value></g:product_detail>
+</item>
+<item>
 <g:id>porta-filo-muro</g:id>
 <title>Vrata v ravnini zidu</title>
 <description>Vrata v ravnini zidu: krilo v ravnini s steno, podboj skrit v zidu. Od 445 € + DDV, izdelana po meri v Italiji, dostava v Slovenijo. Izdelano v Fontanelle (TV).</description>
@@ -2328,6 +2493,72 @@
 <g:product_detail><g:attribute_name>Tesnilo</g:attribute_name><g:attribute_value>Iz PVC</g:attribute_value></g:product_detail>
 <g:product_detail><g:attribute_name>Odpiranje</g:attribute_name><g:attribute_value>Krilna</g:attribute_value></g:product_detail>
 <g:product_detail><g:attribute_name>Standardna širina</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna višina</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Debelina krila</g:attribute_name><g:attribute_value>44 mm, satovno jedro</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-flow</g:id>
+<title>Vrata Flow</title>
+<description>Vrata Flow: šest valovitih linij po celotni višini. Od 445 € + DDV, izdelana po meri v Italiji, dostava v Slovenijo. Izdelano v Fontanelle (TV).</description>
+<link>https://pandooragroup.it/sl/trgovina/notranja-vrata/vrata-flow/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-flow.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/flow.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-flow</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panel vrat</g:attribute_name><g:attribute_value>Obloge iz HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Podboj</g:attribute_name><g:attribute_value>Iz lepljenega lesa</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obroba</g:attribute_name><g:attribute_value>Iz vezane plošče 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obloga</g:attribute_name><g:attribute_value>Lakirano RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tečaji</g:attribute_name><g:attribute_value>3 skriti tečaji AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ključavnica</g:attribute_name><g:attribute_value>Magnetna AGB s ključem in protikosom, površina mat krom</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Standardna, vključena v ceno</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tesnilo</g:attribute_name><g:attribute_value>Iz PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Odpiranje</g:attribute_name><g:attribute_value>Krilna / Drsna / Vrtljivo-drsna</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna širina</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (krilna in drsna)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna višina</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Debelina krila</g:attribute_name><g:attribute_value>44 mm, satovno jedro</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-focus</g:id>
+<title>Vrata Focus</title>
+<description>Vrata Focus: trije koncentrični pravokotni okvirji. Od 445 € + DDV, izdelana po meri v Italiji, dostava v Slovenijo. Izdelano v Fontanelle (TV).</description>
+<link>https://pandooragroup.it/sl/trgovina/notranja-vrata/vrata-focus/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-focus.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/focus.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-focus</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panel vrat</g:attribute_name><g:attribute_value>Obloge iz HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Podboj</g:attribute_name><g:attribute_value>Iz lepljenega lesa</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obroba</g:attribute_name><g:attribute_value>Iz vezane plošče 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obloga</g:attribute_name><g:attribute_value>Lakirano RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tečaji</g:attribute_name><g:attribute_value>3 skriti tečaji AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ključavnica</g:attribute_name><g:attribute_value>Magnetna AGB s ključem in protikosom, površina mat krom</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Standardna, vključena v ceno</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tesnilo</g:attribute_name><g:attribute_value>Iz PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Odpiranje</g:attribute_name><g:attribute_value>Krilna / Drsna / Vrtljivo-drsna</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna širina</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (krilna in drsna)</g:attribute_value></g:product_detail>
 <g:product_detail><g:attribute_name>Standardna višina</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
 <g:product_detail><g:attribute_name>Debelina krila</g:attribute_name><g:attribute_value>44 mm, satovno jedro</g:attribute_value></g:product_detail>
 </item>
@@ -2484,6 +2715,72 @@
 <g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Vgradna školjka</g:attribute_value></g:product_detail>
 </item>
 <item>
+<g:id>porta-helix</g:id>
+<title>Vrata Helix</title>
+<description>Vrata Helix: dvojna linija, ki se spiralno križa. Od 445 € + DDV, izdelana po meri v Italiji, dostava v Slovenijo. Izdelano v Fontanelle (TV).</description>
+<link>https://pandooragroup.it/sl/trgovina/notranja-vrata/vrata-helix/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-helix.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/helix.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-helix</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panel vrat</g:attribute_name><g:attribute_value>Obloge iz HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Podboj</g:attribute_name><g:attribute_value>Iz lepljenega lesa</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obroba</g:attribute_name><g:attribute_value>Iz vezane plošče 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obloga</g:attribute_name><g:attribute_value>Lakirano RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tečaji</g:attribute_name><g:attribute_value>3 skriti tečaji AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ključavnica</g:attribute_name><g:attribute_value>Magnetna AGB s ključem in protikosom, površina mat krom</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Standardna, vključena v ceno</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tesnilo</g:attribute_name><g:attribute_value>Iz PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Odpiranje</g:attribute_name><g:attribute_value>Krilna / Drsna / Vrtljivo-drsna</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna širina</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (krilna in drsna)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna višina</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Debelina krila</g:attribute_name><g:attribute_value>44 mm, satovno jedro</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-hexa</g:id>
+<title>Vrata Hexa</title>
+<description>Vrata Hexa: šestkotniki, ki se spuščajo po diagonali. Od 445 € + DDV, izdelana po meri v Italiji, dostava v Slovenijo. Izdelano v Fontanelle (TV).</description>
+<link>https://pandooragroup.it/sl/trgovina/notranja-vrata/vrata-hexa/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-hexa.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/hexa.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-hexa</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panel vrat</g:attribute_name><g:attribute_value>Obloge iz HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Podboj</g:attribute_name><g:attribute_value>Iz lepljenega lesa</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obroba</g:attribute_name><g:attribute_value>Iz vezane plošče 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obloga</g:attribute_name><g:attribute_value>Lakirano RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tečaji</g:attribute_name><g:attribute_value>3 skriti tečaji AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ključavnica</g:attribute_name><g:attribute_value>Magnetna AGB s ključem in protikosom, površina mat krom</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Standardna, vključena v ceno</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tesnilo</g:attribute_name><g:attribute_value>Iz PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Odpiranje</g:attribute_name><g:attribute_value>Krilna / Drsna / Vrtljivo-drsna</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna širina</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (krilna in drsna)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna višina</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Debelina krila</g:attribute_name><g:attribute_value>44 mm, satovno jedro</g:attribute_value></g:product_detail>
+</item>
+<item>
 <g:id>porta-horizon</g:id>
 <title>Vrata Horizon</title>
 <description>Vrata Horizon: vzporedne vodoravne linije po celotni širini. Od 445 € + DDV, izdelana po meri v Italiji, dostava v Slovenijo. Izdelano v Fontanelle (TV).</description>
@@ -2637,6 +2934,204 @@
 <g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Vgradna školjka</g:attribute_value></g:product_detail>
 </item>
 <item>
+<g:id>porta-jungle</g:id>
+<title>Vrata Jungle</title>
+<description>Vrata Jungle: velik list s svojimi žilami. Od 445 € + DDV, izdelana po meri v Italiji, dostava v Slovenijo. Izdelano v Fontanelle (TV).</description>
+<link>https://pandooragroup.it/sl/trgovina/notranja-vrata/vrata-jungle/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-jungle.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/jungle.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-jungle</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panel vrat</g:attribute_name><g:attribute_value>Obloge iz HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Podboj</g:attribute_name><g:attribute_value>Iz lepljenega lesa</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obroba</g:attribute_name><g:attribute_value>Iz vezane plošče 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obloga</g:attribute_name><g:attribute_value>Lakirano RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tečaji</g:attribute_name><g:attribute_value>3 skriti tečaji AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ključavnica</g:attribute_name><g:attribute_value>Magnetna AGB s ključem in protikosom, površina mat krom</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Standardna, vključena v ceno</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tesnilo</g:attribute_name><g:attribute_value>Iz PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Odpiranje</g:attribute_name><g:attribute_value>Krilna / Drsna / Vrtljivo-drsna</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna širina</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (krilna in drsna)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna višina</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Debelina krila</g:attribute_name><g:attribute_value>44 mm, satovno jedro</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-kode</g:id>
+<title>Vrata Kode</title>
+<description>Vrata Kode: snop sedmih navpičnih linij na eni strani. Od 445 € + DDV, izdelana po meri v Italiji, dostava v Slovenijo. Izdelano v Fontanelle (TV).</description>
+<link>https://pandooragroup.it/sl/trgovina/notranja-vrata/vrata-kode/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-kode.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/kode.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-kode</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panel vrat</g:attribute_name><g:attribute_value>Obloge iz HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Podboj</g:attribute_name><g:attribute_value>Iz lepljenega lesa</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obroba</g:attribute_name><g:attribute_value>Iz vezane plošče 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obloga</g:attribute_name><g:attribute_value>Lakirano RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tečaji</g:attribute_name><g:attribute_value>3 skriti tečaji AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ključavnica</g:attribute_name><g:attribute_value>Magnetna AGB s ključem in protikosom, površina mat krom</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Standardna, vključena v ceno</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tesnilo</g:attribute_name><g:attribute_value>Iz PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Odpiranje</g:attribute_name><g:attribute_value>Krilna / Drsna / Vrtljivo-drsna</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna širina</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (krilna in drsna)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna višina</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Debelina krila</g:attribute_name><g:attribute_value>44 mm, satovno jedro</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-koi</g:id>
+<title>Vrata Koi</title>
+<description>Vrata Koi: ločne luske v prekrivajočih se vrstah. Od 445 € + DDV, izdelana po meri v Italiji, dostava v Slovenijo. Izdelano v Fontanelle (TV).</description>
+<link>https://pandooragroup.it/sl/trgovina/notranja-vrata/vrata-koi/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-koi.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/koi.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-koi</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panel vrat</g:attribute_name><g:attribute_value>Obloge iz HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Podboj</g:attribute_name><g:attribute_value>Iz lepljenega lesa</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obroba</g:attribute_name><g:attribute_value>Iz vezane plošče 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obloga</g:attribute_name><g:attribute_value>Lakirano RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tečaji</g:attribute_name><g:attribute_value>3 skriti tečaji AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ključavnica</g:attribute_name><g:attribute_value>Magnetna AGB s ključem in protikosom, površina mat krom</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Standardna, vključena v ceno</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tesnilo</g:attribute_name><g:attribute_value>Iz PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Odpiranje</g:attribute_name><g:attribute_value>Krilna / Drsna / Vrtljivo-drsna</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna širina</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (krilna in drsna)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna višina</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Debelina krila</g:attribute_name><g:attribute_value>44 mm, satovno jedro</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-kyoto</g:id>
+<title>Vrata Kyoto</title>
+<description>Vrata Kyoto: zamaknjene letvice kot bambusova stebla. Od 445 € + DDV, izdelana po meri v Italiji, dostava v Slovenijo. Izdelano v Fontanelle (TV).</description>
+<link>https://pandooragroup.it/sl/trgovina/notranja-vrata/vrata-kyoto/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-kyoto.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/kyoto.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-kyoto</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panel vrat</g:attribute_name><g:attribute_value>Obloge iz HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Podboj</g:attribute_name><g:attribute_value>Iz lepljenega lesa</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obroba</g:attribute_name><g:attribute_value>Iz vezane plošče 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obloga</g:attribute_name><g:attribute_value>Lakirano RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tečaji</g:attribute_name><g:attribute_value>3 skriti tečaji AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ključavnica</g:attribute_name><g:attribute_value>Magnetna AGB s ključem in protikosom, površina mat krom</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Standardna, vključena v ceno</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tesnilo</g:attribute_name><g:attribute_value>Iz PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Odpiranje</g:attribute_name><g:attribute_value>Krilna / Drsna / Vrtljivo-drsna</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna širina</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (krilna in drsna)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna višina</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Debelina krila</g:attribute_name><g:attribute_value>44 mm, satovno jedro</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-loft</g:id>
+<title>Vrata Loft</title>
+<description>Vrata Loft: asimetrična polja različnih velikosti. Od 445 € + DDV, izdelana po meri v Italiji, dostava v Slovenijo. Izdelano v Fontanelle (TV).</description>
+<link>https://pandooragroup.it/sl/trgovina/notranja-vrata/vrata-loft/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-loft.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/loft.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-loft</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panel vrat</g:attribute_name><g:attribute_value>Obloge iz HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Podboj</g:attribute_name><g:attribute_value>Iz lepljenega lesa</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obroba</g:attribute_name><g:attribute_value>Iz vezane plošče 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obloga</g:attribute_name><g:attribute_value>Lakirano RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tečaji</g:attribute_name><g:attribute_value>3 skriti tečaji AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ključavnica</g:attribute_name><g:attribute_value>Magnetna AGB s ključem in protikosom, površina mat krom</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Standardna, vključena v ceno</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tesnilo</g:attribute_name><g:attribute_value>Iz PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Odpiranje</g:attribute_name><g:attribute_value>Krilna / Drsna / Vrtljivo-drsna</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna širina</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (krilna in drsna)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna višina</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Debelina krila</g:attribute_name><g:attribute_value>44 mm, satovno jedro</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-manhattan</g:id>
+<title>Vrata Manhattan</title>
+<description>Vrata Manhattan: pravilna mreža polj. Od 445 € + DDV, izdelana po meri v Italiji, dostava v Slovenijo. Izdelano v Fontanelle (TV).</description>
+<link>https://pandooragroup.it/sl/trgovina/notranja-vrata/vrata-manhattan/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-manhattan.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/manhattan.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-manhattan</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panel vrat</g:attribute_name><g:attribute_value>Obloge iz HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Podboj</g:attribute_name><g:attribute_value>Iz lepljenega lesa</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obroba</g:attribute_name><g:attribute_value>Iz vezane plošče 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obloga</g:attribute_name><g:attribute_value>Lakirano RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tečaji</g:attribute_name><g:attribute_value>3 skriti tečaji AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ključavnica</g:attribute_name><g:attribute_value>Magnetna AGB s ključem in protikosom, površina mat krom</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Standardna, vključena v ceno</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tesnilo</g:attribute_name><g:attribute_value>Iz PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Odpiranje</g:attribute_name><g:attribute_value>Krilna / Drsna / Vrtljivo-drsna</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna širina</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (krilna in drsna)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna višina</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Debelina krila</g:attribute_name><g:attribute_value>44 mm, satovno jedro</g:attribute_value></g:product_detail>
+</item>
+<item>
 <g:id>porta-morph</g:id>
 <title>Vrata Morph</title>
 <description>Vrata Morph: mehke oblike, ki se preobražajo. Od 445 € + DDV, izdelana po meri v Italiji, dostava v Slovenijo. Izdelano v Fontanelle (TV).</description>
@@ -2788,6 +3283,72 @@
 <g:product_detail><g:attribute_name>Odpiranje</g:attribute_name><g:attribute_value>Drsna pred steno, sistem Magic</g:attribute_value></g:product_detail>
 <g:product_detail><g:attribute_name>Vodilo</g:attribute_name><g:attribute_value>Skrito za krilom</g:attribute_value></g:product_detail>
 <g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Vgradna školjka</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-namib</g:id>
+<title>Vrata Namib</title>
+<description>Vrata Namib: mehke krivulje kot peščene sipine. Od 445 € + DDV, izdelana po meri v Italiji, dostava v Slovenijo. Izdelano v Fontanelle (TV).</description>
+<link>https://pandooragroup.it/sl/trgovina/notranja-vrata/vrata-namib/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-namib.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/namib.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-namib</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panel vrat</g:attribute_name><g:attribute_value>Obloge iz HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Podboj</g:attribute_name><g:attribute_value>Iz lepljenega lesa</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obroba</g:attribute_name><g:attribute_value>Iz vezane plošče 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obloga</g:attribute_name><g:attribute_value>Lakirano RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tečaji</g:attribute_name><g:attribute_value>3 skriti tečaji AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ključavnica</g:attribute_name><g:attribute_value>Magnetna AGB s ključem in protikosom, površina mat krom</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Standardna, vključena v ceno</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tesnilo</g:attribute_name><g:attribute_value>Iz PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Odpiranje</g:attribute_name><g:attribute_value>Krilna / Drsna / Vrtljivo-drsna</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna širina</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (krilna in drsna)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna višina</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Debelina krila</g:attribute_name><g:attribute_value>44 mm, satovno jedro</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-nexus</g:id>
+<title>Vrata Nexus</title>
+<description>Vrata Nexus: prekrižane diagonale, ki tvorijo rombe. Od 445 € + DDV, izdelana po meri v Italiji, dostava v Slovenijo. Izdelano v Fontanelle (TV).</description>
+<link>https://pandooragroup.it/sl/trgovina/notranja-vrata/vrata-nexus/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-nexus.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/nexus.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-nexus</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panel vrat</g:attribute_name><g:attribute_value>Obloge iz HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Podboj</g:attribute_name><g:attribute_value>Iz lepljenega lesa</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obroba</g:attribute_name><g:attribute_value>Iz vezane plošče 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obloga</g:attribute_name><g:attribute_value>Lakirano RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tečaji</g:attribute_name><g:attribute_value>3 skriti tečaji AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ključavnica</g:attribute_name><g:attribute_value>Magnetna AGB s ključem in protikosom, površina mat krom</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Standardna, vključena v ceno</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tesnilo</g:attribute_name><g:attribute_value>Iz PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Odpiranje</g:attribute_name><g:attribute_value>Krilna / Drsna / Vrtljivo-drsna</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna širina</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (krilna in drsna)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna višina</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Debelina krila</g:attribute_name><g:attribute_value>44 mm, satovno jedro</g:attribute_value></g:product_detail>
 </item>
 <item>
 <g:id>porta-palissandro-white</g:id>
@@ -3401,6 +3962,336 @@
 <g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Vgradna školjka</g:attribute_value></g:product_detail>
 </item>
 <item>
+<g:id>porta-portal</g:id>
+<title>Vrata Portal</title>
+<description>Vrata Portal: trije koncentrični loki do tal. Od 445 € + DDV, izdelana po meri v Italiji, dostava v Slovenijo. Izdelano v Fontanelle (TV).</description>
+<link>https://pandooragroup.it/sl/trgovina/notranja-vrata/vrata-portal/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-portal.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/portal.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-portal</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panel vrat</g:attribute_name><g:attribute_value>Obloge iz HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Podboj</g:attribute_name><g:attribute_value>Iz lepljenega lesa</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obroba</g:attribute_name><g:attribute_value>Iz vezane plošče 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obloga</g:attribute_name><g:attribute_value>Lakirano RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tečaji</g:attribute_name><g:attribute_value>3 skriti tečaji AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ključavnica</g:attribute_name><g:attribute_value>Magnetna AGB s ključem in protikosom, površina mat krom</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Standardna, vključena v ceno</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tesnilo</g:attribute_name><g:attribute_value>Iz PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Odpiranje</g:attribute_name><g:attribute_value>Krilna / Drsna / Vrtljivo-drsna</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna širina</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (krilna in drsna)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna višina</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Debelina krila</g:attribute_name><g:attribute_value>44 mm, satovno jedro</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-prisma</g:id>
+<title>Vrata Prisma</title>
+<description>Vrata Prisma: nepravilni trikotniki z učinkom faset. Od 445 € + DDV, izdelana po meri v Italiji, dostava v Slovenijo. Izdelano v Fontanelle (TV).</description>
+<link>https://pandooragroup.it/sl/trgovina/notranja-vrata/vrata-prisma/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-prisma.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/prisma.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-prisma</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panel vrat</g:attribute_name><g:attribute_value>Obloge iz HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Podboj</g:attribute_name><g:attribute_value>Iz lepljenega lesa</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obroba</g:attribute_name><g:attribute_value>Iz vezane plošče 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obloga</g:attribute_name><g:attribute_value>Lakirano RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tečaji</g:attribute_name><g:attribute_value>3 skriti tečaji AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ključavnica</g:attribute_name><g:attribute_value>Magnetna AGB s ključem in protikosom, površina mat krom</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Standardna, vključena v ceno</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tesnilo</g:attribute_name><g:attribute_value>Iz PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Odpiranje</g:attribute_name><g:attribute_value>Krilna / Drsna / Vrtljivo-drsna</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna širina</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (krilna in drsna)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna višina</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Debelina krila</g:attribute_name><g:attribute_value>44 mm, satovno jedro</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-royale</g:id>
+<title>Vrata Royale</title>
+<description>Vrata Royale: dvojni okvir z ukrivljenimi vogali. Od 445 € + DDV, izdelana po meri v Italiji, dostava v Slovenijo. Izdelano v Fontanelle (TV).</description>
+<link>https://pandooragroup.it/sl/trgovina/notranja-vrata/vrata-royale/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-royale.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/royale.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-royale</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panel vrat</g:attribute_name><g:attribute_value>Obloge iz HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Podboj</g:attribute_name><g:attribute_value>Iz lepljenega lesa</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obroba</g:attribute_name><g:attribute_value>Iz vezane plošče 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obloga</g:attribute_name><g:attribute_value>Lakirano RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tečaji</g:attribute_name><g:attribute_value>3 skriti tečaji AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ključavnica</g:attribute_name><g:attribute_value>Magnetna AGB s ključem in protikosom, površina mat krom</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Standardna, vključena v ceno</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tesnilo</g:attribute_name><g:attribute_value>Iz PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Odpiranje</g:attribute_name><g:attribute_value>Krilna / Drsna / Vrtljivo-drsna</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna širina</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (krilna in drsna)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna višina</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Debelina krila</g:attribute_name><g:attribute_value>44 mm, satovno jedro</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-seven</g:id>
+<title>Vrata Seven</title>
+<description>Vrata Seven: sedem navpičnih linij po celotni višini. Od 445 € + DDV, izdelana po meri v Italiji, dostava v Slovenijo. Izdelano v Fontanelle (TV).</description>
+<link>https://pandooragroup.it/sl/trgovina/notranja-vrata/vrata-seven/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-seven.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/seven.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-seven</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panel vrat</g:attribute_name><g:attribute_value>Obloge iz HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Podboj</g:attribute_name><g:attribute_value>Iz lepljenega lesa</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obroba</g:attribute_name><g:attribute_value>Iz vezane plošče 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obloga</g:attribute_name><g:attribute_value>Lakirano RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tečaji</g:attribute_name><g:attribute_value>3 skriti tečaji AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ključavnica</g:attribute_name><g:attribute_value>Magnetna AGB s ključem in protikosom, površina mat krom</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Standardna, vključena v ceno</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tesnilo</g:attribute_name><g:attribute_value>Iz PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Odpiranje</g:attribute_name><g:attribute_value>Krilna / Drsna / Vrtljivo-drsna</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna širina</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (krilna in drsna)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna višina</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Debelina krila</g:attribute_name><g:attribute_value>44 mm, satovno jedro</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-skala</g:id>
+<title>Vrata Skala</title>
+<description>Vrata Skala: tri stopničaste linije po diagonali. Od 445 € + DDV, izdelana po meri v Italiji, dostava v Slovenijo. Izdelano v Fontanelle (TV).</description>
+<link>https://pandooragroup.it/sl/trgovina/notranja-vrata/vrata-skala/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-skala.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/skala.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-skala</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panel vrat</g:attribute_name><g:attribute_value>Obloge iz HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Podboj</g:attribute_name><g:attribute_value>Iz lepljenega lesa</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obroba</g:attribute_name><g:attribute_value>Iz vezane plošče 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obloga</g:attribute_name><g:attribute_value>Lakirano RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tečaji</g:attribute_name><g:attribute_value>3 skriti tečaji AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ključavnica</g:attribute_name><g:attribute_value>Magnetna AGB s ključem in protikosom, površina mat krom</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Standardna, vključena v ceno</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tesnilo</g:attribute_name><g:attribute_value>Iz PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Odpiranje</g:attribute_name><g:attribute_value>Krilna / Drsna / Vrtljivo-drsna</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna širina</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (krilna in drsna)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna višina</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Debelina krila</g:attribute_name><g:attribute_value>44 mm, satovno jedro</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-solar</g:id>
+<title>Vrata Solar</title>
+<description>Vrata Solar: linije, ki žarkasto izhajajo iz kota. Od 445 € + DDV, izdelana po meri v Italiji, dostava v Slovenijo. Izdelano v Fontanelle (TV).</description>
+<link>https://pandooragroup.it/sl/trgovina/notranja-vrata/vrata-solar/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-solar.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/solar.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-solar</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panel vrat</g:attribute_name><g:attribute_value>Obloge iz HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Podboj</g:attribute_name><g:attribute_value>Iz lepljenega lesa</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obroba</g:attribute_name><g:attribute_value>Iz vezane plošče 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obloga</g:attribute_name><g:attribute_value>Lakirano RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tečaji</g:attribute_name><g:attribute_value>3 skriti tečaji AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ključavnica</g:attribute_name><g:attribute_value>Magnetna AGB s ključem in protikosom, površina mat krom</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Standardna, vključena v ceno</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tesnilo</g:attribute_name><g:attribute_value>Iz PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Odpiranje</g:attribute_name><g:attribute_value>Krilna / Drsna / Vrtljivo-drsna</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna širina</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (krilna in drsna)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna višina</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Debelina krila</g:attribute_name><g:attribute_value>44 mm, satovno jedro</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-sonar</g:id>
+<title>Vrata Sonar</title>
+<description>Vrata Sonar: koncentrični krogi, ki izhajajo iz kljuke. Od 445 € + DDV, izdelana po meri v Italiji, dostava v Slovenijo. Izdelano v Fontanelle (TV).</description>
+<link>https://pandooragroup.it/sl/trgovina/notranja-vrata/vrata-sonar/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-sonar.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/sonar.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-sonar</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panel vrat</g:attribute_name><g:attribute_value>Obloge iz HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Podboj</g:attribute_name><g:attribute_value>Iz lepljenega lesa</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obroba</g:attribute_name><g:attribute_value>Iz vezane plošče 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obloga</g:attribute_name><g:attribute_value>Lakirano RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tečaji</g:attribute_name><g:attribute_value>3 skriti tečaji AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ključavnica</g:attribute_name><g:attribute_value>Magnetna AGB s ključem in protikosom, površina mat krom</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Standardna, vključena v ceno</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tesnilo</g:attribute_name><g:attribute_value>Iz PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Odpiranje</g:attribute_name><g:attribute_value>Krilna / Drsna / Vrtljivo-drsna</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna širina</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (krilna in drsna)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna višina</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Debelina krila</g:attribute_name><g:attribute_value>44 mm, satovno jedro</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-sparta</g:id>
+<title>Vrata Sparta</title>
+<description>Vrata Sparta: tanek okvir z grškim vzorcem v kotih. Od 445 € + DDV, izdelana po meri v Italiji, dostava v Slovenijo. Izdelano v Fontanelle (TV).</description>
+<link>https://pandooragroup.it/sl/trgovina/notranja-vrata/vrata-sparta/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-sparta.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/sparta.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-sparta</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panel vrat</g:attribute_name><g:attribute_value>Obloge iz HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Podboj</g:attribute_name><g:attribute_value>Iz lepljenega lesa</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obroba</g:attribute_name><g:attribute_value>Iz vezane plošče 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obloga</g:attribute_name><g:attribute_value>Lakirano RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tečaji</g:attribute_name><g:attribute_value>3 skriti tečaji AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ključavnica</g:attribute_name><g:attribute_value>Magnetna AGB s ključem in protikosom, površina mat krom</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Standardna, vključena v ceno</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tesnilo</g:attribute_name><g:attribute_value>Iz PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Odpiranje</g:attribute_name><g:attribute_value>Krilna / Drsna / Vrtljivo-drsna</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna širina</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (krilna in drsna)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna višina</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Debelina krila</g:attribute_name><g:attribute_value>44 mm, satovno jedro</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-swing</g:id>
+<title>Vrata Swing</title>
+<description>Vrata Swing: štiri velike vzporedne krivulje. Od 445 € + DDV, izdelana po meri v Italiji, dostava v Slovenijo. Izdelano v Fontanelle (TV).</description>
+<link>https://pandooragroup.it/sl/trgovina/notranja-vrata/vrata-swing/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-swing.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/swing.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-swing</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panel vrat</g:attribute_name><g:attribute_value>Obloge iz HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Podboj</g:attribute_name><g:attribute_value>Iz lepljenega lesa</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obroba</g:attribute_name><g:attribute_value>Iz vezane plošče 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obloga</g:attribute_name><g:attribute_value>Lakirano RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tečaji</g:attribute_name><g:attribute_value>3 skriti tečaji AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ključavnica</g:attribute_name><g:attribute_value>Magnetna AGB s ključem in protikosom, površina mat krom</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Standardna, vključena v ceno</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tesnilo</g:attribute_name><g:attribute_value>Iz PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Odpiranje</g:attribute_name><g:attribute_value>Krilna / Drsna / Vrtljivo-drsna</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna širina</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (krilna in drsna)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna višina</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Debelina krila</g:attribute_name><g:attribute_value>44 mm, satovno jedro</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-tatami</g:id>
+<title>Vrata Tatami</title>
+<description>Vrata Tatami: preplet vodoravnih in navpičnih linij. Od 445 € + DDV, izdelana po meri v Italiji, dostava v Slovenijo. Izdelano v Fontanelle (TV).</description>
+<link>https://pandooragroup.it/sl/trgovina/notranja-vrata/vrata-tatami/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-tatami.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/tatami.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-tatami</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panel vrat</g:attribute_name><g:attribute_value>Obloge iz HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Podboj</g:attribute_name><g:attribute_value>Iz lepljenega lesa</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obroba</g:attribute_name><g:attribute_value>Iz vezane plošče 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obloga</g:attribute_name><g:attribute_value>Lakirano RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tečaji</g:attribute_name><g:attribute_value>3 skriti tečaji AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ključavnica</g:attribute_name><g:attribute_value>Magnetna AGB s ključem in protikosom, površina mat krom</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Standardna, vključena v ceno</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tesnilo</g:attribute_name><g:attribute_value>Iz PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Odpiranje</g:attribute_name><g:attribute_value>Krilna / Drsna / Vrtljivo-drsna</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna širina</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (krilna in drsna)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna višina</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Debelina krila</g:attribute_name><g:attribute_value>44 mm, satovno jedro</g:attribute_value></g:product_detail>
+</item>
+<item>
 <g:id>porta-tilt</g:id>
 <title>Vrata Tilt</title>
 <description>Vrata Tilt: poševne linije v gibanju. Od 445 € + DDV, izdelana po meri v Italiji, dostava v Slovenijo. Izdelano v Fontanelle (TV).</description>
@@ -3705,6 +4596,105 @@
 <g:product_detail><g:attribute_name>Odpiranje</g:attribute_name><g:attribute_value>Drsna pred steno, sistem Magic</g:attribute_value></g:product_detail>
 <g:product_detail><g:attribute_name>Vodilo</g:attribute_name><g:attribute_value>Skrito za krilom</g:attribute_value></g:product_detail>
 <g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Vgradna školjka</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-twin</g:id>
+<title>Vrata Twin</title>
+<description>Vrata Twin: dva enaka loka drug ob drugem. Od 445 € + DDV, izdelana po meri v Italiji, dostava v Slovenijo. Izdelano v Fontanelle (TV).</description>
+<link>https://pandooragroup.it/sl/trgovina/notranja-vrata/vrata-twin/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-twin.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/twin.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-twin</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panel vrat</g:attribute_name><g:attribute_value>Obloge iz HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Podboj</g:attribute_name><g:attribute_value>Iz lepljenega lesa</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obroba</g:attribute_name><g:attribute_value>Iz vezane plošče 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obloga</g:attribute_name><g:attribute_value>Lakirano RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tečaji</g:attribute_name><g:attribute_value>3 skriti tečaji AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ključavnica</g:attribute_name><g:attribute_value>Magnetna AGB s ključem in protikosom, površina mat krom</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Standardna, vključena v ceno</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tesnilo</g:attribute_name><g:attribute_value>Iz PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Odpiranje</g:attribute_name><g:attribute_value>Krilna / Drsna / Vrtljivo-drsna</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna širina</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (krilna in drsna)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna višina</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Debelina krila</g:attribute_name><g:attribute_value>44 mm, satovno jedro</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-vertigo</g:id>
+<title>Vrata Vertigo</title>
+<description>Vrata Vertigo: štirje koncentrični rombi. Od 445 € + DDV, izdelana po meri v Italiji, dostava v Slovenijo. Izdelano v Fontanelle (TV).</description>
+<link>https://pandooragroup.it/sl/trgovina/notranja-vrata/vrata-vertigo/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-vertigo.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/vertigo.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-vertigo</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panel vrat</g:attribute_name><g:attribute_value>Obloge iz HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Podboj</g:attribute_name><g:attribute_value>Iz lepljenega lesa</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obroba</g:attribute_name><g:attribute_value>Iz vezane plošče 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obloga</g:attribute_name><g:attribute_value>Lakirano RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tečaji</g:attribute_name><g:attribute_value>3 skriti tečaji AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ključavnica</g:attribute_name><g:attribute_value>Magnetna AGB s ključem in protikosom, površina mat krom</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Standardna, vključena v ceno</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tesnilo</g:attribute_name><g:attribute_value>Iz PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Odpiranje</g:attribute_name><g:attribute_value>Krilna / Drsna / Vrtljivo-drsna</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna širina</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (krilna in drsna)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna višina</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Debelina krila</g:attribute_name><g:attribute_value>44 mm, satovno jedro</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-zenit</g:id>
+<title>Vrata Zenit</title>
+<description>Vrata Zenit: pet lomljenih linij v konico. Od 445 € + DDV, izdelana po meri v Italiji, dostava v Slovenijo. Izdelano v Fontanelle (TV).</description>
+<link>https://pandooragroup.it/sl/trgovina/notranja-vrata/vrata-zenit/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-zenit.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/zenit.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-zenit</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Panel vrat</g:attribute_name><g:attribute_value>Obloge iz HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Podboj</g:attribute_name><g:attribute_value>Iz lepljenega lesa</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obroba</g:attribute_name><g:attribute_value>Iz vezane plošče 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Obloga</g:attribute_name><g:attribute_value>Lakirano RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tečaji</g:attribute_name><g:attribute_value>3 skriti tečaji AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Ključavnica</g:attribute_name><g:attribute_value>Magnetna AGB s ključem in protikosom, površina mat krom</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Kljuka</g:attribute_name><g:attribute_value>Standardna, vključena v ceno</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Tesnilo</g:attribute_name><g:attribute_value>Iz PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Odpiranje</g:attribute_name><g:attribute_value>Krilna / Drsna / Vrtljivo-drsna</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna širina</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (krilna in drsna)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Standardna višina</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Debelina krila</g:attribute_name><g:attribute_value>44 mm, satovno jedro</g:attribute_value></g:product_detail>
 </item>
 <item>
 <g:id>porta-zig-zag</g:id>

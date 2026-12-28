@@ -615,6 +615,39 @@
 <g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Вградена</g:attribute_value></g:product_detail>
 </item>
 <item>
+<g:id>porta-arrow</g:id>
+<title>Врата Arrow</title>
+<description>Врата Arrow: мотив рибена кост по цялата височина. От 445 € + ДДС; 595 € с транспорт и монтаж във Венето, FVG и Ломбардия. Произведена във Фонтанеле (TV).</description>
+<link>https://pandooragroup.it/bg/magazin/vatreshni-vrati/vrata-arrow/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-arrow.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/arrow.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-arrow</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Панел на вратата</g:attribute_name><g:attribute_value>Облицовки от HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Каса</g:attribute_name><g:attribute_value>От ламелно дърво</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Перваз</g:attribute_name><g:attribute_value>От шперплат 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Покритие</g:attribute_name><g:attribute_value>Лакирано RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Панти</g:attribute_name><g:attribute_value>3 скрити панти AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Брава</g:attribute_name><g:attribute_value>Магнитна AGB с ключ и насрещник, покритие сатиниран хром</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Стандартна, включена в цената</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Уплътнение</g:attribute_name><g:attribute_value>От PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Отваряне</g:attribute_name><g:attribute_value>Обикновена / Плъзгаща / Ротационно-плъзгаща</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна ширина</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (обикновена и плъзгаща)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна височина</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дебелина на крилото</g:attribute_name><g:attribute_value>44 mm, пчелна пита</g:attribute_value></g:product_detail>
+</item>
+<item>
 <g:id>porta-aurea</g:id>
 <title>Врата Aurea</title>
 <description>Врата Aurea: пропорции на златното сечение. От 445 € + ДДС; 595 € с транспорт и монтаж във Венето, FVG и Ломбардия. Произведена във Фонтанеле (TV).</description>
@@ -919,6 +952,39 @@
 <g:product_detail><g:attribute_name>Отваряне</g:attribute_name><g:attribute_value>Плъзгаща пред стената, Magic</g:attribute_value></g:product_detail>
 <g:product_detail><g:attribute_name>Релса</g:attribute_name><g:attribute_value>Скрита зад крилото</g:attribute_value></g:product_detail>
 <g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Вградена</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-beat</g:id>
+<title>Врата Beat</title>
+<description>Врата Beat: вертикални линии с различна дължина. От 445 € + ДДС; 595 € с транспорт и монтаж във Венето, FVG и Ломбардия. Произведена във Фонтанеле (TV).</description>
+<link>https://pandooragroup.it/bg/magazin/vatreshni-vrati/vrata-beat/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-beat.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/beat.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-beat</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Панел на вратата</g:attribute_name><g:attribute_value>Облицовки от HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Каса</g:attribute_name><g:attribute_value>От ламелно дърво</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Перваз</g:attribute_name><g:attribute_value>От шперплат 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Покритие</g:attribute_name><g:attribute_value>Лакирано RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Панти</g:attribute_name><g:attribute_value>3 скрити панти AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Брава</g:attribute_name><g:attribute_value>Магнитна AGB с ключ и насрещник, покритие сатиниран хром</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Стандартна, включена в цената</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Уплътнение</g:attribute_name><g:attribute_value>От PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Отваряне</g:attribute_name><g:attribute_value>Обикновена / Плъзгаща / Ротационно-плъзгаща</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна ширина</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (обикновена и плъзгаща)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна височина</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дебелина на крилото</g:attribute_name><g:attribute_value>44 mm, пчелна пита</g:attribute_value></g:product_detail>
 </item>
 <item>
 <g:id>porta-bianco</g:id>
@@ -1227,6 +1293,39 @@
 <g:product_detail><g:attribute_name>Отваряне</g:attribute_name><g:attribute_value>Плъзгаща пред стената, Magic</g:attribute_value></g:product_detail>
 <g:product_detail><g:attribute_name>Релса</g:attribute_name><g:attribute_value>Скрита зад крилото</g:attribute_value></g:product_detail>
 <g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Вградена</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-bloom</g:id>
+<title>Врата Bloom</title>
+<description>Врата Bloom: преплетени кръгове, които образуват цветя. От 445 € + ДДС; 595 € с транспорт и монтаж във Венето, FVG и Ломбардия. Произведена във Фонтанеле (TV).</description>
+<link>https://pandooragroup.it/bg/magazin/vatreshni-vrati/vrata-bloom/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-bloom.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/bloom.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-bloom</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Панел на вратата</g:attribute_name><g:attribute_value>Облицовки от HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Каса</g:attribute_name><g:attribute_value>От ламелно дърво</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Перваз</g:attribute_name><g:attribute_value>От шперплат 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Покритие</g:attribute_name><g:attribute_value>Лакирано RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Панти</g:attribute_name><g:attribute_value>3 скрити панти AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Брава</g:attribute_name><g:attribute_value>Магнитна AGB с ключ и насрещник, покритие сатиниран хром</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Стандартна, включена в цената</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Уплътнение</g:attribute_name><g:attribute_value>От PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Отваряне</g:attribute_name><g:attribute_value>Обикновена / Плъзгаща / Ротационно-плъзгаща</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна ширина</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (обикновена и плъзгаща)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна височина</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дебелина на крилото</g:attribute_name><g:attribute_value>44 mm, пчелна пита</g:attribute_value></g:product_detail>
 </item>
 <item>
 <g:id>porta-diagona</g:id>
@@ -1994,6 +2093,39 @@
 <g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Вградена</g:attribute_value></g:product_detail>
 </item>
 <item>
+<g:id>porta-drop</g:id>
+<title>Врата Drop</title>
+<description>Врата Drop: три концентрични контура на капка. От 445 € + ДДС; 595 € с транспорт и монтаж във Венето, FVG и Ломбардия. Произведена във Фонтанеле (TV).</description>
+<link>https://pandooragroup.it/bg/magazin/vatreshni-vrati/vrata-drop/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-drop.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/drop.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-drop</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Панел на вратата</g:attribute_name><g:attribute_value>Облицовки от HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Каса</g:attribute_name><g:attribute_value>От ламелно дърво</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Перваз</g:attribute_name><g:attribute_value>От шперплат 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Покритие</g:attribute_name><g:attribute_value>Лакирано RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Панти</g:attribute_name><g:attribute_value>3 скрити панти AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Брава</g:attribute_name><g:attribute_value>Магнитна AGB с ключ и насрещник, покритие сатиниран хром</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Стандартна, включена в цената</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Уплътнение</g:attribute_name><g:attribute_value>От PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Отваряне</g:attribute_name><g:attribute_value>Обикновена / Плъзгаща / Ротационно-плъзгаща</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна ширина</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (обикновена и плъзгаща)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна височина</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дебелина на крилото</g:attribute_name><g:attribute_value>44 mm, пчелна пита</g:attribute_value></g:product_detail>
+</item>
+<item>
 <g:id>porta-ellis</g:id>
 <title>Врата Ellis</title>
 <description>Врата Ellis: голям фрезован овал по цялата височина. От 445 € + ДДС; 595 € с транспорт и монтаж във Венето, FVG и Ломбардия. Произведена във Фонтанеле (TV).</description>
@@ -2300,6 +2432,39 @@
 <g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Вградена</g:attribute_value></g:product_detail>
 </item>
 <item>
+<g:id>porta-fade</g:id>
+<title>Врата Fade</title>
+<description>Врата Fade: хоризонтални линии, които се сгъстяват надолу. От 445 € + ДДС; 595 € с транспорт и монтаж във Венето, FVG и Ломбардия. Произведена във Фонтанеле (TV).</description>
+<link>https://pandooragroup.it/bg/magazin/vatreshni-vrati/vrata-fade/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-fade.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/fade.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-fade</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Панел на вратата</g:attribute_name><g:attribute_value>Облицовки от HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Каса</g:attribute_name><g:attribute_value>От ламелно дърво</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Перваз</g:attribute_name><g:attribute_value>От шперплат 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Покритие</g:attribute_name><g:attribute_value>Лакирано RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Панти</g:attribute_name><g:attribute_value>3 скрити панти AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Брава</g:attribute_name><g:attribute_value>Магнитна AGB с ключ и насрещник, покритие сатиниран хром</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Стандартна, включена в цената</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Уплътнение</g:attribute_name><g:attribute_value>От PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Отваряне</g:attribute_name><g:attribute_value>Обикновена / Плъзгаща / Ротационно-плъзгаща</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна ширина</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (обикновена и плъзгаща)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна височина</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дебелина на крилото</g:attribute_name><g:attribute_value>44 mm, пчелна пита</g:attribute_value></g:product_detail>
+</item>
+<item>
 <g:id>porta-filo-muro</g:id>
 <title>Врата на нивото на стената</title>
 <description>Врата на нивото на стената: крило на нивото на стената, каса, скрита в стената. От 445 € + ДДС; 595 € с транспорт и монтаж във Венето, FVG и Ломбардия. Произведена във Фонтанеле (TV).</description>
@@ -2328,6 +2493,72 @@
 <g:product_detail><g:attribute_name>Уплътнение</g:attribute_name><g:attribute_value>От PVC</g:attribute_value></g:product_detail>
 <g:product_detail><g:attribute_name>Отваряне</g:attribute_name><g:attribute_value>Обикновено</g:attribute_value></g:product_detail>
 <g:product_detail><g:attribute_name>Стандартна ширина</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна височина</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дебелина на крилото</g:attribute_name><g:attribute_value>44 mm, пчелна пита</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-flow</g:id>
+<title>Врата Flow</title>
+<description>Врата Flow: шест вълнообразни линии по цялата височина. От 445 € + ДДС; 595 € с транспорт и монтаж във Венето, FVG и Ломбардия. Произведена във Фонтанеле (TV).</description>
+<link>https://pandooragroup.it/bg/magazin/vatreshni-vrati/vrata-flow/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-flow.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/flow.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-flow</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Панел на вратата</g:attribute_name><g:attribute_value>Облицовки от HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Каса</g:attribute_name><g:attribute_value>От ламелно дърво</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Перваз</g:attribute_name><g:attribute_value>От шперплат 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Покритие</g:attribute_name><g:attribute_value>Лакирано RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Панти</g:attribute_name><g:attribute_value>3 скрити панти AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Брава</g:attribute_name><g:attribute_value>Магнитна AGB с ключ и насрещник, покритие сатиниран хром</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Стандартна, включена в цената</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Уплътнение</g:attribute_name><g:attribute_value>От PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Отваряне</g:attribute_name><g:attribute_value>Обикновена / Плъзгаща / Ротационно-плъзгаща</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна ширина</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (обикновена и плъзгаща)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна височина</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дебелина на крилото</g:attribute_name><g:attribute_value>44 mm, пчелна пита</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-focus</g:id>
+<title>Врата Focus</title>
+<description>Врата Focus: три концентрични правоъгълни рамки. От 445 € + ДДС; 595 € с транспорт и монтаж във Венето, FVG и Ломбардия. Произведена във Фонтанеле (TV).</description>
+<link>https://pandooragroup.it/bg/magazin/vatreshni-vrati/vrata-focus/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-focus.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/focus.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-focus</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Панел на вратата</g:attribute_name><g:attribute_value>Облицовки от HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Каса</g:attribute_name><g:attribute_value>От ламелно дърво</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Перваз</g:attribute_name><g:attribute_value>От шперплат 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Покритие</g:attribute_name><g:attribute_value>Лакирано RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Панти</g:attribute_name><g:attribute_value>3 скрити панти AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Брава</g:attribute_name><g:attribute_value>Магнитна AGB с ключ и насрещник, покритие сатиниран хром</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Стандартна, включена в цената</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Уплътнение</g:attribute_name><g:attribute_value>От PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Отваряне</g:attribute_name><g:attribute_value>Обикновена / Плъзгаща / Ротационно-плъзгаща</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна ширина</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (обикновена и плъзгаща)</g:attribute_value></g:product_detail>
 <g:product_detail><g:attribute_name>Стандартна височина</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
 <g:product_detail><g:attribute_name>Дебелина на крилото</g:attribute_name><g:attribute_value>44 mm, пчелна пита</g:attribute_value></g:product_detail>
 </item>
@@ -2484,6 +2715,72 @@
 <g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Вградена</g:attribute_value></g:product_detail>
 </item>
 <item>
+<g:id>porta-helix</g:id>
+<title>Врата Helix</title>
+<description>Врата Helix: двойна линия, която се пресича спираловидно. От 445 € + ДДС; 595 € с транспорт и монтаж във Венето, FVG и Ломбардия. Произведена във Фонтанеле (TV).</description>
+<link>https://pandooragroup.it/bg/magazin/vatreshni-vrati/vrata-helix/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-helix.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/helix.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-helix</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Панел на вратата</g:attribute_name><g:attribute_value>Облицовки от HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Каса</g:attribute_name><g:attribute_value>От ламелно дърво</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Перваз</g:attribute_name><g:attribute_value>От шперплат 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Покритие</g:attribute_name><g:attribute_value>Лакирано RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Панти</g:attribute_name><g:attribute_value>3 скрити панти AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Брава</g:attribute_name><g:attribute_value>Магнитна AGB с ключ и насрещник, покритие сатиниран хром</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Стандартна, включена в цената</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Уплътнение</g:attribute_name><g:attribute_value>От PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Отваряне</g:attribute_name><g:attribute_value>Обикновена / Плъзгаща / Ротационно-плъзгаща</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна ширина</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (обикновена и плъзгаща)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна височина</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дебелина на крилото</g:attribute_name><g:attribute_value>44 mm, пчелна пита</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-hexa</g:id>
+<title>Врата Hexa</title>
+<description>Врата Hexa: шестоъгълници, спускащи се по диагонал. От 445 € + ДДС; 595 € с транспорт и монтаж във Венето, FVG и Ломбардия. Произведена във Фонтанеле (TV).</description>
+<link>https://pandooragroup.it/bg/magazin/vatreshni-vrati/vrata-hexa/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-hexa.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/hexa.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-hexa</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Панел на вратата</g:attribute_name><g:attribute_value>Облицовки от HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Каса</g:attribute_name><g:attribute_value>От ламелно дърво</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Перваз</g:attribute_name><g:attribute_value>От шперплат 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Покритие</g:attribute_name><g:attribute_value>Лакирано RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Панти</g:attribute_name><g:attribute_value>3 скрити панти AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Брава</g:attribute_name><g:attribute_value>Магнитна AGB с ключ и насрещник, покритие сатиниран хром</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Стандартна, включена в цената</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Уплътнение</g:attribute_name><g:attribute_value>От PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Отваряне</g:attribute_name><g:attribute_value>Обикновена / Плъзгаща / Ротационно-плъзгаща</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна ширина</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (обикновена и плъзгаща)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна височина</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дебелина на крилото</g:attribute_name><g:attribute_value>44 mm, пчелна пита</g:attribute_value></g:product_detail>
+</item>
+<item>
 <g:id>porta-horizon</g:id>
 <title>Врата Horizon</title>
 <description>Врата Horizon: успоредни хоризонтални линии по цялата ширина. От 445 € + ДДС; 595 € с транспорт и монтаж във Венето, FVG и Ломбардия. Произведена във Фонтанеле (TV).</description>
@@ -2637,6 +2934,204 @@
 <g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Вградена</g:attribute_value></g:product_detail>
 </item>
 <item>
+<g:id>porta-jungle</g:id>
+<title>Врата Jungle</title>
+<description>Врата Jungle: голямо листо с неговите жилки. От 445 € + ДДС; 595 € с транспорт и монтаж във Венето, FVG и Ломбардия. Произведена във Фонтанеле (TV).</description>
+<link>https://pandooragroup.it/bg/magazin/vatreshni-vrati/vrata-jungle/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-jungle.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/jungle.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-jungle</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Панел на вратата</g:attribute_name><g:attribute_value>Облицовки от HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Каса</g:attribute_name><g:attribute_value>От ламелно дърво</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Перваз</g:attribute_name><g:attribute_value>От шперплат 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Покритие</g:attribute_name><g:attribute_value>Лакирано RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Панти</g:attribute_name><g:attribute_value>3 скрити панти AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Брава</g:attribute_name><g:attribute_value>Магнитна AGB с ключ и насрещник, покритие сатиниран хром</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Стандартна, включена в цената</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Уплътнение</g:attribute_name><g:attribute_value>От PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Отваряне</g:attribute_name><g:attribute_value>Обикновена / Плъзгаща / Ротационно-плъзгаща</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна ширина</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (обикновена и плъзгаща)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна височина</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дебелина на крилото</g:attribute_name><g:attribute_value>44 mm, пчелна пита</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-kode</g:id>
+<title>Врата Kode</title>
+<description>Врата Kode: сноп от седем вертикални линии от едната страна. От 445 € + ДДС; 595 € с транспорт и монтаж във Венето, FVG и Ломбардия. Произведена във Фонтанеле (TV).</description>
+<link>https://pandooragroup.it/bg/magazin/vatreshni-vrati/vrata-kode/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-kode.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/kode.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-kode</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Панел на вратата</g:attribute_name><g:attribute_value>Облицовки от HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Каса</g:attribute_name><g:attribute_value>От ламелно дърво</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Перваз</g:attribute_name><g:attribute_value>От шперплат 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Покритие</g:attribute_name><g:attribute_value>Лакирано RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Панти</g:attribute_name><g:attribute_value>3 скрити панти AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Брава</g:attribute_name><g:attribute_value>Магнитна AGB с ключ и насрещник, покритие сатиниран хром</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Стандартна, включена в цената</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Уплътнение</g:attribute_name><g:attribute_value>От PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Отваряне</g:attribute_name><g:attribute_value>Обикновена / Плъзгаща / Ротационно-плъзгаща</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна ширина</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (обикновена и плъзгаща)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна височина</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дебелина на крилото</g:attribute_name><g:attribute_value>44 mm, пчелна пита</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-koi</g:id>
+<title>Врата Koi</title>
+<description>Врата Koi: дъговидни люспи в припокриващи се редове. От 445 € + ДДС; 595 € с транспорт и монтаж във Венето, FVG и Ломбардия. Произведена във Фонтанеле (TV).</description>
+<link>https://pandooragroup.it/bg/magazin/vatreshni-vrati/vrata-koi/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-koi.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/koi.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-koi</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Панел на вратата</g:attribute_name><g:attribute_value>Облицовки от HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Каса</g:attribute_name><g:attribute_value>От ламелно дърво</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Перваз</g:attribute_name><g:attribute_value>От шперплат 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Покритие</g:attribute_name><g:attribute_value>Лакирано RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Панти</g:attribute_name><g:attribute_value>3 скрити панти AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Брава</g:attribute_name><g:attribute_value>Магнитна AGB с ключ и насрещник, покритие сатиниран хром</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Стандартна, включена в цената</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Уплътнение</g:attribute_name><g:attribute_value>От PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Отваряне</g:attribute_name><g:attribute_value>Обикновена / Плъзгаща / Ротационно-плъзгаща</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна ширина</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (обикновена и плъзгаща)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна височина</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дебелина на крилото</g:attribute_name><g:attribute_value>44 mm, пчелна пита</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-kyoto</g:id>
+<title>Врата Kyoto</title>
+<description>Врата Kyoto: разместени ламели като бамбукови стебла. От 445 € + ДДС; 595 € с транспорт и монтаж във Венето, FVG и Ломбардия. Произведена във Фонтанеле (TV).</description>
+<link>https://pandooragroup.it/bg/magazin/vatreshni-vrati/vrata-kyoto/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-kyoto.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/kyoto.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-kyoto</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Панел на вратата</g:attribute_name><g:attribute_value>Облицовки от HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Каса</g:attribute_name><g:attribute_value>От ламелно дърво</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Перваз</g:attribute_name><g:attribute_value>От шперплат 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Покритие</g:attribute_name><g:attribute_value>Лакирано RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Панти</g:attribute_name><g:attribute_value>3 скрити панти AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Брава</g:attribute_name><g:attribute_value>Магнитна AGB с ключ и насрещник, покритие сатиниран хром</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Стандартна, включена в цената</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Уплътнение</g:attribute_name><g:attribute_value>От PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Отваряне</g:attribute_name><g:attribute_value>Обикновена / Плъзгаща / Ротационно-плъзгаща</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна ширина</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (обикновена и плъзгаща)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна височина</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дебелина на крилото</g:attribute_name><g:attribute_value>44 mm, пчелна пита</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-loft</g:id>
+<title>Врата Loft</title>
+<description>Врата Loft: асиметрични полета с различни размери. От 445 € + ДДС; 595 € с транспорт и монтаж във Венето, FVG и Ломбардия. Произведена във Фонтанеле (TV).</description>
+<link>https://pandooragroup.it/bg/magazin/vatreshni-vrati/vrata-loft/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-loft.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/loft.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-loft</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Панел на вратата</g:attribute_name><g:attribute_value>Облицовки от HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Каса</g:attribute_name><g:attribute_value>От ламелно дърво</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Перваз</g:attribute_name><g:attribute_value>От шперплат 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Покритие</g:attribute_name><g:attribute_value>Лакирано RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Панти</g:attribute_name><g:attribute_value>3 скрити панти AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Брава</g:attribute_name><g:attribute_value>Магнитна AGB с ключ и насрещник, покритие сатиниран хром</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Стандартна, включена в цената</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Уплътнение</g:attribute_name><g:attribute_value>От PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Отваряне</g:attribute_name><g:attribute_value>Обикновена / Плъзгаща / Ротационно-плъзгаща</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна ширина</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (обикновена и плъзгаща)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна височина</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дебелина на крилото</g:attribute_name><g:attribute_value>44 mm, пчелна пита</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-manhattan</g:id>
+<title>Врата Manhattan</title>
+<description>Врата Manhattan: правилна мрежа от полета. От 445 € + ДДС; 595 € с транспорт и монтаж във Венето, FVG и Ломбардия. Произведена във Фонтанеле (TV).</description>
+<link>https://pandooragroup.it/bg/magazin/vatreshni-vrati/vrata-manhattan/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-manhattan.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/manhattan.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-manhattan</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Панел на вратата</g:attribute_name><g:attribute_value>Облицовки от HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Каса</g:attribute_name><g:attribute_value>От ламелно дърво</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Перваз</g:attribute_name><g:attribute_value>От шперплат 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Покритие</g:attribute_name><g:attribute_value>Лакирано RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Панти</g:attribute_name><g:attribute_value>3 скрити панти AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Брава</g:attribute_name><g:attribute_value>Магнитна AGB с ключ и насрещник, покритие сатиниран хром</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Стандартна, включена в цената</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Уплътнение</g:attribute_name><g:attribute_value>От PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Отваряне</g:attribute_name><g:attribute_value>Обикновена / Плъзгаща / Ротационно-плъзгаща</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна ширина</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (обикновена и плъзгаща)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна височина</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дебелина на крилото</g:attribute_name><g:attribute_value>44 mm, пчелна пита</g:attribute_value></g:product_detail>
+</item>
+<item>
 <g:id>porta-morph</g:id>
 <title>Врата Morph</title>
 <description>Врата Morph: меки форми, които се преобразяват. От 445 € + ДДС; 595 € с транспорт и монтаж във Венето, FVG и Ломбардия. Произведена във Фонтанеле (TV).</description>
@@ -2788,6 +3283,72 @@
 <g:product_detail><g:attribute_name>Отваряне</g:attribute_name><g:attribute_value>Плъзгаща пред стената, Magic</g:attribute_value></g:product_detail>
 <g:product_detail><g:attribute_name>Релса</g:attribute_name><g:attribute_value>Скрита зад крилото</g:attribute_value></g:product_detail>
 <g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Вградена</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-namib</g:id>
+<title>Врата Namib</title>
+<description>Врата Namib: меки извивки като пясъчни дюни. От 445 € + ДДС; 595 € с транспорт и монтаж във Венето, FVG и Ломбардия. Произведена във Фонтанеле (TV).</description>
+<link>https://pandooragroup.it/bg/magazin/vatreshni-vrati/vrata-namib/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-namib.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/namib.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-namib</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Панел на вратата</g:attribute_name><g:attribute_value>Облицовки от HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Каса</g:attribute_name><g:attribute_value>От ламелно дърво</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Перваз</g:attribute_name><g:attribute_value>От шперплат 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Покритие</g:attribute_name><g:attribute_value>Лакирано RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Панти</g:attribute_name><g:attribute_value>3 скрити панти AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Брава</g:attribute_name><g:attribute_value>Магнитна AGB с ключ и насрещник, покритие сатиниран хром</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Стандартна, включена в цената</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Уплътнение</g:attribute_name><g:attribute_value>От PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Отваряне</g:attribute_name><g:attribute_value>Обикновена / Плъзгаща / Ротационно-плъзгаща</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна ширина</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (обикновена и плъзгаща)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна височина</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дебелина на крилото</g:attribute_name><g:attribute_value>44 mm, пчелна пита</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-nexus</g:id>
+<title>Врата Nexus</title>
+<description>Врата Nexus: кръстосани диагонали, които образуват ромбове. От 445 € + ДДС; 595 € с транспорт и монтаж във Венето, FVG и Ломбардия. Произведена във Фонтанеле (TV).</description>
+<link>https://pandooragroup.it/bg/magazin/vatreshni-vrati/vrata-nexus/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-nexus.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/nexus.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-nexus</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Панел на вратата</g:attribute_name><g:attribute_value>Облицовки от HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Каса</g:attribute_name><g:attribute_value>От ламелно дърво</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Перваз</g:attribute_name><g:attribute_value>От шперплат 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Покритие</g:attribute_name><g:attribute_value>Лакирано RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Панти</g:attribute_name><g:attribute_value>3 скрити панти AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Брава</g:attribute_name><g:attribute_value>Магнитна AGB с ключ и насрещник, покритие сатиниран хром</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Стандартна, включена в цената</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Уплътнение</g:attribute_name><g:attribute_value>От PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Отваряне</g:attribute_name><g:attribute_value>Обикновена / Плъзгаща / Ротационно-плъзгаща</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна ширина</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (обикновена и плъзгаща)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна височина</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дебелина на крилото</g:attribute_name><g:attribute_value>44 mm, пчелна пита</g:attribute_value></g:product_detail>
 </item>
 <item>
 <g:id>porta-palissandro-white</g:id>
@@ -3401,6 +3962,336 @@
 <g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Вградена</g:attribute_value></g:product_detail>
 </item>
 <item>
+<g:id>porta-portal</g:id>
+<title>Врата Portal</title>
+<description>Врата Portal: три концентрични арки до пода. От 445 € + ДДС; 595 € с транспорт и монтаж във Венето, FVG и Ломбардия. Произведена във Фонтанеле (TV).</description>
+<link>https://pandooragroup.it/bg/magazin/vatreshni-vrati/vrata-portal/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-portal.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/portal.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-portal</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Панел на вратата</g:attribute_name><g:attribute_value>Облицовки от HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Каса</g:attribute_name><g:attribute_value>От ламелно дърво</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Перваз</g:attribute_name><g:attribute_value>От шперплат 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Покритие</g:attribute_name><g:attribute_value>Лакирано RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Панти</g:attribute_name><g:attribute_value>3 скрити панти AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Брава</g:attribute_name><g:attribute_value>Магнитна AGB с ключ и насрещник, покритие сатиниран хром</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Стандартна, включена в цената</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Уплътнение</g:attribute_name><g:attribute_value>От PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Отваряне</g:attribute_name><g:attribute_value>Обикновена / Плъзгаща / Ротационно-плъзгаща</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна ширина</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (обикновена и плъзгаща)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна височина</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дебелина на крилото</g:attribute_name><g:attribute_value>44 mm, пчелна пита</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-prisma</g:id>
+<title>Врата Prisma</title>
+<description>Врата Prisma: неправилни триъгълници с фасетен ефект. От 445 € + ДДС; 595 € с транспорт и монтаж във Венето, FVG и Ломбардия. Произведена във Фонтанеле (TV).</description>
+<link>https://pandooragroup.it/bg/magazin/vatreshni-vrati/vrata-prisma/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-prisma.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/prisma.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-prisma</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Панел на вратата</g:attribute_name><g:attribute_value>Облицовки от HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Каса</g:attribute_name><g:attribute_value>От ламелно дърво</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Перваз</g:attribute_name><g:attribute_value>От шперплат 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Покритие</g:attribute_name><g:attribute_value>Лакирано RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Панти</g:attribute_name><g:attribute_value>3 скрити панти AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Брава</g:attribute_name><g:attribute_value>Магнитна AGB с ключ и насрещник, покритие сатиниран хром</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Стандартна, включена в цената</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Уплътнение</g:attribute_name><g:attribute_value>От PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Отваряне</g:attribute_name><g:attribute_value>Обикновена / Плъзгаща / Ротационно-плъзгаща</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна ширина</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (обикновена и плъзгаща)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна височина</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дебелина на крилото</g:attribute_name><g:attribute_value>44 mm, пчелна пита</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-royale</g:id>
+<title>Врата Royale</title>
+<description>Врата Royale: двойна рамка със заоблени ъгли. От 445 € + ДДС; 595 € с транспорт и монтаж във Венето, FVG и Ломбардия. Произведена във Фонтанеле (TV).</description>
+<link>https://pandooragroup.it/bg/magazin/vatreshni-vrati/vrata-royale/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-royale.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/royale.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-royale</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Панел на вратата</g:attribute_name><g:attribute_value>Облицовки от HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Каса</g:attribute_name><g:attribute_value>От ламелно дърво</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Перваз</g:attribute_name><g:attribute_value>От шперплат 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Покритие</g:attribute_name><g:attribute_value>Лакирано RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Панти</g:attribute_name><g:attribute_value>3 скрити панти AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Брава</g:attribute_name><g:attribute_value>Магнитна AGB с ключ и насрещник, покритие сатиниран хром</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Стандартна, включена в цената</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Уплътнение</g:attribute_name><g:attribute_value>От PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Отваряне</g:attribute_name><g:attribute_value>Обикновена / Плъзгаща / Ротационно-плъзгаща</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна ширина</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (обикновена и плъзгаща)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна височина</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дебелина на крилото</g:attribute_name><g:attribute_value>44 mm, пчелна пита</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-seven</g:id>
+<title>Врата Seven</title>
+<description>Врата Seven: седем вертикални линии по цялата височина. От 445 € + ДДС; 595 € с транспорт и монтаж във Венето, FVG и Ломбардия. Произведена във Фонтанеле (TV).</description>
+<link>https://pandooragroup.it/bg/magazin/vatreshni-vrati/vrata-seven/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-seven.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/seven.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-seven</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Панел на вратата</g:attribute_name><g:attribute_value>Облицовки от HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Каса</g:attribute_name><g:attribute_value>От ламелно дърво</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Перваз</g:attribute_name><g:attribute_value>От шперплат 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Покритие</g:attribute_name><g:attribute_value>Лакирано RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Панти</g:attribute_name><g:attribute_value>3 скрити панти AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Брава</g:attribute_name><g:attribute_value>Магнитна AGB с ключ и насрещник, покритие сатиниран хром</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Стандартна, включена в цената</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Уплътнение</g:attribute_name><g:attribute_value>От PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Отваряне</g:attribute_name><g:attribute_value>Обикновена / Плъзгаща / Ротационно-плъзгаща</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна ширина</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (обикновена и плъзгаща)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна височина</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дебелина на крилото</g:attribute_name><g:attribute_value>44 mm, пчелна пита</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-skala</g:id>
+<title>Врата Skala</title>
+<description>Врата Skala: три стъпаловидни линии по диагонал. От 445 € + ДДС; 595 € с транспорт и монтаж във Венето, FVG и Ломбардия. Произведена във Фонтанеле (TV).</description>
+<link>https://pandooragroup.it/bg/magazin/vatreshni-vrati/vrata-skala/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-skala.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/skala.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-skala</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Панел на вратата</g:attribute_name><g:attribute_value>Облицовки от HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Каса</g:attribute_name><g:attribute_value>От ламелно дърво</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Перваз</g:attribute_name><g:attribute_value>От шперплат 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Покритие</g:attribute_name><g:attribute_value>Лакирано RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Панти</g:attribute_name><g:attribute_value>3 скрити панти AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Брава</g:attribute_name><g:attribute_value>Магнитна AGB с ключ и насрещник, покритие сатиниран хром</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Стандартна, включена в цената</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Уплътнение</g:attribute_name><g:attribute_value>От PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Отваряне</g:attribute_name><g:attribute_value>Обикновена / Плъзгаща / Ротационно-плъзгаща</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна ширина</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (обикновена и плъзгаща)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна височина</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дебелина на крилото</g:attribute_name><g:attribute_value>44 mm, пчелна пита</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-solar</g:id>
+<title>Врата Solar</title>
+<description>Врата Solar: линии, които се разпръскват от единия ъгъл. От 445 € + ДДС; 595 € с транспорт и монтаж във Венето, FVG и Ломбардия. Произведена във Фонтанеле (TV).</description>
+<link>https://pandooragroup.it/bg/magazin/vatreshni-vrati/vrata-solar/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-solar.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/solar.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-solar</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Панел на вратата</g:attribute_name><g:attribute_value>Облицовки от HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Каса</g:attribute_name><g:attribute_value>От ламелно дърво</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Перваз</g:attribute_name><g:attribute_value>От шперплат 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Покритие</g:attribute_name><g:attribute_value>Лакирано RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Панти</g:attribute_name><g:attribute_value>3 скрити панти AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Брава</g:attribute_name><g:attribute_value>Магнитна AGB с ключ и насрещник, покритие сатиниран хром</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Стандартна, включена в цената</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Уплътнение</g:attribute_name><g:attribute_value>От PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Отваряне</g:attribute_name><g:attribute_value>Обикновена / Плъзгаща / Ротационно-плъзгаща</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна ширина</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (обикновена и плъзгаща)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна височина</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дебелина на крилото</g:attribute_name><g:attribute_value>44 mm, пчелна пита</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-sonar</g:id>
+<title>Врата Sonar</title>
+<description>Врата Sonar: концентрични кръгове, тръгващи от дръжката. От 445 € + ДДС; 595 € с транспорт и монтаж във Венето, FVG и Ломбардия. Произведена във Фонтанеле (TV).</description>
+<link>https://pandooragroup.it/bg/magazin/vatreshni-vrati/vrata-sonar/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-sonar.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/sonar.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-sonar</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Панел на вратата</g:attribute_name><g:attribute_value>Облицовки от HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Каса</g:attribute_name><g:attribute_value>От ламелно дърво</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Перваз</g:attribute_name><g:attribute_value>От шперплат 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Покритие</g:attribute_name><g:attribute_value>Лакирано RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Панти</g:attribute_name><g:attribute_value>3 скрити панти AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Брава</g:attribute_name><g:attribute_value>Магнитна AGB с ключ и насрещник, покритие сатиниран хром</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Стандартна, включена в цената</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Уплътнение</g:attribute_name><g:attribute_value>От PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Отваряне</g:attribute_name><g:attribute_value>Обикновена / Плъзгаща / Ротационно-плъзгаща</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна ширина</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (обикновена и плъзгаща)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна височина</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дебелина на крилото</g:attribute_name><g:attribute_value>44 mm, пчелна пита</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-sparta</g:id>
+<title>Врата Sparta</title>
+<description>Врата Sparta: тънка рамка с гръцки мотив в ъглите. От 445 € + ДДС; 595 € с транспорт и монтаж във Венето, FVG и Ломбардия. Произведена във Фонтанеле (TV).</description>
+<link>https://pandooragroup.it/bg/magazin/vatreshni-vrati/vrata-sparta/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-sparta.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/sparta.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-sparta</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Панел на вратата</g:attribute_name><g:attribute_value>Облицовки от HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Каса</g:attribute_name><g:attribute_value>От ламелно дърво</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Перваз</g:attribute_name><g:attribute_value>От шперплат 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Покритие</g:attribute_name><g:attribute_value>Лакирано RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Панти</g:attribute_name><g:attribute_value>3 скрити панти AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Брава</g:attribute_name><g:attribute_value>Магнитна AGB с ключ и насрещник, покритие сатиниран хром</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Стандартна, включена в цената</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Уплътнение</g:attribute_name><g:attribute_value>От PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Отваряне</g:attribute_name><g:attribute_value>Обикновена / Плъзгаща / Ротационно-плъзгаща</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна ширина</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (обикновена и плъзгаща)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна височина</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дебелина на крилото</g:attribute_name><g:attribute_value>44 mm, пчелна пита</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-swing</g:id>
+<title>Врата Swing</title>
+<description>Врата Swing: четири големи успоредни криви. От 445 € + ДДС; 595 € с транспорт и монтаж във Венето, FVG и Ломбардия. Произведена във Фонтанеле (TV).</description>
+<link>https://pandooragroup.it/bg/magazin/vatreshni-vrati/vrata-swing/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-swing.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/swing.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-swing</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Панел на вратата</g:attribute_name><g:attribute_value>Облицовки от HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Каса</g:attribute_name><g:attribute_value>От ламелно дърво</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Перваз</g:attribute_name><g:attribute_value>От шперплат 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Покритие</g:attribute_name><g:attribute_value>Лакирано RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Панти</g:attribute_name><g:attribute_value>3 скрити панти AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Брава</g:attribute_name><g:attribute_value>Магнитна AGB с ключ и насрещник, покритие сатиниран хром</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Стандартна, включена в цената</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Уплътнение</g:attribute_name><g:attribute_value>От PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Отваряне</g:attribute_name><g:attribute_value>Обикновена / Плъзгаща / Ротационно-плъзгаща</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна ширина</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (обикновена и плъзгаща)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна височина</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дебелина на крилото</g:attribute_name><g:attribute_value>44 mm, пчелна пита</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-tatami</g:id>
+<title>Врата Tatami</title>
+<description>Врата Tatami: преплитане на хоризонтални и вертикални линии. От 445 € + ДДС; 595 € с транспорт и монтаж във Венето, FVG и Ломбардия. Произведена във Фонтанеле (TV).</description>
+<link>https://pandooragroup.it/bg/magazin/vatreshni-vrati/vrata-tatami/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-tatami.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/tatami.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-tatami</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Панел на вратата</g:attribute_name><g:attribute_value>Облицовки от HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Каса</g:attribute_name><g:attribute_value>От ламелно дърво</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Перваз</g:attribute_name><g:attribute_value>От шперплат 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Покритие</g:attribute_name><g:attribute_value>Лакирано RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Панти</g:attribute_name><g:attribute_value>3 скрити панти AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Брава</g:attribute_name><g:attribute_value>Магнитна AGB с ключ и насрещник, покритие сатиниран хром</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Стандартна, включена в цената</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Уплътнение</g:attribute_name><g:attribute_value>От PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Отваряне</g:attribute_name><g:attribute_value>Обикновена / Плъзгаща / Ротационно-плъзгаща</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна ширина</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (обикновена и плъзгаща)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна височина</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дебелина на крилото</g:attribute_name><g:attribute_value>44 mm, пчелна пита</g:attribute_value></g:product_detail>
+</item>
+<item>
 <g:id>porta-tilt</g:id>
 <title>Врата Tilt</title>
 <description>Врата Tilt: наклонени линии в движение. От 445 € + ДДС; 595 € с транспорт и монтаж във Венето, FVG и Ломбардия. Произведена във Фонтанеле (TV).</description>
@@ -3705,6 +4596,105 @@
 <g:product_detail><g:attribute_name>Отваряне</g:attribute_name><g:attribute_value>Плъзгаща пред стената, Magic</g:attribute_value></g:product_detail>
 <g:product_detail><g:attribute_name>Релса</g:attribute_name><g:attribute_value>Скрита зад крилото</g:attribute_value></g:product_detail>
 <g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Вградена</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-twin</g:id>
+<title>Врата Twin</title>
+<description>Врата Twin: две еднакви арки една до друга. От 445 € + ДДС; 595 € с транспорт и монтаж във Венето, FVG и Ломбардия. Произведена във Фонтанеле (TV).</description>
+<link>https://pandooragroup.it/bg/magazin/vatreshni-vrati/vrata-twin/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-twin.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/twin.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-twin</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Панел на вратата</g:attribute_name><g:attribute_value>Облицовки от HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Каса</g:attribute_name><g:attribute_value>От ламелно дърво</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Перваз</g:attribute_name><g:attribute_value>От шперплат 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Покритие</g:attribute_name><g:attribute_value>Лакирано RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Панти</g:attribute_name><g:attribute_value>3 скрити панти AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Брава</g:attribute_name><g:attribute_value>Магнитна AGB с ключ и насрещник, покритие сатиниран хром</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Стандартна, включена в цената</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Уплътнение</g:attribute_name><g:attribute_value>От PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Отваряне</g:attribute_name><g:attribute_value>Обикновена / Плъзгаща / Ротационно-плъзгаща</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна ширина</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (обикновена и плъзгаща)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна височина</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дебелина на крилото</g:attribute_name><g:attribute_value>44 mm, пчелна пита</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-vertigo</g:id>
+<title>Врата Vertigo</title>
+<description>Врата Vertigo: четири концентрични ромба. От 445 € + ДДС; 595 € с транспорт и монтаж във Венето, FVG и Ломбардия. Произведена във Фонтанеле (TV).</description>
+<link>https://pandooragroup.it/bg/magazin/vatreshni-vrati/vrata-vertigo/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-vertigo.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/vertigo.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-vertigo</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Панел на вратата</g:attribute_name><g:attribute_value>Облицовки от HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Каса</g:attribute_name><g:attribute_value>От ламелно дърво</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Перваз</g:attribute_name><g:attribute_value>От шперплат 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Покритие</g:attribute_name><g:attribute_value>Лакирано RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Панти</g:attribute_name><g:attribute_value>3 скрити панти AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Брава</g:attribute_name><g:attribute_value>Магнитна AGB с ключ и насрещник, покритие сатиниран хром</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Стандартна, включена в цената</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Уплътнение</g:attribute_name><g:attribute_value>От PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Отваряне</g:attribute_name><g:attribute_value>Обикновена / Плъзгаща / Ротационно-плъзгаща</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна ширина</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (обикновена и плъзгаща)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна височина</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дебелина на крилото</g:attribute_name><g:attribute_value>44 mm, пчелна пита</g:attribute_value></g:product_detail>
+</item>
+<item>
+<g:id>porta-zenit</g:id>
+<title>Врата Zenit</title>
+<description>Врата Zenit: пет начупени линии с връх. От 445 € + ДДС; 595 € с транспорт и монтаж във Венето, FVG и Ломбардия. Произведена във Фонтанеле (TV).</description>
+<link>https://pandooragroup.it/bg/magazin/vatreshni-vrati/vrata-zenit/</link>
+<g:image_link>https://pandooragroup.it/shop/img/porte/aperture/battente/porta-battente-pantografata-zenit.webp</g:image_link>
+<g:additional_image_link>https://pandooragroup.it/shop/img/porte/zenit.webp</g:additional_image_link>
+<g:price>542.90 EUR</g:price>
+<g:availability>backorder</g:availability>
+<g:availability_date>2027-02-01T12:00+01:00</g:availability_date>
+<g:condition>new</g:condition>
+<g:brand>Pandoora</g:brand>
+<g:mpn>porta-zenit</g:mpn>
+<g:google_product_category>119</g:google_product_category>
+<g:product_type>Porte per interni &gt; Battenti</g:product_type>
+<g:min_handling_time>25</g:min_handling_time>
+<g:max_handling_time>25</g:max_handling_time>
+<g:custom_label_0>Laccata</g:custom_label_0>
+<g:custom_label_1>Battenti</g:custom_label_1>
+<g:custom_label_2>400-600</g:custom_label_2>
+<g:product_detail><g:attribute_name>Панел на вратата</g:attribute_name><g:attribute_value>Облицовки от HDF IDRO 8 mm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Каса</g:attribute_name><g:attribute_value>От ламелно дърво</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Перваз</g:attribute_name><g:attribute_value>От шперплат 7/9</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Покритие</g:attribute_name><g:attribute_value>Лакирано RAL</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Панти</g:attribute_name><g:attribute_value>3 скрити панти AGB</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Брава</g:attribute_name><g:attribute_value>Магнитна AGB с ключ и насрещник, покритие сатиниран хром</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дръжка</g:attribute_name><g:attribute_value>Стандартна, включена в цената</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Уплътнение</g:attribute_name><g:attribute_value>От PVC</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Отваряне</g:attribute_name><g:attribute_value>Обикновена / Плъзгаща / Ротационно-плъзгаща</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна ширина</g:attribute_name><g:attribute_value>60 · 70 · 80 · 90 cm (обикновена и плъзгаща)</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Стандартна височина</g:attribute_name><g:attribute_value>210 cm</g:attribute_value></g:product_detail>
+<g:product_detail><g:attribute_name>Дебелина на крилото</g:attribute_name><g:attribute_value>44 mm, пчелна пита</g:attribute_value></g:product_detail>
 </item>
 <item>
 <g:id>porta-zig-zag</g:id>

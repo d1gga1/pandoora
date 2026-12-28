@@ -2208,6 +2208,3606 @@
    "rank": 25
   },
   {
+   "id": "porta-seven",
+   "type": "door",
+   "cat": "porte-per-interni",
+   "sub": "battenti",
+   "subs": [
+    "battenti",
+    "scorrevoli",
+    "filo-muro",
+    "laccate-ral",
+    "novita-2027"
+   ],
+   "name": "Porta Seven",
+   "line": "pantografata",
+   "lineLabel": "Pantografata Superior",
+   "desc": "Sette linee verticali a tutta altezza",
+   "long": "Linea Superior con copertine in HDF idro da 8 mm e incisioni pantografate di precisione. Laccatura RAL a scelta.",
+   "img": "/shop/img/porte/seven_min.webp?v=4",
+   "imgLg": "/shop/img/porte/seven.webp?v=4",
+   "imgFb": "/door-photos/seven.jpg",
+   "opaque": false,
+   "specs": [
+    [
+     "Pannello porta",
+     "Copertine in HDF IDRO da 8 mm"
+    ],
+    [
+     "Telaio",
+     "In legno listellare"
+    ],
+    [
+     "Coprifilo",
+     "In legno multistrato 7/9"
+    ],
+    [
+     "Rivestimento",
+     "Laccato RAL"
+    ],
+    [
+     "Cerniere",
+     "N° 3 cerniere a scomparsa AGB"
+    ],
+    [
+     "Serratura",
+     "Magnetica AGB con chiave e incontro, finitura cromo-satinato"
+    ],
+    [
+     "Maniglia",
+     "Standard, compresa nel prezzo"
+    ],
+    [
+     "Guarnizione",
+     "In PVC"
+    ],
+    [
+     "Apertura",
+     "Battente / Scorrevole / Rototraslante"
+    ],
+    [
+     "Larghezza standard",
+     "60 · 70 · 80 · 90 cm (battente e scorrevole)"
+    ],
+    [
+     "Altezza standard",
+     "210 cm"
+    ],
+    [
+     "Spessore anta",
+     "44 mm, anima alveolare"
+    ]
+   ],
+   "pattern": "flat",
+   "onlyOpen": null,
+   "finishes": [
+    "Laccato RAL"
+   ],
+   "badge": "Novità 2027",
+   "tags": [
+    "porta",
+    "porte",
+    "interne",
+    "pantografata",
+    "pantografata superior",
+    "battente",
+    "scorrevole",
+    "filo muro",
+    "laccata",
+    "ral",
+    "novità",
+    "2027",
+    "seven"
+   ],
+   "rank": 0.01,
+   "photos": [
+    {
+     "src": "/assets/ambienti/porta-pantografata-seven-2027.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-seven-2027-480.webp",
+     "label": "In ambiente",
+     "alt": "Porta Seven laccata bianca in ambiente"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-seven-ral-1015.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-seven-ral-1015-400.webp",
+     "label": "RAL 1015",
+     "alt": "Porta Seven laccata RAL 1015"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-seven-ral-6021.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-seven-ral-6021-400.webp",
+     "label": "RAL 6021",
+     "alt": "Porta Seven laccata RAL 6021"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-seven-ral-5024.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-seven-ral-5024-400.webp",
+     "label": "RAL 5024",
+     "alt": "Porta Seven laccata RAL 5024"
+    }
+   ]
+  },
+  {
+   "id": "porta-kode",
+   "type": "door",
+   "cat": "porte-per-interni",
+   "sub": "battenti",
+   "subs": [
+    "battenti",
+    "scorrevoli",
+    "filo-muro",
+    "laccate-ral",
+    "novita-2027"
+   ],
+   "name": "Porta Kode",
+   "line": "pantografata",
+   "lineLabel": "Pantografata Superior",
+   "desc": "Fascio di sette linee verticali su un lato",
+   "long": "Linea Superior con copertine in HDF idro da 8 mm e incisioni pantografate di precisione. Laccatura RAL a scelta.",
+   "img": "/shop/img/porte/kode_min.webp?v=4",
+   "imgLg": "/shop/img/porte/kode.webp?v=4",
+   "imgFb": "/door-photos/kode.jpg",
+   "opaque": false,
+   "specs": [
+    [
+     "Pannello porta",
+     "Copertine in HDF IDRO da 8 mm"
+    ],
+    [
+     "Telaio",
+     "In legno listellare"
+    ],
+    [
+     "Coprifilo",
+     "In legno multistrato 7/9"
+    ],
+    [
+     "Rivestimento",
+     "Laccato RAL"
+    ],
+    [
+     "Cerniere",
+     "N° 3 cerniere a scomparsa AGB"
+    ],
+    [
+     "Serratura",
+     "Magnetica AGB con chiave e incontro, finitura cromo-satinato"
+    ],
+    [
+     "Maniglia",
+     "Standard, compresa nel prezzo"
+    ],
+    [
+     "Guarnizione",
+     "In PVC"
+    ],
+    [
+     "Apertura",
+     "Battente / Scorrevole / Rototraslante"
+    ],
+    [
+     "Larghezza standard",
+     "60 · 70 · 80 · 90 cm (battente e scorrevole)"
+    ],
+    [
+     "Altezza standard",
+     "210 cm"
+    ],
+    [
+     "Spessore anta",
+     "44 mm, anima alveolare"
+    ]
+   ],
+   "pattern": "flat",
+   "onlyOpen": null,
+   "finishes": [
+    "Laccato RAL"
+   ],
+   "badge": "Novità 2027",
+   "tags": [
+    "porta",
+    "porte",
+    "interne",
+    "pantografata",
+    "pantografata superior",
+    "battente",
+    "scorrevole",
+    "filo muro",
+    "laccata",
+    "ral",
+    "novità",
+    "2027",
+    "kode"
+   ],
+   "rank": 0.02,
+   "photos": [
+    {
+     "src": "/assets/ambienti/porta-pantografata-kode-2027.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-kode-2027-480.webp",
+     "label": "In ambiente",
+     "alt": "Porta Kode laccata bianca in ambiente"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-kode-ral-1015.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-kode-ral-1015-400.webp",
+     "label": "RAL 1015",
+     "alt": "Porta Kode laccata RAL 1015"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-kode-ral-6021.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-kode-ral-6021-400.webp",
+     "label": "RAL 6021",
+     "alt": "Porta Kode laccata RAL 6021"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-kode-ral-5024.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-kode-ral-5024-400.webp",
+     "label": "RAL 5024",
+     "alt": "Porta Kode laccata RAL 5024"
+    }
+   ]
+  },
+  {
+   "id": "porta-beat",
+   "type": "door",
+   "cat": "porte-per-interni",
+   "sub": "battenti",
+   "subs": [
+    "battenti",
+    "scorrevoli",
+    "filo-muro",
+    "laccate-ral",
+    "novita-2027"
+   ],
+   "name": "Porta Beat",
+   "line": "pantografata",
+   "lineLabel": "Pantografata Superior",
+   "desc": "Linee verticali di lunghezza diversa",
+   "long": "Linea Superior con copertine in HDF idro da 8 mm e incisioni pantografate di precisione. Laccatura RAL a scelta.",
+   "img": "/shop/img/porte/beat_min.webp?v=4",
+   "imgLg": "/shop/img/porte/beat.webp?v=4",
+   "imgFb": "/door-photos/beat.jpg",
+   "opaque": false,
+   "specs": [
+    [
+     "Pannello porta",
+     "Copertine in HDF IDRO da 8 mm"
+    ],
+    [
+     "Telaio",
+     "In legno listellare"
+    ],
+    [
+     "Coprifilo",
+     "In legno multistrato 7/9"
+    ],
+    [
+     "Rivestimento",
+     "Laccato RAL"
+    ],
+    [
+     "Cerniere",
+     "N° 3 cerniere a scomparsa AGB"
+    ],
+    [
+     "Serratura",
+     "Magnetica AGB con chiave e incontro, finitura cromo-satinato"
+    ],
+    [
+     "Maniglia",
+     "Standard, compresa nel prezzo"
+    ],
+    [
+     "Guarnizione",
+     "In PVC"
+    ],
+    [
+     "Apertura",
+     "Battente / Scorrevole / Rototraslante"
+    ],
+    [
+     "Larghezza standard",
+     "60 · 70 · 80 · 90 cm (battente e scorrevole)"
+    ],
+    [
+     "Altezza standard",
+     "210 cm"
+    ],
+    [
+     "Spessore anta",
+     "44 mm, anima alveolare"
+    ]
+   ],
+   "pattern": "flat",
+   "onlyOpen": null,
+   "finishes": [
+    "Laccato RAL"
+   ],
+   "badge": "Novità 2027",
+   "tags": [
+    "porta",
+    "porte",
+    "interne",
+    "pantografata",
+    "pantografata superior",
+    "battente",
+    "scorrevole",
+    "filo muro",
+    "laccata",
+    "ral",
+    "novità",
+    "2027",
+    "beat"
+   ],
+   "rank": 0.03,
+   "photos": [
+    {
+     "src": "/assets/ambienti/porta-pantografata-beat-2027.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-beat-2027-480.webp",
+     "label": "In ambiente",
+     "alt": "Porta Beat laccata bianca in ambiente"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-beat-ral-1015.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-beat-ral-1015-400.webp",
+     "label": "RAL 1015",
+     "alt": "Porta Beat laccata RAL 1015"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-beat-ral-6021.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-beat-ral-6021-400.webp",
+     "label": "RAL 6021",
+     "alt": "Porta Beat laccata RAL 6021"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-beat-ral-5024.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-beat-ral-5024-400.webp",
+     "label": "RAL 5024",
+     "alt": "Porta Beat laccata RAL 5024"
+    }
+   ]
+  },
+  {
+   "id": "porta-kyoto",
+   "type": "door",
+   "cat": "porte-per-interni",
+   "sub": "battenti",
+   "subs": [
+    "battenti",
+    "scorrevoli",
+    "filo-muro",
+    "laccate-ral",
+    "novita-2027"
+   ],
+   "name": "Porta Kyoto",
+   "line": "pantografata",
+   "lineLabel": "Pantografata Superior",
+   "desc": "Doghe sfalsate come canne di bambù",
+   "long": "Linea Superior con copertine in HDF idro da 8 mm e incisioni pantografate di precisione. Laccatura RAL a scelta.",
+   "img": "/shop/img/porte/kyoto_min.webp?v=4",
+   "imgLg": "/shop/img/porte/kyoto.webp?v=4",
+   "imgFb": "/door-photos/kyoto.jpg",
+   "opaque": false,
+   "specs": [
+    [
+     "Pannello porta",
+     "Copertine in HDF IDRO da 8 mm"
+    ],
+    [
+     "Telaio",
+     "In legno listellare"
+    ],
+    [
+     "Coprifilo",
+     "In legno multistrato 7/9"
+    ],
+    [
+     "Rivestimento",
+     "Laccato RAL"
+    ],
+    [
+     "Cerniere",
+     "N° 3 cerniere a scomparsa AGB"
+    ],
+    [
+     "Serratura",
+     "Magnetica AGB con chiave e incontro, finitura cromo-satinato"
+    ],
+    [
+     "Maniglia",
+     "Standard, compresa nel prezzo"
+    ],
+    [
+     "Guarnizione",
+     "In PVC"
+    ],
+    [
+     "Apertura",
+     "Battente / Scorrevole / Rototraslante"
+    ],
+    [
+     "Larghezza standard",
+     "60 · 70 · 80 · 90 cm (battente e scorrevole)"
+    ],
+    [
+     "Altezza standard",
+     "210 cm"
+    ],
+    [
+     "Spessore anta",
+     "44 mm, anima alveolare"
+    ]
+   ],
+   "pattern": "flat",
+   "onlyOpen": null,
+   "finishes": [
+    "Laccato RAL"
+   ],
+   "badge": "Novità 2027",
+   "tags": [
+    "porta",
+    "porte",
+    "interne",
+    "pantografata",
+    "pantografata superior",
+    "battente",
+    "scorrevole",
+    "filo muro",
+    "laccata",
+    "ral",
+    "novità",
+    "2027",
+    "kyoto"
+   ],
+   "rank": 0.04,
+   "photos": [
+    {
+     "src": "/assets/ambienti/porta-pantografata-kyoto-2027.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-kyoto-2027-480.webp",
+     "label": "In ambiente",
+     "alt": "Porta Kyoto laccata bianca in ambiente"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-kyoto-ral-1015.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-kyoto-ral-1015-400.webp",
+     "label": "RAL 1015",
+     "alt": "Porta Kyoto laccata RAL 1015"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-kyoto-ral-6021.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-kyoto-ral-6021-400.webp",
+     "label": "RAL 6021",
+     "alt": "Porta Kyoto laccata RAL 6021"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-kyoto-ral-5024.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-kyoto-ral-5024-400.webp",
+     "label": "RAL 5024",
+     "alt": "Porta Kyoto laccata RAL 5024"
+    }
+   ]
+  },
+  {
+   "id": "porta-fade",
+   "type": "door",
+   "cat": "porte-per-interni",
+   "sub": "battenti",
+   "subs": [
+    "battenti",
+    "scorrevoli",
+    "filo-muro",
+    "laccate-ral",
+    "novita-2027"
+   ],
+   "name": "Porta Fade",
+   "line": "pantografata",
+   "lineLabel": "Pantografata Superior",
+   "desc": "Linee orizzontali sempre più fitte verso il basso",
+   "long": "Linea Superior con copertine in HDF idro da 8 mm e incisioni pantografate di precisione. Laccatura RAL a scelta.",
+   "img": "/shop/img/porte/fade_min.webp?v=4",
+   "imgLg": "/shop/img/porte/fade.webp?v=4",
+   "imgFb": "/door-photos/fade.jpg",
+   "opaque": false,
+   "specs": [
+    [
+     "Pannello porta",
+     "Copertine in HDF IDRO da 8 mm"
+    ],
+    [
+     "Telaio",
+     "In legno listellare"
+    ],
+    [
+     "Coprifilo",
+     "In legno multistrato 7/9"
+    ],
+    [
+     "Rivestimento",
+     "Laccato RAL"
+    ],
+    [
+     "Cerniere",
+     "N° 3 cerniere a scomparsa AGB"
+    ],
+    [
+     "Serratura",
+     "Magnetica AGB con chiave e incontro, finitura cromo-satinato"
+    ],
+    [
+     "Maniglia",
+     "Standard, compresa nel prezzo"
+    ],
+    [
+     "Guarnizione",
+     "In PVC"
+    ],
+    [
+     "Apertura",
+     "Battente / Scorrevole / Rototraslante"
+    ],
+    [
+     "Larghezza standard",
+     "60 · 70 · 80 · 90 cm (battente e scorrevole)"
+    ],
+    [
+     "Altezza standard",
+     "210 cm"
+    ],
+    [
+     "Spessore anta",
+     "44 mm, anima alveolare"
+    ]
+   ],
+   "pattern": "flat",
+   "onlyOpen": null,
+   "finishes": [
+    "Laccato RAL"
+   ],
+   "badge": "Novità 2027",
+   "tags": [
+    "porta",
+    "porte",
+    "interne",
+    "pantografata",
+    "pantografata superior",
+    "battente",
+    "scorrevole",
+    "filo muro",
+    "laccata",
+    "ral",
+    "novità",
+    "2027",
+    "fade"
+   ],
+   "rank": 0.05,
+   "photos": [
+    {
+     "src": "/assets/ambienti/porta-pantografata-fade-2027.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-fade-2027-480.webp",
+     "label": "In ambiente",
+     "alt": "Porta Fade laccata bianca in ambiente"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-fade-ral-1015.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-fade-ral-1015-400.webp",
+     "label": "RAL 1015",
+     "alt": "Porta Fade laccata RAL 1015"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-fade-ral-6021.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-fade-ral-6021-400.webp",
+     "label": "RAL 6021",
+     "alt": "Porta Fade laccata RAL 6021"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-fade-ral-5024.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-fade-ral-5024-400.webp",
+     "label": "RAL 5024",
+     "alt": "Porta Fade laccata RAL 5024"
+    }
+   ]
+  },
+  {
+   "id": "porta-skala",
+   "type": "door",
+   "cat": "porte-per-interni",
+   "sub": "battenti",
+   "subs": [
+    "battenti",
+    "scorrevoli",
+    "filo-muro",
+    "laccate-ral",
+    "novita-2027"
+   ],
+   "name": "Porta Skala",
+   "line": "pantografata",
+   "lineLabel": "Pantografata Superior",
+   "desc": "Tre linee a gradini in diagonale",
+   "long": "Linea Superior con copertine in HDF idro da 8 mm e incisioni pantografate di precisione. Laccatura RAL a scelta.",
+   "img": "/shop/img/porte/skala_min.webp?v=4",
+   "imgLg": "/shop/img/porte/skala.webp?v=4",
+   "imgFb": "/door-photos/skala.jpg",
+   "opaque": false,
+   "specs": [
+    [
+     "Pannello porta",
+     "Copertine in HDF IDRO da 8 mm"
+    ],
+    [
+     "Telaio",
+     "In legno listellare"
+    ],
+    [
+     "Coprifilo",
+     "In legno multistrato 7/9"
+    ],
+    [
+     "Rivestimento",
+     "Laccato RAL"
+    ],
+    [
+     "Cerniere",
+     "N° 3 cerniere a scomparsa AGB"
+    ],
+    [
+     "Serratura",
+     "Magnetica AGB con chiave e incontro, finitura cromo-satinato"
+    ],
+    [
+     "Maniglia",
+     "Standard, compresa nel prezzo"
+    ],
+    [
+     "Guarnizione",
+     "In PVC"
+    ],
+    [
+     "Apertura",
+     "Battente / Scorrevole / Rototraslante"
+    ],
+    [
+     "Larghezza standard",
+     "60 · 70 · 80 · 90 cm (battente e scorrevole)"
+    ],
+    [
+     "Altezza standard",
+     "210 cm"
+    ],
+    [
+     "Spessore anta",
+     "44 mm, anima alveolare"
+    ]
+   ],
+   "pattern": "flat",
+   "onlyOpen": null,
+   "finishes": [
+    "Laccato RAL"
+   ],
+   "badge": "Novità 2027",
+   "tags": [
+    "porta",
+    "porte",
+    "interne",
+    "pantografata",
+    "pantografata superior",
+    "battente",
+    "scorrevole",
+    "filo muro",
+    "laccata",
+    "ral",
+    "novità",
+    "2027",
+    "skala"
+   ],
+   "rank": 0.06,
+   "photos": [
+    {
+     "src": "/assets/ambienti/porta-pantografata-skala-2027.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-skala-2027-480.webp",
+     "label": "In ambiente",
+     "alt": "Porta Skala laccata bianca in ambiente"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-skala-ral-1015.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-skala-ral-1015-400.webp",
+     "label": "RAL 1015",
+     "alt": "Porta Skala laccata RAL 1015"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-skala-ral-6021.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-skala-ral-6021-400.webp",
+     "label": "RAL 6021",
+     "alt": "Porta Skala laccata RAL 6021"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-skala-ral-5024.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-skala-ral-5024-400.webp",
+     "label": "RAL 5024",
+     "alt": "Porta Skala laccata RAL 5024"
+    }
+   ]
+  },
+  {
+   "id": "porta-flow",
+   "type": "door",
+   "cat": "porte-per-interni",
+   "sub": "battenti",
+   "subs": [
+    "battenti",
+    "scorrevoli",
+    "filo-muro",
+    "laccate-ral",
+    "novita-2027"
+   ],
+   "name": "Porta Flow",
+   "line": "pantografata",
+   "lineLabel": "Pantografata Superior",
+   "desc": "Sei linee ondulate a tutta altezza",
+   "long": "Linea Superior con copertine in HDF idro da 8 mm e incisioni pantografate di precisione. Laccatura RAL a scelta.",
+   "img": "/shop/img/porte/flow_min.webp?v=4",
+   "imgLg": "/shop/img/porte/flow.webp?v=4",
+   "imgFb": "/door-photos/flow.jpg",
+   "opaque": false,
+   "specs": [
+    [
+     "Pannello porta",
+     "Copertine in HDF IDRO da 8 mm"
+    ],
+    [
+     "Telaio",
+     "In legno listellare"
+    ],
+    [
+     "Coprifilo",
+     "In legno multistrato 7/9"
+    ],
+    [
+     "Rivestimento",
+     "Laccato RAL"
+    ],
+    [
+     "Cerniere",
+     "N° 3 cerniere a scomparsa AGB"
+    ],
+    [
+     "Serratura",
+     "Magnetica AGB con chiave e incontro, finitura cromo-satinato"
+    ],
+    [
+     "Maniglia",
+     "Standard, compresa nel prezzo"
+    ],
+    [
+     "Guarnizione",
+     "In PVC"
+    ],
+    [
+     "Apertura",
+     "Battente / Scorrevole / Rototraslante"
+    ],
+    [
+     "Larghezza standard",
+     "60 · 70 · 80 · 90 cm (battente e scorrevole)"
+    ],
+    [
+     "Altezza standard",
+     "210 cm"
+    ],
+    [
+     "Spessore anta",
+     "44 mm, anima alveolare"
+    ]
+   ],
+   "pattern": "flat",
+   "onlyOpen": null,
+   "finishes": [
+    "Laccato RAL"
+   ],
+   "badge": "Novità 2027",
+   "tags": [
+    "porta",
+    "porte",
+    "interne",
+    "pantografata",
+    "pantografata superior",
+    "battente",
+    "scorrevole",
+    "filo muro",
+    "laccata",
+    "ral",
+    "novità",
+    "2027",
+    "flow"
+   ],
+   "rank": 0.07,
+   "photos": [
+    {
+     "src": "/assets/ambienti/porta-pantografata-flow-2027.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-flow-2027-480.webp",
+     "label": "In ambiente",
+     "alt": "Porta Flow laccata bianca in ambiente"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-flow-ral-1015.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-flow-ral-1015-400.webp",
+     "label": "RAL 1015",
+     "alt": "Porta Flow laccata RAL 1015"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-flow-ral-6021.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-flow-ral-6021-400.webp",
+     "label": "RAL 6021",
+     "alt": "Porta Flow laccata RAL 6021"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-flow-ral-5024.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-flow-ral-5024-400.webp",
+     "label": "RAL 5024",
+     "alt": "Porta Flow laccata RAL 5024"
+    }
+   ]
+  },
+  {
+   "id": "porta-namib",
+   "type": "door",
+   "cat": "porte-per-interni",
+   "sub": "battenti",
+   "subs": [
+    "battenti",
+    "scorrevoli",
+    "filo-muro",
+    "laccate-ral",
+    "novita-2027"
+   ],
+   "name": "Porta Namib",
+   "line": "pantografata",
+   "lineLabel": "Pantografata Superior",
+   "desc": "Curve morbide come dune di sabbia",
+   "long": "Linea Superior con copertine in HDF idro da 8 mm e incisioni pantografate di precisione. Laccatura RAL a scelta.",
+   "img": "/shop/img/porte/namib_min.webp?v=4",
+   "imgLg": "/shop/img/porte/namib.webp?v=4",
+   "imgFb": "/door-photos/namib.jpg",
+   "opaque": false,
+   "specs": [
+    [
+     "Pannello porta",
+     "Copertine in HDF IDRO da 8 mm"
+    ],
+    [
+     "Telaio",
+     "In legno listellare"
+    ],
+    [
+     "Coprifilo",
+     "In legno multistrato 7/9"
+    ],
+    [
+     "Rivestimento",
+     "Laccato RAL"
+    ],
+    [
+     "Cerniere",
+     "N° 3 cerniere a scomparsa AGB"
+    ],
+    [
+     "Serratura",
+     "Magnetica AGB con chiave e incontro, finitura cromo-satinato"
+    ],
+    [
+     "Maniglia",
+     "Standard, compresa nel prezzo"
+    ],
+    [
+     "Guarnizione",
+     "In PVC"
+    ],
+    [
+     "Apertura",
+     "Battente / Scorrevole / Rototraslante"
+    ],
+    [
+     "Larghezza standard",
+     "60 · 70 · 80 · 90 cm (battente e scorrevole)"
+    ],
+    [
+     "Altezza standard",
+     "210 cm"
+    ],
+    [
+     "Spessore anta",
+     "44 mm, anima alveolare"
+    ]
+   ],
+   "pattern": "flat",
+   "onlyOpen": null,
+   "finishes": [
+    "Laccato RAL"
+   ],
+   "badge": "Novità 2027",
+   "tags": [
+    "porta",
+    "porte",
+    "interne",
+    "pantografata",
+    "pantografata superior",
+    "battente",
+    "scorrevole",
+    "filo muro",
+    "laccata",
+    "ral",
+    "novità",
+    "2027",
+    "namib"
+   ],
+   "rank": 0.08,
+   "photos": [
+    {
+     "src": "/assets/ambienti/porta-pantografata-namib-2027.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-namib-2027-480.webp",
+     "label": "In ambiente",
+     "alt": "Porta Namib laccata bianca in ambiente"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-namib-ral-1015.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-namib-ral-1015-400.webp",
+     "label": "RAL 1015",
+     "alt": "Porta Namib laccata RAL 1015"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-namib-ral-6021.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-namib-ral-6021-400.webp",
+     "label": "RAL 6021",
+     "alt": "Porta Namib laccata RAL 6021"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-namib-ral-5024.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-namib-ral-5024-400.webp",
+     "label": "RAL 5024",
+     "alt": "Porta Namib laccata RAL 5024"
+    }
+   ]
+  },
+  {
+   "id": "porta-swing",
+   "type": "door",
+   "cat": "porte-per-interni",
+   "sub": "battenti",
+   "subs": [
+    "battenti",
+    "scorrevoli",
+    "filo-muro",
+    "laccate-ral",
+    "novita-2027"
+   ],
+   "name": "Porta Swing",
+   "line": "pantografata",
+   "lineLabel": "Pantografata Superior",
+   "desc": "Quattro grandi curve parallele",
+   "long": "Linea Superior con copertine in HDF idro da 8 mm e incisioni pantografate di precisione. Laccatura RAL a scelta.",
+   "img": "/shop/img/porte/swing_min.webp?v=4",
+   "imgLg": "/shop/img/porte/swing.webp?v=4",
+   "imgFb": "/door-photos/swing.jpg",
+   "opaque": false,
+   "specs": [
+    [
+     "Pannello porta",
+     "Copertine in HDF IDRO da 8 mm"
+    ],
+    [
+     "Telaio",
+     "In legno listellare"
+    ],
+    [
+     "Coprifilo",
+     "In legno multistrato 7/9"
+    ],
+    [
+     "Rivestimento",
+     "Laccato RAL"
+    ],
+    [
+     "Cerniere",
+     "N° 3 cerniere a scomparsa AGB"
+    ],
+    [
+     "Serratura",
+     "Magnetica AGB con chiave e incontro, finitura cromo-satinato"
+    ],
+    [
+     "Maniglia",
+     "Standard, compresa nel prezzo"
+    ],
+    [
+     "Guarnizione",
+     "In PVC"
+    ],
+    [
+     "Apertura",
+     "Battente / Scorrevole / Rototraslante"
+    ],
+    [
+     "Larghezza standard",
+     "60 · 70 · 80 · 90 cm (battente e scorrevole)"
+    ],
+    [
+     "Altezza standard",
+     "210 cm"
+    ],
+    [
+     "Spessore anta",
+     "44 mm, anima alveolare"
+    ]
+   ],
+   "pattern": "flat",
+   "onlyOpen": null,
+   "finishes": [
+    "Laccato RAL"
+   ],
+   "badge": "Novità 2027",
+   "tags": [
+    "porta",
+    "porte",
+    "interne",
+    "pantografata",
+    "pantografata superior",
+    "battente",
+    "scorrevole",
+    "filo muro",
+    "laccata",
+    "ral",
+    "novità",
+    "2027",
+    "swing"
+   ],
+   "rank": 0.09,
+   "photos": [
+    {
+     "src": "/assets/ambienti/porta-pantografata-swing-2027.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-swing-2027-480.webp",
+     "label": "In ambiente",
+     "alt": "Porta Swing laccata bianca in ambiente"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-swing-ral-1015.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-swing-ral-1015-400.webp",
+     "label": "RAL 1015",
+     "alt": "Porta Swing laccata RAL 1015"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-swing-ral-6021.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-swing-ral-6021-400.webp",
+     "label": "RAL 6021",
+     "alt": "Porta Swing laccata RAL 6021"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-swing-ral-5024.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-swing-ral-5024-400.webp",
+     "label": "RAL 5024",
+     "alt": "Porta Swing laccata RAL 5024"
+    }
+   ]
+  },
+  {
+   "id": "porta-sonar",
+   "type": "door",
+   "cat": "porte-per-interni",
+   "sub": "battenti",
+   "subs": [
+    "battenti",
+    "scorrevoli",
+    "filo-muro",
+    "laccate-ral",
+    "novita-2027"
+   ],
+   "name": "Porta Sonar",
+   "line": "pantografata",
+   "lineLabel": "Pantografata Superior",
+   "desc": "Cerchi concentrici che partono dalla maniglia",
+   "long": "Linea Superior con copertine in HDF idro da 8 mm e incisioni pantografate di precisione. Laccatura RAL a scelta.",
+   "img": "/shop/img/porte/sonar_min.webp?v=4",
+   "imgLg": "/shop/img/porte/sonar.webp?v=4",
+   "imgFb": "/door-photos/sonar.jpg",
+   "opaque": false,
+   "specs": [
+    [
+     "Pannello porta",
+     "Copertine in HDF IDRO da 8 mm"
+    ],
+    [
+     "Telaio",
+     "In legno listellare"
+    ],
+    [
+     "Coprifilo",
+     "In legno multistrato 7/9"
+    ],
+    [
+     "Rivestimento",
+     "Laccato RAL"
+    ],
+    [
+     "Cerniere",
+     "N° 3 cerniere a scomparsa AGB"
+    ],
+    [
+     "Serratura",
+     "Magnetica AGB con chiave e incontro, finitura cromo-satinato"
+    ],
+    [
+     "Maniglia",
+     "Standard, compresa nel prezzo"
+    ],
+    [
+     "Guarnizione",
+     "In PVC"
+    ],
+    [
+     "Apertura",
+     "Battente / Scorrevole / Rototraslante"
+    ],
+    [
+     "Larghezza standard",
+     "60 · 70 · 80 · 90 cm (battente e scorrevole)"
+    ],
+    [
+     "Altezza standard",
+     "210 cm"
+    ],
+    [
+     "Spessore anta",
+     "44 mm, anima alveolare"
+    ]
+   ],
+   "pattern": "flat",
+   "onlyOpen": null,
+   "finishes": [
+    "Laccato RAL"
+   ],
+   "badge": "Novità 2027",
+   "tags": [
+    "porta",
+    "porte",
+    "interne",
+    "pantografata",
+    "pantografata superior",
+    "battente",
+    "scorrevole",
+    "filo muro",
+    "laccata",
+    "ral",
+    "novità",
+    "2027",
+    "sonar"
+   ],
+   "rank": 0.1,
+   "photos": [
+    {
+     "src": "/assets/ambienti/porta-pantografata-sonar-2027.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-sonar-2027-480.webp",
+     "label": "In ambiente",
+     "alt": "Porta Sonar laccata bianca in ambiente"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-sonar-ral-1015.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-sonar-ral-1015-400.webp",
+     "label": "RAL 1015",
+     "alt": "Porta Sonar laccata RAL 1015"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-sonar-ral-6021.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-sonar-ral-6021-400.webp",
+     "label": "RAL 6021",
+     "alt": "Porta Sonar laccata RAL 6021"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-sonar-ral-5024.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-sonar-ral-5024-400.webp",
+     "label": "RAL 5024",
+     "alt": "Porta Sonar laccata RAL 5024"
+    }
+   ]
+  },
+  {
+   "id": "porta-drop",
+   "type": "door",
+   "cat": "porte-per-interni",
+   "sub": "battenti",
+   "subs": [
+    "battenti",
+    "scorrevoli",
+    "filo-muro",
+    "laccate-ral",
+    "novita-2027"
+   ],
+   "name": "Porta Drop",
+   "line": "pantografata",
+   "lineLabel": "Pantografata Superior",
+   "desc": "Tre contorni a goccia concentrici",
+   "long": "Linea Superior con copertine in HDF idro da 8 mm e incisioni pantografate di precisione. Laccatura RAL a scelta.",
+   "img": "/shop/img/porte/drop_min.webp?v=4",
+   "imgLg": "/shop/img/porte/drop.webp?v=4",
+   "imgFb": "/door-photos/drop.jpg",
+   "opaque": false,
+   "specs": [
+    [
+     "Pannello porta",
+     "Copertine in HDF IDRO da 8 mm"
+    ],
+    [
+     "Telaio",
+     "In legno listellare"
+    ],
+    [
+     "Coprifilo",
+     "In legno multistrato 7/9"
+    ],
+    [
+     "Rivestimento",
+     "Laccato RAL"
+    ],
+    [
+     "Cerniere",
+     "N° 3 cerniere a scomparsa AGB"
+    ],
+    [
+     "Serratura",
+     "Magnetica AGB con chiave e incontro, finitura cromo-satinato"
+    ],
+    [
+     "Maniglia",
+     "Standard, compresa nel prezzo"
+    ],
+    [
+     "Guarnizione",
+     "In PVC"
+    ],
+    [
+     "Apertura",
+     "Battente / Scorrevole / Rototraslante"
+    ],
+    [
+     "Larghezza standard",
+     "60 · 70 · 80 · 90 cm (battente e scorrevole)"
+    ],
+    [
+     "Altezza standard",
+     "210 cm"
+    ],
+    [
+     "Spessore anta",
+     "44 mm, anima alveolare"
+    ]
+   ],
+   "pattern": "flat",
+   "onlyOpen": null,
+   "finishes": [
+    "Laccato RAL"
+   ],
+   "badge": "Novità 2027",
+   "tags": [
+    "porta",
+    "porte",
+    "interne",
+    "pantografata",
+    "pantografata superior",
+    "battente",
+    "scorrevole",
+    "filo muro",
+    "laccata",
+    "ral",
+    "novità",
+    "2027",
+    "drop"
+   ],
+   "rank": 0.11,
+   "photos": [
+    {
+     "src": "/assets/ambienti/porta-pantografata-drop-2027.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-drop-2027-480.webp",
+     "label": "In ambiente",
+     "alt": "Porta Drop laccata bianca in ambiente"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-drop-ral-1015.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-drop-ral-1015-400.webp",
+     "label": "RAL 1015",
+     "alt": "Porta Drop laccata RAL 1015"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-drop-ral-6021.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-drop-ral-6021-400.webp",
+     "label": "RAL 6021",
+     "alt": "Porta Drop laccata RAL 6021"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-drop-ral-5024.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-drop-ral-5024-400.webp",
+     "label": "RAL 5024",
+     "alt": "Porta Drop laccata RAL 5024"
+    }
+   ]
+  },
+  {
+   "id": "porta-jungle",
+   "type": "door",
+   "cat": "porte-per-interni",
+   "sub": "battenti",
+   "subs": [
+    "battenti",
+    "scorrevoli",
+    "filo-muro",
+    "laccate-ral",
+    "novita-2027"
+   ],
+   "name": "Porta Jungle",
+   "line": "pantografata",
+   "lineLabel": "Pantografata Superior",
+   "desc": "Grande foglia con le sue nervature",
+   "long": "Linea Superior con copertine in HDF idro da 8 mm e incisioni pantografate di precisione. Laccatura RAL a scelta.",
+   "img": "/shop/img/porte/jungle_min.webp?v=4",
+   "imgLg": "/shop/img/porte/jungle.webp?v=4",
+   "imgFb": "/door-photos/jungle.jpg",
+   "opaque": false,
+   "specs": [
+    [
+     "Pannello porta",
+     "Copertine in HDF IDRO da 8 mm"
+    ],
+    [
+     "Telaio",
+     "In legno listellare"
+    ],
+    [
+     "Coprifilo",
+     "In legno multistrato 7/9"
+    ],
+    [
+     "Rivestimento",
+     "Laccato RAL"
+    ],
+    [
+     "Cerniere",
+     "N° 3 cerniere a scomparsa AGB"
+    ],
+    [
+     "Serratura",
+     "Magnetica AGB con chiave e incontro, finitura cromo-satinato"
+    ],
+    [
+     "Maniglia",
+     "Standard, compresa nel prezzo"
+    ],
+    [
+     "Guarnizione",
+     "In PVC"
+    ],
+    [
+     "Apertura",
+     "Battente / Scorrevole / Rototraslante"
+    ],
+    [
+     "Larghezza standard",
+     "60 · 70 · 80 · 90 cm (battente e scorrevole)"
+    ],
+    [
+     "Altezza standard",
+     "210 cm"
+    ],
+    [
+     "Spessore anta",
+     "44 mm, anima alveolare"
+    ]
+   ],
+   "pattern": "flat",
+   "onlyOpen": null,
+   "finishes": [
+    "Laccato RAL"
+   ],
+   "badge": "Novità 2027",
+   "tags": [
+    "porta",
+    "porte",
+    "interne",
+    "pantografata",
+    "pantografata superior",
+    "battente",
+    "scorrevole",
+    "filo muro",
+    "laccata",
+    "ral",
+    "novità",
+    "2027",
+    "jungle"
+   ],
+   "rank": 0.12,
+   "photos": [
+    {
+     "src": "/assets/ambienti/porta-pantografata-jungle-2027.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-jungle-2027-480.webp",
+     "label": "In ambiente",
+     "alt": "Porta Jungle laccata bianca in ambiente"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-jungle-ral-1015.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-jungle-ral-1015-400.webp",
+     "label": "RAL 1015",
+     "alt": "Porta Jungle laccata RAL 1015"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-jungle-ral-6021.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-jungle-ral-6021-400.webp",
+     "label": "RAL 6021",
+     "alt": "Porta Jungle laccata RAL 6021"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-jungle-ral-5024.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-jungle-ral-5024-400.webp",
+     "label": "RAL 5024",
+     "alt": "Porta Jungle laccata RAL 5024"
+    }
+   ]
+  },
+  {
+   "id": "porta-bloom",
+   "type": "door",
+   "cat": "porte-per-interni",
+   "sub": "battenti",
+   "subs": [
+    "battenti",
+    "scorrevoli",
+    "filo-muro",
+    "laccate-ral",
+    "novita-2027"
+   ],
+   "name": "Porta Bloom",
+   "line": "pantografata",
+   "lineLabel": "Pantografata Superior",
+   "desc": "Cerchi intrecciati che formano fiori",
+   "long": "Linea Superior con copertine in HDF idro da 8 mm e incisioni pantografate di precisione. Laccatura RAL a scelta.",
+   "img": "/shop/img/porte/bloom_min.webp?v=4",
+   "imgLg": "/shop/img/porte/bloom.webp?v=4",
+   "imgFb": "/door-photos/bloom.jpg",
+   "opaque": false,
+   "specs": [
+    [
+     "Pannello porta",
+     "Copertine in HDF IDRO da 8 mm"
+    ],
+    [
+     "Telaio",
+     "In legno listellare"
+    ],
+    [
+     "Coprifilo",
+     "In legno multistrato 7/9"
+    ],
+    [
+     "Rivestimento",
+     "Laccato RAL"
+    ],
+    [
+     "Cerniere",
+     "N° 3 cerniere a scomparsa AGB"
+    ],
+    [
+     "Serratura",
+     "Magnetica AGB con chiave e incontro, finitura cromo-satinato"
+    ],
+    [
+     "Maniglia",
+     "Standard, compresa nel prezzo"
+    ],
+    [
+     "Guarnizione",
+     "In PVC"
+    ],
+    [
+     "Apertura",
+     "Battente / Scorrevole / Rototraslante"
+    ],
+    [
+     "Larghezza standard",
+     "60 · 70 · 80 · 90 cm (battente e scorrevole)"
+    ],
+    [
+     "Altezza standard",
+     "210 cm"
+    ],
+    [
+     "Spessore anta",
+     "44 mm, anima alveolare"
+    ]
+   ],
+   "pattern": "flat",
+   "onlyOpen": null,
+   "finishes": [
+    "Laccato RAL"
+   ],
+   "badge": "Novità 2027",
+   "tags": [
+    "porta",
+    "porte",
+    "interne",
+    "pantografata",
+    "pantografata superior",
+    "battente",
+    "scorrevole",
+    "filo muro",
+    "laccata",
+    "ral",
+    "novità",
+    "2027",
+    "bloom"
+   ],
+   "rank": 0.13,
+   "photos": [
+    {
+     "src": "/assets/ambienti/porta-pantografata-bloom-2027.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-bloom-2027-480.webp",
+     "label": "In ambiente",
+     "alt": "Porta Bloom laccata bianca in ambiente"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-bloom-ral-1015.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-bloom-ral-1015-400.webp",
+     "label": "RAL 1015",
+     "alt": "Porta Bloom laccata RAL 1015"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-bloom-ral-6021.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-bloom-ral-6021-400.webp",
+     "label": "RAL 6021",
+     "alt": "Porta Bloom laccata RAL 6021"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-bloom-ral-5024.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-bloom-ral-5024-400.webp",
+     "label": "RAL 5024",
+     "alt": "Porta Bloom laccata RAL 5024"
+    }
+   ]
+  },
+  {
+   "id": "porta-zenit",
+   "type": "door",
+   "cat": "porte-per-interni",
+   "sub": "battenti",
+   "subs": [
+    "battenti",
+    "scorrevoli",
+    "filo-muro",
+    "laccate-ral",
+    "novita-2027"
+   ],
+   "name": "Porta Zenit",
+   "line": "pantografata",
+   "lineLabel": "Pantografata Superior",
+   "desc": "Cinque linee spezzate a punta",
+   "long": "Linea Superior con copertine in HDF idro da 8 mm e incisioni pantografate di precisione. Laccatura RAL a scelta.",
+   "img": "/shop/img/porte/zenit_min.webp?v=4",
+   "imgLg": "/shop/img/porte/zenit.webp?v=4",
+   "imgFb": "/door-photos/zenit.jpg",
+   "opaque": false,
+   "specs": [
+    [
+     "Pannello porta",
+     "Copertine in HDF IDRO da 8 mm"
+    ],
+    [
+     "Telaio",
+     "In legno listellare"
+    ],
+    [
+     "Coprifilo",
+     "In legno multistrato 7/9"
+    ],
+    [
+     "Rivestimento",
+     "Laccato RAL"
+    ],
+    [
+     "Cerniere",
+     "N° 3 cerniere a scomparsa AGB"
+    ],
+    [
+     "Serratura",
+     "Magnetica AGB con chiave e incontro, finitura cromo-satinato"
+    ],
+    [
+     "Maniglia",
+     "Standard, compresa nel prezzo"
+    ],
+    [
+     "Guarnizione",
+     "In PVC"
+    ],
+    [
+     "Apertura",
+     "Battente / Scorrevole / Rototraslante"
+    ],
+    [
+     "Larghezza standard",
+     "60 · 70 · 80 · 90 cm (battente e scorrevole)"
+    ],
+    [
+     "Altezza standard",
+     "210 cm"
+    ],
+    [
+     "Spessore anta",
+     "44 mm, anima alveolare"
+    ]
+   ],
+   "pattern": "flat",
+   "onlyOpen": null,
+   "finishes": [
+    "Laccato RAL"
+   ],
+   "badge": "Novità 2027",
+   "tags": [
+    "porta",
+    "porte",
+    "interne",
+    "pantografata",
+    "pantografata superior",
+    "battente",
+    "scorrevole",
+    "filo muro",
+    "laccata",
+    "ral",
+    "novità",
+    "2027",
+    "zenit"
+   ],
+   "rank": 0.14,
+   "photos": [
+    {
+     "src": "/assets/ambienti/porta-pantografata-zenit-2027.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-zenit-2027-480.webp",
+     "label": "In ambiente",
+     "alt": "Porta Zenit laccata bianca in ambiente"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-zenit-ral-1015.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-zenit-ral-1015-400.webp",
+     "label": "RAL 1015",
+     "alt": "Porta Zenit laccata RAL 1015"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-zenit-ral-6021.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-zenit-ral-6021-400.webp",
+     "label": "RAL 6021",
+     "alt": "Porta Zenit laccata RAL 6021"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-zenit-ral-5024.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-zenit-ral-5024-400.webp",
+     "label": "RAL 5024",
+     "alt": "Porta Zenit laccata RAL 5024"
+    }
+   ]
+  },
+  {
+   "id": "porta-arrow",
+   "type": "door",
+   "cat": "porte-per-interni",
+   "sub": "battenti",
+   "subs": [
+    "battenti",
+    "scorrevoli",
+    "filo-muro",
+    "laccate-ral",
+    "novita-2027"
+   ],
+   "name": "Porta Arrow",
+   "line": "pantografata",
+   "lineLabel": "Pantografata Superior",
+   "desc": "Motivo a spina di pesce a tutta altezza",
+   "long": "Linea Superior con copertine in HDF idro da 8 mm e incisioni pantografate di precisione. Laccatura RAL a scelta.",
+   "img": "/shop/img/porte/arrow_min.webp?v=4",
+   "imgLg": "/shop/img/porte/arrow.webp?v=4",
+   "imgFb": "/door-photos/arrow.jpg",
+   "opaque": false,
+   "specs": [
+    [
+     "Pannello porta",
+     "Copertine in HDF IDRO da 8 mm"
+    ],
+    [
+     "Telaio",
+     "In legno listellare"
+    ],
+    [
+     "Coprifilo",
+     "In legno multistrato 7/9"
+    ],
+    [
+     "Rivestimento",
+     "Laccato RAL"
+    ],
+    [
+     "Cerniere",
+     "N° 3 cerniere a scomparsa AGB"
+    ],
+    [
+     "Serratura",
+     "Magnetica AGB con chiave e incontro, finitura cromo-satinato"
+    ],
+    [
+     "Maniglia",
+     "Standard, compresa nel prezzo"
+    ],
+    [
+     "Guarnizione",
+     "In PVC"
+    ],
+    [
+     "Apertura",
+     "Battente / Scorrevole / Rototraslante"
+    ],
+    [
+     "Larghezza standard",
+     "60 · 70 · 80 · 90 cm (battente e scorrevole)"
+    ],
+    [
+     "Altezza standard",
+     "210 cm"
+    ],
+    [
+     "Spessore anta",
+     "44 mm, anima alveolare"
+    ]
+   ],
+   "pattern": "flat",
+   "onlyOpen": null,
+   "finishes": [
+    "Laccato RAL"
+   ],
+   "badge": "Novità 2027",
+   "tags": [
+    "porta",
+    "porte",
+    "interne",
+    "pantografata",
+    "pantografata superior",
+    "battente",
+    "scorrevole",
+    "filo muro",
+    "laccata",
+    "ral",
+    "novità",
+    "2027",
+    "arrow"
+   ],
+   "rank": 0.15,
+   "photos": [
+    {
+     "src": "/assets/ambienti/porta-pantografata-arrow-2027.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-arrow-2027-480.webp",
+     "label": "In ambiente",
+     "alt": "Porta Arrow laccata bianca in ambiente"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-arrow-ral-1015.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-arrow-ral-1015-400.webp",
+     "label": "RAL 1015",
+     "alt": "Porta Arrow laccata RAL 1015"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-arrow-ral-6021.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-arrow-ral-6021-400.webp",
+     "label": "RAL 6021",
+     "alt": "Porta Arrow laccata RAL 6021"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-arrow-ral-5024.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-arrow-ral-5024-400.webp",
+     "label": "RAL 5024",
+     "alt": "Porta Arrow laccata RAL 5024"
+    }
+   ]
+  },
+  {
+   "id": "porta-hexa",
+   "type": "door",
+   "cat": "porte-per-interni",
+   "sub": "battenti",
+   "subs": [
+    "battenti",
+    "scorrevoli",
+    "filo-muro",
+    "laccate-ral",
+    "novita-2027"
+   ],
+   "name": "Porta Hexa",
+   "line": "pantografata",
+   "lineLabel": "Pantografata Superior",
+   "desc": "Esagoni che scendono in diagonale",
+   "long": "Linea Superior con copertine in HDF idro da 8 mm e incisioni pantografate di precisione. Laccatura RAL a scelta.",
+   "img": "/shop/img/porte/hexa_min.webp?v=4",
+   "imgLg": "/shop/img/porte/hexa.webp?v=4",
+   "imgFb": "/door-photos/hexa.jpg",
+   "opaque": false,
+   "specs": [
+    [
+     "Pannello porta",
+     "Copertine in HDF IDRO da 8 mm"
+    ],
+    [
+     "Telaio",
+     "In legno listellare"
+    ],
+    [
+     "Coprifilo",
+     "In legno multistrato 7/9"
+    ],
+    [
+     "Rivestimento",
+     "Laccato RAL"
+    ],
+    [
+     "Cerniere",
+     "N° 3 cerniere a scomparsa AGB"
+    ],
+    [
+     "Serratura",
+     "Magnetica AGB con chiave e incontro, finitura cromo-satinato"
+    ],
+    [
+     "Maniglia",
+     "Standard, compresa nel prezzo"
+    ],
+    [
+     "Guarnizione",
+     "In PVC"
+    ],
+    [
+     "Apertura",
+     "Battente / Scorrevole / Rototraslante"
+    ],
+    [
+     "Larghezza standard",
+     "60 · 70 · 80 · 90 cm (battente e scorrevole)"
+    ],
+    [
+     "Altezza standard",
+     "210 cm"
+    ],
+    [
+     "Spessore anta",
+     "44 mm, anima alveolare"
+    ]
+   ],
+   "pattern": "flat",
+   "onlyOpen": null,
+   "finishes": [
+    "Laccato RAL"
+   ],
+   "badge": "Novità 2027",
+   "tags": [
+    "porta",
+    "porte",
+    "interne",
+    "pantografata",
+    "pantografata superior",
+    "battente",
+    "scorrevole",
+    "filo muro",
+    "laccata",
+    "ral",
+    "novità",
+    "2027",
+    "hexa"
+   ],
+   "rank": 0.16,
+   "photos": [
+    {
+     "src": "/assets/ambienti/porta-pantografata-hexa-2027.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-hexa-2027-480.webp",
+     "label": "In ambiente",
+     "alt": "Porta Hexa laccata bianca in ambiente"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-hexa-ral-1015.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-hexa-ral-1015-400.webp",
+     "label": "RAL 1015",
+     "alt": "Porta Hexa laccata RAL 1015"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-hexa-ral-6021.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-hexa-ral-6021-400.webp",
+     "label": "RAL 6021",
+     "alt": "Porta Hexa laccata RAL 6021"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-hexa-ral-5024.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-hexa-ral-5024-400.webp",
+     "label": "RAL 5024",
+     "alt": "Porta Hexa laccata RAL 5024"
+    }
+   ]
+  },
+  {
+   "id": "porta-vertigo",
+   "type": "door",
+   "cat": "porte-per-interni",
+   "sub": "battenti",
+   "subs": [
+    "battenti",
+    "scorrevoli",
+    "filo-muro",
+    "laccate-ral",
+    "novita-2027"
+   ],
+   "name": "Porta Vertigo",
+   "line": "pantografata",
+   "lineLabel": "Pantografata Superior",
+   "desc": "Quattro rombi concentrici",
+   "long": "Linea Superior con copertine in HDF idro da 8 mm e incisioni pantografate di precisione. Laccatura RAL a scelta.",
+   "img": "/shop/img/porte/vertigo_min.webp?v=4",
+   "imgLg": "/shop/img/porte/vertigo.webp?v=4",
+   "imgFb": "/door-photos/vertigo.jpg",
+   "opaque": false,
+   "specs": [
+    [
+     "Pannello porta",
+     "Copertine in HDF IDRO da 8 mm"
+    ],
+    [
+     "Telaio",
+     "In legno listellare"
+    ],
+    [
+     "Coprifilo",
+     "In legno multistrato 7/9"
+    ],
+    [
+     "Rivestimento",
+     "Laccato RAL"
+    ],
+    [
+     "Cerniere",
+     "N° 3 cerniere a scomparsa AGB"
+    ],
+    [
+     "Serratura",
+     "Magnetica AGB con chiave e incontro, finitura cromo-satinato"
+    ],
+    [
+     "Maniglia",
+     "Standard, compresa nel prezzo"
+    ],
+    [
+     "Guarnizione",
+     "In PVC"
+    ],
+    [
+     "Apertura",
+     "Battente / Scorrevole / Rototraslante"
+    ],
+    [
+     "Larghezza standard",
+     "60 · 70 · 80 · 90 cm (battente e scorrevole)"
+    ],
+    [
+     "Altezza standard",
+     "210 cm"
+    ],
+    [
+     "Spessore anta",
+     "44 mm, anima alveolare"
+    ]
+   ],
+   "pattern": "flat",
+   "onlyOpen": null,
+   "finishes": [
+    "Laccato RAL"
+   ],
+   "badge": "Novità 2027",
+   "tags": [
+    "porta",
+    "porte",
+    "interne",
+    "pantografata",
+    "pantografata superior",
+    "battente",
+    "scorrevole",
+    "filo muro",
+    "laccata",
+    "ral",
+    "novità",
+    "2027",
+    "vertigo"
+   ],
+   "rank": 0.17,
+   "photos": [
+    {
+     "src": "/assets/ambienti/porta-pantografata-vertigo-2027.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-vertigo-2027-480.webp",
+     "label": "In ambiente",
+     "alt": "Porta Vertigo laccata bianca in ambiente"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-vertigo-ral-1015.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-vertigo-ral-1015-400.webp",
+     "label": "RAL 1015",
+     "alt": "Porta Vertigo laccata RAL 1015"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-vertigo-ral-6021.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-vertigo-ral-6021-400.webp",
+     "label": "RAL 6021",
+     "alt": "Porta Vertigo laccata RAL 6021"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-vertigo-ral-5024.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-vertigo-ral-5024-400.webp",
+     "label": "RAL 5024",
+     "alt": "Porta Vertigo laccata RAL 5024"
+    }
+   ]
+  },
+  {
+   "id": "porta-solar",
+   "type": "door",
+   "cat": "porte-per-interni",
+   "sub": "battenti",
+   "subs": [
+    "battenti",
+    "scorrevoli",
+    "filo-muro",
+    "laccate-ral",
+    "novita-2027"
+   ],
+   "name": "Porta Solar",
+   "line": "pantografata",
+   "lineLabel": "Pantografata Superior",
+   "desc": "Linee a raggiera da un angolo",
+   "long": "Linea Superior con copertine in HDF idro da 8 mm e incisioni pantografate di precisione. Laccatura RAL a scelta.",
+   "img": "/shop/img/porte/solar_min.webp?v=4",
+   "imgLg": "/shop/img/porte/solar.webp?v=4",
+   "imgFb": "/door-photos/solar.jpg",
+   "opaque": false,
+   "specs": [
+    [
+     "Pannello porta",
+     "Copertine in HDF IDRO da 8 mm"
+    ],
+    [
+     "Telaio",
+     "In legno listellare"
+    ],
+    [
+     "Coprifilo",
+     "In legno multistrato 7/9"
+    ],
+    [
+     "Rivestimento",
+     "Laccato RAL"
+    ],
+    [
+     "Cerniere",
+     "N° 3 cerniere a scomparsa AGB"
+    ],
+    [
+     "Serratura",
+     "Magnetica AGB con chiave e incontro, finitura cromo-satinato"
+    ],
+    [
+     "Maniglia",
+     "Standard, compresa nel prezzo"
+    ],
+    [
+     "Guarnizione",
+     "In PVC"
+    ],
+    [
+     "Apertura",
+     "Battente / Scorrevole / Rototraslante"
+    ],
+    [
+     "Larghezza standard",
+     "60 · 70 · 80 · 90 cm (battente e scorrevole)"
+    ],
+    [
+     "Altezza standard",
+     "210 cm"
+    ],
+    [
+     "Spessore anta",
+     "44 mm, anima alveolare"
+    ]
+   ],
+   "pattern": "flat",
+   "onlyOpen": null,
+   "finishes": [
+    "Laccato RAL"
+   ],
+   "badge": "Novità 2027",
+   "tags": [
+    "porta",
+    "porte",
+    "interne",
+    "pantografata",
+    "pantografata superior",
+    "battente",
+    "scorrevole",
+    "filo muro",
+    "laccata",
+    "ral",
+    "novità",
+    "2027",
+    "solar"
+   ],
+   "rank": 0.18,
+   "photos": [
+    {
+     "src": "/assets/ambienti/porta-pantografata-solar-2027.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-solar-2027-480.webp",
+     "label": "In ambiente",
+     "alt": "Porta Solar laccata bianca in ambiente"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-solar-ral-1015.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-solar-ral-1015-400.webp",
+     "label": "RAL 1015",
+     "alt": "Porta Solar laccata RAL 1015"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-solar-ral-6021.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-solar-ral-6021-400.webp",
+     "label": "RAL 6021",
+     "alt": "Porta Solar laccata RAL 6021"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-solar-ral-5024.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-solar-ral-5024-400.webp",
+     "label": "RAL 5024",
+     "alt": "Porta Solar laccata RAL 5024"
+    }
+   ]
+  },
+  {
+   "id": "porta-prisma",
+   "type": "door",
+   "cat": "porte-per-interni",
+   "sub": "battenti",
+   "subs": [
+    "battenti",
+    "scorrevoli",
+    "filo-muro",
+    "laccate-ral",
+    "novita-2027"
+   ],
+   "name": "Porta Prisma",
+   "line": "pantografata",
+   "lineLabel": "Pantografata Superior",
+   "desc": "Triangoli irregolari, effetto sfaccettato",
+   "long": "Linea Superior con copertine in HDF idro da 8 mm e incisioni pantografate di precisione. Laccatura RAL a scelta.",
+   "img": "/shop/img/porte/prisma_min.webp?v=4",
+   "imgLg": "/shop/img/porte/prisma.webp?v=4",
+   "imgFb": "/door-photos/prisma.jpg",
+   "opaque": false,
+   "specs": [
+    [
+     "Pannello porta",
+     "Copertine in HDF IDRO da 8 mm"
+    ],
+    [
+     "Telaio",
+     "In legno listellare"
+    ],
+    [
+     "Coprifilo",
+     "In legno multistrato 7/9"
+    ],
+    [
+     "Rivestimento",
+     "Laccato RAL"
+    ],
+    [
+     "Cerniere",
+     "N° 3 cerniere a scomparsa AGB"
+    ],
+    [
+     "Serratura",
+     "Magnetica AGB con chiave e incontro, finitura cromo-satinato"
+    ],
+    [
+     "Maniglia",
+     "Standard, compresa nel prezzo"
+    ],
+    [
+     "Guarnizione",
+     "In PVC"
+    ],
+    [
+     "Apertura",
+     "Battente / Scorrevole / Rototraslante"
+    ],
+    [
+     "Larghezza standard",
+     "60 · 70 · 80 · 90 cm (battente e scorrevole)"
+    ],
+    [
+     "Altezza standard",
+     "210 cm"
+    ],
+    [
+     "Spessore anta",
+     "44 mm, anima alveolare"
+    ]
+   ],
+   "pattern": "flat",
+   "onlyOpen": null,
+   "finishes": [
+    "Laccato RAL"
+   ],
+   "badge": "Novità 2027",
+   "tags": [
+    "porta",
+    "porte",
+    "interne",
+    "pantografata",
+    "pantografata superior",
+    "battente",
+    "scorrevole",
+    "filo muro",
+    "laccata",
+    "ral",
+    "novità",
+    "2027",
+    "prisma"
+   ],
+   "rank": 0.19,
+   "photos": [
+    {
+     "src": "/assets/ambienti/porta-pantografata-prisma-2027.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-prisma-2027-480.webp",
+     "label": "In ambiente",
+     "alt": "Porta Prisma laccata bianca in ambiente"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-prisma-ral-1015.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-prisma-ral-1015-400.webp",
+     "label": "RAL 1015",
+     "alt": "Porta Prisma laccata RAL 1015"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-prisma-ral-6021.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-prisma-ral-6021-400.webp",
+     "label": "RAL 6021",
+     "alt": "Porta Prisma laccata RAL 6021"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-prisma-ral-5024.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-prisma-ral-5024-400.webp",
+     "label": "RAL 5024",
+     "alt": "Porta Prisma laccata RAL 5024"
+    }
+   ]
+  },
+  {
+   "id": "porta-nexus",
+   "type": "door",
+   "cat": "porte-per-interni",
+   "sub": "battenti",
+   "subs": [
+    "battenti",
+    "scorrevoli",
+    "filo-muro",
+    "laccate-ral",
+    "novita-2027"
+   ],
+   "name": "Porta Nexus",
+   "line": "pantografata",
+   "lineLabel": "Pantografata Superior",
+   "desc": "Diagonali incrociate che formano rombi",
+   "long": "Linea Superior con copertine in HDF idro da 8 mm e incisioni pantografate di precisione. Laccatura RAL a scelta.",
+   "img": "/shop/img/porte/nexus_min.webp?v=4",
+   "imgLg": "/shop/img/porte/nexus.webp?v=4",
+   "imgFb": "/door-photos/nexus.jpg",
+   "opaque": false,
+   "specs": [
+    [
+     "Pannello porta",
+     "Copertine in HDF IDRO da 8 mm"
+    ],
+    [
+     "Telaio",
+     "In legno listellare"
+    ],
+    [
+     "Coprifilo",
+     "In legno multistrato 7/9"
+    ],
+    [
+     "Rivestimento",
+     "Laccato RAL"
+    ],
+    [
+     "Cerniere",
+     "N° 3 cerniere a scomparsa AGB"
+    ],
+    [
+     "Serratura",
+     "Magnetica AGB con chiave e incontro, finitura cromo-satinato"
+    ],
+    [
+     "Maniglia",
+     "Standard, compresa nel prezzo"
+    ],
+    [
+     "Guarnizione",
+     "In PVC"
+    ],
+    [
+     "Apertura",
+     "Battente / Scorrevole / Rototraslante"
+    ],
+    [
+     "Larghezza standard",
+     "60 · 70 · 80 · 90 cm (battente e scorrevole)"
+    ],
+    [
+     "Altezza standard",
+     "210 cm"
+    ],
+    [
+     "Spessore anta",
+     "44 mm, anima alveolare"
+    ]
+   ],
+   "pattern": "flat",
+   "onlyOpen": null,
+   "finishes": [
+    "Laccato RAL"
+   ],
+   "badge": "Novità 2027",
+   "tags": [
+    "porta",
+    "porte",
+    "interne",
+    "pantografata",
+    "pantografata superior",
+    "battente",
+    "scorrevole",
+    "filo muro",
+    "laccata",
+    "ral",
+    "novità",
+    "2027",
+    "nexus"
+   ],
+   "rank": 0.2,
+   "photos": [
+    {
+     "src": "/assets/ambienti/porta-pantografata-nexus-2027.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-nexus-2027-480.webp",
+     "label": "In ambiente",
+     "alt": "Porta Nexus laccata bianca in ambiente"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-nexus-ral-1015.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-nexus-ral-1015-400.webp",
+     "label": "RAL 1015",
+     "alt": "Porta Nexus laccata RAL 1015"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-nexus-ral-6021.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-nexus-ral-6021-400.webp",
+     "label": "RAL 6021",
+     "alt": "Porta Nexus laccata RAL 6021"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-nexus-ral-5024.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-nexus-ral-5024-400.webp",
+     "label": "RAL 5024",
+     "alt": "Porta Nexus laccata RAL 5024"
+    }
+   ]
+  },
+  {
+   "id": "porta-tatami",
+   "type": "door",
+   "cat": "porte-per-interni",
+   "sub": "battenti",
+   "subs": [
+    "battenti",
+    "scorrevoli",
+    "filo-muro",
+    "laccate-ral",
+    "novita-2027"
+   ],
+   "name": "Porta Tatami",
+   "line": "pantografata",
+   "lineLabel": "Pantografata Superior",
+   "desc": "Intreccio di linee orizzontali e verticali",
+   "long": "Linea Superior con copertine in HDF idro da 8 mm e incisioni pantografate di precisione. Laccatura RAL a scelta.",
+   "img": "/shop/img/porte/tatami_min.webp?v=4",
+   "imgLg": "/shop/img/porte/tatami.webp?v=4",
+   "imgFb": "/door-photos/tatami.jpg",
+   "opaque": false,
+   "specs": [
+    [
+     "Pannello porta",
+     "Copertine in HDF IDRO da 8 mm"
+    ],
+    [
+     "Telaio",
+     "In legno listellare"
+    ],
+    [
+     "Coprifilo",
+     "In legno multistrato 7/9"
+    ],
+    [
+     "Rivestimento",
+     "Laccato RAL"
+    ],
+    [
+     "Cerniere",
+     "N° 3 cerniere a scomparsa AGB"
+    ],
+    [
+     "Serratura",
+     "Magnetica AGB con chiave e incontro, finitura cromo-satinato"
+    ],
+    [
+     "Maniglia",
+     "Standard, compresa nel prezzo"
+    ],
+    [
+     "Guarnizione",
+     "In PVC"
+    ],
+    [
+     "Apertura",
+     "Battente / Scorrevole / Rototraslante"
+    ],
+    [
+     "Larghezza standard",
+     "60 · 70 · 80 · 90 cm (battente e scorrevole)"
+    ],
+    [
+     "Altezza standard",
+     "210 cm"
+    ],
+    [
+     "Spessore anta",
+     "44 mm, anima alveolare"
+    ]
+   ],
+   "pattern": "flat",
+   "onlyOpen": null,
+   "finishes": [
+    "Laccato RAL"
+   ],
+   "badge": "Novità 2027",
+   "tags": [
+    "porta",
+    "porte",
+    "interne",
+    "pantografata",
+    "pantografata superior",
+    "battente",
+    "scorrevole",
+    "filo muro",
+    "laccata",
+    "ral",
+    "novità",
+    "2027",
+    "tatami"
+   ],
+   "rank": 0.21,
+   "photos": [
+    {
+     "src": "/assets/ambienti/porta-pantografata-tatami-2027.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-tatami-2027-480.webp",
+     "label": "In ambiente",
+     "alt": "Porta Tatami laccata bianca in ambiente"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-tatami-ral-1015.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-tatami-ral-1015-400.webp",
+     "label": "RAL 1015",
+     "alt": "Porta Tatami laccata RAL 1015"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-tatami-ral-6021.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-tatami-ral-6021-400.webp",
+     "label": "RAL 6021",
+     "alt": "Porta Tatami laccata RAL 6021"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-tatami-ral-5024.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-tatami-ral-5024-400.webp",
+     "label": "RAL 5024",
+     "alt": "Porta Tatami laccata RAL 5024"
+    }
+   ]
+  },
+  {
+   "id": "porta-loft",
+   "type": "door",
+   "cat": "porte-per-interni",
+   "sub": "battenti",
+   "subs": [
+    "battenti",
+    "scorrevoli",
+    "filo-muro",
+    "laccate-ral",
+    "novita-2027"
+   ],
+   "name": "Porta Loft",
+   "line": "pantografata",
+   "lineLabel": "Pantografata Superior",
+   "desc": "Riquadri asimmetrici di misure diverse",
+   "long": "Linea Superior con copertine in HDF idro da 8 mm e incisioni pantografate di precisione. Laccatura RAL a scelta.",
+   "img": "/shop/img/porte/loft_min.webp?v=4",
+   "imgLg": "/shop/img/porte/loft.webp?v=4",
+   "imgFb": "/door-photos/loft.jpg",
+   "opaque": false,
+   "specs": [
+    [
+     "Pannello porta",
+     "Copertine in HDF IDRO da 8 mm"
+    ],
+    [
+     "Telaio",
+     "In legno listellare"
+    ],
+    [
+     "Coprifilo",
+     "In legno multistrato 7/9"
+    ],
+    [
+     "Rivestimento",
+     "Laccato RAL"
+    ],
+    [
+     "Cerniere",
+     "N° 3 cerniere a scomparsa AGB"
+    ],
+    [
+     "Serratura",
+     "Magnetica AGB con chiave e incontro, finitura cromo-satinato"
+    ],
+    [
+     "Maniglia",
+     "Standard, compresa nel prezzo"
+    ],
+    [
+     "Guarnizione",
+     "In PVC"
+    ],
+    [
+     "Apertura",
+     "Battente / Scorrevole / Rototraslante"
+    ],
+    [
+     "Larghezza standard",
+     "60 · 70 · 80 · 90 cm (battente e scorrevole)"
+    ],
+    [
+     "Altezza standard",
+     "210 cm"
+    ],
+    [
+     "Spessore anta",
+     "44 mm, anima alveolare"
+    ]
+   ],
+   "pattern": "flat",
+   "onlyOpen": null,
+   "finishes": [
+    "Laccato RAL"
+   ],
+   "badge": "Novità 2027",
+   "tags": [
+    "porta",
+    "porte",
+    "interne",
+    "pantografata",
+    "pantografata superior",
+    "battente",
+    "scorrevole",
+    "filo muro",
+    "laccata",
+    "ral",
+    "novità",
+    "2027",
+    "loft"
+   ],
+   "rank": 0.22,
+   "photos": [
+    {
+     "src": "/assets/ambienti/porta-pantografata-loft-2027.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-loft-2027-480.webp",
+     "label": "In ambiente",
+     "alt": "Porta Loft laccata bianca in ambiente"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-loft-ral-1015.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-loft-ral-1015-400.webp",
+     "label": "RAL 1015",
+     "alt": "Porta Loft laccata RAL 1015"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-loft-ral-6021.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-loft-ral-6021-400.webp",
+     "label": "RAL 6021",
+     "alt": "Porta Loft laccata RAL 6021"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-loft-ral-5024.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-loft-ral-5024-400.webp",
+     "label": "RAL 5024",
+     "alt": "Porta Loft laccata RAL 5024"
+    }
+   ]
+  },
+  {
+   "id": "porta-koi",
+   "type": "door",
+   "cat": "porte-per-interni",
+   "sub": "battenti",
+   "subs": [
+    "battenti",
+    "scorrevoli",
+    "filo-muro",
+    "laccate-ral",
+    "novita-2027"
+   ],
+   "name": "Porta Koi",
+   "line": "pantografata",
+   "lineLabel": "Pantografata Superior",
+   "desc": "Squame ad arco in file sovrapposte",
+   "long": "Linea Superior con copertine in HDF idro da 8 mm e incisioni pantografate di precisione. Laccatura RAL a scelta.",
+   "img": "/shop/img/porte/koi_min.webp?v=4",
+   "imgLg": "/shop/img/porte/koi.webp?v=4",
+   "imgFb": "/door-photos/koi.jpg",
+   "opaque": false,
+   "specs": [
+    [
+     "Pannello porta",
+     "Copertine in HDF IDRO da 8 mm"
+    ],
+    [
+     "Telaio",
+     "In legno listellare"
+    ],
+    [
+     "Coprifilo",
+     "In legno multistrato 7/9"
+    ],
+    [
+     "Rivestimento",
+     "Laccato RAL"
+    ],
+    [
+     "Cerniere",
+     "N° 3 cerniere a scomparsa AGB"
+    ],
+    [
+     "Serratura",
+     "Magnetica AGB con chiave e incontro, finitura cromo-satinato"
+    ],
+    [
+     "Maniglia",
+     "Standard, compresa nel prezzo"
+    ],
+    [
+     "Guarnizione",
+     "In PVC"
+    ],
+    [
+     "Apertura",
+     "Battente / Scorrevole / Rototraslante"
+    ],
+    [
+     "Larghezza standard",
+     "60 · 70 · 80 · 90 cm (battente e scorrevole)"
+    ],
+    [
+     "Altezza standard",
+     "210 cm"
+    ],
+    [
+     "Spessore anta",
+     "44 mm, anima alveolare"
+    ]
+   ],
+   "pattern": "flat",
+   "onlyOpen": null,
+   "finishes": [
+    "Laccato RAL"
+   ],
+   "badge": "Novità 2027",
+   "tags": [
+    "porta",
+    "porte",
+    "interne",
+    "pantografata",
+    "pantografata superior",
+    "battente",
+    "scorrevole",
+    "filo muro",
+    "laccata",
+    "ral",
+    "novità",
+    "2027",
+    "koi"
+   ],
+   "rank": 0.23,
+   "photos": [
+    {
+     "src": "/assets/ambienti/porta-pantografata-koi-2027.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-koi-2027-480.webp",
+     "label": "In ambiente",
+     "alt": "Porta Koi laccata bianca in ambiente"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-koi-ral-1015.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-koi-ral-1015-400.webp",
+     "label": "RAL 1015",
+     "alt": "Porta Koi laccata RAL 1015"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-koi-ral-6021.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-koi-ral-6021-400.webp",
+     "label": "RAL 6021",
+     "alt": "Porta Koi laccata RAL 6021"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-koi-ral-5024.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-koi-ral-5024-400.webp",
+     "label": "RAL 5024",
+     "alt": "Porta Koi laccata RAL 5024"
+    }
+   ]
+  },
+  {
+   "id": "porta-manhattan",
+   "type": "door",
+   "cat": "porte-per-interni",
+   "sub": "battenti",
+   "subs": [
+    "battenti",
+    "scorrevoli",
+    "filo-muro",
+    "laccate-ral",
+    "novita-2027"
+   ],
+   "name": "Porta Manhattan",
+   "line": "pantografata",
+   "lineLabel": "Pantografata Superior",
+   "desc": "Griglia regolare di riquadri",
+   "long": "Linea Superior con copertine in HDF idro da 8 mm e incisioni pantografate di precisione. Laccatura RAL a scelta.",
+   "img": "/shop/img/porte/manhattan_min.webp?v=4",
+   "imgLg": "/shop/img/porte/manhattan.webp?v=4",
+   "imgFb": "/door-photos/manhattan.jpg",
+   "opaque": false,
+   "specs": [
+    [
+     "Pannello porta",
+     "Copertine in HDF IDRO da 8 mm"
+    ],
+    [
+     "Telaio",
+     "In legno listellare"
+    ],
+    [
+     "Coprifilo",
+     "In legno multistrato 7/9"
+    ],
+    [
+     "Rivestimento",
+     "Laccato RAL"
+    ],
+    [
+     "Cerniere",
+     "N° 3 cerniere a scomparsa AGB"
+    ],
+    [
+     "Serratura",
+     "Magnetica AGB con chiave e incontro, finitura cromo-satinato"
+    ],
+    [
+     "Maniglia",
+     "Standard, compresa nel prezzo"
+    ],
+    [
+     "Guarnizione",
+     "In PVC"
+    ],
+    [
+     "Apertura",
+     "Battente / Scorrevole / Rototraslante"
+    ],
+    [
+     "Larghezza standard",
+     "60 · 70 · 80 · 90 cm (battente e scorrevole)"
+    ],
+    [
+     "Altezza standard",
+     "210 cm"
+    ],
+    [
+     "Spessore anta",
+     "44 mm, anima alveolare"
+    ]
+   ],
+   "pattern": "flat",
+   "onlyOpen": null,
+   "finishes": [
+    "Laccato RAL"
+   ],
+   "badge": "Novità 2027",
+   "tags": [
+    "porta",
+    "porte",
+    "interne",
+    "pantografata",
+    "pantografata superior",
+    "battente",
+    "scorrevole",
+    "filo muro",
+    "laccata",
+    "ral",
+    "novità",
+    "2027",
+    "manhattan"
+   ],
+   "rank": 0.24,
+   "photos": [
+    {
+     "src": "/assets/ambienti/porta-pantografata-manhattan-2027.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-manhattan-2027-480.webp",
+     "label": "In ambiente",
+     "alt": "Porta Manhattan laccata bianca in ambiente"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-manhattan-ral-1015.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-manhattan-ral-1015-400.webp",
+     "label": "RAL 1015",
+     "alt": "Porta Manhattan laccata RAL 1015"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-manhattan-ral-6021.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-manhattan-ral-6021-400.webp",
+     "label": "RAL 6021",
+     "alt": "Porta Manhattan laccata RAL 6021"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-manhattan-ral-5024.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-manhattan-ral-5024-400.webp",
+     "label": "RAL 5024",
+     "alt": "Porta Manhattan laccata RAL 5024"
+    }
+   ]
+  },
+  {
+   "id": "porta-focus",
+   "type": "door",
+   "cat": "porte-per-interni",
+   "sub": "battenti",
+   "subs": [
+    "battenti",
+    "scorrevoli",
+    "filo-muro",
+    "laccate-ral",
+    "novita-2027"
+   ],
+   "name": "Porta Focus",
+   "line": "pantografata",
+   "lineLabel": "Pantografata Superior",
+   "desc": "Tre cornici rettangolari concentriche",
+   "long": "Linea Superior con copertine in HDF idro da 8 mm e incisioni pantografate di precisione. Laccatura RAL a scelta.",
+   "img": "/shop/img/porte/focus_min.webp?v=4",
+   "imgLg": "/shop/img/porte/focus.webp?v=4",
+   "imgFb": "/door-photos/focus.jpg",
+   "opaque": false,
+   "specs": [
+    [
+     "Pannello porta",
+     "Copertine in HDF IDRO da 8 mm"
+    ],
+    [
+     "Telaio",
+     "In legno listellare"
+    ],
+    [
+     "Coprifilo",
+     "In legno multistrato 7/9"
+    ],
+    [
+     "Rivestimento",
+     "Laccato RAL"
+    ],
+    [
+     "Cerniere",
+     "N° 3 cerniere a scomparsa AGB"
+    ],
+    [
+     "Serratura",
+     "Magnetica AGB con chiave e incontro, finitura cromo-satinato"
+    ],
+    [
+     "Maniglia",
+     "Standard, compresa nel prezzo"
+    ],
+    [
+     "Guarnizione",
+     "In PVC"
+    ],
+    [
+     "Apertura",
+     "Battente / Scorrevole / Rototraslante"
+    ],
+    [
+     "Larghezza standard",
+     "60 · 70 · 80 · 90 cm (battente e scorrevole)"
+    ],
+    [
+     "Altezza standard",
+     "210 cm"
+    ],
+    [
+     "Spessore anta",
+     "44 mm, anima alveolare"
+    ]
+   ],
+   "pattern": "flat",
+   "onlyOpen": null,
+   "finishes": [
+    "Laccato RAL"
+   ],
+   "badge": "Novità 2027",
+   "tags": [
+    "porta",
+    "porte",
+    "interne",
+    "pantografata",
+    "pantografata superior",
+    "battente",
+    "scorrevole",
+    "filo muro",
+    "laccata",
+    "ral",
+    "novità",
+    "2027",
+    "focus"
+   ],
+   "rank": 0.25,
+   "photos": [
+    {
+     "src": "/assets/ambienti/porta-pantografata-focus-2027.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-focus-2027-480.webp",
+     "label": "In ambiente",
+     "alt": "Porta Focus laccata bianca in ambiente"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-focus-ral-1015.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-focus-ral-1015-400.webp",
+     "label": "RAL 1015",
+     "alt": "Porta Focus laccata RAL 1015"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-focus-ral-6021.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-focus-ral-6021-400.webp",
+     "label": "RAL 6021",
+     "alt": "Porta Focus laccata RAL 6021"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-focus-ral-5024.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-focus-ral-5024-400.webp",
+     "label": "RAL 5024",
+     "alt": "Porta Focus laccata RAL 5024"
+    }
+   ]
+  },
+  {
+   "id": "porta-sparta",
+   "type": "door",
+   "cat": "porte-per-interni",
+   "sub": "battenti",
+   "subs": [
+    "battenti",
+    "scorrevoli",
+    "filo-muro",
+    "laccate-ral",
+    "novita-2027"
+   ],
+   "name": "Porta Sparta",
+   "line": "pantografata",
+   "lineLabel": "Pantografata Superior",
+   "desc": "Cornice sottile con greca agli angoli",
+   "long": "Linea Superior con copertine in HDF idro da 8 mm e incisioni pantografate di precisione. Laccatura RAL a scelta.",
+   "img": "/shop/img/porte/sparta_min.webp?v=4",
+   "imgLg": "/shop/img/porte/sparta.webp?v=4",
+   "imgFb": "/door-photos/sparta.jpg",
+   "opaque": false,
+   "specs": [
+    [
+     "Pannello porta",
+     "Copertine in HDF IDRO da 8 mm"
+    ],
+    [
+     "Telaio",
+     "In legno listellare"
+    ],
+    [
+     "Coprifilo",
+     "In legno multistrato 7/9"
+    ],
+    [
+     "Rivestimento",
+     "Laccato RAL"
+    ],
+    [
+     "Cerniere",
+     "N° 3 cerniere a scomparsa AGB"
+    ],
+    [
+     "Serratura",
+     "Magnetica AGB con chiave e incontro, finitura cromo-satinato"
+    ],
+    [
+     "Maniglia",
+     "Standard, compresa nel prezzo"
+    ],
+    [
+     "Guarnizione",
+     "In PVC"
+    ],
+    [
+     "Apertura",
+     "Battente / Scorrevole / Rototraslante"
+    ],
+    [
+     "Larghezza standard",
+     "60 · 70 · 80 · 90 cm (battente e scorrevole)"
+    ],
+    [
+     "Altezza standard",
+     "210 cm"
+    ],
+    [
+     "Spessore anta",
+     "44 mm, anima alveolare"
+    ]
+   ],
+   "pattern": "flat",
+   "onlyOpen": null,
+   "finishes": [
+    "Laccato RAL"
+   ],
+   "badge": "Novità 2027",
+   "tags": [
+    "porta",
+    "porte",
+    "interne",
+    "pantografata",
+    "pantografata superior",
+    "battente",
+    "scorrevole",
+    "filo muro",
+    "laccata",
+    "ral",
+    "novità",
+    "2027",
+    "sparta"
+   ],
+   "rank": 0.26,
+   "photos": [
+    {
+     "src": "/assets/ambienti/porta-pantografata-sparta-2027.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-sparta-2027-480.webp",
+     "label": "In ambiente",
+     "alt": "Porta Sparta laccata bianca in ambiente"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-sparta-ral-1015.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-sparta-ral-1015-400.webp",
+     "label": "RAL 1015",
+     "alt": "Porta Sparta laccata RAL 1015"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-sparta-ral-6021.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-sparta-ral-6021-400.webp",
+     "label": "RAL 6021",
+     "alt": "Porta Sparta laccata RAL 6021"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-sparta-ral-5024.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-sparta-ral-5024-400.webp",
+     "label": "RAL 5024",
+     "alt": "Porta Sparta laccata RAL 5024"
+    }
+   ]
+  },
+  {
+   "id": "porta-portal",
+   "type": "door",
+   "cat": "porte-per-interni",
+   "sub": "battenti",
+   "subs": [
+    "battenti",
+    "scorrevoli",
+    "filo-muro",
+    "laccate-ral",
+    "novita-2027"
+   ],
+   "name": "Porta Portal",
+   "line": "pantografata",
+   "lineLabel": "Pantografata Superior",
+   "desc": "Tre archi concentrici fino a terra",
+   "long": "Linea Superior con copertine in HDF idro da 8 mm e incisioni pantografate di precisione. Laccatura RAL a scelta.",
+   "img": "/shop/img/porte/portal_min.webp?v=4",
+   "imgLg": "/shop/img/porte/portal.webp?v=4",
+   "imgFb": "/door-photos/portal.jpg",
+   "opaque": false,
+   "specs": [
+    [
+     "Pannello porta",
+     "Copertine in HDF IDRO da 8 mm"
+    ],
+    [
+     "Telaio",
+     "In legno listellare"
+    ],
+    [
+     "Coprifilo",
+     "In legno multistrato 7/9"
+    ],
+    [
+     "Rivestimento",
+     "Laccato RAL"
+    ],
+    [
+     "Cerniere",
+     "N° 3 cerniere a scomparsa AGB"
+    ],
+    [
+     "Serratura",
+     "Magnetica AGB con chiave e incontro, finitura cromo-satinato"
+    ],
+    [
+     "Maniglia",
+     "Standard, compresa nel prezzo"
+    ],
+    [
+     "Guarnizione",
+     "In PVC"
+    ],
+    [
+     "Apertura",
+     "Battente / Scorrevole / Rototraslante"
+    ],
+    [
+     "Larghezza standard",
+     "60 · 70 · 80 · 90 cm (battente e scorrevole)"
+    ],
+    [
+     "Altezza standard",
+     "210 cm"
+    ],
+    [
+     "Spessore anta",
+     "44 mm, anima alveolare"
+    ]
+   ],
+   "pattern": "flat",
+   "onlyOpen": null,
+   "finishes": [
+    "Laccato RAL"
+   ],
+   "badge": "Novità 2027",
+   "tags": [
+    "porta",
+    "porte",
+    "interne",
+    "pantografata",
+    "pantografata superior",
+    "battente",
+    "scorrevole",
+    "filo muro",
+    "laccata",
+    "ral",
+    "novità",
+    "2027",
+    "portal"
+   ],
+   "rank": 0.27,
+   "photos": [
+    {
+     "src": "/assets/ambienti/porta-pantografata-portal-2027.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-portal-2027-480.webp",
+     "label": "In ambiente",
+     "alt": "Porta Portal laccata bianca in ambiente"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-portal-ral-1015.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-portal-ral-1015-400.webp",
+     "label": "RAL 1015",
+     "alt": "Porta Portal laccata RAL 1015"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-portal-ral-6021.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-portal-ral-6021-400.webp",
+     "label": "RAL 6021",
+     "alt": "Porta Portal laccata RAL 6021"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-portal-ral-5024.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-portal-ral-5024-400.webp",
+     "label": "RAL 5024",
+     "alt": "Porta Portal laccata RAL 5024"
+    }
+   ]
+  },
+  {
+   "id": "porta-twin",
+   "type": "door",
+   "cat": "porte-per-interni",
+   "sub": "battenti",
+   "subs": [
+    "battenti",
+    "scorrevoli",
+    "filo-muro",
+    "laccate-ral",
+    "novita-2027"
+   ],
+   "name": "Porta Twin",
+   "line": "pantografata",
+   "lineLabel": "Pantografata Superior",
+   "desc": "Due archi gemelli affiancati",
+   "long": "Linea Superior con copertine in HDF idro da 8 mm e incisioni pantografate di precisione. Laccatura RAL a scelta.",
+   "img": "/shop/img/porte/twin_min.webp?v=4",
+   "imgLg": "/shop/img/porte/twin.webp?v=4",
+   "imgFb": "/door-photos/twin.jpg",
+   "opaque": false,
+   "specs": [
+    [
+     "Pannello porta",
+     "Copertine in HDF IDRO da 8 mm"
+    ],
+    [
+     "Telaio",
+     "In legno listellare"
+    ],
+    [
+     "Coprifilo",
+     "In legno multistrato 7/9"
+    ],
+    [
+     "Rivestimento",
+     "Laccato RAL"
+    ],
+    [
+     "Cerniere",
+     "N° 3 cerniere a scomparsa AGB"
+    ],
+    [
+     "Serratura",
+     "Magnetica AGB con chiave e incontro, finitura cromo-satinato"
+    ],
+    [
+     "Maniglia",
+     "Standard, compresa nel prezzo"
+    ],
+    [
+     "Guarnizione",
+     "In PVC"
+    ],
+    [
+     "Apertura",
+     "Battente / Scorrevole / Rototraslante"
+    ],
+    [
+     "Larghezza standard",
+     "60 · 70 · 80 · 90 cm (battente e scorrevole)"
+    ],
+    [
+     "Altezza standard",
+     "210 cm"
+    ],
+    [
+     "Spessore anta",
+     "44 mm, anima alveolare"
+    ]
+   ],
+   "pattern": "flat",
+   "onlyOpen": null,
+   "finishes": [
+    "Laccato RAL"
+   ],
+   "badge": "Novità 2027",
+   "tags": [
+    "porta",
+    "porte",
+    "interne",
+    "pantografata",
+    "pantografata superior",
+    "battente",
+    "scorrevole",
+    "filo muro",
+    "laccata",
+    "ral",
+    "novità",
+    "2027",
+    "twin"
+   ],
+   "rank": 0.28,
+   "photos": [
+    {
+     "src": "/assets/ambienti/porta-pantografata-twin-2027.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-twin-2027-480.webp",
+     "label": "In ambiente",
+     "alt": "Porta Twin laccata bianca in ambiente"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-twin-ral-1015.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-twin-ral-1015-400.webp",
+     "label": "RAL 1015",
+     "alt": "Porta Twin laccata RAL 1015"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-twin-ral-6021.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-twin-ral-6021-400.webp",
+     "label": "RAL 6021",
+     "alt": "Porta Twin laccata RAL 6021"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-twin-ral-5024.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-twin-ral-5024-400.webp",
+     "label": "RAL 5024",
+     "alt": "Porta Twin laccata RAL 5024"
+    }
+   ]
+  },
+  {
+   "id": "porta-royale",
+   "type": "door",
+   "cat": "porte-per-interni",
+   "sub": "battenti",
+   "subs": [
+    "battenti",
+    "scorrevoli",
+    "filo-muro",
+    "laccate-ral",
+    "novita-2027"
+   ],
+   "name": "Porta Royale",
+   "line": "pantografata",
+   "lineLabel": "Pantografata Superior",
+   "desc": "Doppia cornice con angoli curvi",
+   "long": "Linea Superior con copertine in HDF idro da 8 mm e incisioni pantografate di precisione. Laccatura RAL a scelta.",
+   "img": "/shop/img/porte/royale_min.webp?v=4",
+   "imgLg": "/shop/img/porte/royale.webp?v=4",
+   "imgFb": "/door-photos/royale.jpg",
+   "opaque": false,
+   "specs": [
+    [
+     "Pannello porta",
+     "Copertine in HDF IDRO da 8 mm"
+    ],
+    [
+     "Telaio",
+     "In legno listellare"
+    ],
+    [
+     "Coprifilo",
+     "In legno multistrato 7/9"
+    ],
+    [
+     "Rivestimento",
+     "Laccato RAL"
+    ],
+    [
+     "Cerniere",
+     "N° 3 cerniere a scomparsa AGB"
+    ],
+    [
+     "Serratura",
+     "Magnetica AGB con chiave e incontro, finitura cromo-satinato"
+    ],
+    [
+     "Maniglia",
+     "Standard, compresa nel prezzo"
+    ],
+    [
+     "Guarnizione",
+     "In PVC"
+    ],
+    [
+     "Apertura",
+     "Battente / Scorrevole / Rototraslante"
+    ],
+    [
+     "Larghezza standard",
+     "60 · 70 · 80 · 90 cm (battente e scorrevole)"
+    ],
+    [
+     "Altezza standard",
+     "210 cm"
+    ],
+    [
+     "Spessore anta",
+     "44 mm, anima alveolare"
+    ]
+   ],
+   "pattern": "flat",
+   "onlyOpen": null,
+   "finishes": [
+    "Laccato RAL"
+   ],
+   "badge": "Novità 2027",
+   "tags": [
+    "porta",
+    "porte",
+    "interne",
+    "pantografata",
+    "pantografata superior",
+    "battente",
+    "scorrevole",
+    "filo muro",
+    "laccata",
+    "ral",
+    "novità",
+    "2027",
+    "royale"
+   ],
+   "rank": 0.29,
+   "photos": [
+    {
+     "src": "/assets/ambienti/porta-pantografata-royale-2027.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-royale-2027-480.webp",
+     "label": "In ambiente",
+     "alt": "Porta Royale laccata bianca in ambiente"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-royale-ral-1015.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-royale-ral-1015-400.webp",
+     "label": "RAL 1015",
+     "alt": "Porta Royale laccata RAL 1015"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-royale-ral-6021.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-royale-ral-6021-400.webp",
+     "label": "RAL 6021",
+     "alt": "Porta Royale laccata RAL 6021"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-royale-ral-5024.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-royale-ral-5024-400.webp",
+     "label": "RAL 5024",
+     "alt": "Porta Royale laccata RAL 5024"
+    }
+   ]
+  },
+  {
+   "id": "porta-helix",
+   "type": "door",
+   "cat": "porte-per-interni",
+   "sub": "battenti",
+   "subs": [
+    "battenti",
+    "scorrevoli",
+    "filo-muro",
+    "laccate-ral",
+    "novita-2027"
+   ],
+   "name": "Porta Helix",
+   "line": "pantografata",
+   "lineLabel": "Pantografata Superior",
+   "desc": "Doppia linea che si incrocia a spirale",
+   "long": "Linea Superior con copertine in HDF idro da 8 mm e incisioni pantografate di precisione. Laccatura RAL a scelta.",
+   "img": "/shop/img/porte/helix_min.webp?v=4",
+   "imgLg": "/shop/img/porte/helix.webp?v=4",
+   "imgFb": "/door-photos/helix.jpg",
+   "opaque": false,
+   "specs": [
+    [
+     "Pannello porta",
+     "Copertine in HDF IDRO da 8 mm"
+    ],
+    [
+     "Telaio",
+     "In legno listellare"
+    ],
+    [
+     "Coprifilo",
+     "In legno multistrato 7/9"
+    ],
+    [
+     "Rivestimento",
+     "Laccato RAL"
+    ],
+    [
+     "Cerniere",
+     "N° 3 cerniere a scomparsa AGB"
+    ],
+    [
+     "Serratura",
+     "Magnetica AGB con chiave e incontro, finitura cromo-satinato"
+    ],
+    [
+     "Maniglia",
+     "Standard, compresa nel prezzo"
+    ],
+    [
+     "Guarnizione",
+     "In PVC"
+    ],
+    [
+     "Apertura",
+     "Battente / Scorrevole / Rototraslante"
+    ],
+    [
+     "Larghezza standard",
+     "60 · 70 · 80 · 90 cm (battente e scorrevole)"
+    ],
+    [
+     "Altezza standard",
+     "210 cm"
+    ],
+    [
+     "Spessore anta",
+     "44 mm, anima alveolare"
+    ]
+   ],
+   "pattern": "flat",
+   "onlyOpen": null,
+   "finishes": [
+    "Laccato RAL"
+   ],
+   "badge": "Novità 2027",
+   "tags": [
+    "porta",
+    "porte",
+    "interne",
+    "pantografata",
+    "pantografata superior",
+    "battente",
+    "scorrevole",
+    "filo muro",
+    "laccata",
+    "ral",
+    "novità",
+    "2027",
+    "helix"
+   ],
+   "rank": 0.3,
+   "photos": [
+    {
+     "src": "/assets/ambienti/porta-pantografata-helix-2027.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-helix-2027-480.webp",
+     "label": "In ambiente",
+     "alt": "Porta Helix laccata bianca in ambiente"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-helix-ral-1015.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-helix-ral-1015-400.webp",
+     "label": "RAL 1015",
+     "alt": "Porta Helix laccata RAL 1015"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-helix-ral-6021.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-helix-ral-6021-400.webp",
+     "label": "RAL 6021",
+     "alt": "Porta Helix laccata RAL 6021"
+    },
+    {
+     "src": "/assets/ambienti/porta-pantografata-helix-ral-5024.webp",
+     "thumb": "/assets/ambienti/porta-pantografata-helix-ral-5024-400.webp",
+     "label": "RAL 5024",
+     "alt": "Porta Helix laccata RAL 5024"
+    }
+   ]
+  },
+  {
    "id": "porta-doppia-2-bugne",
    "type": "door",
    "cat": "porte-per-interni",
