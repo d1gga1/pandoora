@@ -47,9 +47,10 @@
     file.forEach(function (x) {
       var op = f.querySelector('[name=Catalogo][value="' + x.id + '"]'), im = op && op.parentNode.querySelector('img'), li = D.createElement('li'), a = D.createElement('a'), q = D.createElement('a');
       if (im) { im = im.cloneNode(); im.alt = ''; li.appendChild(im); }
-      a.className = 'ct-b'; a.href = x.url; a.rel = 'nofollow'; a.textContent = (op && op.parentNode.querySelector('b') || {}).textContent || x.nome;
+      /* #/nome.pdf: così nelle "Ultime azioni" si legge "Download PDF" e non "Link esterno" */
+      a.className = 'ct-b'; a.href = x.url + '#/' + x.file; a.rel = 'nofollow'; a.textContent = (op && op.parentNode.querySelector('b') || {}).textContent || x.nome;
       a.addEventListener('click', function (e) { e.preventDefault(); if (a.getAttribute('aria-disabled') !== 'true') scarica(x, a); });
-      q.className = 'ct-qui'; q.href = x.url + '&v=1'; q.target = '_blank'; q.rel = 'nofollow noopener'; q.textContent = o.apri;
+      q.className = 'ct-qui'; q.href = x.url + '&v=1#/' + x.file; q.target = '_blank'; q.rel = 'nofollow noopener'; q.textContent = o.apri;
       li.appendChild(a); li.appendChild(q); ul.appendChild(li); primo = primo || function () { scarica(x, a); };
     });
     /* il catalogo che non aveva scelto: un tocco, i dati li ha già lasciati */
