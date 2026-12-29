@@ -37,7 +37,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/catalogo-porte/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-quattro-colori-ral.webp</image:loc><image:title>Quattro porte interne lisce laccate nei colori RAL 9010, 7044, 6021 e 5008 affiancate</image:title></image:image>
@@ -10405,7 +10405,14 @@
     <priority>0.9</priority>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/nuovi-modelli-pantografati-2027.webp</image:loc><image:title>Novità 2027: 30 nuovi modelli pantografati</image:title></image:image>
   </url>
-  <url><loc>https://pandooragroup.it/porte-interne-klarna/</loc><lastmod>2026-12-28</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url>
+    <loc>https://pandooragroup.it/linea-glass-2027/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://pandooragroup.it/assets/glass/linea-glass-porte-con-vetro.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://pandooragroup.it/porte-interne-klarna/</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url>
     <loc>https://pandooragroup.it/en/</loc>
     <lastmod>2026-12-19</lastmod>
@@ -16917,7 +16924,14 @@
     <priority>0.9</priority>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/nuovi-modelli-pantografati-2027.webp</image:loc><image:title>New for 2027: 30 new carved door models</image:title></image:image>
   </url>
-  <url><loc>https://pandooragroup.it/en/interior-doors-klarna/</loc><lastmod>2026-12-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url>
+    <loc>https://pandooragroup.it/en/interior-doors-with-glass-2027/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://pandooragroup.it/assets/glass/linea-glass-porte-con-vetro.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://pandooragroup.it/en/interior-doors-klarna/</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url>
     <loc>https://pandooragroup.it/de/</loc>
     <lastmod>2026-12-19</lastmod>
@@ -23211,7 +23225,14 @@
     <priority>0.9</priority>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/nuovi-modelli-pantografati-2027.webp</image:loc><image:title>Neu 2027: 30 neue gefräste Türmodelle</image:title></image:image>
   </url>
-  <url><loc>https://pandooragroup.it/de/innentueren-klarna/</loc><lastmod>2026-12-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url>
+    <loc>https://pandooragroup.it/de/innentueren-mit-glas-2027/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://pandooragroup.it/assets/glass/linea-glass-porte-con-vetro.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://pandooragroup.it/de/innentueren-klarna/</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url>
     <loc>https://pandooragroup.it/es/</loc>
     <lastmod>2026-12-19</lastmod>
@@ -23904,7 +23925,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/es/catalogo-puertas-interior/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-quattro-colori-ral.webp</image:loc><image:title>Cuatro puertas de interior lisas lacadas en RAL 9010, 7044, 6021 y 5008</image:title></image:image>
@@ -30174,7 +30195,14 @@
     <priority>0.9</priority>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/nuovi-modelli-pantografati-2027.webp</image:loc><image:title>Novedad 2027: 30 nuevos modelos fresados</image:title></image:image>
   </url>
-  <url><loc>https://pandooragroup.it/es/puertas-de-interior-klarna/</loc><lastmod>2026-12-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url>
+    <loc>https://pandooragroup.it/es/puertas-interior-con-cristal-2027/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://pandooragroup.it/assets/glass/linea-glass-porte-con-vetro.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://pandooragroup.it/es/puertas-de-interior-klarna/</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url>
     <loc>https://pandooragroup.it/fr/</loc>
     <lastmod>2026-12-19</lastmod>
@@ -30955,7 +30983,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/fr/catalogue-portes-interieures/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porte-interne-quattro-colori-ral.webp</image:loc><image:title>Quatre portes intérieures lisses laquées RAL 9010, 7044, 6021 et 5008 côte à côte</image:title></image:image>
@@ -37282,7 +37310,14 @@
     <priority>0.9</priority>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/nuovi-modelli-pantografati-2027.webp</image:loc><image:title>Nouveauté 2027 : 30 nouveaux modèles fraisés</image:title></image:image>
   </url>
-  <url><loc>https://pandooragroup.it/fr/portes-interieures-klarna/</loc><lastmod>2026-12-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url>
+    <loc>https://pandooragroup.it/fr/portes-interieures-vitrees-2027/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://pandooragroup.it/assets/glass/linea-glass-porte-con-vetro.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://pandooragroup.it/fr/portes-interieures-klarna/</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url>
     <loc>https://pandooragroup.it/nl/beurswanden-huren-of-kopen/</loc>
     <lastmod>2026-12-19</lastmod>
@@ -38699,7 +38734,14 @@
     <priority>0.9</priority>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/nuovi-modelli-pantografati-2027.webp</image:loc><image:title>Nieuw 2027: 30 nieuwe gefreesde modellen</image:title></image:image>
   </url>
-  <url><loc>https://pandooragroup.it/nl/binnendeuren-klarna/</loc><lastmod>2026-12-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url>
+    <loc>https://pandooragroup.it/nl/binnendeuren-met-glas-2027/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://pandooragroup.it/assets/glass/linea-glass-porte-con-vetro.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://pandooragroup.it/nl/binnendeuren-klarna/</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url>
     <loc>https://pandooragroup.it/pl/ceny-plyt-komorkowych/</loc>
     <lastmod>2026-12-19</lastmod>
@@ -40047,6 +40089,13 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/nuovi-modelli-pantografati-2027.webp</image:loc><image:title>Nowość 2027: 30 nowych modeli frezowanych</image:title></image:image>
   </url>
   <url>
+    <loc>https://pandooragroup.it/pl/drzwi-wewnetrzne-ze-szklem-2027/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://pandooragroup.it/assets/glass/linea-glass-porte-con-vetro.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://pandooragroup.it/cs/ceny-vostinovych-desek/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -41333,6 +41382,13 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/nuovi-modelli-pantografati-2027.webp</image:loc><image:title>Novinka 2027: 30 nových frézovaných modelů</image:title></image:image>
   </url>
   <url>
+    <loc>https://pandooragroup.it/cs/interierove-dvere-se-sklem-2027/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://pandooragroup.it/assets/glass/linea-glass-porte-con-vetro.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://pandooragroup.it/sk/cenova-ponuka/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -42617,6 +42673,13 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/nuovi-modelli-pantografati-2027.webp</image:loc><image:title>Novinka 2027: 30 nových frézovaných modelov</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/sk/interierove-dvere-so-sklom-2027/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://pandooragroup.it/assets/glass/linea-glass-porte-con-vetro.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/sl/cene-satovnih-plosc/</loc>
@@ -43953,6 +44016,13 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/nuovi-modelli-pantografati-2027.webp</image:loc><image:title>Novost 2027: 30 novih rezkanih modelov</image:title></image:image>
   </url>
   <url>
+    <loc>https://pandooragroup.it/sl/notranja-vrata-s-steklom-2027/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://pandooragroup.it/assets/glass/linea-glass-porte-con-vetro.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://pandooragroup.it/tr/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
@@ -45243,6 +45313,13 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/nuovi-modelli-pantografati-2027.webp</image:loc><image:title>Yeni 2027: 30 yeni frezeli model</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/tr/camli-ic-kapilar-2027/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://pandooragroup.it/assets/glass/linea-glass-porte-con-vetro.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/hr/</loc>
@@ -46663,6 +46740,13 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/nuovi-modelli-pantografati-2027.webp</image:loc><image:title>Novo 2027: 30 novih glodanih modela</image:title></image:image>
   </url>
   <url>
+    <loc>https://pandooragroup.it/hr/unutarnja-vrata-sa-staklom-2027/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://pandooragroup.it/assets/glass/linea-glass-porte-con-vetro.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://pandooragroup.it/sq/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -48016,6 +48100,13 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/nuovi-modelli-pantografati-2027.webp</image:loc><image:title>Risi 2027: 30 modele të reja të frezuara</image:title></image:image>
   </url>
   <url>
+    <loc>https://pandooragroup.it/sq/dyer-te-brendshme-me-xham-2027/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://pandooragroup.it/assets/glass/linea-glass-porte-con-vetro.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://pandooragroup.it/sr/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -49320,6 +49411,13 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/nuovi-modelli-pantografati-2027.webp</image:loc><image:title>Novo 2027: 30 novih glodanih modela</image:title></image:image>
   </url>
   <url>
+    <loc>https://pandooragroup.it/sr/sobna-vrata-sa-staklom-2027/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://pandooragroup.it/assets/glass/linea-glass-porte-con-vetro.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://pandooragroup.it/ar/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -50571,6 +50669,13 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/nuovi-modelli-pantografati-2027.webp</image:loc><image:title>جديد 2027: ‏30 موديلًا محفورًا جديدًا</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/ar/interior-doors-with-glass-2027/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://pandooragroup.it/assets/glass/linea-glass-porte-con-vetro.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/bg/</loc>
@@ -51847,6 +51952,13 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/nuovi-modelli-pantografati-2027.webp</image:loc><image:title>Ново 2027: 30 нови фрезовани модела</image:title></image:image>
   </url>
   <url>
+    <loc>https://pandooragroup.it/bg/interiorni-vrati-sas-staklo-2027/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://pandooragroup.it/assets/glass/linea-glass-porte-con-vetro.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://pandooragroup.it/da/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -53119,6 +53231,13 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/nuovi-modelli-pantografati-2027.webp</image:loc><image:title>Nyhed 2027: 30 nye fræsede modeller</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/da/indvendige-doere-med-glas-2027/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://pandooragroup.it/assets/glass/linea-glass-porte-con-vetro.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/el/</loc>
@@ -54416,7 +54535,14 @@
     <priority>0.9</priority>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/nuovi-modelli-pantografati-2027.webp</image:loc><image:title>Νέο 2027: 30 νέα φρεζαριστά μοντέλα</image:title></image:image>
   </url>
-  <url><loc>https://pandooragroup.it/el/esoterikes-portes-klarna/</loc><lastmod>2026-12-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url>
+    <loc>https://pandooragroup.it/el/esoterikes-portes-me-tzami-2027/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://pandooragroup.it/assets/glass/linea-glass-porte-con-vetro.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://pandooragroup.it/el/esoterikes-portes-klarna/</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url>
     <loc>https://pandooragroup.it/et/</loc>
     <lastmod>2026-12-19</lastmod>
@@ -55692,6 +55818,13 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/nuovi-modelli-pantografati-2027.webp</image:loc><image:title>Uudis 2027: 30 uut freesitud mudelit</image:title></image:image>
   </url>
   <url>
+    <loc>https://pandooragroup.it/et/klaasiga-siseuksed-2027/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://pandooragroup.it/assets/glass/linea-glass-porte-con-vetro.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://pandooragroup.it/fi/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -56965,7 +57098,14 @@
     <priority>0.9</priority>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/nuovi-modelli-pantografati-2027.webp</image:loc><image:title>Uutuus 2027: 30 uutta jyrsittyä mallia</image:title></image:image>
   </url>
-  <url><loc>https://pandooragroup.it/fi/sisaovet-klarna/</loc><lastmod>2026-12-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url>
+    <loc>https://pandooragroup.it/fi/lasilliset-sisaovet-2027/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://pandooragroup.it/assets/glass/linea-glass-porte-con-vetro.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://pandooragroup.it/fi/sisaovet-klarna/</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url>
     <loc>https://pandooragroup.it/hu/</loc>
     <lastmod>2026-12-19</lastmod>
@@ -58239,6 +58379,13 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/nuovi-modelli-pantografati-2027.webp</image:loc><image:title>Újdonság 2027: 30 új mart modell</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/hu/uveges-belteri-ajtok-2027/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://pandooragroup.it/assets/glass/linea-glass-porte-con-vetro.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/lt/</loc>
@@ -59515,6 +59662,13 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/nuovi-modelli-pantografati-2027.webp</image:loc><image:title>Naujiena 2027: 30 naujų frezuotų modelių</image:title></image:image>
   </url>
   <url>
+    <loc>https://pandooragroup.it/lt/vidaus-durys-su-stiklu-2027/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://pandooragroup.it/assets/glass/linea-glass-porte-con-vetro.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://pandooragroup.it/lv/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -60787,6 +60941,13 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/nuovi-modelli-pantografati-2027.webp</image:loc><image:title>Jaunums 2027: 30 jauni frēzēti modeļi</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/lv/iekstelpu-durvis-ar-stiklu-2027/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://pandooragroup.it/assets/glass/linea-glass-porte-con-vetro.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/no/</loc>
@@ -62063,6 +62224,13 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/nuovi-modelli-pantografati-2027.webp</image:loc><image:title>Nyhet 2027: 30 nye freste modeller</image:title></image:image>
   </url>
   <url>
+    <loc>https://pandooragroup.it/no/innerdorer-med-glass-2027/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://pandooragroup.it/assets/glass/linea-glass-porte-con-vetro.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://pandooragroup.it/pt/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -63330,7 +63498,14 @@
     <priority>0.9</priority>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/nuovi-modelli-pantografati-2027.webp</image:loc><image:title>Novidade 2027: 30 novos modelos fresados</image:title></image:image>
   </url>
-  <url><loc>https://pandooragroup.it/pt/portas-interiores-klarna/</loc><lastmod>2026-12-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url>
+    <loc>https://pandooragroup.it/pt/portas-interiores-com-vidro-2027/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://pandooragroup.it/assets/glass/linea-glass-porte-con-vetro.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://pandooragroup.it/pt/portas-interiores-klarna/</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url>
     <loc>https://pandooragroup.it/ro/</loc>
     <lastmod>2026-12-19</lastmod>
@@ -64604,6 +64779,13 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/nuovi-modelli-pantografati-2027.webp</image:loc><image:title>Noutate 2027: 30 de modele frezate noi</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/ro/usi-de-interior-cu-sticla-2027/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://pandooragroup.it/assets/glass/linea-glass-porte-con-vetro.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/sv/</loc>
@@ -65880,6 +66062,13 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/nuovi-modelli-pantografati-2027.webp</image:loc><image:title>Nyhet 2027: 30 nya frästa modeller</image:title></image:image>
   </url>
   <url>
+    <loc>https://pandooragroup.it/sv/innerdorrar-med-glas-2027/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://pandooragroup.it/assets/glass/linea-glass-porte-con-vetro.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://pandooragroup.it/zh/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -67132,5 +67321,12 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/nuovi-modelli-pantografati-2027.webp</image:loc><image:title>2027 新品：30 款全新雕刻门</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/zh/interior-doors-with-glass-2027/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://pandooragroup.it/assets/glass/linea-glass-porte-con-vetro.webp</image:loc></image:image>
   </url>
 </urlset>

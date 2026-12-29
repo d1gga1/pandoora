@@ -12,7 +12,7 @@
 
   var LINKS = [
     {h:'/pannelli-tamburati/', t:'Pannelli', s:'Tamburati per fiere e allestimenti', sub:[['/pannelli-tamburati/','Pannelli tamburati'],['/pannelli-tamburati-pronta-consegna/','Pronta consegna'],['/pannelli-tamburati-fuori-misura/','Fuori misura'],['/pannelli-tamburati-fiere/','Pannelli per fiere'],['/listino-pannelli-tamburati/','Listino e schede tecniche']]},
-    {h:'/porte/', t:'Porte', s:'56 modelli su misura', sub:[['/porte/','Tutti i modelli'],['/porte-interne-prezzi/','Prezzi'],['/porte-interne-montaggio-incluso/','Montaggio incluso'],['/i-nostri-lavori/','Lavori realizzati'],['/catalogo-porte/','Catalogo'],['/rivenditori-porte/','Per rivenditori']]},
+    {h:'/porte/', t:'Porte', s:'56 modelli su misura', sub:[['/porte/','Tutti i modelli'],['/porte-interne-prezzi/','Prezzi'],['/porte-interne-montaggio-incluso/','Montaggio incluso'],['/i-nostri-lavori/','Lavori realizzati'],['/linea-glass-2027/','Linea Glass 2027'],['/catalogo-porte/','Cataloghi PDF'],['/rivenditori-porte/','Per rivenditori']]},
     {h:'/ceramica-gres-porcellanato/', t:'Gres', s:'Porcellanato, parquet e verniciatura', sub:[['/ceramica-gres-porcellanato/','Gres porcellanato'],['/lavabi-su-misura-gres/','Lavabi su misura'],['/pavimentazioni/','Parquet e pavimenti'],['/verniciatura/','Verniciatura']]},
     {h:'/shop/', t:'Shop', s:'Negozio online'},
     {h:'/azienda/', t:'Azienda', s:'Chi siamo, progetti e guide', sub:[['/azienda/','Chi siamo'],['/progetti/','Progetti'],['/falegnameria-veneto-friuli/','Dove lavoriamo'],['/guide/','Guide'],['/faq/','Domande frequenti']]},
