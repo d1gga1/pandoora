@@ -112,8 +112,8 @@
     "vwMax": 1300,
     "vhMin": 1500,
     "vhMax": 2800,
-    "wallMin": 90,
-    "wallMax": 450,
+    "wallMin": 50,
+    "wallMax": 1000,
     "stdWall": 110,
     "stipitiOver": 200
    },
@@ -154,7 +154,8 @@
      "tag": "50 € Italia · 150 € Europa",
      "add": 0,
      "regions": [
-      "altro"
+      "altro",
+      "est"
      ],
      "note": "Spedizione 50 € in Italia, 150 € nel resto d'Europa per ordine. Ogni porta viaggia imballata con ferramenta e istruzioni di posa."
     },
@@ -224,9 +225,20 @@
     },
     {
      "id": "altro",
-     "label": "Altra regione o estero"
+     "label": "Altra regione d'Italia"
+    },
+    {
+     "id": "est",
+     "label": "Estero"
     }
-   ]
+   ],
+   "ship": {
+    "_nota": "Spedizione per ordine, in euro: it = resto d'Italia, eu = paesi qui sotto. I paesi in 'altri' e 'Altro paese' sono a preventivo. Codici ISO a due lettere: i nomi escono da soli in ogni lingua.",
+    "it": 50,
+    "eu": 150,
+    "paesi": ["AT","BE","BG","CY","HR","CZ","DK","EE","FI","FR","DE","GR","IE","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE","HU","AL","AD","BA","CH","GB","LI","MC","MD","ME","MK","NO","RS","SM","XK"],
+    "altri": ["AE","CN","TR","US"]
+   }
   },
   "cube": {
    "_nota": "Libreria a vani in pannello tamburato (anima alveolare). Prezzo telaio = (base + perPanel x lunghezza pannelli in moduli) x fattore cubo x fattore profondità x finitura + add (supplemento fisso 102 € sulla struttura)",

@@ -447,10 +447,17 @@
       + '<div class="t"><span>' + TC.tot + '</span><span>' + eur(o.tot) + '</span></div></div>' + pagRiepilogo(o);
   }
   function indirizzoBreve(i) { return esc([i.via, [i.cap, i.citta].filter(Boolean).join(' ') + (i.provincia ? ' (' + i.provincia + ')' : '')].filter(Boolean).join(', ')); }
+  /* paese già scelto nel configuratore delle porte (30/12/2026): nel modulo d'ordine arriva scritto, non si chiede due volte */
+  function paeseOrdine() {
+    var o = CO || (window.PDShop && window.PDShop.ordine ? window.PDShop.ordine() : null), cc = '';
+    ((o || {}).righe || []).forEach(function (l) { var m = /"naz":"([A-Z]{2})"/.exec(l.key || ''); if (m && m[1] !== 'XX') cc = m[1]; });
+    if (!cc) return T.paeseV;
+    try { return new Intl.DisplayNames([document.documentElement.lang || 'it'], { type: 'region' }).of(cc) || T.paeseV; } catch (e) { return T.paeseV; }
+  }
   function campiIndirizzo(pref) {
     return '<div class="pa-g">' + campo(pref + 'via', T.via, { ac: 'street-address', w: 1, req: 1 }) + campo(pref + 'cap', T.cap, { ac: 'postal-code', im: 'numeric', max: 12, req: 1 })
       + campo(pref + 'citta', T.citta, { ac: 'address-level2', req: 1, max: 120 }) + campo(pref + 'provincia', T.prov, { ac: 'address-level1', max: 80, ph: T.provPh })
-      + campo(pref + 'paese', T.paese, { ac: 'country-name', v: T.paeseV, max: 80, req: COL !== 'it' ? 1 : 0 }) + '</div>';
+      + campo(pref + 'paese', T.paese, { ac: 'country-name', v: paeseOrdine(), max: 80, req: COL !== 'it' ? 1 : 0 }) + '</div>';
   }
   function checkout() {
     var o = window.PDShop && window.PDShop.ordine ? window.PDShop.ordine() : null;

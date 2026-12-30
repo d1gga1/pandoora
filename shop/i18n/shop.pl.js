@@ -135,31 +135,50 @@ var PDI=(function(){
     lines.push([gz?(c.fmFin==='tupan'?'Filo muro con foglio Tupan':op.grezza.label):p.lineLabel+' · '+op.label,b]);
     var hs=hSur(c);if(hs)lines.push(['Wysokie drzwi: skrzydło H '+hs.h+' mm (+'+hs.perc+'%)',Math.round(b*hs.perc/100)]);
     D.extras.forEach(function(x){if(c.ex&&c.ex[x.id]&&extraOk(x,c))lines.push([x.label,xadd(x,gz?'laminata':p.line,c.open)])});
-    if(c.size==='custom'){var fm=D.fuoriMisura,add=(fm.add||0)+Math.round(b*(fm.perc||0)/100);lines.push([fm.label+' '+c.vw+'×'+c.vh+' mm, ściana '+c.wall+(add?'':' · bez dopłaty'),add])}
-    var sv=service(c.serv);if(sv)lines.push([sv.line||sv.label,sv.add||0,sv.add?'':(sv.tag||'compreso')]);else lines.push(['Transport i montaż',0,'esclusi']);
+    if(c.size==='custom'){var fm=D.fuoriMisura,add=(fm.add||0)+Math.round(b*(fm.perc||0)/100);lines.push([fm.label+' '+mqF(c.vw/10)+'×'+mqF(c.vh/10)+' cm, ściana '+mqF(c.wall/10)+' cm'+(add?'':' · bez dopłaty'),add])}
+    var sv=service(c.serv),shp=sv&&sv.id==='spedizione';if(shp)lines.push([(sv.line||sv.label)+(shipOf(c)===0?'':': '+nazN(c.naz||'IT')),0,shipTxt(c)||sv.tag]);else if(sv)lines.push([sv.line||sv.label,sv.add||0,sv.add?'':(sv.tag||'compreso')]);else lines.push(['Transport i montaż',0,'esclusi']);
     var tot=lines.reduce(function(a,l){return a+l[1]},0);
+    if(shp&&shipNote(c))return{unit:tot,lines:lines,note:shipNote(c)};
     return{unit:tot,lines:lines,note:!sv?D.ivaNote:sv.id==='posa'?'bez VAT · transport i montaż w cenie':sv.id==='trasporto'?'bez VAT · dostawa w cenie, montaż niewliczony':sv.id==='spedizione'?'bez VAT · wysyłka 50 € Włochy, 150 € Europa, montaż niewliczony':'bez VAT · odbiór w Fontanelle (TV), montaż niewliczony'};
   }
+  /* parole del configuratore porte: qui in italiano, le altre lingue in _seo-tools/shop_i18n/configuratore.json */
+  var CT={"ap": "Otwieranie", "vs": "Kierunek", "vsn": "widok od strony, w którą otwierają się drzwi", "sx": "Lewe · zawiasy po lewej", "dx": "Prawe · zawiasy po prawej", "mi": "Wymiar", "mis": "standard: skrzydło × 210 cm", "fmp": "<b>Wymiar niestandardowy? To nasza specjalność.<\/b> Szerokość co do centymetra bez dopłaty, wysokość w tej samej cenie do 2200 mm skrzydła.", "cus": "Na wymiar otworu", "van": "Zmierzcie otwór w wykończonej ścianie (tynk lub płyta g-k już gotowe). Ościeżnicę, skrzydło i opaski obliczymy my.", "vl": "Szerokość otworu", "va": "Wysokość otworu", "sm": "Grubość ściany", "int": "z tynkiem", "ff": "Wykończenie drzwi bezprzylgowych", "g1": "Surowe, do malowania", "g2": "Z folią Tupan", "g3": "Lakierowane RAL", "gn": "Surowe: gotowe do malowania razem ze ścianą. Z folią Tupan: ta sama cena co surowe. Lakierowane: w dowolnym kolorze RAL, także według próbki.", "op": "Opcje", "fin": "Wykończenie", "rsp": " względem rozwiernych", "h1": "Wysokie skrzydło ", "h2": " mm: <b>+", "h3": "%<\/b> do ceny drzwi (od 2200 do 2500 mm +35%, powyżej 2500 mm +60%).", "up": "Cena rośnie o %p, ponieważ ściana ma %w cm grubości: powyżej 20 cm potrzebne jest poszerzenie ościeżnicy, które już zaznaczyliśmy.", "t1": "Ściana cieńsza niż ościeżnica ", "t2": " mm: ościeżnica wystaje o ", "t3": " mm, opaski zakryją luz. Sprawdzimy to przy pomiarze.", "cosa": "Co produkujemy dla tego otworu", "ind": "(orientacyjnie)", "an": "Skrzydło", "te": "Ościeżnica zewn.", "ic": "Gabaryt z opaskami", "pn": "Światło przejścia", "te2": "Ościeżnica + poszerzenie", "dis": "Zobacz rysunek z wymiarami", "dove": "Gdzie trafią drzwi?", "tm": "Transport i montaż", "ask": "Mieszkacie w Veneto, we Friuli-Wenecji Julijskiej lub w Lombardii? Transport i montaż w cenie za jedyne +150 €.", "lom": "Pomiar i montaż przez naszych partnerów montażowych. Obszar: Mediolan, Monza, Lodi, Pavia, Bergamo, Brescia, Como, Lecco, Varese, Cremona, Piacenza, Novara, Tortona.", "vfg": "Pomiar i montaż przez naszą ekipę.", "prev": "na zapytanie", "imb": "Każde drzwi jadą zapakowane, z okuciami i instrukcją montażu.", "eu": "Europa", "altro": "Inny kraj", "naz": "Kraj", "ns": "bez VAT · + wysyłka {x}, montaż niewliczony", "rng": "od {a} do {b} cm", "big": "Bardzo gruba ściana: przed produkcją wspólnie potwierdzamy szczegóły ościeżnicy.", "mm": "Czy chodziło o {x} cm?", "out": "Online można zamówić od {a} do {b} cm.", "outb": "Zapytajcie nas o ten wymiar na WhatsAppie", "alt": "Inny region Włoch", "est": "Poza Włochami", "sceg": "Wybierzcie kraj", "xe": "Poza Europą", "po": "{x} za zamówienie", "xn": "Poza Europą wyceniamy transport przed potwierdzeniem zamówienia."};/*ct*/
+/*cfg:1*/
   function service(id){var S=PR.door.services||[];return S.find(function(x){return x.id===id})||null}
   function servFor(reg){return (PR.door.services||[]).filter(function(x){return !x.regions||(reg&&x.regions.indexOf(reg)>=0)})}
-  function servHTML(){var S=PR.door.services||[],R=PR.door.regions||[];if(!S.length)return '';
-    return '<fieldset class="s-opt s-serv"><legend>Gdzie trafią drzwi? <small>cena zależy od regionu</small></legend><div class="s-chips s-reg" id="o-reg">'+R.map(function(r){return '<button type="button" class="s-chip" data-reg="'+r.id+'">'+esc(r.label)+'</button>'}).join('')+'</div><p class="s-serv-promo" id="o-reg-promo"></p><div class="s-chips" id="o-serv"></div><p class="s-note" id="o-serv-n"></p></fieldset>'}
-  function servUpd(sc,c){var fs=sc.querySelector('.s-serv');if(!fs)return;var L=PR.door.lines,ok=servFor(c.reg);
+  /* destinazione (30/12/2026): all'estero si sceglie il paese. Prezzi ed elenco dei paesi in products.json → pricing.door.ship */
+  function lgP(){return (document.documentElement.lang||'it').slice(0,2).toLowerCase()}
+  function nazN(cc){if(cc==='XX')return CT.altro;try{return new Intl.DisplayNames([document.documentElement.lang||'it'],{type:'region'}).of(cc)||cc}catch(e){return cc}}
+  function shipOf(c){var S=PR.door.ship||{it:50,eu:150,paesi:[]};return c.reg==='est'?(c.naz?(S.paesi.indexOf(c.naz)>=0?S.eu:null):0):S.it} /* null = a preventivo, 0 = paese da scegliere */
+  function shipTxt(c){var s=shipOf(c);return s===0?'':s===null?CT.prev:CT.po.replace('{x}',eur.format(s))}
+  function shipNote(c){var s=shipOf(c);return s===0?'':CT.ns.replace('{x}',s===null?CT.prev:eur.format(s))}
+  function nazOpt(){
+    var S=PR.door.ship||{paesi:[],altri:[]},PRI={en:'GB IE MT',de:'DE AT CH',fr:'FR BE CH LU',es:'ES',nl:'NL BE',pl:'PL',cs:'CZ',sk:'SK',sl:'SI',hr:'HR BA',sr:'RS ME BA',sq:'AL XK',bg:'BG',da:'DK',el:'GR CY',et:'EE',fi:'FI',hu:'HU',lt:'LT',lv:'LV',no:'NO',nb:'NO',pt:'PT',ro:'RO MD',sv:'SE',tr:'TR',ar:'AE',zh:'CN'};
+    function op(cc){return '<option value="'+cc+'">'+esc(nazN(cc))+'</option>'}
+    function ord(L){return L.slice().sort(function(a,b){return nazN(a).localeCompare(nazN(b),lgP())})}
+    var pri=(PRI[lgP()]||'').split(' ').filter(Boolean);
+    return '<option value="">'+esc(CT.sceg)+'</option>'+pri.map(op).join('')+'<optgroup label="'+esc(CT.eu)+'">'+ord(S.paesi.filter(function(x){return pri.indexOf(x)<0})).map(op).join('')+'</optgroup><optgroup label="'+esc(CT.xe)+'">'+ord(S.altri.filter(function(x){return pri.indexOf(x)<0})).map(op).join('')+op('XX')+'</optgroup>'}
+  function servHTML(){var R=(PR.door.regions||[]).slice();if(!(PR.door.services||[]).length)return '';
+    if(lgP()!=='it')R.sort(function(a,b){return (b.id==='est')-(a.id==='est')});
+    return '<fieldset class="s-opt s-serv"><legend>'+CT.dove+'</legend><div class="s-chips" id="o-reg">'+R.map(function(r){return '<button type="button" class="s-chip" data-reg="'+r.id+'">'+esc(r.id==='est'?CT.est:r.id==='altro'?CT.alt:r.label)+'</button>'}).join('')+'</div>'
+      +'<div class="s-naz" id="o-naz-b" hidden><label for="o-naz">'+esc(CT.naz)+'</label><select id="o-naz">'+nazOpt()+'</select><em class="s-err" id="o-naz-e" role="alert" hidden>'+esc(CT.sceg)+'</em></div>'
+      +'<div class="s-chips s-servs" id="o-serv"></div><p class="s-note" id="o-serv-n"></p></fieldset>'}
+  function servUpd(sc,c){var fs=sc.querySelector('.s-serv');if(!fs)return;var ok=servFor(c.reg);
+    if(c.reg!=='est')delete c.naz;
     if(c.serv&&!ok.some(function(x){return x.id===c.serv}))c.serv='';
-    if(c.reg&&!c.serv)c.serv=c.reg==='altro'?'spedizione':(c.reg==='lom'?'posa':'trasporto');
+    if(c.reg&&!c.serv)c.serv=c.reg==='altro'||c.reg==='est'?'spedizione':(c.reg==='lom'?'posa':'trasporto');
     $$('#o-reg .s-chip',fs).forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.reg===c.reg))});
-    var ve=c.reg==='ve'||c.reg==='fvg'||c.reg==='lom',pr=$('#o-reg-promo',fs),rl=((PR.door.regions||[]).find(function(r){return r.id===c.reg})||{}).label;
-    pr.className='s-serv-promo'+(c.reg==='altro'?' alt':'')+(!c.reg?' ask':'');
-    var opx=opening(c.open)||{},opl=c.open&&c.open!=='battente'?' per la '+esc(String(opx.label||'').toLowerCase()):'',pLam=apPrice('laminata',c)+150,pLac=apPrice('laccata',c)+150;
-    /* PD_LOM */var opn=c.open&&c.open!=='battente'?' ('+esc(String(opx.label||''))+')':'',px=(opx.onlyLacc?'':'Laminowane '+eur.format(pLam)+', ')+'lakierowane '+eur.format(pLac);
-    pr.innerHTML=!c.reg?'<b>Mieszkacie w Veneto, we Friuli-Wenecji Julijskiej lub w Lombardii?</b> Wybierzcie region: możecie mieć <b>transport i montaż w cenie</b>'+opn+': '+px+' + VAT.'
-      :c.reg==='lom'?'<b>'+esc(rl)+': transport i montaż w cenie za jedyne +150 €.</b>'+opn+' '+px+' + VAT. Pomiar i montaż przez naszych partnerów montażowych. Obszar: Mediolan, Monza, Lodi, Pavia, Bergamo, Brescia, Como, Lecco, Varese, Cremona, Piacenza, Novara, Tortona.'
-      :ve?'<b>'+esc(rl)+': transport i montaż w cenie za jedyne +150 €.</b>'+opn+' '+px+' + VAT, pomiar i montaż przez naszą ekipę. Albo sama dostawa, wliczona w cenę.'
-      :'<b>Poza Veneto, FVG i Lombardią</b> wysyłamy w całych Włoszech i za granicę: transport wyceniamy w ofercie, montaż po Waszej stronie.';
-    var box=$('#o-serv',fs);box.innerHTML=c.reg?ok.map(function(x){return '<button type="button" class="s-chip s-serv-c'+(x.badge?' hot':'')+'" data-v="'+x.id+'" aria-pressed="'+(x.id===c.serv)+'">'+(x.badge?'<span class="sv-b">'+esc(x.badge)+'</span>':'')+'<span class="sv-t">'+esc(x.label)+'</span><span class="sv-s">'+esc(x.sub)+'</span><em>'+(x.add?'+'+eur.format(x.add):esc(x.tag||'compreso'))+'</em></button>'}).join(''):'';
+    $('#o-naz-b',fs).hidden=c.reg!=='est';var ns=$('#o-naz',fs);if(ns.value!==(c.naz||''))ns.value=c.naz||'';if(c.naz||c.reg!=='est')$('#o-naz-e',fs).hidden=true;
+    $('#o-serv',fs).innerHTML=(c.reg==='est'&&!c.naz?[]:c.reg?ok:[]).map(function(x){var sp=x.id==='spedizione';return '<button type="button" class="s-chip s-serv-c'+(x.badge?' hot':'')+'" data-v="'+x.id+'" aria-pressed="'+(x.id===c.serv)+'">'+(x.badge?'<span class="sv-b">'+esc(x.badge)+'</span>':'')+'<span class="sv-t">'+esc(x.label)+'</span><span class="sv-s">'+esc(sp?nazN(c.naz||'IT'):x.sub)+'</span><em>'+(x.add?'+'+eur.format(x.add):esc(sp?shipTxt(c):x.tag||'compreso'))+'</em></button>'}).join('');
     var ol=$('.s-pay ol',sc);if(ol){ol._s=ol._s||ol.innerHTML;var pk=!c.reg&&!c.serv?'misto':c.serv==='posa'?'':'tutto';ol.dataset.k=pk;ol.innerHTML=payLi(pk,ol._s)}
-    var n=$('#o-serv-n',fs),sv=service(c.serv);n.textContent=sv?sv.note:'Cena bez transportu i montażu. Wybierzcie region, aby zobaczyć opcje dostawy.'}
-  function servBind(sc,c,upd){var fs=sc.querySelector('.s-serv');if(!fs)return;fs.onclick=function(e){var b=e.target.closest&&e.target.closest('.s-chip');if(!b)return;if(b.dataset.reg){c.reg=b.dataset.reg;c.serv='';}else if(b.dataset.v)c.serv=b.dataset.v;upd()}}
+    var sv=service(c.serv),n=$('#o-serv-n',fs);
+    if(!c.reg)n.textContent=CT.ask;
+    else n.textContent=c.reg==='est'&&!c.naz?'':c.serv==='posa'?(c.reg==='lom'?CT.lom:CT.vfg):c.serv==='spedizione'?(shipOf(c)===null?CT.xn+' ':'')+CT.imb:sv?sv.note:'';
+    n.hidden=!n.textContent}
+  function servBind(sc,c,upd){var fs=sc.querySelector('.s-serv');if(!fs)return;
+    fs.onclick=function(e){var b=e.target.closest&&e.target.closest('.s-chip');if(!b)return;if(b.dataset.reg){c.reg=b.dataset.reg;c.serv='';upd();if(c.reg==='est'&&!c.naz){var s=$('#o-naz',fs);s.focus({preventScroll:true})}return}if(b.dataset.v)c.serv=b.dataset.v;upd()};
+    $('#o-naz',fs).onchange=function(){c.naz=this.value;if(!c.naz)delete c.naz;upd()}}
+/*/cfg:1*/
   /* muro oltre tech.stipitiOver (200 mm): allargamento stipiti obbligatorio, aggiunto e tolto da solo */
   function wallFix(c){if(!c.ex)c.ex={};var on=c.wall>PR.door.tech.stipitiOver;if(on&&!c.ex.stipiti){c.ex.stipiti=true;c.stAuto=1}else if(!on&&c.stAuto){delete c.ex.stipiti;delete c.stAuto}return on}
   function extraOk(x,c){return !x.onlyFor||x.onlyFor.indexOf(c.open)>=0}
@@ -493,7 +512,7 @@ var PDI=(function(){
       var hxS=right?lx+S(g.lw)-S(45):lx+S(8),kxS=right?lx+S(8):lx+S(g.lw)-S(45);
       o+='<rect x="'+hxS+'" y="'+(ly+S(10))+'" width="'+S(37)+'" height="'+S(24)+'" fill="#8d959e"/><rect x="'+kxS+'" y="'+(ly+S(10))+'" width="'+S(37)+'" height="'+S(24)+'" fill="#c9ced3" stroke="#6b737d" stroke-width=".6"/>';
       o+='<text x="'+(hxS+S(18))+'" y="'+(yo+30)+'" text-anchor="middle" class="ts">zawiasy</text><text x="'+(hxS+S(18))+'" y="'+(yo+43)+'" text-anchor="middle" class="ts">ukryte ×3</text><text x="'+(kxS+S(18))+'" y="'+(yo+30)+'" text-anchor="middle" class="ts">zamek</text><text x="'+(kxS+S(18))+'" y="'+(yo+43)+'" text-anchor="middle" class="ts">magnetyczny</text>';
-      o+='<text x="'+(cx+hw+wext)+'" y="'+(ys-26)+'" text-anchor="end" class="ts">STRONA PRZYLGI</text><text x="'+(cx+hw+wext)+'" y="'+(yo+40)+'" text-anchor="end" class="ts">STRONA OTWIERANIA (opaska '+T.archi+')</text>';
+      o+='<text x="'+(cx+hw+wext)+'" y="'+(ys-26)+'" text-anchor="end" class="ts">STRONA PRZYLGI</text><text x="'+(cx+hw+wext+(wext<140?14:0))+'" y="'+(yo+(wext<140?-4:40))+'" text-anchor="'+(wext<140?'start':'end')+'" class="ts">STRONA OTWIERANIA (opaska '+T.archi+')</text>';
       o+=dimH(cx-S(g.lp)/2,cx+S(g.lp)/2,ys-58,'S przejście '+g.lp,{bg:1});
       o+=dimH(lx,lx+S(g.lw),ys-30,'skrzydło '+g.lw,{bg:1});
       o+=dimH(cx-hw,cx+hw,yo+76,'otwór '+g.vw,{bg:1,col:'#c0392b'});
@@ -501,7 +520,7 @@ var PDI=(function(){
       o+=dimV(ys,yo,cx-hw-wext-16,'ściana '+g.wall);
       // dettaglio telaio
       o+='<text x="66" y="'+(yo+150)+'" class="th">Szczegół ościeżnicy (mm)</text>';
-      var dy=yo+290,ds=Math.min(1.2,360/(g.wall+40)),dx=90,D=function(v){return v*ds};
+      var dy=yo+290,ds=Math.min(1.2,240/(g.wall+40)),dx=90,D=function(v){return v*ds};
       o+='<rect x="'+dx+'" y="'+(dy+D(27)+14)+'" width="'+D(g.wall)+'" height="150" fill="url(#wl)" stroke="#b5b5b2"/>';
       o+='<path d="M'+dx+' '+(dy+D(27))+'V'+dy+'H'+(dx+D(g.jamb*.45))+'V'+(dy-D(T.rebate))+'H'+(dx+D(g.jamb))+'V'+(dy+D(27))+'Z" fill="#ecd9bd" stroke="#1a2028" stroke-width="1"/><text x="'+(dx+D(g.jamb)/2)+'" y="'+(dy+D(20))+'" text-anchor="middle" class="ts">ościeżnica</text>';
       if(g.ext)o+='<rect x="'+(dx+D(g.jamb))+'" y="'+(dy+D(4))+'" width="'+D(g.ext)+'" height="'+D(23)+'" fill="#dcc29b" stroke="#1a2028" stroke-width="1"/><text x="'+(dx+D(g.jamb)+D(g.ext)/2)+'" y="'+(dy+D(17))+'" text-anchor="middle" class="ts">poszerzenie</text>';
@@ -558,7 +577,7 @@ var PDI=(function(){
       return [c.cols+'×'+c.rows+' wnęk po '+c.cube+' cm',D.w+'×'+c.depth+'×'+D.h+' cm',c.fin==='Laccato RAL'?'RAL '+(c.ral||''):c.fin].concat(ins).concat(b&&b.id!=='nessuna'?[b.label]:[]).join(' · ')}
     if(p.type==='door'){
       var op=opening(c.open), ex=PR.door.extras.filter(function(x){return c.ex&&c.ex[x.id]&&extraOk(x,c)}).map(function(x){return x.label.split(' (')[0]});
-      var g=doorGeom(c);return [op.label+(c.hand==='sx'?' lewe':' prawe'), c.size==='custom'?'otwór '+c.vw+'×'+c.vh+' mm, ściana '+c.wall+' mm (skrzydło '+g.lw+'×'+g.lh+')':c.w+'×'+PR.door.height+' cm, ściana '+c.wall+' mm', p.line==='laminata'?p.finishes[0]:fmGrezza(c)?(c.fmFin==='tupan'?'z folią Tupan':'surowe do malowania'):'RAL '+(c.ral||'do wyboru')].concat(ex).concat(service(c.serv)?[service(c.serv).label]:['bez transportu i montażu']).join(' · ');
+      var g=doorGeom(c);return [op.label+(c.hand==='sx'?' lewe':' prawe'), c.size==='custom'?'otwór '+c.vw+'×'+c.vh+' mm, ściana '+c.wall+' mm (skrzydło '+g.lw+'×'+g.lh+')':c.w+'×'+PR.door.height+' cm, ściana '+c.wall+' mm', p.line==='laminata'?p.finishes[0]:fmGrezza(c)?(c.fmFin==='tupan'?'z folią Tupan':'surowe do malowania'):'RAL '+(c.ral||'do wyboru')].concat(ex).concat(service(c.serv)?[service(c.serv).label+(c.naz?' ('+nazN(c.naz)+')':'')]:['bez transportu i montażu']).join(' · ');
     }
     var s=c.size==='custom'?{w:c.w,d:c.d,h:c.h}:(p.std[c.size|0]||p.std[0]);
     return s.w+'×'+s.d+'×'+s.h+' cm'+(c.size==='custom'?' (na wymiar)':'')+' · '+(c.fin==='Laccato RAL'?'RAL '+(c.ral||'do wyboru'):c.fin);
@@ -695,7 +714,7 @@ var PDI=(function(){
     var w=document.createElement('a'),ic='<svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20" style="fill:currentColor;stroke:none;flex:none"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.5 14.1c-.2.7-1.4 1.3-1.9 1.4-.5 0-1 .2-3.2-.7-2.7-1.1-4.4-3.8-4.6-4-.1-.2-1.1-1.4-1.1-2.7s.7-2 1-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.8 1c-.1.2-.3.3-.1.6.1.3.7 1.1 1.5 1.8 1 .9 1.9 1.2 2.1 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>';
     w.className='s-btn s-btn-o s-waq';w.target='_blank';w.rel='noopener';w.innerHTML=ic+"Otrzymaj wycenę na WhatsApp";
     function su(){try{var p=CUR.p,q=quote(p,CUR.c),v=$('#s-pm-iva'),n=p.type==='tile'?1:CUR.qty;
-      w.href='https://wa.me/'+WA+'?text='+encodeURIComponent("Dzień dobry, proszę o wycenę:"+'\n'+n+' × '+p.name+'\n'+cfgSummary(p,CUR.c)+'\n'+"Cena na stronie"+': '+eur.format(q.unit*n)+(v&&v.textContent?' ('+v.textContent+')':'')+'\n'+"Miejscowość dostawy"+': \n'+location.origin+location.pathname)}catch(e){w.href='https://wa.me/'+WA}}
+      w.href='https://wa.me/'+WA+'?text='+encodeURIComponent("Dzień dobry, proszę o wycenę:"+'\n'+n+' × '+p.name+'\n'+(CUR.nota||cfgSummary(p,CUR.c)+'\n'+"Cena na stronie"+': '+eur.format(q.unit*n)+(v&&v.textContent?' ('+v.textContent+')':''))+'\n'+"Miejscowość dostawy"+': \n'+location.origin+location.pathname)}catch(e){w.href='https://wa.me/'+WA}}
     su();['pointerdown','focus','mouseenter','click'].forEach(function(e){w.addEventListener(e,su)});
     a.insertAdjacentElement('afterend',w);
     if(window.pdRcTxt){var r=document.createElement('button');r.type='button';r.className='s-btn s-btn-o s-waq';r.setAttribute('data-rc','');r.textContent=window.pdRcTxt;w.insertAdjacentElement('afterend',r)}
@@ -855,22 +874,29 @@ var PDI=(function(){
       +'<div class="s-pm-draw" hidden></div><span class="s-pm-dims" id="s-pm-dims"></span><span class="s-pm-ral" id="s-pm-ral"></span>'
       +'<button type="button" class="s-pm-sheetbtn" id="s-sheet-open"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M4 9h16M9 9v11"/></svg>Pełna karta techniczna</button>';
     var html='<span class="s-card-line"><i></i>'+esc(p.lineLabel)+'</span><h2 id="s-pm-t">'+esc(p.name)+'</h2><p class="s-pm-desc">'+esc(p.desc)+'. '+esc(p.long)+'</p>';
+/*cfg:2*/
     html+=inclHTML(p);
-    html+=servHTML();
-    html+='<fieldset class="s-opt"><legend>Otwieranie</legend><div class="s-chips" id="o-open">'+D.openings.filter(function(o){return p.ap?o.id===p.onlyOpen:!o.only}).map(function(o){var dis=(o.onlyLacc&&p.line==='laminata')||(p.onlyOpen&&o.id!==p.onlyOpen);return '<button type="button" class="s-chip" data-v="'+o.id+'"'+(dis?' disabled':'')+'>'+esc(o.label)+(o.add&&!p.ap?'<em>+'+eur.format(o.add)+'</em>':'')+'</button>'}).join('')+'</div><p class="s-note" id="o-open-n"></p></fieldset>';
-    var fmo=opening('filo-muro');if(fmo&&fmo.grezza&&p.line!=='laminata')html+='<fieldset class="s-opt" id="o-fm" hidden><legend>Wykończenie drzwi bezprzylgowych</legend><div class="s-chips" id="o-fmfin"><button type="button" class="s-chip" data-v="grezza">Surowe, do malowania <em>'+eur.format(D.lines[fmo.grezza.line]+(fmo.add||0))+'</em></button><button type="button" class="s-chip" data-v="tupan">Z folią Tupan <em>'+eur.format(D.lines[fmo.grezza.line]+(fmo.add||0))+'</em></button><button type="button" class="s-chip" data-v="laccata">Lakierowane RAL <em>'+eur.format(D.lines[p.line]+(fmo.add||0))+'</em></button></div><p class="s-note">Surowe: gotowe do malowania razem ze ścianą. Z folią Tupan: ta sama cena co surowe. Lakierowane: w dowolnym kolorze RAL, także według próbki.</p></fieldset>';
-    html+='<fieldset class="s-opt"><legend>Kierunek <small>widok od strony, w którą otwierają się drzwi</small></legend><div class="s-chips" id="o-hand"><button type="button" class="s-chip" data-v="sx">Lewe · zawiasy po lewej</button><button type="button" class="s-chip" data-v="dx">Prawe · zawiasy po prawej</button></div></fieldset>';
-    html+='<fieldset class="s-opt"><legend>Wymiar <small>standard: skrzydło × 210 cm</small></legend><p class="s-fm-promo"><b>Wymiar niestandardowy? To nasza specjalność.</b> Szerokość co do centymetra bez dopłaty, wysokość w tej samej cenie do 2200 mm skrzydła.</p><div class="s-chips" id="o-size">'+D.widths.map(function(w){return '<button type="button" class="s-chip" data-v="'+w+'">'+w+' cm</button>'}).join('')+'<button type="button" class="s-chip" data-v="custom">Na wymiar otworu</button></div>'
-      +'<div id="o-cust" hidden><p class="s-note" style="margin:12px 0 0">Zmierzcie otwór w wykończonej ścianie (tynk lub płyta g-k już gotowe). Ościeżnicę, skrzydło i opaski obliczymy my.</p><div class="s-dims">'
-      +'<label>Szerokość otworu<input type="number" inputmode="numeric" id="o-vw" min="'+T.vwMin+'" max="'+T.vwMax+'"><small>'+T.vwMin+'–'+T.vwMax+' mm</small></label>'
-      +'<label>Wysokość otworu<input type="number" inputmode="numeric" id="o-vh" min="'+T.vhMin+'" max="'+T.vhMax+'"><small>'+T.vhMin+'–'+T.vhMax+' mm</small></label>'
-      +'<label>Grubość ściany<input type="number" inputmode="numeric" id="o-wall" min="'+T.wallMin+'" max="'+T.wallMax+'"><small>'+T.wallMin+'–'+T.wallMax+' mm</small></label></div><p class="s-note s-hnote" id="o-hnote"></p></div>'
-      +'<div class="s-dims one" id="o-wall-std"><label>Grubość ściany<input type="number" inputmode="numeric" id="o-wall2" min="'+T.wallMin+'" max="'+T.wallMax+'"><small>w mm, z tynkiem</small></label></div>'
-      +'<p class="s-note s-warn" id="o-wall-n" hidden></p></fieldset>';
-    html+='<div class="s-calc" id="s-calc"></div>';
-    html+='<fieldset class="s-opt"><legend>Opcje</legend>'+D.extras.map(function(x){return '<label class="s-check" data-x="'+x.id+'"><input type="checkbox" value="'+x.id+'">'+esc(x.label)+'<em>+'+eur.format(x.add)+'</em></label>'}).join('')+'</fieldset>';
-    if(p.line!=='laminata')html+=ralPicker();
-    else html+='<div class="s-opt"><b>Wykończenie</b><div class="s-chips"><span class="s-chip on"><i style="background:'+swatch(p.finishes[0])+'"></i>'+esc(p.finishes[0])+'</span></div></div>';
+    /* scelte in 5 passi, misure in centimetri (30/12/2026). Testi in CT; nei disegni e nell'ordine le misure restano in mm */
+    var OPS=D.openings.filter(function(o){return p.onlyOpen?o.id===p.onlyOpen:!o.only&&!(o.onlyLacc&&p.line==='laminata')}),fmo=opening('filo-muro'),fmp=D.lines[p.line]+(fmo&&fmo.add||0),fmg=fmo&&fmo.grezza?D.lines[fmo.grezza.line]+(fmo.add||0):0,stN=0;
+    function step(t,b,sm){return '<section class="s-step"><h3 class="s-step-t"><i>'+(++stN)+'</i>'+t+(sm?' <small>'+sm+'</small>':'')+'</h3>'+b+'</section>'}
+    function chip(v,t,x){return '<button type="button" class="s-chip" data-v="'+v+'">'+t+(x?'<em>'+x+'</em>':'')+'</button>'}
+    function due(t){var a=t.split(' · ');return a.length>1?'<span><b>'+a[0]+'</b><small>'+a.slice(1).join(' · ')+'</small></span>':t}
+    function rng(k){return CT.rng.replace('{a}',mqF(T[k+'Min']/10)).replace('{b}',mqF(T[k+'Max']/10))}
+    function cmF(k,t){return '<div class="s-cm"><label for="o-'+k+'"'+(t?'':' class="s-vh"')+'>'+(t||CT.sm)+'</label><span class="s-cm-i"><input type="text" inputmode="decimal" autocomplete="off" id="o-'+k+'" aria-describedby="o-'+k+'-r"><i>cm</i></span><small id="o-'+k+'-r">'+rng(k)+'</small></div>'}
+    function errF(k){return '<p class="s-err" id="o-'+k+'-e" role="alert" hidden></p>'}
+    var ico='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V3h14v18M3 21h18"/><path class="h" d="M7 7.5v2M7 15v2"/><circle cx="16" cy="12.5" r="1"/></svg>';
+    html+=step(CT.ap,(OPS.length>1?'<div class="s-opt"><div class="s-chips" id="o-open" role="group" aria-label="'+CT.ap+'">'+OPS.map(function(o){return chip(o.id,esc(o.label),o.add?'+'+eur.format(o.add):'')}).join('')+'</div><p class="s-note" id="o-open-n"></p></div>'
+        :'<p class="s-fix"><b>'+esc((OPS[0]||{}).label||'')+'</b><span id="o-open-n"></span></p>')
+      +'<fieldset class="s-opt"><legend>'+CT.vs+' <small>'+CT.vsn+'</small></legend><div class="s-chips s-hand" id="o-hand">'+chip('sx',ico+due(CT.sx))+chip('dx',ico+due(CT.dx))+'</div></fieldset>');
+    html+=step(CT.mi,'<div class="s-opt"><div class="s-chips" id="o-size" role="group" aria-label="'+CT.mi+'">'+D.widths.map(function(w){return chip(w,w+' cm')}).join('')+chip('custom',CT.cus)+'</div>'
+        +'<div id="o-cust" hidden><div class="s-cm2">'+cmF('vw',CT.vl)+cmF('vh',CT.va)+'</div>'+errF('vw')+errF('vh')+'<p class="s-note">'+CT.van+'</p><p class="s-note" id="o-hnote"></p></div></div>'
+      +'<fieldset class="s-opt"><legend>'+CT.sm+' <small>'+CT.int+'</small></legend><div class="s-wall">'+cmF('wall','')+'<div class="s-chips" id="o-wq">'+[10,12,15,20,30,40,80].map(function(w){return chip(w,w)}).join('')+'</div></div>'+errF('wall')+'<p class="s-note s-warn" id="o-wall-n" role="status" hidden></p></fieldset>'
+      +'<details class="s-tec"><summary>'+CT.cosa+'</summary><div id="s-calc"></div></details>',CT.mis);
+    html+=step(CT.fin,p.line==='laminata'?'<div class="s-opt"><div class="s-chips"><span class="s-chip on"><i style="background:'+swatch(p.finishes[0])+'"></i>'+esc(p.finishes[0])+'</span></div></div>'
+      :(fmg?'<fieldset class="s-opt" id="o-fm" hidden><legend>'+CT.ff+'</legend><div class="s-chips" id="o-fmfin">'+chip('grezza',CT.g1,eur.format(fmg))+chip('tupan',CT.g2,eur.format(fmg))+chip('laccata',CT.g3,eur.format(fmp))+'</div><p class="s-note">'+CT.gn+'</p></fieldset>':'')+ralPicker());
+    html+=step(CT.op,'<div class="s-opt" id="o-ex">'+D.extras.map(function(x){return '<label class="s-check" data-x="'+x.id+'"><input type="checkbox" value="'+x.id+'">'+esc(x.label)+'<em>+'+eur.format(x.add)+'</em></label>'}).join('')+'</div>');
+    html+=step(CT.tm,servHTML());
+/*/cfg:2*/
     html+='<div class="s-opt"><b>Wyposażenie standardowe <small>z katalogu 2026</small></b><dl class="s-specs">'+(p.specs||[]).map(function(s){return '<dt>'+esc(s[0])+'</dt><dd>'+esc(s[1])+'</dd>'}).join('')+'<dt>Produkcja</dt><dd>Fontanelle (TV) · '+(p.line==='laminata'?'3':'5')+' tygodni od potwierdzenia</dd></dl></div>';
     html+='<ul class="s-break" id="s-break"></ul>'+payHTML()+assureHTML(true);
     sc.innerHTML=html;sc.scrollTop=0;
@@ -905,30 +931,44 @@ var PDI=(function(){
         for(var i=0;i<M.length;i++)if(Math.abs(v-M[i][0])<0.006){var n=M[i][1],ip=String(Math.floor(n)).replace(/\B(?=(\d{3})+(?!\d))/g,grp||'');return dec?ip+sep+(Math.round(n*100)%100+100).toString().slice(1):ip}
         return t});
     }
+/*cfg:3*/
+    var bad={},tip=0,KM=['vw','vh','wall'];
+    /* si scrive in cm; si capiscono anche i mm (630, 2400, 110) e i metri con la virgola (0,63 · 2,40) */
+    function leggi(k,s){s=String(s).replace(/[^\d.,]/g,'').replace(',','.');var v=parseFloat(s),d=s.indexOf('.')>=0;if(isNaN(v))return NaN;
+      return Math.round(k==='wall'?(v>100?v:v<1?v*1000:v*10):(v<4&&d?v*1000:v<400?v*10:v))}
+    function nota(){var K=KM.filter(function(k){return k==='wall'||c.size==='custom'});if(!K.some(function(k){return bad[k]}))return ''; /* misura fuori dai limiti: su WhatsApp vanno le misure scritte, senza prezzo */
+      return opening(c.open).label+'\n'+K.map(function(k){return (k==='vw'?CT.vl:k==='vh'?CT.va:CT.sm)+': '+(bad[k]||mqF(c[k]/10))+' cm'}).join('\n')}
+    /* prima del carrello: misura fuori dai limiti o paese mancante si sistemano qui, non dopo */
+    function ferma(){var i=null;KM.forEach(function(k){if(!i&&bad[k]&&(k==='wall'||c.size==='custom'))i=$('#o-'+k,sc)});
+      if(!i&&c.reg==='est'&&!c.naz){i=$('#o-naz',sc);$('#o-naz-e',sc).hidden=false}
+      if(!i)return false;i.scrollIntoView&&i.scrollIntoView({block:'center',behavior:RM?'auto':'smooth'});i.focus({preventScroll:true});return true}
     function upd(){
       if(p.onlyOpen)c.open=p.onlyOpen;
       if(opening(c.open).onlyLacc&&p.line==='laminata')c.open='battente';
       sel('o-open',c.open);sel('o-size',c.size);sel('o-hand',c.hand);servUpd(sc,c);
       var fmb=$('#o-fm',sc);if(fmb){fmb.hidden=c.open!=='filo-muro';if(!c.fmFin)c.fmFin='laccata';sel('o-fmfin',c.fmFin)}
       var rlp=$('#o-ral',sc);if(rlp)rlp.hidden=fmGrezza(c);
-      var op=opening(c.open);$('#o-open-n',sc).textContent=op.note+(op.min>D.lines[p.line]?' · od '+eur.format(op.min):'')+(op.add&&!p.ap?' · +'+eur.format(op.add)+' względem rozwiernych':'');
+      var op=opening(c.open);$('#o-open-n',sc).textContent=op.note+(op.add&&!p.onlyOpen?' · +'+eur.format(op.add)+CT.rsp:'');
       fotoApertura();prezzoTesta();
-      var over=wallFix(c);
-      $$('.s-check',sc).forEach(function(l){var x=D.extras.find(function(e){return e.id===l.dataset.x}),ok=extraOk(x,c);l.classList.toggle('off',!ok);l.setAttribute('aria-disabled',String(!ok));var i2=l.querySelector('input');var lk=over&&x.id==='stipiti';i2.disabled=!ok||lk;i2.checked=!!(c.ex[x.id]&&ok);l.classList.toggle('lock',lk);var em=l.querySelector('em');if(em)em.textContent='+'+eur.format(xadd(x,fmGrezza(c)?'laminata':p.line,c.open))});
-      var cu=c.size==='custom';$('#o-cust',sc).hidden=!cu;$('#o-wall-std',sc).hidden=cu;
-      if(!cu){c.w=+c.size;stdVano(c)}
-      ['vw','vh','wall'].forEach(function(k){var i=$('#o-'+k,sc);if(i&&document.activeElement!==i)i.value=c[k]});var w2=$('#o-wall2',sc);if(document.activeElement!==w2)w2.value=c.wall;
-      var g=doorGeom(c);
-      var hn=$('#o-hnote',sc);if(hn){var hs0=hSur(c);hn.innerHTML=hs0?'Wysokie skrzydło '+g.lh+' mm: <b>+'+hs0.perc+'%</b> do ceny drzwi (od 2200 do 2500 mm +35%, powyżej 2500 mm +60%).':'Skrzydło '+g.lh+' mm wysokości: <b>bez dopłaty</b>. Do 2200 mm skrzydła wymiar niestandardowy kosztuje tyle co standard.'}
-      var wn=$('#o-wall-n',sc);
-      var stx=D.extras.find(function(x){return x.id==='stipiti'});wn.classList.toggle('up',over);
-      if(over&&stx){wn.hidden=false;wn.setAttribute('role','status');var wt=esc('Cena rośnie o %p, ponieważ ściana ma %w mm grubości: powyżej 200 mm (20 cm) potrzebne jest poszerzenie ościeżnicy, które już zaznaczyliśmy.').replace('%p','<b>'+eur.format(xadd(stx,fmGrezza(c)?'laminata':p.line,c.open))+'</b>').replace('%w','<b>'+c.wall+'</b>');if(wn.innerHTML!==wt)wn.innerHTML=wt}
-      else if(c.wall<T.jamb&&c.open==='battente'){wn.hidden=false;wn.textContent='Ściana cieńsza niż ościeżnica '+T.jamb+' mm: ościeżnica wystaje o '+(T.jamb-c.wall)+' mm, opaski zakryją luz. Sprawdzimy to przy pomiarze.'}
-      else wn.hidden=true;
-      $('#s-calc',sc).innerHTML='<b>Co produkujemy dla tego otworu'+(c.open==='battente'?'':' <small style="font-weight:600;opacity:.7">(orientacyjnie)</small>')+'</b><dl><dt>Skrzydło</dt><dd>'+g.lw+' × '+g.lh+' mm</dd>'+(c.open==='filo-muro'?'':'<dt>Ościeżnica zewn.</dt><dd>'+g.fw+' × '+g.fh+' mm</dd><dt>Gabaryt z opaskami</dt><dd>'+g.ow+' × '+g.oh+' mm</dd>')+'<dt>Światło przejścia</dt><dd>'+g.lp+' mm</dd>'+(c.open==='battente'?'<dt>Ościeżnica + poszerzenie</dt><dd>'+g.jamb+(g.ext?' + '+g.ext:'')+' = '+c.wall+' mm</dd>':'')+'</dl><button type="button" class="s-link" id="s-calc-draw">Zobacz rysunek z wymiarami</button>';
+      var over=wallFix(c),ln=fmGrezza(c)?'laminata':p.line,vis=0;
+      $$('.s-check',sc).forEach(function(l){var x=D.extras.find(function(e){return e.id===l.dataset.x}),ok=extraOk(x,c),i2=l.querySelector('input'),em=l.querySelector('em');l.hidden=!ok||x.id==='stipiti';if(!l.hidden)vis++;i2.checked=!!(c.ex[x.id]&&ok);if(em)em.textContent='+'+eur.format(xadd(x,ln,c.open))}); /* gli stipiti larghi li decide lo spessore del muro */
+      $('#o-ex',sc).parentNode.hidden=!vis;
+      var cu=c.size==='custom';$('#o-cust',sc).hidden=!cu;
+      if(!cu){c.w=+c.size;stdVano(c);bad.vw=bad.vh=''}
+      KM.forEach(function(k){var i=$('#o-'+k,sc),e=$('#o-'+k+'-e',sc),b=!!bad[k];if(document.activeElement!==i&&!b)i.value=mqF(c[k]/10);i.setAttribute('aria-invalid',String(b));
+        if(e.hidden===b){e.hidden=!b;if(b)e.innerHTML=esc(CT.out.replace('{a}',mqF(T[k+'Min']/10)).replace('{b}',mqF(T[k+'Max']/10)))+' <button type="button" data-wa>'+esc(CT.outb)+'</button>'}});
+      $$('#o-wq .s-chip',sc).forEach(function(b){b.setAttribute('aria-pressed',String(!bad.wall&&+b.dataset.v*10===c.wall))});
+      var g=doorGeom(c),hs0=cu&&hSur(c);
+      var hn=$('#o-hnote',sc);hn.innerHTML=hs0?CT.h1+g.lh+CT.h2+hs0.perc+CT.h3:CT.fmp;hn.classList.toggle('s-warn',!!hs0);
+      var wn=$('#o-wall-n',sc),stx=D.extras.find(function(x){return x.id==='stipiti'}),wt='';
+      if(over&&stx)wt=esc(CT.up).replace('%p','<b>'+eur.format(xadd(stx,ln,c.open))+'</b>').replace('%w','<b>'+mqF(c.wall/10)+'</b>')+(c.wall>450?' '+esc(CT.big):'')+(tip&&c.wall>=500?' <button type="button" data-cm="'+c.wall/10+'">'+esc(CT.mm.replace('{x}',mqF(c.wall/100)))+'</button>':'');
+      else if(c.wall<T.jamb&&c.open==='battente')wt=esc(CT.t1+(CT.t2?T.jamb+CT.t2:'')+(T.jamb-c.wall)+CT.t3);
+      if(bad.wall)wt='';if(wn._t!==wt){wn._t=wt;wn.innerHTML=wt}wn.hidden=!wt;
+      $('#s-calc',sc).innerHTML=(c.open==='battente'?'':'<small>'+CT.ind+'</small>')+'<dl><dt>'+CT.an+'</dt><dd>'+g.lw+' × '+g.lh+' mm</dd>'+(c.open==='filo-muro'?'':'<dt>'+CT.te+'</dt><dd>'+g.fw+' × '+g.fh+' mm</dd><dt>'+CT.ic+'</dt><dd>'+g.ow+' × '+g.oh+' mm</dd>')+'<dt>'+CT.pn+'</dt><dd>'+g.lp+' mm</dd>'+(c.open==='battente'?'<dt>'+CT.te2+'</dt><dd>'+g.jamb+(g.ext?' + '+g.ext:'')+' = '+c.wall+' mm</dd>':'')+'</dl><button type="button" class="s-link" id="s-calc-draw">'+CT.dis+'</button>';
       $('#s-calc-draw',sc).onclick=function(){setView('disegno');media.scrollIntoView&&media.scrollIntoView({block:'nearest',behavior:RM?'auto':'smooth'})};
       draw.innerHTML=doorElevSVG(p,c);
-      $('#s-pm-dims').textContent=cu?'Wnęka '+c.vw+' × '+c.vh+' mm':(c.w+' × '+D.height+' cm');
+      $('#s-pm-dims').textContent=cu?LBL.opening.charAt(0).toUpperCase()+LBL.opening.slice(1)+' '+mqF(c.vw/10)+' × '+mqF(c.vh/10)+' cm':(c.w+' × '+D.height+' cm');
+/*/cfg:3*/
       var rl=$('#s-pm-ral'),R=fmGrezza(c)?null:RALS.find(function(r){return r[0]===c.ral});if(rl){rl.style.display=p.line!=='laminata'&&R?'block':'none';if(R)rl.style.background=R[1]}
       var tn=$('.s-pm-tint',media);if(tn)tintDoor(tn,R,c.ral)
       $$('.s-ral-sw button',sc).forEach(function(b){b.classList.toggle('on',b.dataset.r===c.ral)});
@@ -942,14 +982,22 @@ var PDI=(function(){
     $$('#o-fmfin .s-chip',sc).forEach(function(b){b.onclick=function(){c.fmFin=b.dataset.v;upd()}});
     $$('#o-size .s-chip',sc).forEach(function(b){b.onclick=function(){var v=b.dataset.v;if(v==='custom'){c.size='custom'}else{c.size=v}upd();if(v==='custom'){setView('disegno');var i=$('#o-vw',sc);i&&i.focus()}}});
     $$('.s-check input',sc).forEach(function(i){i.onchange=function(){c.ex[i.value]=i.checked;upd()}});servBind(sc,c,upd);
-    function numIn(id,k){var i=$('#'+id,sc);if(!i)return;var t;i.oninput=function(){clearTimeout(t);t=setTimeout(function(){var v=parseInt(i.value,10);if(!isNaN(v)&&v>=+i.min&&v<=+i.max){c[k]=v;upd()}},250)};i.onblur=function(){var v=parseInt(i.value,10);if(!isNaN(v)){c[k]=clamp(v,+i.min,+i.max);upd()}i.value=c[k]}}
-    numIn('o-vw','vw');numIn('o-vh','vh');numIn('o-wall','wall');numIn('o-wall2','wall');
+/*cfg:4*/
+    KM.forEach(function(k){var i=$('#o-'+k,sc),t,lim=[T[k+'Min'],T[k+'Max']];
+      function usa(fine){clearTimeout(t);var s=i.value.trim(),v=leggi(k,s);if(!s){if(fine){bad[k]='';upd()}return}
+        if(v>=lim[0]&&v<=lim[1]){if(k==='wall'&&v!==c.wall)tip=1;c[k]=v;bad[k]=''}else if(fine)bad[k]=s.replace(/\s*cm$/i,'');else return;upd()}
+      i.oninput=function(){clearTimeout(t);t=setTimeout(usa,350)};i.onblur=function(){usa(1);if(!bad[k])i.value=mqF(c[k]/10)};
+      i.onfocus=function(){i.select()};i.onkeydown=function(e){if(e.key==='Enter'){e.preventDefault();i.blur()}}});
+    $$('#o-wq .s-chip',sc).forEach(function(b){b.onclick=function(){c.wall=+b.dataset.v*10;bad.wall='';tip=0;upd()}});
+    $('#o-wall-n',sc).onclick=function(e){var b=e.target.closest('[data-cm]');if(b){c.wall=+b.dataset.cm;tip=0;upd()}};
+    $$('.s-err',sc).forEach(function(x){x.addEventListener('click',function(e){if(e.target.closest('[data-wa]')){var w=$('.s-waq',ft);w&&w.click()}})});
+/*/cfg:4*/
     $$('.s-ral-sw button',sc).forEach(function(b){b.onclick=function(){c.ral=b.dataset.r;upd()}});
     var ri=$('#o-ral-in',sc);if(ri)ri.oninput=function(){c.ral=ri.value.replace(/\D/g,'').slice(0,4);upd()};
     $('#q-m',ft).onclick=function(){qty=Math.max(1,qty-1);$('#q-v',ft).textContent=qty;upd()};
     $('#q-p',ft).onclick=function(){qty=Math.min(99,qty+1);$('#q-v',ft).textContent=qty;upd()};
-    $('#s-pm-add',ft).onclick=function(){var im=view==='foto'?$('img',photo):$('svg',draw);addToCart(p,JSON.parse(JSON.stringify(c)),qty,im);setTimeout(closeProduct,250)};
-    upd();CUR={p:p,get c(){return c},get qty(){return qty},view:setView};showPM(m,p.id);
+    $('#s-pm-add',ft).onclick=function(){if(ferma())return;var im=view==='foto'?$('img',photo):$('svg',draw);addToCart(p,JSON.parse(JSON.stringify(c)),qty,im);setTimeout(closeProduct,250)};
+    upd();CUR={p:p,get c(){return c},get qty(){return qty},get nota(){return nota()},view:setView};showPM(m,p.id);
     if(!RM){var im=$('img',photo);im.animate&&im.animate([{transform:'perspective(1200px) rotateY(-55deg)',opacity:.2,transformOrigin:'0 50%'},{transform:'none',opacity:1,transformOrigin:'0 50%'}],{duration:1100,easing:'cubic-bezier(.16,1,.3,1)'})}
   }
   /* scheda tecnica a tutto schermo, stampabile */
