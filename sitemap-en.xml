@@ -439,7 +439,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/en/doors/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte/"/>
@@ -538,6 +538,36 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-doppia-4-bugne-bianco-puro-disimpegno-notte.webp</image:loc><image:title>Interior door, lacquered RAL 9010 Pure white, model Double-Frame 4-Panel, in a hallway with botanical prints</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-interna-doppia-4-bugne-scorrevole-magic-grigio-agata-cucina-bianca.webp</image:loc><image:title>Magic sliding door, lacquered RAL 7038 Agate grey, model Double-Frame 4-Panel, opening onto a white kitchen</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-filo-muro-bianco-puro-parete-bianca-living.webp</image:loc><image:title>Flush door without architraves, lacquered RAL 9010 Pure white, in a minimalist living room with grey sofa</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-seven-ral-3012-camera-terracotta.webp</image:loc><image:title>Seven Door, RAL 3012 Beige red, bedroom</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-kode-ral-6003-zona-pranzo-villa.webp</image:loc><image:title>Kode Door, RAL 6003 Olive green, dining room</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-beat-ral-7035-coworking-relax.webp</image:loc><image:title>Beat Door, RAL 7035 Light grey, office</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-kyoto-ral-6019-camera-nordica.webp</image:loc><image:title>Kyoto Door, RAL 6019 Pastel green, bedroom</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-fade-ral-5014-casa-mare-soggiorno.webp</image:loc><image:title>Fade Door, RAL 5014 Pigeon blue, living room</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-skala-ral-6004-studio-architettura.webp</image:loc><image:title>Skala Door, RAL 6004 Blue green, office</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-flow-ral-5023-camera-testiera-curva.webp</image:loc><image:title>Flow Door, RAL 5023 Distant blue, bedroom</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-namib-ral-9001-living-argilla.webp</image:loc><image:title>Namib Door, RAL 9001 Cream, living room</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-swing-ral-5011-ingresso-doppia-altezza.webp</image:loc><image:title>Swing Door, RAL 5011 Steel blue, entrance hall</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-sonar-ral-6033-relax-piscina.webp</image:loc><image:title>Sonar Door, RAL 6033 Mint turquoise, spa</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-drop-ral-5007-camera-relax.webp</image:loc><image:title>Drop Door, RAL 5007 Brilliant blue, bedroom</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-jungle-ral-9002-camera-tropicale.webp</image:loc><image:title>Jungle Door, RAL 9002 Grey white, hotel</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-bloom-ral-1013-boutique-abbigliamento.webp</image:loc><image:title>Bloom Door, RAL 1013 Oyster white, shop</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-zenit-ral-7030-chalet-soggiorno.webp</image:loc><image:title>Zenit Door, RAL 7030 Stone grey, living room</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-arrow-ral-1024-cucina-abitabile.webp</image:loc><image:title>Arrow Door, RAL 1024 Ochre yellow, kitchen</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-hexa-ral-6011-cucina-esagoni.webp</image:loc><image:title>Hexa Door, RAL 6011 Reseda green, kitchen</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-vertigo-ral-6007-sala-pranzo-elegante.webp</image:loc><image:title>Vertigo Door, RAL 6007 Bottle green, dining room</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-solar-ral-8023-living-tramonto.webp</image:loc><image:title>Solar Door, RAL 8023 Orange brown, living room</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-prisma-ral-1019-galleria-arte.webp</image:loc><image:title>Prisma Door, RAL 1019 Grey beige, showroom</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-nexus-ral-1013-suite-velluto.webp</image:loc><image:title>Nexus Door, RAL 1013 Oyster white, hotel</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-tatami-ral-3012-soggiorno-basso.webp</image:loc><image:title>Tatami Door, RAL 3012 Beige red, living room</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-loft-ral-5020-cucina-industriale.webp</image:loc><image:title>Loft Door, RAL 5020 Ocean blue, kitchen</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-koi-ral-7044-bagno-suite.webp</image:loc><image:title>Koi Door, RAL 7044 Silk grey, bathroom</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-manhattan-ral-6028-showroom-cucine.webp</image:loc><image:title>Manhattan Door, RAL 6028 Pine green, showroom</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-focus-ral-6005-soggiorno-rinnovato.webp</image:loc><image:title>Focus Door, RAL 6005 Moss green, living room</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-sparta-ral-6009-lobby-hotel.webp</image:loc><image:title>Sparta Door, RAL 6009 Fir green, hotel</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-portal-ral-6013-masseria-moderna.webp</image:loc><image:title>Portal Door, RAL 6013 Reed green, dining room</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-twin-ral-1013-hotel-charme.webp</image:loc><image:title>Twin Door, RAL 1013 Oyster white, hotel</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-royale-ral-1014-pranzo-avorio.webp</image:loc><image:title>Royale Door, RAL 1014 Ivory, dining room</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-helix-ral-5011-ingresso-scultura.webp</image:loc><image:title>Helix Door, RAL 5011 Steel blue, entrance hall</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/en/request-a-quote/</loc>
@@ -1185,7 +1215,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/en/hotel-doors-dubai/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://pandooragroup.it/en/hotel-doors-dubai/"/>
@@ -1193,6 +1223,20 @@
     <xhtml:link rel="alternate" hreflang="ar-AE" href="https://pandooragroup.it/ar/hotel-doors-dubai/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/en/hotel-doors-dubai/"/>
     <image:image><image:loc>https://pandooragroup.it/assets/porte/seo/porta-interna-laminata-bianco.webp</image:loc></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-namib-ral-3012-suite-boutique-hotel.webp</image:loc><image:title>Namib Door, RAL 3012 Beige red, hotel</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-swing-ral-7042-residence-design.webp</image:loc><image:title>Swing Door, RAL 7042 Traffic grey A, hotel</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-sonar-ral-5003-camera-hotel-business.webp</image:loc><image:title>Sonar Door, RAL 5003 Sapphire blue, hotel</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-sonar-ral-6033-relax-piscina.webp</image:loc><image:title>Sonar Door, RAL 6033 Mint turquoise, spa</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-drop-ral-7038-cabina-trattamenti.webp</image:loc><image:title>Drop Door, RAL 7038 Agate grey, spa</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-jungle-ral-9002-camera-tropicale.webp</image:loc><image:title>Jungle Door, RAL 9002 Grey white, hotel</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-jungle-ral-8028-resort-corridoio.webp</image:loc><image:title>Jungle Door, RAL 8028 Terra brown, hotel</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-vertigo-ral-3005-lounge-hotel.webp</image:loc><image:title>Vertigo Door, RAL 3005 Wine red, hotel</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-nexus-ral-1013-suite-velluto.webp</image:loc><image:title>Nexus Door, RAL 1013 Oyster white, hotel</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-tatami-ral-8019-suite-ryokan.webp</image:loc><image:title>Tatami Door, RAL 8019 Grey brown, hotel</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-sparta-ral-6009-lobby-hotel.webp</image:loc><image:title>Sparta Door, RAL 6009 Fir green, hotel</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-portal-ral-3012-guest-house.webp</image:loc><image:title>Portal Door, RAL 3012 Beige red, hotel</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-twin-ral-1013-hotel-charme.webp</image:loc><image:title>Twin Door, RAL 1013 Oyster white, hotel</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-royale-ral-6005-corridoio-hotel.webp</image:loc><image:title>Royale Door, RAL 6005 Moss green, hotel</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/en/honeycomb-panels-dubai-world-trade-centre/</loc>
@@ -2014,7 +2058,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/en/ral-door-colours/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-laccate-ral/"/>
@@ -2221,6 +2265,21 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-laccata-ral-3012-rosso-beige-liscia.webp</image:loc><image:title>Interior door, lacquered RAL 3012 Beige red</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-laccata-ral-3015-rosa-chiaro-liscia.webp</image:loc><image:title>Interior door, lacquered RAL 3015 Light pink</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-laccata-ral-4009-violetto-pastello-liscia.webp</image:loc><image:title>Interior door, lacquered RAL 4009 Pastel violet</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-beat-ral-1012-camera-ragazzi.webp</image:loc><image:title>Beat Door, RAL 1012 Lemon yellow, children's room</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-beat-ral-4009-salone-bellezza.webp</image:loc><image:title>Beat Door, RAL 4009 Pastel violet, beauty salon</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-fade-ral-1002-ingresso-villa-costa.webp</image:loc><image:title>Fade Door, RAL 1002 Sand yellow, entrance hall</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-skala-ral-8023-duplex-terracotta.webp</image:loc><image:title>Skala Door, RAL 8023 Orange brown, entrance hall</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-swing-ral-3009-sala-lettura.webp</image:loc><image:title>Swing Door, RAL 3009 Oxide red, home library</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-sonar-ral-3005-sala-degustazione.webp</image:loc><image:title>Sonar Door, RAL 3005 Wine red, bar</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-bloom-ral-4009-atelier-sartoria.webp</image:loc><image:title>Bloom Door, RAL 4009 Pastel violet, creative studio</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-bloom-ral-3014-ingresso-rosa-antico.webp</image:loc><image:title>Bloom Door, RAL 3014 Antique pink, entrance hall</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-solar-ral-1032-cameretta-moderna.webp</image:loc><image:title>Solar Door, RAL 1032 Broom yellow, children's room</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-solar-ral-3022-ingresso-mare.webp</image:loc><image:title>Solar Door, RAL 3022 Salmon pink, entrance hall</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-solar-ral-1034-asilo-moderno.webp</image:loc><image:title>Solar Door, RAL 1034 Pastel yellow, nursery school</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-portal-ral-1024-casa-mediterranea.webp</image:loc><image:title>Portal Door, RAL 1024 Ochre yellow, living room</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-portal-ral-8004-patio-coperto.webp</image:loc><image:title>Portal Door, RAL 8004 Copper brown, covered patio</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-helix-ral-4009-centro-estetico.webp</image:loc><image:title>Helix Door, RAL 4009 Pastel violet, beauty salon</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-helix-ral-6034-spogliatoio-spa.webp</image:loc><image:title>Helix Door, RAL 6034 Pastel turquoise, spa</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/en/shop/</loc>
