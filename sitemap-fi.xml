@@ -1419,7 +1419,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/fi/ral-varit-sisaovet/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-laccate-ral/"/>
@@ -1458,6 +1458,21 @@
     <image:image><image:loc>https://pandooragroup.it/assets/porte/ral/porte-interne-tortora-1.webp</image:loc><image:title>Taupe — RAL</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/porte/ral/porte-interne-verde-salvia-1.webp</image:loc><image:title>Salvianvihreä — RAL</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/porte/ral/porte-interne-blu-1.webp</image:loc><image:title>Sininen — RAL</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-beat-ral-1012-camera-ragazzi.webp</image:loc><image:title>Ovi Beat, RAL 1012, keltainen, lastenhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-beat-ral-4009-salone-bellezza.webp</image:loc><image:title>Ovi Beat, RAL 4009, vaalea lila, kauneushoitola</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-fade-ral-1002-ingresso-villa-costa.webp</image:loc><image:title>Ovi Fade, RAL 1002, beige, eteinen</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-skala-ral-8023-duplex-terracotta.webp</image:loc><image:title>Ovi Skala, RAL 8023, terrakotta, eteinen</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-swing-ral-3009-sala-lettura.webp</image:loc><image:title>Ovi Swing, RAL 3009, punainen, kotikirjasto</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-sonar-ral-3005-sala-degustazione.webp</image:loc><image:title>Ovi Sonar, RAL 3005, viininpunainen, baari</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-bloom-ral-4009-atelier-sartoria.webp</image:loc><image:title>Ovi Bloom, RAL 4009, vaalea lila, luova studio</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-bloom-ral-3014-ingresso-rosa-antico.webp</image:loc><image:title>Ovi Bloom, RAL 3014, vaaleanpunainen, eteinen</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-solar-ral-1032-cameretta-moderna.webp</image:loc><image:title>Ovi Solar, RAL 1032, keltainen, lastenhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-solar-ral-3022-ingresso-mare.webp</image:loc><image:title>Ovi Solar, RAL 3022, koralli, eteinen</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-solar-ral-1034-asilo-moderno.webp</image:loc><image:title>Ovi Solar, RAL 1034, oranssi, päiväkoti</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-portal-ral-1024-casa-mediterranea.webp</image:loc><image:title>Ovi Portal, RAL 1024, okra, olohuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-portal-ral-8004-patio-coperto.webp</image:loc><image:title>Ovi Portal, RAL 8004, terrakotta, katettu terassi</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-helix-ral-4009-centro-estetico.webp</image:loc><image:title>Ovi Helix, RAL 4009, vaalea lila, kauneushoitola</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-helix-ral-6034-spogliatoio-spa.webp</image:loc><image:title>Ovi Helix, RAL 6034, turkoosi, kylpylä</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/fi/kauppa/</loc>
@@ -4425,7 +4440,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/fi/kauppa/sisaovet/ovi-seven/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-seven/"/>
@@ -4463,10 +4478,15 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-seven-ral-1015.webp</image:loc><image:title>Ovi Seven, RAL 1015</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-seven-ral-6021.webp</image:loc><image:title>Ovi Seven, RAL 6021</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-seven-ral-5024.webp</image:loc><image:title>Ovi Seven, RAL 5024</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-seven-ral-6011-attico-soggiorno.webp</image:loc><image:title>Ovi Seven, RAL 6011, salvianvihreä, olohuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-seven-ral-5014-corridoio-notte.webp</image:loc><image:title>Ovi Seven, RAL 5014, sininen, käytävä</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-seven-ral-7016-cucina-isola.webp</image:loc><image:title>Ovi Seven, RAL 7016, antrasiitti, keittiö</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-seven-ral-1019-sala-attesa-studio-medico.webp</image:loc><image:title>Ovi Seven, RAL 1019, harmaanruskea, lääkärin vastaanotto</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-seven-ral-3012-camera-terracotta.webp</image:loc><image:title>Ovi Seven, RAL 3012, terrakotta, makuuhuone</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/fi/kauppa/sisaovet/ovi-kode/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-kode/"/>
@@ -4504,10 +4524,15 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-kode-ral-1015.webp</image:loc><image:title>Ovi Kode, RAL 1015</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-kode-ral-6021.webp</image:loc><image:title>Ovi Kode, RAL 6021</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-kode-ral-5024.webp</image:loc><image:title>Ovi Kode, RAL 5024</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-kode-ral-7021-home-office.webp</image:loc><image:title>Ovi Kode, RAL 7021, antrasiitti, kotitoimisto</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-kode-ral-9005-ingresso-loft.webp</image:loc><image:title>Ovi Kode, RAL 9005, musta, eteinen</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-kode-ral-5008-sala-riunioni.webp</image:loc><image:title>Ovi Kode, RAL 5008, tummansininen, neuvotteluhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-kode-ral-7044-cabina-armadio.webp</image:loc><image:title>Ovi Kode, RAL 7044, vaaleanharmaa, vaatehuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-kode-ral-6003-zona-pranzo-villa.webp</image:loc><image:title>Ovi Kode, RAL 6003, oliivinvihreä, ruokailuhuone</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/fi/kauppa/sisaovet/ovi-beat/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-beat/"/>
@@ -4545,10 +4570,15 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-beat-ral-1015.webp</image:loc><image:title>Ovi Beat, RAL 1015</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-beat-ral-6021.webp</image:loc><image:title>Ovi Beat, RAL 6021</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-beat-ral-5024.webp</image:loc><image:title>Ovi Beat, RAL 5024</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-beat-ral-5009-sala-musica.webp</image:loc><image:title>Ovi Beat, RAL 5009, sininen, olohuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-beat-ral-6028-studio-creativo.webp</image:loc><image:title>Ovi Beat, RAL 6028, tummanvihreä, luova studio</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-beat-ral-1012-camera-ragazzi.webp</image:loc><image:title>Ovi Beat, RAL 1012, keltainen, lastenhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-beat-ral-4009-salone-bellezza.webp</image:loc><image:title>Ovi Beat, RAL 4009, vaalea lila, kauneushoitola</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-beat-ral-7035-coworking-relax.webp</image:loc><image:title>Ovi Beat, RAL 7035, vaaleanharmaa, toimisto</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/fi/kauppa/sisaovet/ovi-kyoto/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-kyoto/"/>
@@ -4586,10 +4616,15 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-kyoto-ral-1015.webp</image:loc><image:title>Ovi Kyoto, RAL 1015</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-kyoto-ral-6021.webp</image:loc><image:title>Ovi Kyoto, RAL 6021</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-kyoto-ral-5024.webp</image:loc><image:title>Ovi Kyoto, RAL 5024</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-kyoto-ral-6013-bagno-zen.webp</image:loc><image:title>Ovi Kyoto, RAL 6013, oliivinvihreä, kylpyhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-kyoto-ral-9001-suite-giapponese.webp</image:loc><image:title>Ovi Kyoto, RAL 9001, kermanvalkoinen, makuuhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-kyoto-ral-8025-sala-yoga.webp</image:loc><image:title>Ovi Kyoto, RAL 8025, ruskea, joogasali</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-kyoto-ral-7030-disimpegno-spa.webp</image:loc><image:title>Ovi Kyoto, RAL 7030, harmaa, kylpylä</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-kyoto-ral-6019-camera-nordica.webp</image:loc><image:title>Ovi Kyoto, RAL 6019, vaaleanvihreä, makuuhuone</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/fi/kauppa/sisaovet/ovi-fade/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-fade/"/>
@@ -4627,10 +4662,15 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-fade-ral-1015.webp</image:loc><image:title>Ovi Fade, RAL 1015</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-fade-ral-6021.webp</image:loc><image:title>Ovi Fade, RAL 6021</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-fade-ral-5024.webp</image:loc><image:title>Ovi Fade, RAL 5024</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-fade-ral-5014-casa-mare-soggiorno.webp</image:loc><image:title>Ovi Fade, RAL 5014, sininen, olohuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-fade-ral-7047-bagno-grigio-azzurro.webp</image:loc><image:title>Ovi Fade, RAL 7047, vaaleanharmaa, kylpyhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-fade-ral-5020-camera-oceano.webp</image:loc><image:title>Ovi Fade, RAL 5020, petrolinsininen, makuuhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-fade-ral-1002-ingresso-villa-costa.webp</image:loc><image:title>Ovi Fade, RAL 1002, beige, eteinen</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-fade-ral-7024-home-cinema.webp</image:loc><image:title>Ovi Fade, RAL 7024, tummanharmaa, kotiteatteri</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/fi/kauppa/sisaovet/ovi-skala/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-skala/"/>
@@ -4668,10 +4708,15 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-skala-ral-1015.webp</image:loc><image:title>Ovi Skala, RAL 1015</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-skala-ral-6021.webp</image:loc><image:title>Ovi Skala, RAL 6021</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-skala-ral-5024.webp</image:loc><image:title>Ovi Skala, RAL 5024</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-skala-ral-7037-scala-in-ferro.webp</image:loc><image:title>Ovi Skala, RAL 7037, harmaa, olohuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-skala-ral-6004-studio-architettura.webp</image:loc><image:title>Ovi Skala, RAL 6004, petrolinsininen, toimisto</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-skala-ral-9005-loft-mattoni-bianchi.webp</image:loc><image:title>Ovi Skala, RAL 9005, musta, loft-asunto</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-skala-ral-8023-duplex-terracotta.webp</image:loc><image:title>Ovi Skala, RAL 8023, terrakotta, eteinen</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-skala-ral-7032-reception-uffici.webp</image:loc><image:title>Ovi Skala, RAL 7032, vaaleanharmaa, toimisto</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/fi/kauppa/sisaovet/ovi-flow/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-flow/"/>
@@ -4709,10 +4754,15 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-flow-ral-1015.webp</image:loc><image:title>Ovi Flow, RAL 1015</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-flow-ral-6021.webp</image:loc><image:title>Ovi Flow, RAL 6021</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-flow-ral-5024.webp</image:loc><image:title>Ovi Flow, RAL 5024</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-flow-ral-3015-camera-cipria.webp</image:loc><image:title>Ovi Flow, RAL 3015, vaaleanpunainen, makuuhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-flow-ral-1001-spa-domestica.webp</image:loc><image:title>Ovi Flow, RAL 1001, beige, kylpylä</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-flow-ral-6034-bagno-vasca-ovale.webp</image:loc><image:title>Ovi Flow, RAL 6034, turkoosi, kylpyhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-flow-ral-7038-reception-benessere.webp</image:loc><image:title>Ovi Flow, RAL 7038, vaaleanharmaa, kylpylä</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-flow-ral-5023-camera-testiera-curva.webp</image:loc><image:title>Ovi Flow, RAL 5023, sininen, makuuhuone</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/fi/kauppa/sisaovet/ovi-namib/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-namib/"/>
@@ -4750,10 +4800,15 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-namib-ral-1015.webp</image:loc><image:title>Ovi Namib, RAL 1015</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-namib-ral-6021.webp</image:loc><image:title>Ovi Namib, RAL 6021</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-namib-ral-5024.webp</image:loc><image:title>Ovi Namib, RAL 5024</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-namib-ral-1002-soggiorno-terre.webp</image:loc><image:title>Ovi Namib, RAL 1002, beige, olohuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-namib-ral-3012-suite-boutique-hotel.webp</image:loc><image:title>Ovi Namib, RAL 3012, terrakotta, hotelli</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-namib-ral-8025-casale-contemporaneo.webp</image:loc><image:title>Ovi Namib, RAL 8025, ruskea, ruokailuhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-namib-ral-9001-living-argilla.webp</image:loc><image:title>Ovi Namib, RAL 9001, kermanvalkoinen, olohuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-namib-ral-8004-ristorante-moderno.webp</image:loc><image:title>Ovi Namib, RAL 8004, terrakotta, ravintola</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/fi/kauppa/sisaovet/ovi-swing/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-swing/"/>
@@ -4791,10 +4846,15 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-swing-ral-1015.webp</image:loc><image:title>Ovi Swing, RAL 1015</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-swing-ral-6021.webp</image:loc><image:title>Ovi Swing, RAL 6021</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-swing-ral-5024.webp</image:loc><image:title>Ovi Swing, RAL 5024</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-swing-ral-5011-ingresso-doppia-altezza.webp</image:loc><image:title>Ovi Swing, RAL 5011, tummansininen, eteinen</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-swing-ral-6005-studio-legale.webp</image:loc><image:title>Ovi Swing, RAL 6005, tummanvihreä, kotitoimisto</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-swing-ral-1014-soggiorno-salvia.webp</image:loc><image:title>Ovi Swing, RAL 1014, kermanvalkoinen, olohuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-swing-ral-7042-residence-design.webp</image:loc><image:title>Ovi Swing, RAL 7042, harmaa, hotelli</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-swing-ral-3009-sala-lettura.webp</image:loc><image:title>Ovi Swing, RAL 3009, punainen, kotikirjasto</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/fi/kauppa/sisaovet/ovi-sonar/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-sonar/"/>
@@ -4832,10 +4892,15 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-sonar-ral-1015.webp</image:loc><image:title>Ovi Sonar, RAL 1015</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-sonar-ral-6021.webp</image:loc><image:title>Ovi Sonar, RAL 6021</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-sonar-ral-5024.webp</image:loc><image:title>Ovi Sonar, RAL 5024</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-sonar-ral-5003-camera-hotel-business.webp</image:loc><image:title>Ovi Sonar, RAL 5003, tummansininen, hotelli</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-sonar-ral-6009-ingresso-verde-abete.webp</image:loc><image:title>Ovi Sonar, RAL 6009, tummanvihreä, eteinen</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-sonar-ral-3005-sala-degustazione.webp</image:loc><image:title>Ovi Sonar, RAL 3005, viininpunainen, baari</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-sonar-ral-7036-sala-meeting.webp</image:loc><image:title>Ovi Sonar, RAL 7036, harmaa, neuvotteluhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-sonar-ral-6033-relax-piscina.webp</image:loc><image:title>Ovi Sonar, RAL 6033, turkoosi, kylpylä</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/fi/kauppa/sisaovet/ovi-drop/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-drop/"/>
@@ -4873,10 +4938,15 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-drop-ral-1015.webp</image:loc><image:title>Ovi Drop, RAL 1015</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-drop-ral-6021.webp</image:loc><image:title>Ovi Drop, RAL 6021</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-drop-ral-5024.webp</image:loc><image:title>Ovi Drop, RAL 5024</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-drop-ral-6027-bagno-acqua.webp</image:loc><image:title>Ovi Drop, RAL 6027, turkoosi, kylpyhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-drop-ral-7038-cabina-trattamenti.webp</image:loc><image:title>Ovi Drop, RAL 7038, vaaleanharmaa, kylpylä</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-drop-ral-5007-camera-relax.webp</image:loc><image:title>Ovi Drop, RAL 5007, sininen, makuuhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-drop-ral-3015-bagno-cipria.webp</image:loc><image:title>Ovi Drop, RAL 3015, vaaleanpunainen, kylpyhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-drop-ral-6000-giardino-inverno.webp</image:loc><image:title>Ovi Drop, RAL 6000, vihreä, talvipuutarha</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/fi/kauppa/sisaovet/ovi-jungle/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-jungle/"/>
@@ -4914,10 +4984,15 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-jungle-ral-1015.webp</image:loc><image:title>Ovi Jungle, RAL 1015</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-jungle-ral-6021.webp</image:loc><image:title>Ovi Jungle, RAL 6021</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-jungle-ral-5024.webp</image:loc><image:title>Ovi Jungle, RAL 5024</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-jungle-ral-6020-soggiorno-piante.webp</image:loc><image:title>Ovi Jungle, RAL 6020, tummanvihreä, olohuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-jungle-ral-6011-veranda-lettura.webp</image:loc><image:title>Ovi Jungle, RAL 6011, salvianvihreä, talvipuutarha</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-jungle-ral-9002-camera-tropicale.webp</image:loc><image:title>Ovi Jungle, RAL 9002, valkoinen, hotelli</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-jungle-ral-8028-resort-corridoio.webp</image:loc><image:title>Ovi Jungle, RAL 8028, ruskea, hotelli</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-jungle-ral-6013-caffetteria-verde.webp</image:loc><image:title>Ovi Jungle, RAL 6013, oliivinvihreä, kahvila</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/fi/kauppa/sisaovet/ovi-bloom/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-bloom/"/>
@@ -4955,10 +5030,15 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-bloom-ral-1015.webp</image:loc><image:title>Ovi Bloom, RAL 1015</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-bloom-ral-6021.webp</image:loc><image:title>Ovi Bloom, RAL 6021</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-bloom-ral-5024.webp</image:loc><image:title>Ovi Bloom, RAL 5024</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-bloom-ral-6019-guardaroba-boutique.webp</image:loc><image:title>Ovi Bloom, RAL 6019, vaaleanvihreä, vaatehuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-bloom-ral-1013-boutique-abbigliamento.webp</image:loc><image:title>Ovi Bloom, RAL 1013, kermanvalkoinen, myymälä</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-bloom-ral-5013-camera-cobalto.webp</image:loc><image:title>Ovi Bloom, RAL 5013, tummansininen, makuuhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-bloom-ral-4009-atelier-sartoria.webp</image:loc><image:title>Ovi Bloom, RAL 4009, vaalea lila, luova studio</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-bloom-ral-3014-ingresso-rosa-antico.webp</image:loc><image:title>Ovi Bloom, RAL 3014, vaaleanpunainen, eteinen</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/fi/kauppa/sisaovet/ovi-zenit/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-zenit/"/>
@@ -4996,10 +5076,15 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-zenit-ral-1015.webp</image:loc><image:title>Ovi Zenit, RAL 1015</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-zenit-ral-6021.webp</image:loc><image:title>Ovi Zenit, RAL 6021</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-zenit-ral-5024.webp</image:loc><image:title>Ovi Zenit, RAL 5024</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-zenit-ral-7030-chalet-soggiorno.webp</image:loc><image:title>Ovi Zenit, RAL 7030, harmaa, olohuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-zenit-ral-6009-mansarda-studio.webp</image:loc><image:title>Ovi Zenit, RAL 6009, tummanvihreä, kotitoimisto</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-zenit-ral-9001-camera-montagna.webp</image:loc><image:title>Ovi Zenit, RAL 9001, kermanvalkoinen, makuuhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-zenit-ral-9011-ufficio-direzionale.webp</image:loc><image:title>Ovi Zenit, RAL 9011, musta, toimisto</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-zenit-ral-8014-baita-moderna.webp</image:loc><image:title>Ovi Zenit, RAL 8014, ruskea, vuoristotalo</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/fi/kauppa/sisaovet/ovi-arrow/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-arrow/"/>
@@ -5037,10 +5122,15 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-arrow-ral-1015.webp</image:loc><image:title>Ovi Arrow, RAL 1015</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-arrow-ral-6021.webp</image:loc><image:title>Ovi Arrow, RAL 6021</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-arrow-ral-5024.webp</image:loc><image:title>Ovi Arrow, RAL 5024</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-arrow-ral-6004-appartamento-spina.webp</image:loc><image:title>Ovi Arrow, RAL 6004, petrolinsininen, olohuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-arrow-ral-1019-ingresso-milanese.webp</image:loc><image:title>Ovi Arrow, RAL 1019, harmaanruskea, eteinen</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-arrow-ral-7016-ufficio-elegante.webp</image:loc><image:title>Ovi Arrow, RAL 7016, antrasiitti, toimisto</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-arrow-ral-5001-biblioteca-moderna.webp</image:loc><image:title>Ovi Arrow, RAL 5001, petrolinsininen, kotikirjasto</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-arrow-ral-1024-cucina-abitabile.webp</image:loc><image:title>Ovi Arrow, RAL 1024, okra, keittiö</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/fi/kauppa/sisaovet/ovi-hexa/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-hexa/"/>
@@ -5078,10 +5168,15 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-hexa-ral-1015.webp</image:loc><image:title>Ovi Hexa, RAL 1015</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-hexa-ral-6021.webp</image:loc><image:title>Ovi Hexa, RAL 6021</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-hexa-ral-5024.webp</image:loc><image:title>Ovi Hexa, RAL 5024</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-hexa-ral-1024-caffe-quartiere.webp</image:loc><image:title>Ovi Hexa, RAL 1024, okra, kahvila</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-hexa-ral-6011-cucina-esagoni.webp</image:loc><image:title>Ovi Hexa, RAL 6011, salvianvihreä, keittiö</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-hexa-ral-9005-laboratorio-design.webp</image:loc><image:title>Ovi Hexa, RAL 9005, musta, luova studio</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-hexa-ral-7042-lavanderia-moderna.webp</image:loc><image:title>Ovi Hexa, RAL 7042, harmaa, kodinhoitohuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-hexa-ral-2012-area-pausa-startup.webp</image:loc><image:title>Ovi Hexa, RAL 2012, koralli, toimisto</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/fi/kauppa/sisaovet/ovi-vertigo/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-vertigo/"/>
@@ -5119,10 +5214,15 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-vertigo-ral-1015.webp</image:loc><image:title>Ovi Vertigo, RAL 1015</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-vertigo-ral-6021.webp</image:loc><image:title>Ovi Vertigo, RAL 6021</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-vertigo-ral-5024.webp</image:loc><image:title>Ovi Vertigo, RAL 5024</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-vertigo-ral-3005-lounge-hotel.webp</image:loc><image:title>Ovi Vertigo, RAL 3005, viininpunainen, hotelli</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-vertigo-ral-5011-ingresso-deco.webp</image:loc><image:title>Ovi Vertigo, RAL 5011, tummansininen, eteinen</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-vertigo-ral-6007-sala-pranzo-elegante.webp</image:loc><image:title>Ovi Vertigo, RAL 6007, tummanvihreä, ruokailuhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-vertigo-ral-4007-cocktail-bar.webp</image:loc><image:title>Ovi Vertigo, RAL 4007, violetti, baari</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-vertigo-ral-7039-soggiorno-marmo.webp</image:loc><image:title>Ovi Vertigo, RAL 7039, tummanharmaa, olohuone</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/fi/kauppa/sisaovet/ovi-solar/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-solar/"/>
@@ -5160,10 +5260,15 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-solar-ral-1015.webp</image:loc><image:title>Ovi Solar, RAL 1015</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-solar-ral-6021.webp</image:loc><image:title>Ovi Solar, RAL 6021</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-solar-ral-5024.webp</image:loc><image:title>Ovi Solar, RAL 5024</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-solar-ral-1032-cameretta-moderna.webp</image:loc><image:title>Ovi Solar, RAL 1032, keltainen, lastenhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-solar-ral-8023-living-tramonto.webp</image:loc><image:title>Ovi Solar, RAL 8023, terrakotta, olohuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-solar-ral-3022-ingresso-mare.webp</image:loc><image:title>Ovi Solar, RAL 3022, koralli, eteinen</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-solar-ral-1034-asilo-moderno.webp</image:loc><image:title>Ovi Solar, RAL 1034, oranssi, päiväkoti</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-solar-ral-9001-soggiorno-ocra.webp</image:loc><image:title>Ovi Solar, RAL 9001, kermanvalkoinen, olohuone</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/fi/kauppa/sisaovet/ovi-prisma/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-prisma/"/>
@@ -5201,10 +5306,15 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-prisma-ral-1015.webp</image:loc><image:title>Ovi Prisma, RAL 1015</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-prisma-ral-6021.webp</image:loc><image:title>Ovi Prisma, RAL 6021</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-prisma-ral-5024.webp</image:loc><image:title>Ovi Prisma, RAL 5024</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-prisma-ral-1019-galleria-arte.webp</image:loc><image:title>Ovi Prisma, RAL 1019, harmaanruskea, näyttelytila</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-prisma-ral-1011-showroom-design.webp</image:loc><image:title>Ovi Prisma, RAL 1011, ruskea, näyttelytila</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-prisma-ral-7022-loft-cemento.webp</image:loc><image:title>Ovi Prisma, RAL 7022, tummanharmaa, loft-asunto</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-prisma-ral-5008-penthouse-sera.webp</image:loc><image:title>Ovi Prisma, RAL 5008, tummansininen, olohuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-prisma-ral-6012-agenzia-creativa.webp</image:loc><image:title>Ovi Prisma, RAL 6012, tummanvihreä, toimisto</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/fi/kauppa/sisaovet/ovi-nexus/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-nexus/"/>
@@ -5242,10 +5352,15 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-nexus-ral-1015.webp</image:loc><image:title>Ovi Nexus, RAL 1015</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-nexus-ral-6021.webp</image:loc><image:title>Ovi Nexus, RAL 6021</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-nexus-ral-5024.webp</image:loc><image:title>Ovi Nexus, RAL 5024</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-nexus-ral-1014-corridoio-moderno-classico.webp</image:loc><image:title>Ovi Nexus, RAL 1014, kermanvalkoinen, käytävä</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-nexus-ral-6019-pranzo-verde-tenue.webp</image:loc><image:title>Ovi Nexus, RAL 6019, vaaleanvihreä, ruokailuhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-nexus-ral-7016-camera-trapuntata.webp</image:loc><image:title>Ovi Nexus, RAL 7016, antrasiitti, makuuhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-nexus-ral-1013-suite-velluto.webp</image:loc><image:title>Ovi Nexus, RAL 1013, kermanvalkoinen, hotelli</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-nexus-ral-5000-salotto-blu.webp</image:loc><image:title>Ovi Nexus, RAL 5000, sininen, olohuone</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/fi/kauppa/sisaovet/ovi-tatami/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-tatami/"/>
@@ -5283,10 +5398,15 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-tatami-ral-1015.webp</image:loc><image:title>Ovi Tatami, RAL 1015</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-tatami-ral-6021.webp</image:loc><image:title>Ovi Tatami, RAL 6021</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-tatami-ral-5024.webp</image:loc><image:title>Ovi Tatami, RAL 5024</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-tatami-ral-6003-camera-giapponese.webp</image:loc><image:title>Ovi Tatami, RAL 6003, oliivinvihreä, makuuhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-tatami-ral-1001-studio-ceramica.webp</image:loc><image:title>Ovi Tatami, RAL 1001, beige, luova studio</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-tatami-ral-7032-zona-relax.webp</image:loc><image:title>Ovi Tatami, RAL 7032, vaaleanharmaa, olohuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-tatami-ral-8019-suite-ryokan.webp</image:loc><image:title>Ovi Tatami, RAL 8019, ruskea, hotelli</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-tatami-ral-3012-soggiorno-basso.webp</image:loc><image:title>Ovi Tatami, RAL 3012, terrakotta, olohuone</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/fi/kauppa/sisaovet/ovi-loft/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-loft/"/>
@@ -5324,10 +5444,15 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-loft-ral-1015.webp</image:loc><image:title>Ovi Loft, RAL 1015</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-loft-ral-6021.webp</image:loc><image:title>Ovi Loft, RAL 6021</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-loft-ral-5024.webp</image:loc><image:title>Ovi Loft, RAL 5024</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-loft-ral-7023-loft-vetrata.webp</image:loc><image:title>Ovi Loft, RAL 7023, harmaa, loft-asunto</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-loft-ral-9011-open-space-uffici.webp</image:loc><image:title>Ovi Loft, RAL 9011, musta, toimisto</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-loft-ral-3009-ex-fabbrica.webp</image:loc><image:title>Ovi Loft, RAL 3009, punainen, loft-asunto</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-loft-ral-7035-corridoio-cemento.webp</image:loc><image:title>Ovi Loft, RAL 7035, vaaleanharmaa, käytävä</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-loft-ral-5020-cucina-industriale.webp</image:loc><image:title>Ovi Loft, RAL 5020, petrolinsininen, keittiö</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/fi/kauppa/sisaovet/ovi-koi/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-koi/"/>
@@ -5365,10 +5490,15 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-koi-ral-1015.webp</image:loc><image:title>Ovi Koi, RAL 1015</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-koi-ral-6021.webp</image:loc><image:title>Ovi Koi, RAL 6021</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-koi-ral-5024.webp</image:loc><image:title>Ovi Koi, RAL 5024</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-koi-ral-6026-bagno-marmo.webp</image:loc><image:title>Ovi Koi, RAL 6026, vihreä, kylpyhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-koi-ral-5001-ristorante-giapponese.webp</image:loc><image:title>Ovi Koi, RAL 5001, petrolinsininen, ravintola</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-koi-ral-9002-boutique-profumi.webp</image:loc><image:title>Ovi Koi, RAL 9002, valkoinen, myymälä</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-koi-ral-3004-foyer-cinema.webp</image:loc><image:title>Ovi Koi, RAL 3004, viininpunainen, aula</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-koi-ral-7044-bagno-suite.webp</image:loc><image:title>Ovi Koi, RAL 7044, vaaleanharmaa, kylpyhuone</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/fi/kauppa/sisaovet/ovi-manhattan/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-manhattan/"/>
@@ -5406,10 +5536,15 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-manhattan-ral-1015.webp</image:loc><image:title>Ovi Manhattan, RAL 1015</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-manhattan-ral-6021.webp</image:loc><image:title>Ovi Manhattan, RAL 6021</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-manhattan-ral-5024.webp</image:loc><image:title>Ovi Manhattan, RAL 5024</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-manhattan-ral-7037-corridoio-uffici.webp</image:loc><image:title>Ovi Manhattan, RAL 7037, harmaa, käytävä</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-manhattan-ral-7006-parete-libreria.webp</image:loc><image:title>Ovi Manhattan, RAL 7006, harmaanruskea, olohuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-manhattan-ral-9005-sala-conferenze.webp</image:loc><image:title>Ovi Manhattan, RAL 9005, musta, neuvotteluhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-manhattan-ral-5003-studio-notarile.webp</image:loc><image:title>Ovi Manhattan, RAL 5003, tummansininen, kotitoimisto</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-manhattan-ral-6028-showroom-cucine.webp</image:loc><image:title>Ovi Manhattan, RAL 6028, tummanvihreä, näyttelytila</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/fi/kauppa/sisaovet/ovi-focus/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-focus/"/>
@@ -5447,10 +5582,15 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-focus-ral-1015.webp</image:loc><image:title>Ovi Focus, RAL 1015</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-focus-ral-6021.webp</image:loc><image:title>Ovi Focus, RAL 6021</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-focus-ral-5024.webp</image:loc><image:title>Ovi Focus, RAL 5024</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-focus-ral-3007-studio-professionale.webp</image:loc><image:title>Ovi Focus, RAL 3007, viininpunainen, kotitoimisto</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-focus-ral-5013-corridoio-boiserie.webp</image:loc><image:title>Ovi Focus, RAL 5013, tummansininen, käytävä</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-focus-ral-6005-soggiorno-rinnovato.webp</image:loc><image:title>Ovi Focus, RAL 6005, tummanvihreä, olohuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-focus-ral-1014-camera-avorio.webp</image:loc><image:title>Ovi Focus, RAL 1014, kermanvalkoinen, makuuhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-focus-ral-7044-pranzo-grigio-seta.webp</image:loc><image:title>Ovi Focus, RAL 7044, vaaleanharmaa, ruokailuhuone</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/fi/kauppa/sisaovet/ovi-sparta/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-sparta/"/>
@@ -5488,10 +5628,15 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-sparta-ral-1015.webp</image:loc><image:title>Ovi Sparta, RAL 1015</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-sparta-ral-6021.webp</image:loc><image:title>Ovi Sparta, RAL 6021</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-sparta-ral-5024.webp</image:loc><image:title>Ovi Sparta, RAL 5024</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-sparta-ral-9002-palazzo-rinnovato.webp</image:loc><image:title>Ovi Sparta, RAL 9002, valkoinen, olohuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-sparta-ral-5008-studio-medico.webp</image:loc><image:title>Ovi Sparta, RAL 5008, tummansininen, lääkärin vastaanotto</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-sparta-ral-6009-lobby-hotel.webp</image:loc><image:title>Ovi Sparta, RAL 6009, tummanvihreä, hotelli</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-sparta-ral-1013-bagno-graniglia.webp</image:loc><image:title>Ovi Sparta, RAL 1013, kermanvalkoinen, kylpyhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-sparta-ral-7026-ingresso-marmo.webp</image:loc><image:title>Ovi Sparta, RAL 7026, tummanharmaa, eteinen</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/fi/kauppa/sisaovet/ovi-portal/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-portal/"/>
@@ -5529,10 +5674,15 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-portal-ral-1015.webp</image:loc><image:title>Ovi Portal, RAL 1015</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-portal-ral-6021.webp</image:loc><image:title>Ovi Portal, RAL 6021</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-portal-ral-5024.webp</image:loc><image:title>Ovi Portal, RAL 5024</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-portal-ral-1024-casa-mediterranea.webp</image:loc><image:title>Ovi Portal, RAL 1024, okra, olohuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-portal-ral-1002-ingresso-archi.webp</image:loc><image:title>Ovi Portal, RAL 1002, beige, eteinen</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-portal-ral-8004-patio-coperto.webp</image:loc><image:title>Ovi Portal, RAL 8004, terrakotta, katettu terassi</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-portal-ral-3012-guest-house.webp</image:loc><image:title>Ovi Portal, RAL 3012, terrakotta, hotelli</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-portal-ral-6013-masseria-moderna.webp</image:loc><image:title>Ovi Portal, RAL 6013, oliivinvihreä, ruokailuhuone</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/fi/kauppa/sisaovet/ovi-twin/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-twin/"/>
@@ -5570,10 +5720,15 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-twin-ral-1015.webp</image:loc><image:title>Ovi Twin, RAL 1015</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-twin-ral-6021.webp</image:loc><image:title>Ovi Twin, RAL 6021</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-twin-ral-5024.webp</image:loc><image:title>Ovi Twin, RAL 5024</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-twin-ral-5014-camera-ad-arco.webp</image:loc><image:title>Ovi Twin, RAL 5014, sininen, makuuhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-twin-ral-7038-residenza-campagna.webp</image:loc><image:title>Ovi Twin, RAL 7038, vaaleanharmaa, olohuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-twin-ral-1013-hotel-charme.webp</image:loc><image:title>Ovi Twin, RAL 1013, kermanvalkoinen, hotelli</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-twin-ral-3015-camera-rosa-tenue.webp</image:loc><image:title>Ovi Twin, RAL 3015, vaaleanpunainen, makuuhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-twin-ral-7015-living-grafico.webp</image:loc><image:title>Ovi Twin, RAL 7015, antrasiitti, olohuone</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/fi/kauppa/sisaovet/ovi-royale/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-royale/"/>
@@ -5611,10 +5766,15 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-royale-ral-1015.webp</image:loc><image:title>Ovi Royale, RAL 1015</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-royale-ral-6021.webp</image:loc><image:title>Ovi Royale, RAL 6021</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-royale-ral-5024.webp</image:loc><image:title>Ovi Royale, RAL 5024</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-royale-ral-5003-soggiorno-zaffiro.webp</image:loc><image:title>Ovi Royale, RAL 5003, tummansininen, olohuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-royale-ral-6005-corridoio-hotel.webp</image:loc><image:title>Ovi Royale, RAL 6005, tummanvihreä, hotelli</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-royale-ral-1014-pranzo-avorio.webp</image:loc><image:title>Ovi Royale, RAL 1014, kermanvalkoinen, ruokailuhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-royale-ral-4007-camera-prugna.webp</image:loc><image:title>Ovi Royale, RAL 4007, violetti, makuuhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-royale-ral-7039-studio-boiserie.webp</image:loc><image:title>Ovi Royale, RAL 7039, tummanharmaa, kotitoimisto</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/fi/kauppa/sisaovet/ovi-helix/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/shop/porte-per-interni/porta-helix/"/>
@@ -5652,10 +5812,15 @@
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-helix-ral-1015.webp</image:loc><image:title>Ovi Helix, RAL 1015</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-helix-ral-6021.webp</image:loc><image:title>Ovi Helix, RAL 6021</image:title></image:image>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-helix-ral-5024.webp</image:loc><image:title>Ovi Helix, RAL 5024</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-helix-ral-4009-centro-estetico.webp</image:loc><image:title>Ovi Helix, RAL 4009, vaalea lila, kauneushoitola</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-helix-ral-5023-studio-fisioterapia.webp</image:loc><image:title>Ovi Helix, RAL 5023, sininen, lääkärin vastaanotto</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-helix-ral-7036-camera-platino.webp</image:loc><image:title>Ovi Helix, RAL 7036, harmaa, makuuhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-helix-ral-5011-ingresso-scultura.webp</image:loc><image:title>Ovi Helix, RAL 5011, tummansininen, eteinen</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-helix-ral-6034-spogliatoio-spa.webp</image:loc><image:title>Ovi Helix, RAL 6034, turkoosi, kylpylä</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/fi/uudet-jyrsityt-ovimallit-2027/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/nuovi-modelli-pantografati-2027/"/>
@@ -5688,6 +5853,36 @@
     <xhtml:link rel="alternate" hreflang="et" href="https://pandooragroup.it/et/uued-freesitud-uksemudelid-2027/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/en/new-carved-door-models-2027/"/>
     <image:image><image:loc>https://pandooragroup.it/assets/ambienti/nuovi-modelli-pantografati-2027.webp</image:loc><image:title>Uutuus 2027: 30 uutta jyrsittyä mallia</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-seven-ral-6011-attico-soggiorno.webp</image:loc><image:title>Ovi Seven, RAL 6011, salvianvihreä, olohuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-kode-ral-7021-home-office.webp</image:loc><image:title>Ovi Kode, RAL 7021, antrasiitti, kotitoimisto</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-beat-ral-5009-sala-musica.webp</image:loc><image:title>Ovi Beat, RAL 5009, sininen, olohuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-kyoto-ral-8025-sala-yoga.webp</image:loc><image:title>Ovi Kyoto, RAL 8025, ruskea, joogasali</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-fade-ral-5020-camera-oceano.webp</image:loc><image:title>Ovi Fade, RAL 5020, petrolinsininen, makuuhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-skala-ral-8023-duplex-terracotta.webp</image:loc><image:title>Ovi Skala, RAL 8023, terrakotta, eteinen</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-flow-ral-3015-camera-cipria.webp</image:loc><image:title>Ovi Flow, RAL 3015, vaaleanpunainen, makuuhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-namib-ral-1002-soggiorno-terre.webp</image:loc><image:title>Ovi Namib, RAL 1002, beige, olohuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-swing-ral-1014-soggiorno-salvia.webp</image:loc><image:title>Ovi Swing, RAL 1014, kermanvalkoinen, olohuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-sonar-ral-3005-sala-degustazione.webp</image:loc><image:title>Ovi Sonar, RAL 3005, viininpunainen, baari</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-drop-ral-6000-giardino-inverno.webp</image:loc><image:title>Ovi Drop, RAL 6000, vihreä, talvipuutarha</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-jungle-ral-6020-soggiorno-piante.webp</image:loc><image:title>Ovi Jungle, RAL 6020, tummanvihreä, olohuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-bloom-ral-5013-camera-cobalto.webp</image:loc><image:title>Ovi Bloom, RAL 5013, tummansininen, makuuhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-zenit-ral-9001-camera-montagna.webp</image:loc><image:title>Ovi Zenit, RAL 9001, kermanvalkoinen, makuuhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-arrow-ral-6004-appartamento-spina.webp</image:loc><image:title>Ovi Arrow, RAL 6004, petrolinsininen, olohuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-hexa-ral-2012-area-pausa-startup.webp</image:loc><image:title>Ovi Hexa, RAL 2012, koralli, toimisto</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-vertigo-ral-4007-cocktail-bar.webp</image:loc><image:title>Ovi Vertigo, RAL 4007, violetti, baari</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-solar-ral-1032-cameretta-moderna.webp</image:loc><image:title>Ovi Solar, RAL 1032, keltainen, lastenhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-prisma-ral-7022-loft-cemento.webp</image:loc><image:title>Ovi Prisma, RAL 7022, tummanharmaa, loft-asunto</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-nexus-ral-5000-salotto-blu.webp</image:loc><image:title>Ovi Nexus, RAL 5000, sininen, olohuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-tatami-ral-6003-camera-giapponese.webp</image:loc><image:title>Ovi Tatami, RAL 6003, oliivinvihreä, makuuhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-loft-ral-3009-ex-fabbrica.webp</image:loc><image:title>Ovi Loft, RAL 3009, punainen, loft-asunto</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-koi-ral-6026-bagno-marmo.webp</image:loc><image:title>Ovi Koi, RAL 6026, vihreä, kylpyhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-manhattan-ral-9005-sala-conferenze.webp</image:loc><image:title>Ovi Manhattan, RAL 9005, musta, neuvotteluhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-focus-ral-3007-studio-professionale.webp</image:loc><image:title>Ovi Focus, RAL 3007, viininpunainen, kotitoimisto</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-sparta-ral-9002-palazzo-rinnovato.webp</image:loc><image:title>Ovi Sparta, RAL 9002, valkoinen, olohuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-portal-ral-1024-casa-mediterranea.webp</image:loc><image:title>Ovi Portal, RAL 1024, okra, olohuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-twin-ral-5014-camera-ad-arco.webp</image:loc><image:title>Ovi Twin, RAL 5014, sininen, makuuhuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-royale-ral-5003-soggiorno-zaffiro.webp</image:loc><image:title>Ovi Royale, RAL 5003, tummansininen, olohuone</image:title></image:image>
+    <image:image><image:loc>https://pandooragroup.it/assets/ambienti/porta-pantografata-helix-ral-6034-spogliatoio-spa.webp</image:loc><image:title>Ovi Helix, RAL 6034, turkoosi, kylpylä</image:title></image:image>
   </url>
   <url>
     <loc>https://pandooragroup.it/fi/lasilliset-sisaovet-2027/</loc>
