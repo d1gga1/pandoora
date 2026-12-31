@@ -341,6 +341,14 @@ body:has(.pdlang.open) .pf-wa,body:has(.pdlang.open) .pf-top-btn{opacity:0;trans
 }
 
 /* telefono: prima colonna larga va a capo, così si vede subito più tabella */
-@media(max-width:700px){.pg-table td:first-child{white-space:normal;min-width:104px}.pg-table:has(tr > :nth-child(4)){min-width:540px}.pg-table:has(tr > :nth-child(5)){min-width:660px}}
+@media(max-width:700px){.pg-table{min-width:0}.pg-table td:first-child,.pg-table th{white-space:normal}.pg-table :is(th,td){overflow-wrap:break-word}.pg-table td.pg-when{white-space:normal}}
+/* 31/12/2026, telefono: gallerie con quattro foto o più in due colonne, foto intere (prima erano una sotto l'altra e la pagina non finiva mai) */
+@media(max-width:600px){
+  .pg-foto-grid:has(>figure:nth-child(4)){display:block;columns:2;column-gap:12px;margin:20px 0}
+  .pg-foto-grid:has(>figure:nth-child(4)) figure{break-inside:avoid;max-width:none;margin:0 0 15px}
+  .pg-foto-grid:has(>figure:nth-child(4)) figcaption{margin-top:6px;font-size:12.5px;line-height:1.35}
+}
 /* il colore dei link del testo non deve coprire quello dei bottoni */
 a.pg-btn-p,a.pg-btn-p:hover{color:#fff!important}
+/* telefono (31/12/2026): prima il contenuto della pagina (prezzi, misure), poi i riquadri del catalogo e delle novità */
+@media(max-width:760px){.pg-wrap:has(>.n27-ban,>.ct-due){display:flex;flex-direction:column}.pg-wrap:has(>.n27-ban,>.ct-due)>*{min-width:0}.pg-wrap>.n27-ban,.pg-wrap>.ct-due{order:2}}

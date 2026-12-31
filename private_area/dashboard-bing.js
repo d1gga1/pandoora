@@ -19,7 +19,7 @@
       '<h3>Invio link a Bing · <span id="bg-dom"></span></h3>' +
       '<p class="muted small" style="margin:6px 0 14px">Mettete i link (uno per riga; vengono usati solo quelli di pandooragroup.it) in <b>private_area/bing-lista.txt</b> e pubblicate il sito. ' +
       'Ogni clic manda a Bing i prossimi link non ancora inviati (fino alla quota del giorno: per Pandoora 10.000, in blocchi da 500). Se il file non c\'è o è vuoto, usa la sitemap del sito (tutte le lingue).</p>' +
-      '<div id="bg-kpi" class="mini-kpi" style="grid-template-columns:repeat(4,1fr);margin-bottom:14px"></div>' +
+      '<div id="bg-kpi" class="mini-kpi" style="grid-template-columns:repeat(auto-fit,minmax(130px,1fr));margin-bottom:14px"></div>' +
       '<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">' +
         '<label class="small">Quanti <input id="bg-n" type="number" min="1" max="10000" value="10000" style="width:80px;background:var(--page);border:1px solid var(--line-2);border-radius:8px;padding:7px;color:inherit"></label>' +
         '<button id="bg-invia" class="btn">Invia i prossimi 100 a Bing</button>' +

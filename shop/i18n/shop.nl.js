@@ -10,10 +10,10 @@ var PDI=(function(){
   function cat(d){walk(d);return d}
   function geo(d){walk(d);return d}
   function one(k){return V.hasOwnProperty(k)?V[k]:(D.hasOwnProperty(k)?D[k]:null)}
-  function tx(n){var t=n.nodeValue,k=t&&t.trim();if(!k)return;if(V.hasOwnProperty(k)){n.nodeValue=t.replace(k,V[k]);return}
+  function tx(n){var t=n.nodeValue,k=t&&t.trim();if(!k)return;if(V.hasOwnProperty(k)){if(V[k]!==k)n.nodeValue=t.replace(k,V[k]);return}
     if(k.indexOf(' · ')>-1||k.indexOf(', ')>-1){var ch=false,o=k.split(' · ').map(function(s){var r=one(s);if(r!==null){ch=true;return r}
       if(s.indexOf(', ')>-1){var q=s.split(', ').map(function(x){var y=one(x);if(y!==null){ch=true;return y}return x});return q.join(', ')}return s}).join(' · ');
-      if(ch)n.nodeValue=t.replace(k,o)}}
+      if(ch&&o!==k)n.nodeValue=t.replace(k,o)}}
   function ta(e){['title','aria-label'].forEach(function(a){var v=e.getAttribute(a);if(!v)return;var n={nodeValue:v},m=/^(RAL \d{4})(?: · | )(.+)$/.exec(v);if(m){var y=one(m[2]);if(y!==null)n.nodeValue=m[1]+' '+y}else tx(n);if(n.nodeValue!==v)e.setAttribute(a,n.nodeValue)})}
   function scan(r){if(!r)return;if(r.nodeType===3){tx(r);return}if(r.nodeType!==1)return;if(r.matches('[title],[aria-label]'))ta(r);[].forEach.call(r.querySelectorAll('[title],[aria-label]'),ta);var w=document.createTreeWalker(r,4,null,false),n;while(n=w.nextNode())tx(n)}
   function start(){scan(document.body);try{new MutationObserver(function(ms){ms.forEach(function(m){if(m.type==='characterData')tx(m.target);else for(var i=0;i<m.addedNodes.length;i++)scan(m.addedNodes[i])})}).observe(document.body,{childList:true,subtree:true,characterData:true})}catch(e){}}
@@ -142,7 +142,7 @@ var PDI=(function(){
     return{unit:tot,lines:lines,note:!sv?D.ivaNote:sv.id==='posa'?'excl. btw · transport en montage inbegrepen':sv.id==='trasporto'?'excl. btw · levering inbegrepen, montage niet inbegrepen':sv.id==='spedizione'?'excl. btw · verzending 50 € Italië, 150 € Europa, montage niet inbegrepen':'excl. btw · afhalen in Fontanelle (TV), montage niet inbegrepen'};
   }
   /* parole del configuratore porte: qui in italiano, le altre lingue in _seo-tools/shop_i18n/configuratore.json */
-  var CT={"ap": "Uitvoering", "vs": "Draairichting", "vsn": "gezien vanaf de kant waar de deur opendraait", "sx": "Links · scharnieren links", "dx": "Rechts · scharnieren rechts", "mi": "Maat", "mis": "standaard: deurblad × 210 cm", "fmp": "<b>Buiten standaardmaat? Dat is ons vak.<\/b> Breedte op de centimeter zonder toeslag, hoogte voor dezelfde prijs tot 2200 mm deurblad.", "cus": "Op maat van de muuropening", "van": "Meet de muuropening op de afgewerkte muur (pleisterwerk of gipsplaat al klaar). Wij berekenen kozijn, deurblad en afdeklijsten.", "vl": "Breedte muuropening", "va": "Hoogte muuropening", "sm": "Muurdikte", "int": "met pleisterwerk", "ff": "Afwerking vlak met de muur", "g1": "Onbehandeld, om te schilderen", "g2": "Met Tupan-folie", "g3": "RAL-gelakt", "gn": "Onbehandeld: klaar om samen met de muur te schilderen. Met Tupan-folie: zelfde prijs als onbehandeld. Gelakt: in elke RAL-kleur, ook op staal.", "op": "Opties", "fin": "Afwerking", "rsp": " t.o.v. de draaideur", "h1": "Hoog deurblad ", "h2": " mm: <b>+", "h3": "%<\/b> op de deurprijs (van 2200 tot 2500 mm +35%, boven 2500 mm +60%).", "up": "De prijs stijgt met %p omdat uw muur %w cm dik is: boven 20 cm is kozijnverbreding nodig, die we al voor u hebben geselecteerd.", "t1": "Muur dunner dan het kozijn van ", "t2": " mm: het kozijn steekt uit ", "t3": " mm, de afdeklijsten dekken het verschil af. We controleren het bij het inmeten.", "cosa": "Wat we voor deze muuropening produceren", "ind": "(indicatief)", "an": "Deurblad", "te": "Kozijn buitenmaat", "ic": "Buitenmaat met afdeklijsten", "pn": "Vrije doorgang", "te2": "Kozijn + verbreding", "dis": "Maattekening bekijken", "dove": "Waar gaat de deur naartoe?", "tm": "Transport en montage", "ask": "Woont u in Veneto, Friuli Venezia Giulia of Lombardije? Transport en montage inbegrepen voor slechts +150 €.", "lom": "Inmeten en montage door onze partnermonteurs. Gebied: Milaan, Monza, Lodi, Pavia, Bergamo, Brescia, Como, Lecco, Varese, Cremona, Piacenza, Novara, Tortona.", "vfg": "Inmeten en montage door ons team.", "prev": "op offerte", "imb": "Elke deur reist verpakt, met beslag en montage-instructies.", "eu": "Europa", "altro": "Ander land", "naz": "Land", "ns": "excl. btw · + verzending {x}, montage niet inbegrepen", "rng": "{a} tot {b} cm", "big": "Zeer dikke muur: vóór de productie bevestigen we samen de details van het kozijn.", "mm": "Bedoelde u {x} cm?", "out": "Online te bestellen van {a} tot {b} cm.", "outb": "Vraag deze maat aan via WhatsApp", "alt": "Andere regio van Italië", "est": "Buiten Italië", "sceg": "Kies het land", "xe": "Buiten Europa", "po": "{x} per bestelling", "xn": "Buiten Europa geven we de transportkosten door voordat de bestelling wordt bevestigd."};/*ct*/
+  var CT={"ap": "Uitvoering", "vs": "Draairichting", "vsn": "gezien vanaf de kant waar de deur opendraait", "sx": "Links · scharnieren links", "dx": "Rechts · scharnieren rechts", "mi": "Maat", "mis": "standaard: deurblad × 210 cm", "fmp": "<b>Buiten standaardmaat? Dat is ons vak.<\/b> Breedte op de centimeter zonder toeslag, hoogte voor dezelfde prijs tot 2200 mm deurblad.", "cus": "Op maat van de muuropening", "van": "Meet de muuropening op de afgewerkte muur (pleisterwerk of gipsplaat al klaar). Wij berekenen kozijn, deurblad en afdeklijsten.", "vl": "Breedte muuropening", "va": "Hoogte muuropening", "sm": "Muurdikte", "int": "met pleisterwerk", "ff": "Afwerking vlak met de muur", "g1": "Onbehandeld, om te schilderen", "g2": "Met Tupan-folie", "g3": "RAL-gelakt", "gn": "Onbehandeld: klaar om samen met de muur te schilderen. Met Tupan-folie: zelfde prijs als onbehandeld. Gelakt: in elke RAL-kleur, ook op staal.", "op": "Opties", "fin": "Afwerking", "rsp": " t.o.v. de draaideur", "h1": "Hoog deurblad ", "h2": " mm: <b>+", "h3": "%<\/b> op de deurprijs (van 2200 tot 2500 mm +35%, boven 2500 mm +60%).", "up": "De prijs stijgt met %p omdat uw muur %w cm dik is: boven 20 cm is kozijnverbreding nodig, die we al voor u hebben geselecteerd.", "t1": "Muur dunner dan het kozijn van ", "t2": " mm: het kozijn steekt uit ", "t3": " mm, de afdeklijsten dekken het verschil af. We controleren het bij het inmeten.", "cosa": "Wat we voor deze muuropening produceren", "ind": "(indicatief)", "an": "Deurblad", "te": "Kozijn buitenmaat", "ic": "Buitenmaat met afdeklijsten", "pn": "Vrije doorgang", "te2": "Kozijn + verbreding", "dis": "Maattekening bekijken", "dove": "Waar gaat de deur naartoe?", "tm": "Transport en montage", "ask": "Woont u in Veneto, Friuli Venezia Giulia of Lombardije? Transport en montage inbegrepen voor slechts +150 €.", "lom": "Inmeten en montage door onze partnermonteurs. Gebied: Milaan, Monza, Lodi, Pavia, Bergamo, Brescia, Como, Lecco, Varese, Cremona, Piacenza, Novara, Tortona.", "vfg": "Inmeten en montage door ons team.", "prev": "op offerte", "imb": "Elke deur reist verpakt, met beslag en montage-instructies.", "eu": "Europa", "altro": "Ander land", "naz": "Land", "ns": "excl. btw · + verzending {x}, montage niet inbegrepen", "rng": "{a} tot {b} cm", "big": "Zeer dikke muur: vóór de productie bevestigen we samen de details van het kozijn.", "mm": "Bedoelde u {x} cm?", "out": "Online te bestellen van {a} tot {b} cm.", "outb": "Vraag deze maat aan via WhatsApp", "alt": "Andere regio van Italië", "est": "Buiten Italië", "sceg": "Kies het land", "xe": "Buiten Europa", "po": "{x} per bestelling", "xn": "Buiten Europa geven we de transportkosten door voordat de bestelling wordt bevestigd.", "r0": "Geen producten voor ‘", "r1": "’. Probeer ‘nachtkastje’, ‘gelakte deur’ of ‘blad’.", "rn": " producten", "rv": "Alle resultaten bekijken", "rf": "Vergelijkbare resultaten", "rp": " product"};/*ct*/
 /*cfg:1*/
   function service(id){var S=PR.door.services||[];return S.find(function(x){return x.id===id})||null}
   function servFor(reg){return (PR.door.services||[]).filter(function(x){return !x.regions||(reg&&x.regions.indexOf(reg)>=0)})}
@@ -1090,27 +1090,135 @@ var PDI=(function(){
   }
   function catName(id){var c=CAT.categories.find(function(x){return x.id===id});return c?c.name:''}
 
-  /* ---------- ricerca con suggerimenti ---------- */
+  /*cfg:5*/
+  /* ---------- ricerca con suggerimenti (31/12/2026) ----------
+     Trova anche parole attaccate (filomuro), singolari e plurali, errori di battitura e sinonimi. In alto i cataloghi (es. Porte filo muro), poi i prodotti dal più vicino.
+     Con il campo vuoto propone subito i cataloghi; la pagina dei risultati (/shop/?q=) usa lo stesso motore. */
+  var QIT=typeof PDI==='undefined',QI=null,QC=null;
+  var QSTOP=/^(di|da|del|della|dell|d|l|all|per|a|al|con|in|il|lo|la|le|i|e|un|una|the|for|with|and|of|mit|und|fur|de|des|du|pour|avec|para|y)$/;
+  /* sinonimi (solo italiano): radice della parola -> parole del catalogo */
+  var QSYN=QIT?{ras:'filo',rasomur:'filo muro',rasoparet:'filo muro',invisibil:'filo muro',nascost:'filo muro',complanar:'filo muro',grezz:'filo muro',pitturar:'filo muro',scompars:'interno muro',soffiett:'libro',pieghevol:'libro',piastrell:'gres porcellanato',mattonell:'gres porcellanato',paviment:'gres porcellanato',guardarob:'armadio',lavandin:'lavabo',lavell:'lavabo',lavaman:'lavabo'}:{};
+  if(QIT)'ross blu verd giall ner azzurr arancion viol ros antracit tortor grigi beig marron pann crem color colorat'.split(' ').forEach(function(c){QSYN[c]='ral'}); /* un colore: anche le porte laccate, in qualsiasi tinta RAL */
+  var QURL=QIT?{'filo-muro':'/shop/porte-filo-muro/','scorrevoli':'/shop/porte-scorrevoli/','a-libro':'/shop/porte-a-libro/','rototraslante':'/shop/porte-rototraslanti/','scorrevole-esterno-muro-mantovana':'/shop/porte-scorrevoli-esterno-muro/'}:{};
+  function qNorm(s){return String(s==null?'':s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss').replace(/ł/g,'l').replace(/đ/g,'d').replace(/ø/g,'o').replace(/ı/g,'i').replace(/(\d)\s*[x×]\s*(?=\d)/g,'$1x')}
+  function qTok(s){return qNorm(s).split(/[\s\-–—_\/\\·•|()\[\]{}«»"'’‘“”„:;!?+*&=<>#°ª「」、。，]+/).map(function(w){return w.replace(/^[,.]+|[,.]+$/g,'')}).filter(Boolean)}
+  function qStem(w){return w.length>3?w.replace(/h?[aeiou]$/,''):w}
+  function qWords(list){var w={},j={};list.forEach(function(s){var a=qTok(s);a.forEach(function(x,k){w[x]=1;if(a[k+1])j[x+a[k+1]]=1})});return{w:Object.keys(w),j:Object.keys(j)}}
+  /* distanza tra due parole: lettere sbagliate, mancanti, in più o scambiate */
+  function qDist(a,b,max){
+    if(Math.abs(a.length-b.length)>max)return max+1;
+    var p2,p1=[],c,i,j,m;for(j=0;j<=b.length;j++)p1[j]=j;
+    for(i=1;i<=a.length;i++){c=[i];m=i;
+      for(j=1;j<=b.length;j++){c[j]=Math.min(p1[j]+1,c[j-1]+1,p1[j-1]+(a[i-1]===b[j-1]?0:1));if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])c[j]=Math.min(c[j],p2[j-2]+1);if(c[j]<m)m=c[j]}
+      if(m>max)return max+1;p2=p1;p1=c}
+    return p1[b.length];
+  }
+  function qSim(t,w,pair,desc){
+    if(w===t.q)return 1;
+    if(t.s.length>2&&!(desc&&t.q.length<5)&&w.indexOf(t.s)===0&&w.length<=t.q.length+1)return .97;
+    if(w.indexOf(t.q)===0)return .9;
+    var v=!pair&&(t.q.length>2||/[^\u0000-\u024f]/.test(t.q))&&w.indexOf(t.q)>0?.45:0;
+    if(t.fz&&t.q.length>3&&!/\d/.test(t.q)&&(w[0]===t.q[0]||(w[0]===t.q[1]&&w[1]===t.q[0]))){
+      var mx=t.q.length>7?2:1,n=t.q.length,d=Math.min(qDist(t.q,w,mx),n>4?qDist(t.q,w.slice(0,n),mx):9,n>4?qDist(t.q,w.slice(0,n+1),mx):9);
+      if(d<=mx)v=Math.max(v,.6-.05*d)}
+    return v;
+  }
+  /* quanto una parola cercata somiglia a un gruppo di parole (0-1), sinonimi compresi */
+  function qHit(t,set){
+    var b=0,k,v,M=set.d?t.md:t.m;
+    for(k=0;k<set.w.length&&b<1;k++){v=M[set.w[k]];if(v===undefined)v=M[set.w[k]]=qSim(t,set.w[k],false,set.d);if(v>b)b=v}
+    for(k=0;k<set.j.length&&b<1;k++){v=t.mj[set.j[k]];if(v===undefined)v=t.mj[set.j[k]]=qSim(t,set.j[k],true);if(v>b)b=v}
+    if(t.syn&&b<.8){v=1;t.syn.forEach(function(y){v=Math.min(v,qHit(y,set))});if(v>=.8)b=Math.max(b,.85*v)}
+    return b;
+  }
+  function qT(q,noSyn){var s=qStem(q),y=noSyn?'':QSYN.hasOwnProperty(s)?QSYN[s]:/^[1-9]\d{3}$/.test(q)?'ral':'';return{q:q,s:s,m:{},md:{},mj:{},fz:false,syn:y?y.split(' ').map(function(x){return qT(x,true)}):null}}
+  function qBuild(){
+    var lab={};QC=[];
+    CAT.categories.forEach(function(c){
+      var p0=P.find(function(p){return p.cat===c.id&&!p.ap}),mine=P.filter(function(p){return p.cat===c.id});if(!p0)return;
+      var base=pURL(p0).replace(/#.*$/,'').replace(/[^\/]+\/$/,''),cw=qWords([c.name]);
+      QC.push({cat:c.id,sub:'',label:c.name,small:'',n:mine.length,url:base,icon:CAT.icons[c.icon]||'',own:cw,all:cw});
+      (c.subs||[]).forEach(function(s){
+        lab[c.id+'/'+s[0]]=s[1];var n=mine.filter(function(p){return (p.subs||[p.sub]).indexOf(s[0])>=0}).length;if(!n)return;
+        var w=qWords([s[1]]),stems=cw.w.map(qStem);
+        QC.push({cat:c.id,sub:s[0],label:s[1],small:c.name,n:n,url:QURL.hasOwnProperty(s[0])&&c.id==='porte-per-interni'?QURL[s[0]]:base+'#'+s[0],icon:CAT.icons[s[2]]||CAT.icons[c.icon]||'',
+          own:{w:w.w.filter(function(x){return stems.indexOf(qStem(x))<0&&!QSTOP.test(x)}),j:w.j},all:qWords([s[1],c.name])})});
+    });
+    QI=P.map(function(p,k){return{p:p,k:k,f:[[10,qWords([p.name])],[5,qWords((p.tags||[]).concat(p.finishes||[],p.lineLabel||'',(p.subs||[p.sub]).map(function(s){return lab[p.cat+'/'+s]||''})))],[3,Object.assign(qWords([p.desc,catName(p.cat)]),{d:true})]]}});
+  }
+  function cerca(testo){
+    if(!QI)qBuild();
+    var ts=qTok(testo),utili=ts.filter(function(w){return !QSTOP.test(w)});ts=(utili.length?utili:ts).slice(0,8).map(function(w){return qT(w)});
+    var out={list:[],cats:[],ctx:'',simili:false,parte:false};if(!ts.length)return out;
+    function best(t,x){var b=0;x.f.forEach(function(f){var v=f[0]*qHit(t,f[1]);if(v>b)b=v});return b}
+    /* gli errori di battitura si accettano solo per le parole che nel catalogo non ci sono */
+    ts.forEach(function(t){var ok=QI.some(function(x){return x.f.some(function(f){return qHit(t,f[1])>=.6})})||QC.some(function(c){return qHit(t,c.all)>=.6});if(!ok){t.fz=true;t.m={};t.md={};t.mj={}}});
+    var frase=ts.map(function(t){return t.q}).join(''),coppie=ts.slice(1).map(function(t,k){return qT(ts[k].q+t.q,true)});
+    function cataloghi(parte){return QC.map(function(c,k){
+      var own=0,n=0,s=0;ts.forEach(function(t){var a=qHit(t,c.all),o=qHit(t,c.own);if(o>=.5)own++;if(a>=.5){n++;s+=Math.max(o,a*.6)}});
+      return own&&(n===ts.length||(parte&&n>=ts.length/2))?{c:c,k:k,s:s/ts.length}:null}).filter(Boolean).sort(function(a,b){return Math.round(b.s*10)-Math.round(a.s*10)||a.k-b.k}).slice(0,3)}
+    var cc=cataloghi(false),casa=cc[0]&&!cc[0].c.sub&&cc[0].s>=.9?cc[0].c.cat:'';
+    var tab=QI.map(function(x){var v=ts.map(function(t){return best(t,x)}),nm=qTok(x.p.name).join('');return{x:x,v:v,bonus:(nm.indexOf(frase)>=0?4:0)+(x.p.cat===casa?12:0)+coppie.reduce(function(a,t){return Math.max(a,3*qHit(t,{w:[],j:x.f[0][1].j}),3*qHit(t,{w:[],j:x.f[1][1].j}))},0)}});
+    var ris=tab.filter(function(r){return r.v.every(function(v){return v>0})});
+    if(ris.length){ris.forEach(function(r){r.s=r.v.reduce(function(a,b){return a+b},0)/ts.length+r.bonus});out.simili=ts.some(function(t){return t.fz})}
+    else if(ts.length>1){ /* nessun prodotto con tutte le parole: quelli che ne hanno di più, contano di più le parole rare */
+      var idf=ts.map(function(t,k){var n=tab.filter(function(r){return r.v[k]>0}).length;return n?Math.log(1+tab.length/n):0});
+      ris=tab.filter(function(r){return r.v.filter(function(v){return v>0}).length>=ts.length/2});
+      ris.forEach(function(r){r.s=r.v.reduce(function(a,b,k){return a+b*idf[k]},0)});
+      var top=ris.reduce(function(a,r){return Math.max(a,r.s)},0);ris=ris.filter(function(r){return r.s>=top*.6});out.simili=out.parte=!!ris.length;
+    }
+    function fuori(p){return p.type==='door'||p.type==='tile'?0:1} /* a parità vengono prima porte e gres */
+    ris.sort(function(a,b){var p=a.x.p,q=b.x.p;return (p.soldOut?1:0)-(q.soldOut?1:0)||Math.round(b.s*10)-Math.round(a.s*10)||fuori(p)-fuori(q)||(p.ap?1:0)-(q.ap?1:0)||(p.rank||0)-(q.rank||0)||a.x.k-b.x.k});
+    out.list=ris.map(function(r){return r.x.p});
+    if(out.parte)cc=cataloghi(true);out.cats=cc.map(function(r){return r.c});
+    /* cercano il filo muro (anche con altre parole, es. porta filo muro rossa): catalogo in alto, prezzo e scheda in versione filo muro */
+    var fm=QC.find(function(c){return c.sub==='filo-muro'});
+    if(fm&&(out.cats[0]===fm||ts.some(function(t){return qHit(t,fm.own)>=.8&&!QC.some(function(c){return c!==fm&&qHit(t,c.all)>=.8})}))){out.ctx=fm.sub;out.ctxL=fm.label;if(out.cats.indexOf(fm)<0)out.cats=[fm].concat(out.cats).slice(0,3)}
+    return out;
+  }
+  function qSub(p,R){return R.ctx&&p.type==='door'&&(p.subs||[]).indexOf(R.ctx)>=0?R.ctx:''}
+  function qGrid(grid,R){grid.innerHTML='';R.list.forEach(function(p){var b=document.createElement('div'),s=qSub(p,R);b.innerHTML=card(p,s);bindCards(b,s);while(b.firstChild)grid.appendChild(b.firstChild)})}
+  /* cose che cercano e che non sono in catalogo: si porta alla pagina giusta (pagine_ricerca.py) */
+  var QPG=[["honingraat|beurs|\\bstands?\\b|panel", "/nl/honingraatpanelen/", "Honingraatpanelen voor beursstanden", "vanaf € 23,80 excl. btw"]];
+  function qPag(q){for(var k=0;k<QPG.length;k++)if(new RegExp(QPG[k][0]).test(q))return QPG[k];return null}
   function initSearch(){
     var f=$('.s-search'),i=$('#s-q');if(!f||!i)return;
     var box=document.createElement('div');box.className='s-suggest';box.setAttribute('data-lenis-prevent','');box.setAttribute('role','listbox');f.appendChild(box);
-    var cur=-1;
-    function norm(s){return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')}
+    var cur=-1,esc0=0;
+    function rigaCat(c){return '<a class="s-sg-c" href="'+esc(c.url)+'"><span class="ic" aria-hidden="true">'+c.icon+'</span><span><b>'+esc(c.label)+'</b><small>'+(c.small?esc(c.small)+' · ':'')+c.n+esc(c.n===1?CT.rp:CT.rn)+'</small></span><em>→</em></a>'}
+    function rigaP(p,R){var s=qSub(p,R),sl=s?R.ctxL:catName(p.cat);return '<a href="'+esc(pURL(p)+(s&&!p.onlyOpen?'#'+s:''))+'" data-s="'+esc(p.id)+'" data-sub="'+s+'"><img '+imgAttrs(p)+' alt=""><span><b>'+esc(p.name)+'</b><small>'+esc(sl)+'</small></span><em>'+(s?eur.format(fromPrice(p,s)):priceTxt(p))+'</em></a>'}
     function run(){
-      var q=norm(i.value.trim());if(q.length<2){f.classList.remove('open');return}
-      var words=q.split(/\s+/);
-      var res=P.filter(function(p){var h=norm(p.name+' '+(p.desc||'')+' '+(p.tags||[]).join(' ')+' '+catName(p.cat));return words.every(function(w){return h.indexOf(w)>=0})}).slice(0,7);
-      box.innerHTML=res.length?res.map(function(p){return '<a href="?p='+esc(p.id)+'" data-s="'+esc(p.id)+'"><img '+imgAttrs(p)+' alt=""><span><b>'+esc(p.name)+'</b><small>'+esc(catName(p.cat))+'</small></span><em>'+priceTxt(p)+'</em></a>'}).join(''):'<p>Geen producten voor ‘'+esc(i.value)+'’. Probeer ‘nachtkastje’, ‘gelakte deur’ of ‘blad’.</p>'+'<p class="s-sg-wa"><a href="https://wa.me/393884706887?text='+encodeURIComponent('Pandoora shop: '+i.value)+'" target="_blank" rel="noopener" style="font-weight:700;text-decoration:underline">'+({it:'Non lo trovate? Lo produciamo su misura: chiedete su WhatsApp',en:'Can\'t find it? We make it to measure: ask on WhatsApp',de:'Nicht gefunden? Wir fertigen nach Maß: fragen Sie per WhatsApp',fr:'Introuvable ? Nous le fabriquons sur mesure : demandez sur WhatsApp',es:'¿No lo encuentra? Lo fabricamos a medida: pregunte por WhatsApp',nl:'Niet gevonden? Wij maken het op maat: vraag het via WhatsApp',hr:'Ne nalazite? Izrađujemo po mjeri: pitajte na WhatsAppu',sq:'Nuk e gjeni? E bëjmë me porosi: pyesni në WhatsApp',pl:'Nie znalazłeś? Zrobimy na wymiar: zapytaj na WhatsAppie'})[(document.documentElement.lang||'it').slice(0,2)]||'WhatsApp'+'</a></p>';
-      cur=-1;f.classList.add('open');
-      $$('[data-s]',box).forEach(function(a){a.onclick=function(e){e.preventDefault();f.classList.remove('open');openProduct(a.dataset.s)}});
+      var raw=i.value.trim(),q=qNorm(raw),h='';clearTimeout(run.v);
+      if(!q&&Date.now()-esc0<150){f.classList.remove('open');return} /* Esc: il browser svuota il campo, l'elenco resta chiuso */
+      if(!QI)qBuild();
+      if(!q){ /* campo vuoto: i cataloghi più richiesti, subito */
+        ['filo-muro','scorrevoli','a-libro','battenti','laccate-ral',''].forEach(function(s){var c=QC.find(function(x){return x.cat===(s?'porte-per-interni':'gres-porcellanato')&&x.sub===s});if(c)h+=rigaCat(c)});
+      }else{
+        var R=cerca(raw),N=8;
+        /* cose che cercano e che non sono in catalogo: si porta alla pagina giusta (area privata, ricerche interne) */
+        var alt=qPag(q);
+        if(alt)h+='<a href="'+alt[1]+'"><span style="grid-column:1/3"><b>'+esc(alt[2])+'</b><small>'+esc(alt[3])+'</small></span><em>→</em></a>';
+        if(R.simili&&!alt)h+='<p class="s-sg-h">'+esc(CT.rf)+'</p>';
+        h+=R.cats.map(rigaCat).join('')+R.list.slice(0,N).map(function(p){return rigaP(p,R)}).join('');
+        if(R.list.length>N)h+='<a class="s-sg-all" href="'+esc(f.getAttribute('action')||'/shop/')+'?q='+encodeURIComponent(raw)+'"><span style="grid-column:1/3"><b>'+esc(CT.rv)+' ('+R.list.length+')</b></span><em>→</em></a>';
+        if(!h)h='<p>'+esc(CT.r0)+esc(raw)+esc(CT.r1)+'</p>'+'<p class="s-sg-wa"><a href="https://wa.me/393884706887?text='+encodeURIComponent('Pandoora shop: '+raw)+'" target="_blank" rel="noopener" style="font-weight:700;text-decoration:underline">'+(({it:'Non lo trovate? Lo produciamo su misura: chiedete su WhatsApp',en:'Can\'t find it? We make it to measure: ask on WhatsApp',de:'Nicht gefunden? Wir fertigen nach Maß: fragen Sie per WhatsApp',fr:'Introuvable ? Nous le fabriquons sur mesure : demandez sur WhatsApp',es:'¿No lo encuentra? Lo fabricamos a medida: pregunte por WhatsApp',nl:'Niet gevonden? Wij maken het op maat: vraag het via WhatsApp',hr:'Ne nalazite? Izrađujemo po mjeri: pitajte na WhatsAppu',sq:'Nuk e gjeni? E bëjmë me porosi: pyesni në WhatsApp',pl:'Nie znalazłeś? Zrobimy na wymiar: zapytaj na WhatsAppie'})[(document.documentElement.lang||'it').slice(0,2)]||'WhatsApp')+'</a></p>';
+        if(QIT&&(!R.list.length||R.parte)&&!R.cats.length&&!alt&&q.length>2)run.v=setTimeout(function(){if(window.pdEvento)window.pdEvento('ricerca_vuota',i.value.trim().slice(0,80))},1800);   /* area privata, scheda Centro: cosa cercano e non trovano */
+      }
+      box.innerHTML=h;box.scrollTop=0;cur=-1;f.classList.toggle('open',!!h);
+      $$('[data-s]',box).forEach(function(a){a.onclick=function(e){if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();f.classList.remove('open');openProduct(a.dataset.s,a.dataset.sub)}});
+      $$('.s-sg-c',box).forEach(function(a){a.addEventListener('click',function(){f.classList.remove('open')})});
     }
     i.addEventListener('input',run);i.addEventListener('focus',run);
-    i.addEventListener('keydown',function(e){var a=$$('a',box);if(!a.length)return;
-      if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();cur=(cur+(e.key==='ArrowDown'?1:-1)+a.length)%a.length;a.forEach(function(x,k){x.classList.toggle('on',k===cur)})}
-      if(e.key==='Enter'&&cur>=0){e.preventDefault();a[cur].click()}
-      if(e.key==='Escape')f.classList.remove('open')});
+    i.addEventListener('click',function(){if(!f.classList.contains('open'))run()});
+    i.addEventListener('keydown',function(e){
+      if(e.key==='Escape'){esc0=Date.now();if(f.classList.contains('open')){e.preventDefault();f.classList.remove('open')}return}
+      var a=$$('a',box);if(!a.length||!f.classList.contains('open'))return;
+      if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();cur=cur<0&&e.key==='ArrowUp'?a.length-1:(cur+(e.key==='ArrowDown'?1:-1)+a.length)%a.length;a.forEach(function(x,k){x.classList.toggle('on',k===cur)});a[cur].scrollIntoView({block:'nearest'})}
+      if(e.key==='Enter'&&cur>=0){e.preventDefault();a[cur].click()}});
     document.addEventListener('click',function(e){if(!f.contains(e.target))f.classList.remove('open')});
+    if(document.activeElement===i)run(); /* hanno iniziato a scrivere mentre il catalogo si caricava */
   }
+  /*/cfg:5*/
 
   /* ---------- motion: progresso, testata, reveal, parallax, magneti, cursore ---------- */
   function initMotion(){
@@ -1251,9 +1359,9 @@ var PDI=(function(){
   function initHome(){
     initRail();initFit();heroDoor();splitLines($('.s-hero h1'));countUp();
     var q=new URLSearchParams(location.search).get('q');
-    if(q){var inp=$('#s-q');if(inp)inp.value=q;var sec=$('#risultati'),grid=$('#s-grid');var t=q.toLowerCase();
-      var list=P.filter(function(p){return (p.name+' '+(p.desc||'')+' '+(p.tags||[]).join(' ')).toLowerCase().indexOf(t)>=0});
-      $('#s-res-t').textContent='Resultaten voor ‘'+q+'»';grid.innerHTML=list.length?list.map(function(p){return card(p)}).join(''):emptyHTML('');bindCards(grid);sec.hidden=false;sec.scrollIntoView({block:'start'});staggerIn($$('.s-card',grid))}
+    if(q){var inp=$('#s-q');if(inp)inp.value=q;var sec=$('#risultati'),grid=$('#s-grid');
+      var ris=cerca(q),list=ris.list; /* stesso motore dei suggerimenti */
+      $('#s-res-t').textContent='Resultaten voor ‘'+q+'»';if(list.length)qGrid(grid,ris);else{grid.innerHTML=emptyHTML('');bindCards(grid)}var qa=qPag(qNorm(q));if(qa){var qb=document.createElement('a');qb.className='s-qpag';qb.href=qa[1];qb.innerHTML='<span><b>'+esc(qa[2])+'</b>'+(qa[3]?'<small>'+esc(qa[3])+'</small>':'')+'</span><em>→</em>';grid.parentNode.insertBefore(qb,grid)}sec.hidden=false;sec.scrollIntoView({block:'start'});staggerIn($$('.s-card',grid))}
   }
   function emptyHTML(catName2,icon){
     return '<div class="s-empty"><span class="s-empty-ic">'+(icon||'')+'</span><div><h3>'+(catName2?'Geen producten met deze filters':'Geen producten gevonden')+'</h3><p>Verwijder een filter of vraag ons het stuk op maat: stuur afmetingen en afwerking en we antwoorden met een offerte, meestal binnen 24 werkuren.</p><div class="s-btns"><a class="s-btn s-btn-p" href="/nl/offerte/">Offerte aanvragen</a><a class="s-btn s-btn-o" href="https://wa.me/'+WA+'" target="_blank" rel="noopener">Stuur ons een WhatsApp</a></div></div></div>';
@@ -1283,18 +1391,23 @@ var PDI=(function(){
     /* griglia leggera (22/12/2026): all'apertura restano le schede già scritte nella pagina e ognuna diventa completa poco prima di entrare nello schermo; con i filtri si aggiungono 48 schede alla volta */
     var osserva=null,OSS='IntersectionObserver' in window,byI={};mine.forEach(function(p){byI[p.id]=p});
     function fatta(html,sub){var b=document.createElement('div');b.innerHTML=html;bindCards(b,sub);return [].slice.call(b.children)}
+    /* telefono: 24 prodotti alla volta, poi il pulsante (31/12/2026) */
+    var TELF=!!(window.matchMedia&&matchMedia('(max-width:700px)').matches),PIU=null;
+    function piu(n,fn){if(PIU)PIU.remove();PIU=null;if(!(n>0))return;PIU=document.createElement('button');PIU.type='button';PIU.className='s-btn s-btn-o s-altri';PIU.textContent='Meer producten tonen'+' ('+n+')';PIU.onclick=function(){var c=fn(),l=c&&c.querySelector('a,button');if(l)l.focus({preventScroll:true})};grid.insertAdjacentElement('afterend',PIU)}
     function dipingi(list,first){
-      if(osserva)osserva.disconnect();
+      piu(0);if(osserva)osserva.disconnect();
       if(!list.length){grid.innerHTML=emptyHTML(cat.name,CAT.icons[cat.icon]);bindCards(grid,state.sub);return}
       var ferme=$$('.s-card',grid);
       if(first&&OSS&&!state.sub&&ferme.length===list.length&&ferme.every(function(c){return byI[c.dataset.id]})){
         osserva=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;osserva.unobserve(e.target);var n=fatta(card(byI[e.target.dataset.id],''),'')[0];if(n&&e.target.parentNode)e.target.parentNode.replaceChild(n,e.target)})},{rootMargin:'700px 0px'});
         ferme.forEach(function(c){if(byI[c.dataset.id].soldOut)grid.appendChild(c)}); /* esauriti in fondo */
+        if(TELF&&ferme.length>30){$$('.s-card',grid).slice(24).forEach(function(c){c.hidden=true});
+          var svela=function(){var h=$$('.s-card[hidden]',grid),q=h.slice(0,24);q.forEach(function(c){c.hidden=false});piu(h.length-q.length,svela);return q[0]};piu(ferme.length-24,svela)}
         ferme.forEach(function(c){osserva.observe(c)});return;
       }
       var i=0;grid.innerHTML='';
-      function altre(){var ns=fatta(list.slice(i,i+48).map(function(p){return card(p,state.sub)}).join(''),state.sub);ns.forEach(function(n){grid.appendChild(n)});i+=48;
-        if(i<list.length){if(OSS)osserva.observe(ns[ns.length-12]);else altre()}return ns}
+      function altre(){var q=TELF?24:48,ns=fatta(list.slice(i,i+q).map(function(p){return card(p,state.sub)}).join(''),state.sub);ns.forEach(function(n){grid.appendChild(n)});i+=q;
+        if(TELF)piu(list.length-i,function(){return altre()[0]});else if(i<list.length){if(OSS)osserva.observe(ns[ns.length-12]);else altre()}return ns}
       if(OSS)osserva=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){osserva.unobserve(e.target);altre()}})},{rootMargin:'1200px 0px'});
       staggerIn(altre().slice(0,16));
     }
@@ -1563,7 +1676,7 @@ var PDI=(function(){
     NLB.innerHTML='<div class="s-nl-scrim" data-nlx></div><div class="s-nl-box" data-lenis-prevent><button type="button" class="s-pm-x" data-nlx aria-label="Sluiten">'+IC.x+'</button>'
       +'<div class="s-nl-vis"><div class="s-nl-big"><small>'+TK+'</small><b>−'+N.perc+'<i>%</i></b><span>op elk product<br>in de shop</span></div><ul><li>'+IC.check+'Code direct per e-mail</li><li>'+IC.check+'Geldig '+(N.validDays||7)+' dagen op elke bestelling</li><li>'+IC.check+'Voorproefjes van nieuwe modellen</li></ul></div>'
       +'<form class="s-nl-f" novalidate><div class="s-nl-logo"><img src="/shop/img/email/logo-popup.webp" alt="PAN.DOOR.A GROUP" width="180" height="150"></div><h2 id="s-nl-t">'+esc(TH)+'</h2><p class="s-nl-sub">'+esc(TS)+'</p>'
-      +'<div class="s-nl-g"><label>Naam<input name="Nome" autocomplete="given-name" required></label><label>Achternaam<input name="Cognome" autocomplete="family-name" required></label>'
+      +'<div class="s-nl-g"><label>Naam<input name="Nome" autocomplete="given-name" required></label><label>Achternaam<input name="Cognome" autocomplete="family-name"></label>'
       +'<label class="w">E-mail<input name="email" type="email" autocomplete="email" required></label>'
       +'<label>Land<select name="Stato" required><option value="">Laden…</option></select></label>'
       +'<label><span id="s-nl-pl">Provincie</span><select name="Provincia" id="s-nl-psel" required><option value="">Kies…</option></select><input name="ProvinciaTxt" id="s-nl-ptxt" list="s-nl-provs" autocomplete="address-level1" placeholder="Provincie of regio" hidden><datalist id="s-nl-provs"></datalist></label>'
@@ -1585,7 +1698,7 @@ var PDI=(function(){
     };
     f.onsubmit=function(e){
       e.preventDefault();var err=$('.s-nl-err',f),bad=null;
-      $$('input,select',f).forEach(function(i){i.classList.remove('err');if(i.hidden||i.name==='sito_web'||/^Provincia/.test(i.name))return;var ok=i.type==='checkbox'?i.checked:i.value.trim()&&(i.type!=='email'||/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(i.value.trim()))&&(i.type!=='tel'||i.value.replace(/\D/g,'').length>=6);if(!ok){i.classList.add('err');bad=bad||i}});
+      $$('input,select',f).forEach(function(i){i.classList.remove('err');if(i.hidden||i.name==='sito_web'||/^(Provincia|Cognome)/.test(i.name))return;var ok=i.type==='checkbox'?i.checked:i.value.trim()&&(i.type!=='email'||/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(i.value.trim()))&&(i.type!=='tel'||i.value.replace(/\D/g,'').length>=6);if(!ok){i.classList.add('err');bad=bad||i}});
       if(bad){err.textContent=bad.type==='checkbox'?'Uw toestemming is nodig om u in te schrijven.':bad.type==='email'?'Controleer het e-mailadres.':bad.type==='tel'?'Controleer het telefoonnummer.':'Vul alle velden in.';bad.focus();return}
       err.textContent='';nlSend(f);
     };

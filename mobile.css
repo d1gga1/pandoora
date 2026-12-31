@@ -99,33 +99,34 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 }
 
 /* ── 11 · Schede Tecniche: la colonna prodotti diventa una barra scorrevole ──
-   Su mobile l'elenco impilato occupava mezzo schermo prima dei contenuti. */
+   Su mobile diventa un gruppo di etichette che vanno a capo. */
 @media(max-width:900px){
-  .sidebar{position:sticky!important;top:64px;z-index:40;
-    display:flex;align-items:center;gap:10px;
-    overflow-x:auto;overflow-y:hidden;white-space:nowrap;
-    margin:0 -22px;padding:8px 22px!important;
-    background:#fff;-webkit-backdrop-filter:saturate(140%) blur(14px);
-    backdrop-filter:saturate(140%) blur(14px);
-    border-bottom:1px solid var(--line,rgba(0,0,0,.09));
-    box-shadow:0 6px 18px rgba(20,26,34,.06);
-    -webkit-overflow-scrolling:touch;scrollbar-width:none}
-  .sidebar::-webkit-scrollbar{display:none}
-  .side-cat{margin:0!important;padding:0!important;flex:0 0 auto;font-size:10px;
-    line-height:1;letter-spacing:1.6px;opacity:.5;border:0!important}
-  .side-nav{display:flex;gap:8px;flex:0 0 auto;padding:0!important;margin:0!important}
-  .side-nav li{flex:0 0 auto}
-  .side-nav a{display:flex;align-items:center;min-height:40px;padding:0 14px!important;
-    border-radius:100px;border:1px solid var(--line,rgba(0,0,0,.12));
-    font-size:13px;white-space:nowrap;transform:none!important}
+  /* 31/12/2026: le voci vanno a capo invece di scorrere di lato */
+  .sidebar{position:static!important;display:block;overflow:visible;white-space:normal;
+    margin:0 -22px;padding:12px 22px 16px!important;
+    background:#fff;border-bottom:1px solid var(--line,rgba(0,0,0,.09))}
+  .side-cat{margin:12px 0 8px!important;padding:0!important;font-size:12px;
+    line-height:1.2;letter-spacing:.6px;opacity:.75;border:0!important}
+  .side-nav{display:flex;flex-wrap:wrap;gap:8px;padding:0!important;margin:0!important}
+  .side-nav li{flex:0 1 auto;margin:0!important}
+  .side-nav a{display:flex;align-items:center;min-height:40px;padding:6px 13px!important;
+    border-radius:20px;border:1px solid var(--line,rgba(0,0,0,.12));
+    font-size:13.5px;line-height:1.25;white-space:normal;transform:none!important}
   .side-nav a.active{background:var(--red,#c0392b);color:#fff!important;
     border-color:var(--red,#c0392b);font-weight:700}
   .side-indicator{display:none!important}
 }
 
+/* ── 12a · Ultimi progetti: sul telefono uno sotto l'altro, niente scorrimento di lato (31/12/2026) ── */
+@media(max-width:760px){
+  .prj-track{display:grid!important;grid-template-columns:minmax(0,1fr);gap:14px!important;overflow:visible!important;padding:10px 20px 0!important;cursor:auto!important}
+  .prj-card{flex:none!important;transform:none!important;opacity:1!important;filter:none!important}
+  .prj-card .prj-info h3,.prj-card .prj-go{transform:none!important;opacity:1!important}
+  .prj-ctrls,.prj-hint{display:none!important}
+}
+
 /* ── 12 · Porte / Pavimentazioni: griglie prodotto a due colonne sui telefoni ── */
 @media(max-width:600px){
-  .prj-card{flex-basis:86%!important}
   .hero-actions{flex-direction:column;align-items:stretch}
   .hero-actions .btn{width:100%}
   .hero-chips,.sec-subs{gap:8px}

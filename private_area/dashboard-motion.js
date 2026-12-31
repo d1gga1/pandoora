@@ -10,7 +10,7 @@
     var ind = document.createElement('span'); ind.className = 'tab-ind'; tabs.insertBefore(ind, tabs.firstChild);
     var muovi = function () {
       var b = tabs.querySelector('button.on'); if (!b) return;
-      ind.style.left = b.offsetLeft + 'px'; ind.style.width = b.offsetWidth + 'px';
+      ind.style.left = b.offsetLeft + 'px'; ind.style.width = b.offsetWidth + 'px'; ind.style.top = b.offsetTop + 'px'; ind.style.height = b.offsetHeight + 'px'; ind.style.bottom = 'auto';
     };
     new MutationObserver(muovi).observe(tabs, { subtree: true, attributes: true, attributeFilter: ['class'] });
     addEventListener('resize', muovi); setTimeout(muovi, 50); setTimeout(muovi, 600);
@@ -94,4 +94,34 @@
     }, { passive: true });
     document.addEventListener('pointerout', function (e) { var c = e.target.closest && e.target.closest('.kpi, .p-row'); if (c && !c.contains(e.relatedTarget)) c.style.backgroundImage = ''; });
   }
+})();
+
+/* ---------- telefono (31/12/2026): su telefono le tabelle diventano schede e le 17 schede stanno in un menu, così non si scorre di lato ---------- */
+(function () {
+  'use strict';
+  var M = window.matchMedia && matchMedia('(max-width:760px)'); if (!M || !window.MutationObserver) return;
+  function tabella(t) { // ogni casella prende il nome della sua colonna
+    if (t.closest('#cp-giro,.leaflet-container,.det,.modal table table') || !t.rows.length) return;
+    var h = t.tHead && t.tHead.rows[0] || (t.rows[0].querySelector('th') || t.rows[0].classList.contains('muted') ? t.rows[0] : null); if (!h || h.cells.length < 3) return;
+    var L = []; [].forEach.call(h.cells, function (c) { for (var i = 0; i < c.colSpan; i++) L.push(c.textContent.trim()); });
+    h.classList.add('tf-h'); t.classList.add('tf');
+    [].forEach.call(t.tBodies, function (b) { [].forEach.call(b.rows, function (r) { if (r === h || r.cells.length !== L.length) return; [].forEach.call(r.cells, function (c, i) { if (!c.hasAttribute('data-l')) c.setAttribute('data-l', L[i]); }); }); });
+  }
+  function tutte(n) { var t = n.closest && n.closest('table'); if (t) tabella(t); [].forEach.call(n.querySelectorAll ? n.querySelectorAll('table') : [], tabella); }
+  var tabs = document.querySelector('.top .tabs'), tm;
+  if (tabs) {
+    tm = document.createElement('button'); tm.type = 'button'; tm.className = 'tm'; tm.setAttribute('aria-expanded', 'false'); tabs.appendChild(tm); tabs.classList.add('menu');
+    var scrivi = function () { // novità nelle schede chiuse: il totale si vede sul pulsante
+      var a = tabs.classList.contains('aperta'), k = 0; [].forEach.call(tabs.querySelectorAll('[data-tab]:not(.on) .cnt'), function (c) { k += parseInt(c.textContent, 10) || 0; });
+      var h = a ? 'Chiudi ▴' : 'Tutte le schede ▾' + (k ? ' <i class="cnt">' + k + '</i>' : ''); if (tm.innerHTML !== h) tm.innerHTML = h; tm.setAttribute('aria-expanded', String(a));
+    };
+    tabs.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; if (b === tm) tabs.classList.toggle('aperta'); else tabs.classList.remove('aperta'); scrivi(); });
+    new MutationObserver(function (m) { if (m.some(function (x) { return !tm.contains(x.target); })) scrivi(); }).observe(tabs, { childList: true, subtree: true, characterData: true }); scrivi();
+  }
+  var coda = new Set(), att = 0;
+  new MutationObserver(function (m) {
+    if (!M.matches) return; m.forEach(function (x) { if (x.addedNodes.length && x.target.nodeType === 1) coda.add(x.target); });
+    if (!att && coda.size) att = requestAnimationFrame(function () { att = 0; coda.forEach(tutte); coda.clear(); });
+  }).observe(document.body, { childList: true, subtree: true });
+  var ora = function () { if (M.matches) tutte(document.body); }; ora(); M.addEventListener ? M.addEventListener('change', ora) : M.addListener(ora);
 })();

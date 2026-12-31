@@ -22,6 +22,9 @@
 @media(min-width:1000px){.ft-gr{grid-template-columns:repeat(7,1fr)}}
 @media(max-width:760px){.ft-tec{margin:20px 12px 40px;padding:20px 16px}.pg-wrap .ft-tec{padding:0;margin:20px 0 44px}.ft-row img{height:250px}.ft-str{padding:26px 0 28px}.ft-tec .ft-2{grid-template-columns:1fr;gap:16px}
 .ft-in,.ft-in.sx{float:none;width:100%;margin:0 0 20px}.ft-gr{display:flex;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:8px;margin-inline:-20px;padding-inline:20px;scroll-padding:20px}.ft-gr figure{flex:0 0 168px;scroll-snap-align:start}}
+/* 31/12/2026: sul telefono niente strisce da scorrere di lato. Due colonne, foto intere */
+@media(max-width:760px){.ft-row{display:block;columns:2;column-gap:12px;overflow:visible;padding:0 16px}.ft-row figure{break-inside:avoid;margin:0 0 14px;width:100%}.ft-row figure:only-child{column-span:all}.ft-row:has(>figure:only-child){columns:1}.ft-row img{width:100%;height:auto;border-radius:12px}.ft-row figcaption{width:auto;min-width:0;margin-top:6px;font-size:13px;line-height:1.35}
+.ft-gr{display:flex;flex-wrap:wrap;justify-content:center;gap:14px 10px;overflow:visible;margin-inline:0;padding-inline:0;padding-bottom:0}.ft-gr figure{flex:0 0 calc((100% - 20px)/3)}.ft-gr figcaption{font-size:12.5px;line-height:1.3;margin-top:6px;overflow-wrap:break-word}}
 @media print{.ft-row{flex-wrap:wrap;overflow:visible}}
 /* logo sulle porte ritagliate del catalogo: sta nella pagina e non nel file, che serve per cambiare colore */
 .dphotow::after{content:"";position:absolute;z-index:3;right:2%;bottom:1%;width:clamp(54px,24%,84px);aspect-ratio:560/373;background:url(/pandoora_logo.webp) center/contain no-repeat;pointer-events:none}

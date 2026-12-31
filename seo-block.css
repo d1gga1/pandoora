@@ -172,3 +172,5 @@
   .sb-table th,.sb-table td{padding:9px 11px}
   .sb-price .amt{font-size:26px}
 }
+/* telefono: tabelle intere nello schermo, senza scorrere di lato (31/12/2026) */
+@media(max-width:700px){.sb-table{min-width:0}.sb-table thead th,.sb-table td.num{white-space:normal;letter-spacing:.3px}.sb-table :is(th,td){padding:9px 7px;overflow-wrap:break-word}}

@@ -74,7 +74,7 @@
     BOX.innerHTML = '<div class="pdsc-scrim" data-x></div><div class="pdsc-box"><button type="button" class="pdsc-x" data-x aria-label="Chiudi">\u00d7</button>'
       + '<div class="pdsc-vis"><div><small>' + TX.k + '</small><b class="big">\u2212' + N.perc + '<i>%</i></b><span>su porte, mobili<br>e armadi</span></div><ul><li>' + CHECK + 'Codice subito via email</li><li>' + CHECK + 'Valido ' + N.validDays + ' giorni su ogni ordine</li><li>' + CHECK + 'Vi richiamiamo noi se avete dubbi</li></ul></div>'
       + '<form class="pdsc-f" novalidate><h2 id="pdsc-t">' + esc(TX.h) + '</h2><p class="pdsc-sub">' + esc(TX.s) + '</p>'
-      + '<div class="pdsc-g"><label>Nome<input name="Nome" autocomplete="given-name" required></label><label>Cognome<input name="Cognome" autocomplete="family-name" required></label>'
+      + '<div class="pdsc-g"><label>Nome<input name="Nome" autocomplete="given-name" required></label><label>Cognome<input name="Cognome" autocomplete="family-name"></label>'
       + '<label class="w">Telefono<span class="pdsc-tel"><b id="pdsc-pre">+39</b><input name="Telefono" type="tel" autocomplete="tel-national" inputmode="tel" required></span></label>'
       + '<label class="w">Email<input name="email" type="email" autocomplete="email" required></label>'
       + '<label>Stato<select name="Stato" required><option value="">Caricamento\u2026</option></select></label>'
@@ -99,7 +99,7 @@
     f.onsubmit = function (e) {
       e.preventDefault(); var er = f.querySelector('.pdsc-e'), bad = null;
       f.querySelectorAll('input,select').forEach(function (i) {
-        i.classList.remove('err'); if (i.hidden || i.name === 'sito_web' || /^Provincia/.test(i.name)) return;
+        i.classList.remove('err'); if (i.hidden || i.name === 'sito_web' || /^(Provincia|Cognome)/.test(i.name)) return;
         var v = i.value.trim(), ok = i.type === 'checkbox' ? i.checked : v && (i.type !== 'email' || /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)) && (i.type !== 'tel' || v.replace(/\D/g, '').length >= 6);
         if (!ok) { i.classList.add('err'); bad = bad || i; }
       });

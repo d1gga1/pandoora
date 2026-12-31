@@ -910,7 +910,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/en/honeycomb-panels/levelling-platforms/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://pandooragroup.it/en/honeycomb-panels/levelling-platforms/"/>
@@ -1204,7 +1204,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/en/interior-doors-dubai/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://pandooragroup.it/en/interior-doors-dubai/"/>
@@ -2058,7 +2058,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/en/ral-door-colours/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-laccate-ral/"/>
@@ -15285,7 +15285,7 @@
   </url>
   <url>
     <loc>https://pandooragroup.it/en/interior-doors-with-glass-2027/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/linea-glass-2027/"/>
@@ -15318,6 +15318,20 @@
     <xhtml:link rel="alternate" hreflang="et" href="https://pandooragroup.it/et/klaasiga-siseuksed-2027/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/en/interior-doors-with-glass-2027/"/>
     <image:image><image:loc>https://pandooragroup.it/assets/glass/linea-glass-porte-con-vetro.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://pandooragroup.it/en/raised-exhibition-flooring/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/pavimento-sopraelevato-stand/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pandooragroup.it/en/raised-exhibition-flooring/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pandooragroup.it/de/messeboden/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pandooragroup.it/fr/plancher-sureleve-stand/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pandooragroup.it/es/suelo-elevado-stand/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://pandooragroup.it/nl/beursvloer/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://pandooragroup.it/pl/podloga-na-stoisko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pandooragroup.it/en/raised-exhibition-flooring/"/>
   </url>
   <url><loc>https://pandooragroup.it/en/interior-doors-klarna/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://pandooragroup.it/porte-interne-klarna/"/>

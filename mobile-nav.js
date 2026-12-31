@@ -308,7 +308,8 @@
   function css(){
     var s = document.createElement('style');
     s.textContent = '.pd-pin-wrap{position:relative}.pd-pin{position:absolute;top:10px;left:10px;z-index:3;display:inline-flex;align-items:center;gap:6px;padding:7px 12px 7px 9px;border:0;border-radius:20px;background:#e60023;color:#fff;font:600 13px/1 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;cursor:pointer;opacity:0;transition:opacity .2s;box-shadow:0 2px 8px rgba(0,0,0,.18)}'
-      + '.pd-pin-wrap:hover .pd-pin,.pd-pin:focus-visible{opacity:1}@media (hover:none){.pd-pin{opacity:.92;padding:6px 10px 6px 8px;font-size:12px}}';
+      + '.pd-pin-wrap:hover .pd-pin,.pd-pin:focus-visible{opacity:1}@media (hover:none){.pd-pin{opacity:.92;padding:6px 10px 6px 8px;font-size:12px}}'
+      + '@media (max-width:600px){.pg-foto-grid .pd-pin{top:6px;left:6px;padding:0;width:34px;height:34px;min-height:0!important;justify-content:center;border-radius:50%}.pg-foto-grid .pd-pin span{display:none}}';   // sul telefono solo il simbolo: la foto resta libera
     document.head.appendChild(s);
   }
   function abs(u){ var a = document.createElement('a'); a.href = u; return a.href; }
@@ -329,7 +330,7 @@
       fig.classList.add('pd-pin-wrap');
       var b = document.createElement('button'); b.type = 'button'; b.className = 'pd-pin';
       b.setAttribute('aria-label', T + ' su Pinterest'.replace(' su', L === 'it' ? ' su' : ' on'));
-      b.innerHTML = SVG + T;
+      b.innerHTML = SVG + '<span>' + T + '</span>';
       var j = jpg(img.currentSrc || img.src), ok = null;
       function prova(){ if(ok !== null || !j) return; var t = new Image(); t.onload = function(){ ok = true; }; t.onerror = function(){ ok = false; }; t.src = j; }
       fig.addEventListener('mouseenter', prova); fig.addEventListener('touchstart', prova, {passive:true});
@@ -342,6 +343,87 @@
       });
       fig.appendChild(b);
     });
+  }
+  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
+
+/* foto grandi (31/12/2026): chi tocca una foto delle gallerie la vede a tutto schermo. Prima il tocco non faceva niente. */
+(function(){
+  if(window.__pdFoto) return; window.__pdFoto = 1;
+  var L = (document.documentElement.lang || 'it').slice(0,2), G = '.pg-foto-grid,.pdfoto-grid,.ft-row,.ft-gr,.ft-d2,.ft-in,.ft-2';
+  var T = ({it:['Ingrandisci','Chiudi','Foto precedente','Foto successiva'],en:['Enlarge','Close','Previous photo','Next photo'],de:['Vergrößern','Schließen','Vorheriges Foto','Nächstes Foto'],fr:['Agrandir','Fermer','Photo précédente','Photo suivante'],es:['Ampliar','Cerrar','Foto anterior','Foto siguiente'],hr:['Povećaj','Zatvori','Prethodna fotografija','Sljedeća fotografija'],sq:['Zmadho','Mbyll','Fotoja e mëparshme','Fotoja tjetër'],pt:['Ampliar','Fechar','Foto anterior','Foto seguinte'],nl:['Vergroten','Sluiten','Vorige foto','Volgende foto'],pl:['Powiększ','Zamknij','Poprzednie zdjęcie','Następne zdjęcie'],sl:['Povečaj','Zapri','Prejšnja fotografija','Naslednja fotografija'],sr:['Uvećaj','Zatvori','Prethodna fotografija','Sledeća fotografija']})[L] || ['Enlarge','Close','Previous photo','Next photo'];
+  var D, I, C, lista = [], n = 0;
+  function grande(img){   // la versione più larga che c'è
+    var m = 0, u = img.currentSrc || img.src;
+    (img.getAttribute('srcset') || '').split(',').forEach(function(x){ var p = x.trim().split(/\s+/), w = parseInt(p[1], 10) || 0; if(w > m){ m = w; u = p[0]; } });
+    return u;
+  }
+  function mostra(k){
+    n = (k + lista.length) % lista.length; var i = lista[n], f = i.closest('figure'), c = f && f.querySelector('figcaption');
+    I.src = grande(i); I.alt = i.alt || ''; C.textContent = c ? c.textContent.trim() : '';
+    D.classList.toggle('una', lista.length < 2);
+  }
+  function crea(){
+    var s = document.createElement('style');
+    s.textContent = '.pdz{border:0;padding:0;margin:0;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;background:rgba(9,14,24,.94);color:#fff;overflow:hidden}.pdz[open]{display:grid;grid-template-rows:minmax(0,1fr) auto;place-items:center}.pdz::backdrop{background:none}'
+      + '.pdz img{max-width:100vw;max-height:100%;width:auto;height:auto;object-fit:contain}.pdz p{margin:0;padding:14px 74px 22px;font:600 15px/1.4 Manrope,system-ui,sans-serif;text-align:center;color:#fff;min-height:24px}'
+      + '.pdz button{position:absolute;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.16);color:#fff;font:400 26px/1 system-ui,sans-serif;cursor:pointer;display:grid;place-items:center}.pdz button:focus-visible{outline:3px solid #fff}'
+      + '.pdz .x{top:14px;right:14px}.pdz .p{left:12px;bottom:14px}.pdz .s{right:12px;bottom:14px}.pdz.una .p,.pdz.una .s{display:none}.pd-zo{cursor:zoom-in!important}.pd-zo:focus-visible{outline:3px solid #1f5bd0;outline-offset:3px}';
+    document.head.appendChild(s);
+    D = document.createElement('dialog'); D.className = 'pdz'; D.setAttribute('aria-label', T[0]);
+    D.innerHTML = '<img alt=""><p></p><button type="button" class="x" aria-label="' + T[1] + '">\u00d7</button><button type="button" class="p" aria-label="' + T[2] + '">\u2039</button><button type="button" class="s" aria-label="' + T[3] + '">\u203a</button>';
+    document.body.appendChild(D); I = D.querySelector('img'); C = D.querySelector('p');
+    D.addEventListener('click', function(e){ var b = e.target.closest('button'); if(b && b.className === 'p') return mostra(n - 1); if(b && b.className === 's') return mostra(n + 1); if(e.target !== I) D.close(); });
+    D.addEventListener('keydown', function(e){ if(e.key === 'ArrowLeft') mostra(n - 1); if(e.key === 'ArrowRight') mostra(n + 1); });
+    D.addEventListener('close', function(){ document.documentElement.style.overflow = ''; I.removeAttribute('src'); });
+  }
+  function apri(img){
+    if(!D) crea(); var g = img.closest(G);
+    lista = [].filter.call(g ? g.querySelectorAll('img') : [img], function(x){ return !x.closest('a'); });
+    mostra(Math.max(0, lista.indexOf(img))); document.documentElement.style.overflow = 'hidden'; D.showModal();
+  }
+  function init(){
+    if(!window.HTMLDialogElement) return;
+    [].forEach.call(document.querySelectorAll(G), function(g){ [].forEach.call(g.querySelectorAll('img'), function(i){
+      if(i.closest('a') || i.classList.contains('pd-zo')) return;
+      i.classList.add('pd-zo'); i.tabIndex = 0; i.setAttribute('role', 'button'); i.setAttribute('aria-label', T[0] + (i.alt ? ': ' + i.alt : ''));
+    }); });
+    document.addEventListener('click', function(e){ var i = e.target; if(i && i.classList && i.classList.contains('pd-zo')) apri(i); });
+    document.addEventListener('keydown', function(e){ var i = e.target; if((e.key === 'Enter' || e.key === ' ') && i && i.classList && i.classList.contains('pd-zo')){ e.preventDefault(); apri(i); } });
+  }
+  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
+
+/* telefono: gli approfondimenti lunghi si aprono con un tocco (31/12/2026). Il testo resta tutto nella pagina: Google, ChatGPT e la ricerca del telefono lo leggono lo stesso. */
+(function(){
+  if(window.__pdSez || !window.matchMedia || !matchMedia('(max-width:760px)').matches) return; window.__pdSez = 1;
+  function apri(s, si){ var b = s.__b, c = s.__c; if(!c) return; b.setAttribute('aria-expanded', si ? 'true' : 'false'); if(si) c.removeAttribute('hidden'); else c.setAttribute('hidden', 'until-found'); }
+  function titolo(s){ var a = s.children[0], b = s.children[1]; return a && a.tagName === 'H2' ? a : b && b.tagName === 'H2' ? b : null; }   // a volte prima del titolo c'è un'etichetta
+  function init(){
+    var fatto = 0;
+    [].forEach.call(document.querySelectorAll('.sb-in'), function(box){
+      var S = [].filter.call(box.children, function(x){ return x.classList.contains('sb-sec') && titolo(x) && !x.querySelector('iframe,script'); });
+      if(S.length < 8) return; fatto = 1;
+      S.forEach(function(s, i){
+        var h = titolo(s), c = document.createElement('div'), b = document.createElement('button');
+        while(h.previousElementSibling) h.previousElementSibling.remove();
+        while(h.nextSibling) c.appendChild(h.nextSibling);
+        c.id = (s.id || 'sb-' + i) + '-testo'; s.appendChild(c); s.classList.add('sb-ric');
+        b.type = 'button'; b.className = 'sb-apri'; b.setAttribute('aria-controls', c.id); while(h.firstChild) b.appendChild(h.firstChild); h.appendChild(b);
+        s.__b = b; s.__c = c; apri(s, i === 0);
+        b.addEventListener('click', function(){ apri(s, b.getAttribute('aria-expanded') !== 'true'); });
+        c.addEventListener('beforematch', function(){ apri(s, true); });
+      });
+      var toc = box.querySelector(':scope>.sb-toc'); if(toc) toc.style.display = 'none';   // i titoli chiusi fanno già da indice
+    });
+    if(!fatto) return;
+    var st = document.createElement('style');
+    st.textContent = '.sb-ric{margin:0!important;padding:0!important;border-bottom:1px solid rgba(128,136,150,.32)}.sb-ric>h2{margin:0!important;padding:0!important}.sb-apri{display:flex!important;width:100%;min-height:58px;justify-content:space-between;align-items:center;gap:16px;padding:14px 2px;margin:0;border:0;border-radius:0!important;background:none;color:inherit;font:inherit;font-size:19px;line-height:1.25;letter-spacing:-.2px;text-align:start;cursor:pointer}'
+      + '.sb-apri::after{content:"";flex:none;width:11px;height:11px;border-right:2px solid;border-bottom:2px solid;transform:translateY(-3px) rotate(45deg);transition:transform .25s;opacity:.7}.sb-apri[aria-expanded=true]::after{transform:translateY(3px) rotate(225deg)}.sb-apri:focus-visible{outline:3px solid #1f5bd0;outline-offset:2px}.sb-ric>div:not([hidden]){padding:2px 0 26px}.sb-ric>div>:first-child{margin-top:0}';
+    document.head.appendChild(st);
+    function vai(){ var id = decodeURIComponent(location.hash.slice(1)), e = id && document.getElementById(id), s = e && e.closest('.sb-ric'); if(s){ apri(s, true); setTimeout(function(){ e.scrollIntoView({block: 'start'}); }, 30); } }
+    window.addEventListener('hashchange', vai); if(location.hash) vai();
+    document.addEventListener('click', function(e){ var a = e.target.closest && e.target.closest('a[href^="#"]'); if(a && a.getAttribute('href') === location.hash) vai(); });
   }
   if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();

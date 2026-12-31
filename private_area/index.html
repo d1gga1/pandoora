@@ -3,7 +3,7 @@
 <meta name="robots" content="noindex,nofollow"><title>Area riservata · Pan.door.a</title>
 <link rel="stylesheet" href="js/leaflet.css">
 <link rel="stylesheet" href="dashboard.css?v=5">
-<link rel="stylesheet" href="dashboard-pro.css?v=4">
+<link rel="stylesheet" href="dashboard-pro.css?v=5">
 <style>
 .mini-kpi.az{grid-template-columns:repeat(3,1fr)}
 .mini-kpi.az div b{font-size:20px}
@@ -15,8 +15,8 @@
 #pag-oggi div:first-child{grid-column:1/-1}#pag-oggi{grid-template-columns:1fr 1fr}.pg-eur div b{font-size:19px!important}
 #o-pag .mini-kpi{grid-template-columns:repeat(auto-fit,minmax(170px,1fr));margin:10px 0 12px}
 .steps small i{font-style:normal;color:var(--s3)}
-/* 17 schede: su schermi medi restano su una riga e, se non bastano, si scorre */
-@media(min-width:701px){.top .tabs{max-width:100%;overflow-x:auto;scrollbar-width:thin;scrollbar-color:var(--line-2) transparent}.top .tabs button{flex:none;white-space:nowrap;padding:8px 10px;font-size:13.5px}}
+/* 17 schede: se non bastano a una riga vanno a capo, senza scorrere di lato (sul telefono stanno in un menu, vedi dashboard-pro.css) */
+@media(min-width:761px){.top .tabs{order:3;flex:1 0 100%;max-width:100%;flex-wrap:wrap}.top .tabs button{flex:none;white-space:nowrap;padding:8px 10px;font-size:13.5px}}
 </style>
 </head><body>
 <!-- accesso: la password si imposta in Supabase → Edge Functions → Secrets → ADMIN_PASSWORD -->
@@ -257,7 +257,7 @@
     return;
   }
   $('pd-login').remove(); $('pd-app').style.display = '';
-  ['js/leaflet.js', 'js/chart.umd.js', 'dashboard.js?v=21', 'dashboard-clienti.js?v=10', 'dashboard-persone.js?v=8', 'dashboard-bing.js?v=6', 'dashboard-google.js?v=4', 'dashboard-ottimizzazione.js?v=5', 'dashboard-competitor.js?v=14', 'dashboard-prezzi.js?v=2', 'dashboard-centro.js?v=1', 'dashboard-trasportatori.js?v=1', 'dashboard-montatori.js?v=2', 'dashboard-allestitori.js?v=6', 'dashboard-spc.js?v=3', 'dashboard-studi.js?v=1', 'dashboard-motion.js?v=2'].forEach(function (s) {
+  ['js/leaflet.js', 'js/chart.umd.js', 'dashboard.js?v=21', 'dashboard-clienti.js?v=10', 'dashboard-persone.js?v=8', 'dashboard-bing.js?v=7', 'dashboard-google.js?v=5', 'dashboard-ottimizzazione.js?v=5', 'dashboard-competitor.js?v=16', 'dashboard-prezzi.js?v=2', 'dashboard-centro.js?v=1', 'dashboard-trasportatori.js?v=1', 'dashboard-montatori.js?v=2', 'dashboard-allestitori.js?v=6', 'dashboard-spc.js?v=3', 'dashboard-studi.js?v=1', 'dashboard-motion.js?v=3'].forEach(function (s) {
     var e = d.createElement('script'); e.src = s; e.async = false; d.body.appendChild(e);
   });
 })();

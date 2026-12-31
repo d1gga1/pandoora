@@ -87,6 +87,7 @@ html.ct-vede .rc-bar,html.ct-vede .pdlang,html.ct-vede .pf-top-btn,html.ct-vede 
 @media(min-width:1001px){.gl-str{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible}.gl-str h3{font-size:clamp(27px,2.7vw,46px)}}
 @media(max-width:1000px){.gl-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:760px){
+ .gl-str{display:grid;grid-template-columns:minmax(0,1fr);overflow:visible;margin-top:24px}.gl-str figure{min-width:0}.gl-str h3{font-size:19px;top:4.5%}.gl-str li{font-size:12px;overflow-wrap:break-word}
  .gl-in{padding-inline:18px}
  .gl-hero{min-height:0;padding:100px 0 0;display:block}
  .gl-hero picture{position:relative;display:block;margin-top:26px;aspect-ratio:900/670}.gl-hero picture::after{background:linear-gradient(#0b1626 0,rgba(11,22,38,0) 26%)}

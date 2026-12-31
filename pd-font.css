@@ -43,3 +43,25 @@ html[lang^=ar] .hero-title{line-height:1.32}html[lang^=ar] .hero-title .htl,html
 .pdlang-nm,.pf-lingue a,.pdm-lg{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif!important}
 /* arabo: bottoni fissi a sinistra, dove non coprono il testo */
 @media(min-width:821px){html[dir=rtl] body:not(.shop) .pf-wa{right:auto!important;left:22px!important}html[dir=rtl] body:not(.shop) .pf-top-btn{right:auto!important;left:28px!important}html[dir=rtl] .pdlang{right:auto!important;left:22px!important}html[dir=rtl] .pdlang-menu{right:auto;left:0;transform-origin:bottom left}html[dir=rtl] .pdlang-menu::after{right:auto;left:24px}}
+/* telefono: niente scorrimenti di lato (31/12/2026). Tabelle larghe: ogni riga diventa una scheda, con il nome della colonna accanto al valore
+   (classe pd-st e data-l li mette _seo-tools/tabelle_telefono.py, che gira a ogni pubblicazione) */
+@media(max-width:700px){
+.pd-st,.pd-st tbody,.pd-st tr{display:block!important;width:100%!important;min-width:0!important}
+.pd-st thead{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.pd-st tbody tr{padding:13px 14px 11px;border-bottom:1px solid rgba(125,135,150,.28)}
+.pd-st tbody tr:last-child{border-bottom:0}
+.pd-st tbody :is(td,th){display:flow-root!important;box-sizing:border-box;width:auto!important;min-width:0!important;padding:4px 0!important;padding-inline-start:44%!important;border:0!important;background:none!important;white-space:normal!important;text-align:start!important;font-weight:400;overflow-wrap:break-word}
+.pd-st tbody :is(td,th)::before{content:attr(data-l);float:left;float:inline-start;width:71.4%;margin-inline-start:-78.6%;font-size:.9em;font-weight:600;line-height:1.45;letter-spacing:0;text-transform:none;opacity:.72}
+.pd-st tbody tr>:first-child{padding-inline-start:0!important;font-weight:800;font-size:1.06em}
+.pd-st tbody tr>:first-child::before{content:none}
+.pd-st tbody :is(td,th):empty{display:none!important}
+.pd-st caption{display:block;text-align:start}
+:is(.pg-tablewrap,.sb-tablewrap,.sp-tw):has(>.pd-st){overflow:visible}
+.pd-scorre:has(>.pd-st){-webkit-mask-image:none;mask-image:none}
+}
+/* telefoni molto piccoli (320 punti): tabelle a 3 colonne e indirizzi web lunghi stanno nello schermo */
+@media(max-width:400px){.pd-tz :is(th,td){padding-left:7px!important;padding-right:7px!important;font-size:13px!important}.pd-tz tr>:last-child{overflow-wrap:anywhere;hyphens:auto}}
+@media(max-width:345px){.pg-table:not(.pd-st) :is(th,td),.sb-table:not(.pd-st) :is(th,td),.sp-t:not(.pd-st) :is(th,td){padding-left:7px;padding-right:7px;font-size:13px;overflow-wrap:anywhere!important}}
+@media(max-width:700px){.pg-sec p a,.pg-sec li a,.pg-wrap p a,.pg-wrap li a{overflow-wrap:anywhere}}
+/* scheda progetto sul telefono: marchio non schiacciato, niente scritta "scroll" sopra i dati */
+@media(max-width:700px){.phero-scroll{display:none!important}.topbar .brand{flex:none}.topbar .brand img{object-fit:contain}.topbar:has(>.back-link){gap:10px;padding-inline:16px}.topbar>.back-link{font-size:0!important;gap:0;padding:0!important;width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;margin-inline-end:auto}.topbar>.back-link svg{width:18px;height:18px}}

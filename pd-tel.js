@@ -87,9 +87,9 @@
     sel.value = ora; scritta(sel);
   }
   /* se scrivono il prefisso a mano, il menu si adegua */
-  function adegua(i) {
+  function adegua(i, togli) {   // togli: finito di scrivere, il prefisso resta solo nel menu accanto e non due volte
     var s = i.__pdSel, v = i.value.trim().replace(/^00/, '+'); if (!LIB || !s || v.charAt(0) !== '+') return;
-    try { var p = LIB.parsePhoneNumberFromString(v); if (p && p.country) { s.value = p.country; scritta(s); } } catch (e) {}
+    try { var p = LIB.parsePhoneNumberFromString(v); if (p && p.country) { s.value = p.country; scritta(s); if (togli && p.isValid() && s.value === p.country) i.value = p.formatNational(); } } catch (e) {}
   }
   function prepara(i) {
     if (i.__pdTel) return; i.__pdTel = 1; i.required = true; i.setAttribute('inputmode', 'tel');
@@ -112,14 +112,14 @@
       if (!st) { st = document.createElement('style'); st.id = 'pdtel-css'; st.textContent = 'select[aria-label="+…"] option{color:#0d1524;background:#fff}'; document.head.appendChild(st); }
       s.addEventListener('change', function () { scritta(s); if (i.value.trim().charAt(0) !== '+' && i.value.trim()) mostra(i, controlla(i)); });
     }
-    i.addEventListener('blur', function () { adegua(i); if (i.value.trim()) mostra(i, controlla(i)); });
+    i.addEventListener('blur', function () { adegua(i, true); if (i.value.trim()) mostra(i, controlla(i)); });
     i.addEventListener('input', function () { adegua(i); if (i.__pdMsg && !i.__pdMsg.hidden && !controlla(i)) mostra(i, ''); });
-    adegua(i);
+    adegua(i, true);
   }
   function carica() {
     if (window.__pdTelLib) return; window.__pdTelLib = 1;
     var s = document.createElement('script'); s.src = '/assets/js/libphonenumber-max.js?v=1'; s.async = true;
-    s.onload = function () { LIB = window.libphonenumber || null; document.querySelectorAll(SEL).forEach(function (i) { if (i.__pdTel) { prefissi(i.__pdSel); adegua(i); } }); };
+    s.onload = function () { LIB = window.libphonenumber || null; document.querySelectorAll(SEL).forEach(function (i) { if (i.__pdTel) { prefissi(i.__pdSel); adegua(i, document.activeElement !== i); } }); };
     document.head.appendChild(s);
   }
   /* le regole dei numeri di telefono (pesanti) arrivano al primo tocco, scorrimento o tasto: la pagina si apre più in fretta */

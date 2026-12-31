@@ -19,7 +19,7 @@
       '<p class="muted small" style="margin:6px 0 14px">Controlla le pagine della sitemap con Search Console e vi dice quali <b>non</b> sono ancora su Google. ' +
       'Google non permette di chiedere l\'indicizzazione via API: per quelle pagine usate "Apri in Search Console" → <i>Richiedi indicizzazione</i>. ' +
       'Google fa circa 2.000 controlli al giorno: con "Tutte le lingue" si parte dalle pagine mai controllate, italiano per primo; se il limite finisce, si riprende il giorno dopo.</p>' +
-      '<div id="gg-kpi" class="mini-kpi" style="grid-template-columns:repeat(5,1fr);margin-bottom:14px"></div>' +
+      '<div id="gg-kpi" class="mini-kpi" style="grid-template-columns:repeat(auto-fit,minmax(130px,1fr));margin-bottom:14px"></div>' +
       '<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">' +
         '<label class="small">Lingua <select id="gg-lg" style="' + inp + '"><option value="">Tutte le lingue</option><option value="it">Italiano</option>' +
           'en de fr es pt nl pl cs sk sl hr sr sq ro hu bg el tr ar zh sv da no fi et lt lv'.split(' ').map(function (l) { return '<option value="' + l + '">' + l.toUpperCase() + '</option>'; }).join('') + '</select></label>' +
