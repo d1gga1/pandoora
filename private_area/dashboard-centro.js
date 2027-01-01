@@ -19,7 +19,7 @@
   var D = null, filtro = 'tutte', quante = 8, aperta = '', corsa = false;
   var CAT = [['contatti', 'Lasciare i dati', 'a'], ['esperienza', 'Dove si bloccano', 'd'], ['concorrenti', 'Cosa hanno gli altri', 'b'], ['ricerche', 'Cosa cercano', 'c'], ['completezza', 'Cosa manca nel sito', 'o']];
   var catDi = function (k) { return CAT.filter(function (x) { return x[0] === k; })[0] || CAT[1]; };
-  var PAESI = { it: '🇮🇹 Italia', fr: '🇫🇷 Francia', es: '🇪🇸 Spagna', hr: '🇭🇷 Croazia' };
+  var PAESI = { it: '🇮🇹 Italia', fr: '🇫🇷 Francia', es: '🇪🇸 Spagna', hr: '🇭🇷 Croazia', de: '🇩🇪 Germania, Austria e Svizzera' };
   var msg = function (t, male) { var p = $('#ce-msg'); p.hidden = !t; p.textContent = t || ''; p.style.color = male ? 'var(--bad)' : 'var(--good)'; };
   var link = function (u) { return /^\//.test(u || '') ? '<a target="_blank" rel="noopener" href="https://' + esc(D.dominio + u) + '">' + esc(u) + '</a>' : esc(u); };
 
